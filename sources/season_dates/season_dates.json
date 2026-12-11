@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-11-22",
-  "meaning": "First and last regular-season game dates. MLB: the Stats API season record's regular-season start and end dates. NBA, NFL and NHL: the first and last US Eastern ESPN scoreboard days listing a completed regular-season (season type 2) game, searched from ESPN's season-type window; the last day extends past the window while completed regular-season games appear within 21 days. A season in progress on the observation date has no last date.",
+  "as_of": "2026-12-11",
+  "meaning": "First and last regular-season game dates. MLB: the Stats API season record's regular-season start and end dates. NBA, NFL and NHL: the first and last US Eastern ESPN scoreboard days listing a completed regular-season (season type 2) game, MLS and Premier League: the same, counting completed matches in the league season type (ESPN files soccer seasons under their starting year), searched from ESPN's season-type window; the last day extends past the window while completed regular-season games appear within 21 days. A season in progress on the observation date has no last date.",
   "seasons": [
     {
       "league": "NBA",
@@ -4713,6 +4713,1006 @@
       "url": "https://statsapi.mlb.com/api/v1/seasons/2026?sportId=1",
       "first_game_date": "2026-03-25",
       "last_game_date": "2026-09-27"
+    },
+    {
+      "league": "MLS",
+      "season": "SOC-MLS-SEASON_2026",
+      "label": "2026",
+      "provider": "espn",
+      "espn_year": 2026,
+      "window": {
+        "url": "https://sports.core.api.espn.com/v2/sports/soccer/leagues/usa.1/seasons/2026/types/1?lang=en&region=us",
+        "name": "Regular Season",
+        "type": 13846,
+        "start": "2026-01-01T05:00Z",
+        "end": "2026-11-09T04:59Z"
+      },
+      "first_game_date": "2026-02-21",
+      "first_games": [
+        {
+          "id": "761439",
+          "name": "CLT @ STL",
+          "date": "2026-02-21T19:30Z"
+        },
+        {
+          "id": "761440",
+          "name": "ATL @ CIN",
+          "date": "2026-02-21T21:45Z"
+        },
+        {
+          "id": "761441",
+          "name": "PHI @ DC",
+          "date": "2026-02-22T00:30Z"
+        },
+        {
+          "id": "761442",
+          "name": "RBNY @ ORL",
+          "date": "2026-02-22T00:30Z"
+        },
+        {
+          "id": "761443",
+          "name": "RSL @ VAN",
+          "date": "2026-02-22T00:30Z"
+        },
+        {
+          "id": "761444",
+          "name": "NE @ NSH",
+          "date": "2026-02-22T01:30Z"
+        },
+        {
+          "id": "761445",
+          "name": "CHI @ HOU",
+          "date": "2026-02-22T01:30Z"
+        },
+        {
+          "id": "761446",
+          "name": "MIN @ ATX",
+          "date": "2026-02-22T01:30Z"
+        },
+        {
+          "id": "761447",
+          "name": "TOR @ DAL",
+          "date": "2026-02-22T01:30Z"
+        },
+        {
+          "id": "761448",
+          "name": "MIA @ LAFC",
+          "date": "2026-02-22T02:30Z"
+        },
+        {
+          "id": "761449",
+          "name": "MTL @ SD",
+          "date": "2026-02-22T03:30Z"
+        },
+        {
+          "id": "761450",
+          "name": "SKC @ SJ",
+          "date": "2026-02-22T03:30Z"
+        },
+        {
+          "id": "761451",
+          "name": "CLB @ POR",
+          "date": "2026-02-22T03:30Z"
+        }
+      ],
+      "first_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/usa.1/scoreboard?dates=20260221",
+      "last_game_date": "2026-11-07",
+      "last_games": [
+        {
+          "id": "761934",
+          "name": "VAN @ MTL",
+          "date": "2026-11-07T21:00Z"
+        },
+        {
+          "id": "761935",
+          "name": "CLB @ CHI",
+          "date": "2026-11-07T21:00Z"
+        },
+        {
+          "id": "761936",
+          "name": "NYC @ DC",
+          "date": "2026-11-07T21:00Z"
+        },
+        {
+          "id": "761937",
+          "name": "NSH @ CIN",
+          "date": "2026-11-07T21:00Z"
+        },
+        {
+          "id": "761938",
+          "name": "CLT @ MIA",
+          "date": "2026-11-07T21:00Z"
+        },
+        {
+          "id": "761939",
+          "name": "ATL @ RBNY",
+          "date": "2026-11-07T21:00Z"
+        },
+        {
+          "id": "761940",
+          "name": "NE @ ORL",
+          "date": "2026-11-07T21:00Z"
+        },
+        {
+          "id": "761941",
+          "name": "TOR @ PHI",
+          "date": "2026-11-07T21:00Z"
+        },
+        {
+          "id": "761942",
+          "name": "POR @ ATX",
+          "date": "2026-11-08T00:00Z"
+        },
+        {
+          "id": "761943",
+          "name": "COL @ DAL",
+          "date": "2026-11-08T00:00Z"
+        },
+        {
+          "id": "761944",
+          "name": "STL @ HOU",
+          "date": "2026-11-08T00:00Z"
+        },
+        {
+          "id": "761945",
+          "name": "SJ @ MIN",
+          "date": "2026-11-08T00:00Z"
+        },
+        {
+          "id": "761946",
+          "name": "LA @ RSL",
+          "date": "2026-11-08T00:00Z"
+        },
+        {
+          "id": "761947",
+          "name": "SKC @ SD",
+          "date": "2026-11-08T00:00Z"
+        },
+        {
+          "id": "761948",
+          "name": "LAFC @ SEA",
+          "date": "2026-11-08T00:00Z"
+        }
+      ],
+      "last_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/usa.1/scoreboard?dates=20261107"
+    },
+    {
+      "league": "EPL",
+      "season": "SOC-EPL-SEASON_2016_2017",
+      "label": "2016_2017",
+      "provider": "espn",
+      "espn_year": 2016,
+      "window": {
+        "url": "https://sports.core.api.espn.com/v2/sports/soccer/leagues/eng.1/seasons/2016/types/1?lang=en&region=us",
+        "name": "2016/2017 English Premier League",
+        "type": 6930,
+        "start": "2016-06-01T04:00Z",
+        "end": "2017-06-01T03:59Z"
+      },
+      "first_game_date": "2016-08-13",
+      "first_games": [
+        {
+          "id": "450998",
+          "name": "LEI @ HUL",
+          "date": "2016-08-13T11:30Z"
+        },
+        {
+          "id": "451001",
+          "name": "STK @ MID",
+          "date": "2016-08-13T14:00Z"
+        },
+        {
+          "id": "451002",
+          "name": "SUN @ MNC",
+          "date": "2016-08-13T16:30Z"
+        },
+        {
+          "id": "451003",
+          "name": "SWA @ BUR",
+          "date": "2016-08-13T14:00Z"
+        },
+        {
+          "id": "451004",
+          "name": "TOT @ EVE",
+          "date": "2016-08-13T14:00Z"
+        },
+        {
+          "id": "451005",
+          "name": "WAT @ SOU",
+          "date": "2016-08-13T14:00Z"
+        },
+        {
+          "id": "451006",
+          "name": "WBA @ CRY",
+          "date": "2016-08-13T14:00Z"
+        }
+      ],
+      "first_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20160813",
+      "last_game_date": "2017-05-21",
+      "last_games": [
+        {
+          "id": "450628",
+          "name": "BOU @ LEI",
+          "date": "2017-05-21T14:00Z"
+        },
+        {
+          "id": "450629",
+          "name": "CRY @ MAN",
+          "date": "2017-05-21T14:00Z"
+        },
+        {
+          "id": "450630",
+          "name": "EVE @ ARS",
+          "date": "2017-05-21T14:00Z"
+        },
+        {
+          "id": "450631",
+          "name": "MNC @ WAT",
+          "date": "2017-05-21T14:00Z"
+        },
+        {
+          "id": "450632",
+          "name": "MID @ LIV",
+          "date": "2017-05-21T14:00Z"
+        },
+        {
+          "id": "450633",
+          "name": "STK @ SOU",
+          "date": "2017-05-21T14:00Z"
+        },
+        {
+          "id": "450634",
+          "name": "SUN @ CHE",
+          "date": "2017-05-21T14:00Z"
+        },
+        {
+          "id": "450635",
+          "name": "TOT @ HUL",
+          "date": "2017-05-21T14:00Z"
+        },
+        {
+          "id": "450636",
+          "name": "WBA @ SWA",
+          "date": "2017-05-21T14:00Z"
+        },
+        {
+          "id": "450637",
+          "name": "WHU @ BUR",
+          "date": "2017-05-21T14:00Z"
+        }
+      ],
+      "last_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20170521"
+    },
+    {
+      "league": "EPL",
+      "season": "SOC-EPL-SEASON_2017_2018",
+      "label": "2017_2018",
+      "provider": "espn",
+      "espn_year": 2017,
+      "window": {
+        "url": "https://sports.core.api.espn.com/v2/sports/soccer/leagues/eng.1/seasons/2017/types/1?lang=en&region=us",
+        "name": "2017/2018 English Premier League",
+        "type": 7532,
+        "start": "2017-06-01T04:00Z",
+        "end": "2018-06-01T03:59Z"
+      },
+      "first_game_date": "2017-08-11",
+      "first_games": [
+        {
+          "id": "480899",
+          "name": "LEI @ ARS",
+          "date": "2017-08-11T18:45Z"
+        }
+      ],
+      "first_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20170811",
+      "last_game_date": "2018-05-13",
+      "last_games": [
+        {
+          "id": "480526",
+          "name": "ARS @ HUD",
+          "date": "2018-05-13T14:00Z"
+        },
+        {
+          "id": "480527",
+          "name": "BOU @ BUR",
+          "date": "2018-05-13T14:00Z"
+        },
+        {
+          "id": "480528",
+          "name": "BHA @ LIV",
+          "date": "2018-05-13T14:00Z"
+        },
+        {
+          "id": "480529",
+          "name": "CHE @ NEW",
+          "date": "2018-05-13T14:00Z"
+        },
+        {
+          "id": "480530",
+          "name": "EVE @ WHU",
+          "date": "2018-05-13T14:00Z"
+        },
+        {
+          "id": "480531",
+          "name": "LEI @ TOT",
+          "date": "2018-05-13T14:00Z"
+        },
+        {
+          "id": "480532",
+          "name": "MNC @ SOU",
+          "date": "2018-05-13T14:00Z"
+        },
+        {
+          "id": "480533",
+          "name": "STK @ SWA",
+          "date": "2018-05-13T14:00Z"
+        },
+        {
+          "id": "480534",
+          "name": "WAT @ MAN",
+          "date": "2018-05-13T14:00Z"
+        },
+        {
+          "id": "480535",
+          "name": "WBA @ CRY",
+          "date": "2018-05-13T14:00Z"
+        }
+      ],
+      "last_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20180513"
+    },
+    {
+      "league": "EPL",
+      "season": "SOC-EPL-SEASON_2018_2019",
+      "label": "2018_2019",
+      "provider": "espn",
+      "espn_year": 2018,
+      "window": {
+        "url": "https://sports.core.api.espn.com/v2/sports/soccer/leagues/eng.1/seasons/2018/types/1?lang=en&region=us",
+        "name": "2018/2019 English Premier League",
+        "type": 8235,
+        "start": "2018-06-01T04:00Z",
+        "end": "2019-06-01T03:59Z"
+      },
+      "first_game_date": "2018-08-10",
+      "first_games": [
+        {
+          "id": "513836",
+          "name": "LEI @ MAN",
+          "date": "2018-08-10T19:00Z"
+        }
+      ],
+      "first_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20180810",
+      "last_game_date": "2019-05-12",
+      "last_games": [
+        {
+          "id": "513460",
+          "name": "ARS @ BUR",
+          "date": "2019-05-12T14:00Z"
+        },
+        {
+          "id": "513461",
+          "name": "BOU @ CRY",
+          "date": "2019-05-12T14:00Z"
+        },
+        {
+          "id": "513462",
+          "name": "CAR @ MAN",
+          "date": "2019-05-12T14:00Z"
+        },
+        {
+          "id": "513463",
+          "name": "CHE @ LEI",
+          "date": "2019-05-12T14:00Z"
+        },
+        {
+          "id": "513464",
+          "name": "EVE @ TOT",
+          "date": "2019-05-12T14:00Z"
+        },
+        {
+          "id": "513465",
+          "name": "HUD @ SOU",
+          "date": "2019-05-12T14:00Z"
+        },
+        {
+          "id": "513466",
+          "name": "MNC @ BHA",
+          "date": "2019-05-12T14:00Z"
+        },
+        {
+          "id": "513467",
+          "name": "NEW @ FUL",
+          "date": "2019-05-12T14:00Z"
+        },
+        {
+          "id": "513468",
+          "name": "WHU @ WAT",
+          "date": "2019-05-12T14:00Z"
+        },
+        {
+          "id": "513469",
+          "name": "WOL @ LIV",
+          "date": "2019-05-12T14:00Z"
+        }
+      ],
+      "last_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20190512"
+    },
+    {
+      "league": "EPL",
+      "season": "SOC-EPL-SEASON_2019_2020",
+      "label": "2019_2020",
+      "provider": "espn",
+      "espn_year": 2019,
+      "window": {
+        "url": "https://sports.core.api.espn.com/v2/sports/soccer/leagues/eng.1/seasons/2019/types/1?lang=en&region=us",
+        "name": "2019-20 English Premier League",
+        "type": 8906,
+        "start": "2019-06-01T04:00Z",
+        "end": "2020-08-01T03:59Z"
+      },
+      "first_game_date": "2019-08-09",
+      "first_games": [
+        {
+          "id": "541844",
+          "name": "NOR @ LIV",
+          "date": "2019-08-09T19:00Z"
+        }
+      ],
+      "first_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20190809",
+      "last_game_date": "2020-07-26",
+      "last_games": [
+        {
+          "id": "541465",
+          "name": "AVL @ WHU",
+          "date": "2020-07-26T15:00Z"
+        },
+        {
+          "id": "541466",
+          "name": "BOU @ EVE",
+          "date": "2020-07-26T15:00Z"
+        },
+        {
+          "id": "541467",
+          "name": "BHA @ BUR",
+          "date": "2020-07-26T15:00Z"
+        },
+        {
+          "id": "541468",
+          "name": "LIV @ NEW",
+          "date": "2020-07-26T15:00Z"
+        },
+        {
+          "id": "541469",
+          "name": "MAN @ LEI",
+          "date": "2020-07-26T15:00Z"
+        },
+        {
+          "id": "541470",
+          "name": "NOR @ MNC",
+          "date": "2020-07-26T15:00Z"
+        },
+        {
+          "id": "541471",
+          "name": "SHU @ SOU",
+          "date": "2020-07-26T15:00Z"
+        },
+        {
+          "id": "541472",
+          "name": "TOT @ CRY",
+          "date": "2020-07-26T15:00Z"
+        },
+        {
+          "id": "541473",
+          "name": "WAT @ ARS",
+          "date": "2020-07-26T15:00Z"
+        },
+        {
+          "id": "541474",
+          "name": "WOL @ CHE",
+          "date": "2020-07-26T15:00Z"
+        }
+      ],
+      "last_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20200726"
+    },
+    {
+      "league": "EPL",
+      "season": "SOC-EPL-SEASON_2020_2021",
+      "label": "2020_2021",
+      "provider": "espn",
+      "espn_year": 2020,
+      "window": {
+        "url": "https://sports.core.api.espn.com/v2/sports/soccer/leagues/eng.1/seasons/2020/types/1?lang=en&region=us",
+        "name": "2020-21 English Premier League",
+        "type": 9602,
+        "start": "2020-08-01T04:00Z",
+        "end": "2021-06-01T03:59Z"
+      },
+      "first_game_date": "2020-09-12",
+      "first_games": [
+        {
+          "id": "578653",
+          "name": "ARS @ FUL",
+          "date": "2020-09-12T11:30Z"
+        },
+        {
+          "id": "578655",
+          "name": "LEE @ LIV",
+          "date": "2020-09-12T16:30Z"
+        },
+        {
+          "id": "578657",
+          "name": "NEW @ WHU",
+          "date": "2020-09-12T19:00Z"
+        },
+        {
+          "id": "578658",
+          "name": "SOU @ CRY",
+          "date": "2020-09-12T14:00Z"
+        }
+      ],
+      "first_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20200912",
+      "last_game_date": "2021-05-23",
+      "last_games": [
+        {
+          "id": "578281",
+          "name": "BHA @ ARS",
+          "date": "2021-05-23T15:00Z"
+        },
+        {
+          "id": "578282",
+          "name": "BUR @ SHU",
+          "date": "2021-05-23T15:00Z"
+        },
+        {
+          "id": "578283",
+          "name": "CHE @ AVL",
+          "date": "2021-05-23T15:00Z"
+        },
+        {
+          "id": "578284",
+          "name": "CRY @ LIV",
+          "date": "2021-05-23T15:00Z"
+        },
+        {
+          "id": "578285",
+          "name": "EVE @ MNC",
+          "date": "2021-05-23T15:00Z"
+        },
+        {
+          "id": "578286",
+          "name": "MAN @ WOL",
+          "date": "2021-05-23T15:00Z"
+        },
+        {
+          "id": "578287",
+          "name": "NEW @ FUL",
+          "date": "2021-05-23T15:00Z"
+        },
+        {
+          "id": "578288",
+          "name": "SOU @ WHU",
+          "date": "2021-05-23T15:00Z"
+        },
+        {
+          "id": "578289",
+          "name": "TOT @ LEI",
+          "date": "2021-05-23T15:00Z"
+        },
+        {
+          "id": "578290",
+          "name": "WBA @ LEE",
+          "date": "2021-05-23T15:00Z"
+        }
+      ],
+      "last_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20210523"
+    },
+    {
+      "league": "EPL",
+      "season": "SOC-EPL-SEASON_2021_2022",
+      "label": "2021_2022",
+      "provider": "espn",
+      "espn_year": 2021,
+      "window": {
+        "url": "https://sports.core.api.espn.com/v2/sports/soccer/leagues/eng.1/seasons/2021/types/1?lang=en&region=us",
+        "name": "2021-22 English Premier League",
+        "type": 10268,
+        "start": "2021-06-01T04:00Z",
+        "end": "2022-06-01T03:59Z"
+      },
+      "first_game_date": "2021-08-13",
+      "first_games": [
+        {
+          "id": "606029",
+          "name": "ARS @ BRE",
+          "date": "2021-08-13T19:00Z"
+        }
+      ],
+      "first_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20210813",
+      "last_game_date": "2022-05-22",
+      "last_games": [
+        {
+          "id": "605659",
+          "name": "AVL @ MNC",
+          "date": "2022-05-22T15:00Z"
+        },
+        {
+          "id": "605660",
+          "name": "EVE @ ARS",
+          "date": "2022-05-22T15:00Z"
+        },
+        {
+          "id": "605661",
+          "name": "LEE @ BRE",
+          "date": "2022-05-22T15:00Z"
+        },
+        {
+          "id": "605662",
+          "name": "MAN @ CRY",
+          "date": "2022-05-22T15:00Z"
+        },
+        {
+          "id": "605663",
+          "name": "NEW @ BUR",
+          "date": "2022-05-22T15:00Z"
+        },
+        {
+          "id": "605664",
+          "name": "SOU @ LEI",
+          "date": "2022-05-22T15:00Z"
+        },
+        {
+          "id": "605665",
+          "name": "TOT @ NOR",
+          "date": "2022-05-22T15:00Z"
+        },
+        {
+          "id": "605666",
+          "name": "WAT @ CHE",
+          "date": "2022-05-22T15:00Z"
+        },
+        {
+          "id": "605667",
+          "name": "WHU @ BHA",
+          "date": "2022-05-22T15:00Z"
+        },
+        {
+          "id": "605668",
+          "name": "WOL @ LIV",
+          "date": "2022-05-22T15:00Z"
+        }
+      ],
+      "last_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20220522"
+    },
+    {
+      "league": "EPL",
+      "season": "SOC-EPL-SEASON_2022_2023",
+      "label": "2022_2023",
+      "provider": "espn",
+      "espn_year": 2022,
+      "window": {
+        "url": "https://sports.core.api.espn.com/v2/sports/soccer/leagues/eng.1/seasons/2022/types/1?lang=en&region=us",
+        "name": "2022-23 English Premier League",
+        "type": 11127,
+        "start": "2022-06-01T04:00Z",
+        "end": "2023-06-01T03:59Z"
+      },
+      "first_game_date": "2022-08-05",
+      "first_games": [
+        {
+          "id": "638199",
+          "name": "ARS @ CRY",
+          "date": "2022-08-05T19:00Z"
+        }
+      ],
+      "first_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20220805",
+      "last_game_date": "2023-05-28",
+      "last_games": [
+        {
+          "id": "638189",
+          "name": "WOL @ ARS",
+          "date": "2023-05-28T15:30Z"
+        },
+        {
+          "id": "638190",
+          "name": "FUL @ MAN",
+          "date": "2023-05-28T15:30Z"
+        },
+        {
+          "id": "638191",
+          "name": "WHU @ LEI",
+          "date": "2023-05-28T15:30Z"
+        },
+        {
+          "id": "638192",
+          "name": "TOT @ LEE",
+          "date": "2023-05-28T15:30Z"
+        },
+        {
+          "id": "638193",
+          "name": "LIV @ SOU",
+          "date": "2023-05-28T15:30Z"
+        },
+        {
+          "id": "638194",
+          "name": "NFO @ CRY",
+          "date": "2023-05-28T15:30Z"
+        },
+        {
+          "id": "638195",
+          "name": "NEW @ CHE",
+          "date": "2023-05-28T15:30Z"
+        },
+        {
+          "id": "638196",
+          "name": "MNC @ BRE",
+          "date": "2023-05-28T15:30Z"
+        },
+        {
+          "id": "638197",
+          "name": "BHA @ AVL",
+          "date": "2023-05-28T15:30Z"
+        },
+        {
+          "id": "638198",
+          "name": "BOU @ EVE",
+          "date": "2023-05-28T15:30Z"
+        }
+      ],
+      "last_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20230528"
+    },
+    {
+      "league": "EPL",
+      "season": "SOC-EPL-SEASON_2023_2024",
+      "label": "2023_2024",
+      "provider": "espn",
+      "espn_year": 2023,
+      "window": {
+        "url": "https://sports.core.api.espn.com/v2/sports/soccer/leagues/eng.1/seasons/2023/types/1?lang=en&region=us",
+        "name": "2023-24 English Premier League",
+        "type": 11864,
+        "start": "2023-06-01T04:00Z",
+        "end": "2024-06-01T03:59Z"
+      },
+      "first_game_date": "2023-08-11",
+      "first_games": [
+        {
+          "id": "671031",
+          "name": "MNC @ BUR",
+          "date": "2023-08-11T19:00Z"
+        }
+      ],
+      "first_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20230811",
+      "last_game_date": "2024-05-19",
+      "last_games": [
+        {
+          "id": "671401",
+          "name": "EVE @ ARS",
+          "date": "2024-05-19T15:00Z"
+        },
+        {
+          "id": "671402",
+          "name": "NEW @ BRE",
+          "date": "2024-05-19T15:00Z"
+        },
+        {
+          "id": "671403",
+          "name": "MAN @ BHA",
+          "date": "2024-05-19T15:00Z"
+        },
+        {
+          "id": "671404",
+          "name": "NFO @ BUR",
+          "date": "2024-05-19T15:00Z"
+        },
+        {
+          "id": "671405",
+          "name": "WHU @ MNC",
+          "date": "2024-05-19T15:00Z"
+        },
+        {
+          "id": "671406",
+          "name": "AVL @ CRY",
+          "date": "2024-05-19T15:00Z"
+        },
+        {
+          "id": "671407",
+          "name": "WOL @ LIV",
+          "date": "2024-05-19T15:00Z"
+        },
+        {
+          "id": "671408",
+          "name": "FUL @ LTN",
+          "date": "2024-05-19T15:00Z"
+        },
+        {
+          "id": "671409",
+          "name": "TOT @ SHU",
+          "date": "2024-05-19T15:00Z"
+        },
+        {
+          "id": "671410",
+          "name": "BOU @ CHE",
+          "date": "2024-05-19T15:00Z"
+        }
+      ],
+      "last_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20240519"
+    },
+    {
+      "league": "EPL",
+      "season": "SOC-EPL-SEASON_2024_2025",
+      "label": "2024_2025",
+      "provider": "espn",
+      "espn_year": 2024,
+      "window": {
+        "url": "https://sports.core.api.espn.com/v2/sports/soccer/leagues/eng.1/seasons/2024/types/1?lang=en&region=us",
+        "name": "2024-25 English Premier League",
+        "type": 12654,
+        "start": "2024-06-01T04:00Z",
+        "end": "2025-06-01T03:59Z"
+      },
+      "first_game_date": "2024-08-16",
+      "first_games": [
+        {
+          "id": "704279",
+          "name": "FUL @ MAN",
+          "date": "2024-08-16T19:00Z"
+        }
+      ],
+      "first_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20240816",
+      "last_game_date": "2025-05-25",
+      "last_games": [
+        {
+          "id": "704649",
+          "name": "LEI @ BOU",
+          "date": "2025-05-25T15:00Z"
+        },
+        {
+          "id": "704650",
+          "name": "MNC @ FUL",
+          "date": "2025-05-25T15:00Z"
+        },
+        {
+          "id": "704651",
+          "name": "WHU @ IPS",
+          "date": "2025-05-25T15:00Z"
+        },
+        {
+          "id": "704652",
+          "name": "CRY @ LIV",
+          "date": "2025-05-25T15:00Z"
+        },
+        {
+          "id": "704653",
+          "name": "EVE @ NEW",
+          "date": "2025-05-25T15:00Z"
+        },
+        {
+          "id": "704654",
+          "name": "BRE @ WOL",
+          "date": "2025-05-25T15:00Z"
+        },
+        {
+          "id": "704655",
+          "name": "CHE @ NFO",
+          "date": "2025-05-25T15:00Z"
+        },
+        {
+          "id": "704656",
+          "name": "ARS @ SOU",
+          "date": "2025-05-25T15:00Z"
+        },
+        {
+          "id": "704657",
+          "name": "BHA @ TOT",
+          "date": "2025-05-25T15:00Z"
+        },
+        {
+          "id": "704658",
+          "name": "AVL @ MAN",
+          "date": "2025-05-25T15:00Z"
+        }
+      ],
+      "last_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20250525"
+    },
+    {
+      "league": "EPL",
+      "season": "SOC-EPL-SEASON_2025_2026",
+      "label": "2025_2026",
+      "provider": "espn",
+      "espn_year": 2025,
+      "window": {
+        "url": "https://sports.core.api.espn.com/v2/sports/soccer/leagues/eng.1/seasons/2025/types/1?lang=en&region=us",
+        "name": "2025-26 English Premier League",
+        "type": 13481,
+        "start": "2025-06-01T04:00Z",
+        "end": "2026-06-01T03:59Z"
+      },
+      "first_game_date": "2025-08-15",
+      "first_games": [
+        {
+          "id": "740596",
+          "name": "BOU @ LIV",
+          "date": "2025-08-15T19:00Z"
+        }
+      ],
+      "first_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20250815",
+      "last_game_date": "2026-05-24",
+      "last_games": [
+        {
+          "id": "740966",
+          "name": "MAN @ BHA",
+          "date": "2026-05-24T15:00Z"
+        },
+        {
+          "id": "740967",
+          "name": "WOL @ BUR",
+          "date": "2026-05-24T15:00Z"
+        },
+        {
+          "id": "740968",
+          "name": "ARS @ CRY",
+          "date": "2026-05-24T15:00Z"
+        },
+        {
+          "id": "740969",
+          "name": "NEW @ FUL",
+          "date": "2026-05-24T15:00Z"
+        },
+        {
+          "id": "740970",
+          "name": "AVL @ MNC",
+          "date": "2026-05-24T15:00Z"
+        },
+        {
+          "id": "740971",
+          "name": "LEE @ WHU",
+          "date": "2026-05-24T15:00Z"
+        },
+        {
+          "id": "740972",
+          "name": "BOU @ NFO",
+          "date": "2026-05-24T15:00Z"
+        },
+        {
+          "id": "740973",
+          "name": "CHE @ SUN",
+          "date": "2026-05-24T15:00Z"
+        },
+        {
+          "id": "740974",
+          "name": "EVE @ TOT",
+          "date": "2026-05-24T15:00Z"
+        },
+        {
+          "id": "740975",
+          "name": "BRE @ LIV",
+          "date": "2026-05-24T15:00Z"
+        }
+      ],
+      "last_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20260524"
+    },
+    {
+      "league": "EPL",
+      "season": "SOC-EPL-SEASON_2026_2027",
+      "label": "2026_2027",
+      "provider": "espn",
+      "espn_year": 2026,
+      "window": {
+        "url": "https://sports.core.api.espn.com/v2/sports/soccer/leagues/eng.1/seasons/2026/types/1?lang=en&region=us",
+        "name": "2026-27 English Premier League",
+        "type": 14308,
+        "start": "2026-06-01T04:00Z",
+        "end": "2027-06-01T03:59Z"
+      },
+      "first_game_date": "2026-08-21",
+      "first_games": [
+        {
+          "id": "401879301",
+          "name": "COV @ ARS",
+          "date": "2026-08-21T19:00Z"
+        }
+      ],
+      "first_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20260821"
     }
   ]
 }
