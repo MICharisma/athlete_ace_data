@@ -22,6 +22,15 @@ records:
     url: https://statsapi.mlb.com/api/v1/teams?sportId=1&season=2026&hydrate=venue(location,fieldInfo)
     captured_on: '2026-10-27'
 - type: City
+  code: CITY-US-AZ-TEMPE
+  attributes:
+    name: Tempe
+  references:
+    state: STATE-US-AZ
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/teams/24/schedule?season=2023&seasontype=2
+    captured_on: '2026-12-11'
+- type: City
   code: CITY-US-CA-ANAHEIM
   attributes:
     name: Anaheim
@@ -57,6 +66,15 @@ records:
   source:
     url: https://statsapi.mlb.com/api/v1/teams?sportId=1&season=2026&hydrate=venue(location,fieldInfo)
     captured_on: '2026-10-27'
+- type: City
+  code: CITY-US-CA-OAKLAND
+  attributes:
+    name: Oakland
+  references:
+    state: STATE-US-CA
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/9/schedule?season=2016&seasontype=2
+    captured_on: '2026-12-11'
 - type: City
   code: CITY-US-CA-SACRAMENTO
   attributes:
@@ -148,6 +166,15 @@ records:
   source:
     url: https://statsapi.mlb.com/api/v1/teams?sportId=1&season=2026&hydrate=venue(location,fieldInfo)
     captured_on: '2026-10-27'
+- type: City
+  code: CITY-US-FL-DUNEDIN
+  attributes:
+    name: Dunedin
+  references:
+    state: STATE-US-FL
+  source:
+    url: https://statsapi.mlb.com/api/v1/schedule?sportId=1&season=2021&gameType=R&hydrate=venue(location)
+    captured_on: '2026-12-11'
 - type: City
   code: CITY-US-FL-JACKSONVILLE
   attributes:
@@ -293,6 +320,15 @@ records:
     url: https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/34/schedule?season=2026&seasontype=2
     captured_on: '2026-10-27'
 - type: City
+  code: CITY-US-MI-AUBURN_HILLS
+  attributes:
+    name: Auburn Hills
+  references:
+    state: STATE-US-MI
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/8/schedule?season=2016&seasontype=2
+    captured_on: '2026-12-11'
+- type: City
   code: CITY-US-MI-DETROIT
   attributes:
     name: Detroit
@@ -429,6 +465,15 @@ records:
     captured_on: '2026-10-27'
     note: The new stadium opened for the 2026 season. Keep a distinct identity from
       the former same-name facility.
+- type: City
+  code: CITY-US-NY-UNIONDALE
+  attributes:
+    name: Uniondale
+  references:
+    state: STATE-US-NY
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/teams/12/schedule?season=2019&seasontype=2
+    captured_on: '2026-12-11'
 - type: City
   code: CITY-US-OH-CINCINNATI
   attributes:

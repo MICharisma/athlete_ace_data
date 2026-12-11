@@ -4,6 +4,15 @@ namespace: MIC
 catalog: ALA
 records:
 - type: Stadium
+  code: STADIUM-US-AZ-GLENDALE-DESERT_DIAMOND_ARENA
+  attributes:
+    name: Desert Diamond Arena
+  references:
+    city: CITY-US-AZ-GLENDALE
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/teams/24/schedule?season=2016&seasontype=2
+    captured_on: '2026-12-11'
+- type: Stadium
   code: STADIUM-US-AZ-GLENDALE-STATE_FARM_STADIUM
   attributes:
     name: State Farm Stadium
@@ -30,6 +39,15 @@ records:
   source:
     url: https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/28/schedule?season=2027&seasontype=2
     captured_on: '2026-10-27'
+- type: Stadium
+  code: STADIUM-US-AZ-TEMPE-MULLETT_ARENA
+  attributes:
+    name: Mullett Arena
+  references:
+    city: CITY-US-AZ-TEMPE
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/teams/24/schedule?season=2023&seasontype=2
+    captured_on: '2026-12-11'
 - type: Stadium
   code: STADIUM-US-CA-ANAHEIM-ANGEL_STADIUM
   attributes:
@@ -112,6 +130,26 @@ records:
     url: https://statsapi.mlb.com/api/v1/teams?sportId=1&season=2026&hydrate=venue(location,fieldInfo)
     captured_on: '2026-10-27'
 - type: Stadium
+  code: STADIUM-US-CA-OAKLAND-OAKLAND_COLISEUM
+  attributes:
+    name: Oakland Coliseum
+  references:
+    city: CITY-US-CA-OAKLAND
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/13/schedule?season=2015&seasontype=2
+    captured_on: '2026-12-11'
+    note: One building for the Athletics and the Raiders. MLB lists both names under
+      venue 10.
+- type: Stadium
+  code: STADIUM-US-CA-OAKLAND-ORACLE_ARENA
+  attributes:
+    name: Oracle Arena
+  references:
+    city: CITY-US-CA-OAKLAND
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/9/schedule?season=2016&seasontype=2
+    captured_on: '2026-12-11'
+- type: Stadium
   code: STADIUM-US-CA-SACRAMENTO-GOLDEN_1_CENTER
   attributes:
     name: Golden 1 Center
@@ -120,6 +158,15 @@ records:
   source:
     url: https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/25/schedule?season=2027&seasontype=2
     captured_on: '2026-10-27'
+- type: Stadium
+  code: STADIUM-US-CA-SACRAMENTO-SLEEP_TRAIN_ARENA
+  attributes:
+    name: Sleep Train Arena
+  references:
+    city: CITY-US-CA-SACRAMENTO
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/23/schedule?season=2016&seasontype=2
+    captured_on: '2026-12-11'
 - type: Stadium
   code: STADIUM-US-CA-SANTA_CLARA-LEVI_S_STADIUM
   attributes:
@@ -138,6 +185,15 @@ records:
   source:
     url: https://statsapi.mlb.com/api/v1/teams?sportId=1&season=2026&hydrate=venue(location,fieldInfo)
     captured_on: '2026-10-27'
+- type: Stadium
+  code: STADIUM-US-CA-SAN_DIEGO-SDCCU_STADIUM
+  attributes:
+    name: SDCCU Stadium
+  references:
+    city: CITY-US-CA-SAN_DIEGO
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/24/schedule?season=2015&seasontype=2
+    captured_on: '2026-12-11'
 - type: Stadium
   code: STADIUM-US-CA-SAN_DIEGO-SNAPDRAGON_STADIUM
   attributes:
@@ -266,6 +322,15 @@ records:
     url: https://statsapi.mlb.com/api/v1/teams?sportId=1&season=2026&hydrate=venue(location,fieldInfo)
     captured_on: '2026-10-27'
 - type: Stadium
+  code: STADIUM-US-FL-DUNEDIN-TD_BALLPARK
+  attributes:
+    name: TD Ballpark
+  references:
+    city: CITY-US-FL-DUNEDIN
+  source:
+    url: https://statsapi.mlb.com/api/v1/schedule?sportId=1&season=2021&gameType=R&hydrate=venue(location)
+    captured_on: '2026-12-11'
+- type: Stadium
   code: STADIUM-US-FL-JACKSONVILLE-EVERBANK_STADIUM
   attributes:
     name: EverBank Stadium
@@ -370,6 +435,15 @@ records:
     url: https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/teams/28/schedule?season=2027&seasontype=2
     captured_on: '2026-10-27'
 - type: Stadium
+  code: STADIUM-US-FL-TAMPA-GEORGE_M_STEINBRENNER_FIELD
+  attributes:
+    name: George M. Steinbrenner Field
+  references:
+    city: CITY-US-FL-TAMPA
+  source:
+    url: https://statsapi.mlb.com/api/v1/schedule?sportId=1&season=2025&gameType=R&hydrate=venue(location)
+    captured_on: '2026-12-11'
+- type: Stadium
   code: STADIUM-US-FL-TAMPA-RAYMOND_JAMES_STADIUM
   attributes:
     name: Raymond James Stadium
@@ -378,6 +452,15 @@ records:
   source:
     url: https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/34/schedule?season=2026&seasontype=2
     captured_on: '2026-10-27'
+- type: Stadium
+  code: STADIUM-US-GA-ATLANTA-GEORGIA_DOME
+  attributes:
+    name: Georgia Dome
+  references:
+    city: CITY-US-GA-ATLANTA
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/1/schedule?season=2015&seasontype=2
+    captured_on: '2026-12-11'
 - type: Stadium
   code: STADIUM-US-GA-ATLANTA-MERCEDES_BENZ_STADIUM
   attributes:
@@ -405,6 +488,15 @@ records:
   source:
     url: https://statsapi.mlb.com/api/v1/teams?sportId=1&season=2026&hydrate=venue(location,fieldInfo)
     captured_on: '2026-10-27'
+- type: Stadium
+  code: STADIUM-US-GA-ATLANTA-TURNER_FIELD
+  attributes:
+    name: Turner Field
+  references:
+    city: CITY-US-GA-ATLANTA
+  source:
+    url: https://statsapi.mlb.com/api/v1/schedule?sportId=1&season=2015&gameType=R&hydrate=venue(location)
+    captured_on: '2026-12-11'
 - type: Stadium
   code: STADIUM-US-IL-CHICAGO-RATE_FIELD
   attributes:
@@ -541,6 +633,15 @@ records:
     url: https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/34/schedule?season=2026&seasontype=2
     captured_on: '2026-10-27'
 - type: Stadium
+  code: STADIUM-US-MI-AUBURN_HILLS-THE_PALACE_OF_AUBURN_HILLS
+  attributes:
+    name: The Palace of Auburn Hills
+  references:
+    city: CITY-US-MI-AUBURN_HILLS
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/8/schedule?season=2016&seasontype=2
+    captured_on: '2026-12-11'
+- type: Stadium
   code: STADIUM-US-MI-DETROIT-COMERICA_PARK
   attributes:
     name: Comerica Park
@@ -559,6 +660,15 @@ records:
     url: https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/14/schedule?season=2026&seasontype=2
     captured_on: '2026-10-27'
 - type: Stadium
+  code: STADIUM-US-MI-DETROIT-JOE_LOUIS_ARENA
+  attributes:
+    name: Joe Louis Arena
+  references:
+    city: CITY-US-MI-DETROIT
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/teams/5/schedule?season=2016&seasontype=2
+    captured_on: '2026-12-11'
+- type: Stadium
   code: STADIUM-US-MI-DETROIT-LITTLE_CAESARS_ARENA
   attributes:
     name: Little Caesars Arena
@@ -567,6 +677,15 @@ records:
   source:
     url: https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/12/schedule?season=2027&seasontype=2
     captured_on: '2026-10-27'
+- type: Stadium
+  code: STADIUM-US-MN-MINNEAPOLIS-HUNTINGTON_BANK_STADIUM
+  attributes:
+    name: Huntington Bank Stadium
+  references:
+    city: CITY-US-MN-MINNEAPOLIS
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/16/schedule?season=2015&seasontype=2
+    captured_on: '2026-12-11'
 - type: Stadium
   code: STADIUM-US-MN-MINNEAPOLIS-TARGET_CENTER
   attributes:
@@ -657,6 +776,15 @@ records:
   source:
     url: https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/teams/22/schedule?season=2027&seasontype=2
     captured_on: '2026-10-27'
+- type: Stadium
+  code: STADIUM-US-MO-ST_LOUIS-THE_DOME_AT_AMERICA_S_CENTER
+  attributes:
+    name: The Dome at America's Center
+  references:
+    city: CITY-US-MO-ST_LOUIS
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/14/schedule?season=2015&seasontype=2
+    captured_on: '2026-12-11'
 - type: Stadium
   code: STADIUM-US-NC-CHARLOTTE-BANK_OF_AMERICA_STADIUM
   attributes:
@@ -753,6 +881,15 @@ records:
     url: https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/teams/5/schedule?season=2027&seasontype=2
     captured_on: '2026-10-27'
 - type: Stadium
+  code: STADIUM-US-NY-BUFFALO-SAHLEN_FIELD
+  attributes:
+    name: Sahlen Field
+  references:
+    city: CITY-US-NY-BUFFALO
+  source:
+    url: https://statsapi.mlb.com/api/v1/schedule?sportId=1&season=2020&gameType=R&hydrate=venue(location)
+    captured_on: '2026-12-11'
+- type: Stadium
   code: STADIUM-US-NY-ELMONT-UBS_ARENA
   attributes:
     name: UBS Arena
@@ -798,6 +935,17 @@ records:
     url: https://statsapi.mlb.com/api/v1/teams?sportId=1&season=2026&hydrate=venue(location,fieldInfo)
     captured_on: '2026-10-27'
 - type: Stadium
+  code: STADIUM-US-NY-ORCHARD_PARK-HIGHMARK_STADIUM
+  attributes:
+    name: Highmark Stadium (Old)
+  references:
+    city: CITY-US-NY-ORCHARD_PARK
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/2/schedule?season=2015&seasontype=2
+    captured_on: '2026-12-11'
+    note: ESPN's name for the Bills' home before 2026. The building that opened for
+      2026 is STADIUM-US-NY-ORCHARD_PARK-HIGHMARK_STADIUM_2026.
+- type: Stadium
   code: STADIUM-US-NY-ORCHARD_PARK-HIGHMARK_STADIUM_2026
   attributes:
     name: Highmark Stadium
@@ -808,6 +956,15 @@ records:
     captured_on: '2026-10-27'
     note: The new stadium opened for the 2026 season. Keep a distinct identity from
       the former same-name facility.
+- type: Stadium
+  code: STADIUM-US-NY-UNIONDALE-NASSAU_VETERANS_MEMORIAL_COLISEUM
+  attributes:
+    name: Nassau Veterans Memorial Coliseum
+  references:
+    city: CITY-US-NY-UNIONDALE
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/teams/12/schedule?season=2019&seasontype=2
+    captured_on: '2026-12-11'
 - type: Stadium
   code: STADIUM-US-OH-CINCINNATI-GREAT_AMERICAN_BALL_PARK
   attributes:
@@ -1025,6 +1182,17 @@ records:
     url: https://statsapi.mlb.com/api/v1/teams?sportId=1&season=2026&hydrate=venue(location,fieldInfo)
     captured_on: '2026-10-27'
 - type: Stadium
+  code: STADIUM-US-TX-ARLINGTON-GLOBE_LIFE_PARK_IN_ARLINGTON
+  attributes:
+    name: Globe Life Park in Arlington
+  references:
+    city: CITY-US-TX-ARLINGTON
+  source:
+    url: https://statsapi.mlb.com/api/v1/schedule?sportId=1&season=2015&gameType=R&hydrate=venue(location)
+    captured_on: '2026-12-11'
+    note: MLB lists Globe Life Park in Arlington (venue 13) and Globe Life Field (venue
+      5325) as different venues.
+- type: Stadium
   code: STADIUM-US-TX-AUSTIN-CIRCUIT_OF_THE_AMERICAS
   attributes:
     name: Circuit of the Americas
@@ -1193,6 +1361,15 @@ records:
   source:
     url: https://statsapi.mlb.com/api/v1/teams?sportId=1&season=2026&hydrate=venue(location,fieldInfo)
     captured_on: '2026-10-27'
+- type: Stadium
+  code: STADIUM-US-WI-MILWAUKEE-BMO_HARRIS_BRADLEY_CENTER
+  attributes:
+    name: BMO Harris Bradley Center
+  references:
+    city: CITY-US-WI-MILWAUKEE
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/15/schedule?season=2016&seasontype=2
+    captured_on: '2026-12-11'
 - type: Stadium
   code: STADIUM-US-WI-MILWAUKEE-FISERV_FORUM
   attributes:
