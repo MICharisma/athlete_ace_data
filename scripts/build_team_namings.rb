@@ -14,7 +14,7 @@ require_relative "lib/seed_catalog"
 # unknown dates are never filled in.
 class TeamNamingsBuilder
   ROOT = File.expand_path("..", __dir__)
-  LEAGUES = %w[BKT-LEAGUE-NBA FTB-LEAGUE-NFL HCK-LEAGUE-NHL BSB-LEAGUE-MLB].freeze
+  LEAGUES = %w[BKT-LEAGUE-NBA FTB-LEAGUE-NFL HCK-LEAGUE-NHL BSB-LEAGUE-MLB SOC-LEAGUE-MLS SOC-LEAGUE-EPL].freeze
   NOTE = "Season-level bounds: the naming starts on the start date of the first season whose Campaign uses this name " \
     "and ends the day before the next naming starts. They are not announcement or approval dates.".freeze
 
@@ -50,7 +50,8 @@ class TeamNamingsBuilder
     campaigns = @rows.fetch("Campaign", {}).select { |_, campaign| seasons.key?(campaign.dig("references", "season")) }
     undated = campaigns.values.map { |campaign| campaign.dig("references", "season") }.uniq.reject { |code| seasons.dig(code, "attributes", "start_date") }
     raise "Seasons without a start date: #{undated.sort.join(', ')}" if undated.any?
-    abbreviated = campaigns.select { |_, campaign| campaign.dig("attributes", "display_name").to_s.match?(/\A[A-Z]{2,4}\z/) }.keys
+    # A reviewed spelling variant can give an abbreviation-only name its full spelling.
+    abbreviated = campaigns.select { |_, campaign| name_key(campaign).first.to_s.match?(/\A[A-Z]{2,4}\z/) }.keys
     raise "Campaigns whose display name is an abbreviation: #{abbreviated.sort.join(', ')}" if abbreviated.any?
 
     nicknames = {}
