@@ -40,6 +40,17 @@ records:
     note: Legacy JSON catalog
     path: sports/football/USA/NFL
 - type: Division
+  code: FTB-NFL-DIVISION-AFC_CENTRAL
+  attributes:
+    name: AFC Central
+  references:
+    conference: FTB-NFL-CONFERENCE-AMERICAN_FOOTBALL_CONFERENCE
+  source:
+    url: https://site.web.api.espn.com/apis/v2/sports/football/nfl/standings?season=2001&level=3
+    captured_on: '2026-12-11'
+    note: American Football Conference division in the captured listings for 2000
+      and 2001; the 2002 listings replace it with the North and South divisions.
+- type: Division
   code: FTB-NFL-DIVISION-AFC_EAST
   attributes:
     name: AFC East
@@ -83,6 +94,17 @@ records:
   source:
     note: Legacy JSON catalog
     path: sports/football/USA/NFL
+- type: Division
+  code: FTB-NFL-DIVISION-NFC_CENTRAL
+  attributes:
+    name: NFC Central
+  references:
+    conference: FTB-NFL-CONFERENCE-NATIONAL_FOOTBALL_CONFERENCE
+  source:
+    url: https://site.web.api.espn.com/apis/v2/sports/football/nfl/standings?season=2001&level=3
+    captured_on: '2026-12-11'
+    note: National Football Conference division in the captured listings for 2000
+      and 2001; the 2002 listings replace it with the North and South divisions.
 - type: Division
   code: FTB-NFL-DIVISION-NFC_EAST
   attributes:

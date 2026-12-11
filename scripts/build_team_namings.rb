@@ -21,8 +21,10 @@ class TeamNamingsBuilder
   attr_reader :unsplit
 
   def initialize(check: false, library: File.join(ROOT, "yaml"), output: File.join(ROOT, "yaml/team_namings/team_namings.yml"),
-    nicknames: File.join(ROOT, "sources/team_namings/nicknames.yml"), variants: File.join(ROOT, "sources/team_namings/spelling_variants.yml"), leagues: LEAGUES)
+    nicknames: File.join(ROOT, "sources/team_namings/nicknames.yml"), variants: File.join(ROOT, "sources/team_namings/spelling_variants.yml"), leagues: LEAGUES,
+    earlier_codes: File.join(ROOT, "sources/team_namings/earlier_codes.yml"))
     @check, @output, @leagues = check, output, leagues
+    @earlier = File.file?(earlier_codes) ? YAML.safe_load(File.read(earlier_codes)).fetch("codes").to_h { [ it.fetch("code"), it.fetch("earlier") ] } : {}
     @historical = File.file?(nicknames) ? YAML.safe_load(File.read(nicknames)).fetch("nicknames").map { it.fetch("text") } : []
     @preferred = (File.file?(variants) ? YAML.safe_load(File.read(variants, encoding: "UTF-8")).fetch("variants") : [])
       .flat_map { |entry| entry.fetch("spellings").map { [ it, entry.fetch("preferred") ] } }.to_h
@@ -63,6 +65,10 @@ class TeamNamingsBuilder
         naming(team, run.map(&:last), seasons, following && start_of(seasons, following.first.last) - 1, nicknames)
       end
     end
+    # A naming whose first season moved earlier keeps its earlier code as an alias.
+    stale = @earlier.keys - namings.map { it.fetch("code") }
+    raise "Earlier codes listed for namings that no longer exist: #{stale.sort.join(', ')}" if stale.any?
+    namings = namings.map { |naming| @earlier.key?(naming.fetch("code")) ? SeedCatalog.order(naming.merge("aliases" => @earlier.fetch(naming.fetch("code")))) : naming }
     write nicknames.values.sort_by { it.fetch("code") } + namings
   end
 

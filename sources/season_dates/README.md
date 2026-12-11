@@ -1,6 +1,6 @@
 # Season dates, captured 22 November and 11 December 2026
 
-`season_dates.json` records the first and last regular-season game dates for the 74 NBA, NFL, NHL, MLB, MLS and Premier League seasons in the library: NBA 2000-01 to 2026-27, NFL 2015 to 2026, NHL 2015-16 to 2026-27, MLB 2016 to 2026, MLS 2026 and Premier League 2016-17 to 2026-27. The 11 December recapture added the soccer seasons; every one of the 62 earlier entries came back unchanged. `scripts/build_season_dates.rb` adds them to the Season definitions in `yaml/catalog/` as `start_date` and `end_date`. The team namings generator (`scripts/build_team_namings.rb`) dates each naming from these start dates.
+`season_dates.json` records the first and last regular-season game dates for the 119 NBA, NFL, NHL, MLB, MLS and Premier League seasons in the library: NBA 2000-01 to 2026-27, NFL 2000 to 2026, NHL 2000-01 to 2026-27 (there was no 2004-05 season), MLB 2000 to 2026, MLS 2026 and Premier League 2016-17 to 2026-27. The first 11 December recapture added the soccer seasons; a second one the same day added the 45 earlier NFL, NHL and MLB seasons. Every earlier entry came back unchanged both times. `scripts/build_season_dates.rb` adds them to the Season definitions in `yaml/catalog/` as `start_date` and `end_date`. The team namings generator (`scripts/build_team_namings.rb`) dates each naming from these start dates.
 
 ## Source and meaning
 
@@ -20,7 +20,8 @@
 
 - ESPN keeps postponed and cancelled games in the season, so only completed games count. Without that rule the NHL 2019-20 season appeared to end on 4 April 2020; play stopped on 11 March.
 - MLB's 2025 Tokyo Series (18 and 19 March) falls before ESPN's season window, which starts on 27 March. The look-back finds it.
-- The capture matches the 2011-12 NBA lockout opener (25 December 2011), the 2020-21 NBA and NHL starts (22 December 2020 and 13 January 2021) and the 14 August 2020 end of the NBA's bubble regular season.
+- In the earlier seasons the look-back also finds MLB's openers abroad (Tokyo on 29 March 2000 and 25 March 2008, Sydney on 22 March 2014), and the NFL's 2001 season ends on 7 January 2002, after the week postponed in September 2001 was played at the end.
+- The capture matches the 2011-12 NBA lockout opener (25 December 2011), the 2012-13 NHL lockout opener (19 January 2013), the 2020-21 NBA and NHL starts (22 December 2020 and 13 January 2021) and the 14 August 2020 end of the NBA's bubble regular season.
 
 ## Regeneration
 

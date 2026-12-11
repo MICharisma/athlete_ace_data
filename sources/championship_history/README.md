@@ -1,19 +1,19 @@
 # Championship history and annual alignments
 
-This batch records the NBA championships awarded in 2001–2025 and the NFL, NHL, and MLB championships awarded in 2016–2025. It includes 55 champions, 55 runners-up, and 1,678 annual team Campaigns. NBA seasons are labeled 2000_2001 through 2024_2025 and NHL seasons 2015_2016 through 2024_2025. NFL seasons are 2015 through 2024 because the Super Bowl follows the regular season. MLB seasons are 2016 through 2025.
+This batch records the NBA, NFL and NHL championships awarded in 2001–2025 and the MLB championships awarded in 2000–2025, with one annual team Campaign per team for each of those seasons: 100 champions, 100 runners-up and 3,056 Campaigns in all. NBA and NHL seasons are labeled 2000_2001 through 2024_2025; there is no NHL 2004_2005, because that season was cancelled and no Stanley Cup was awarded in 2005. NFL seasons are 2000 through 2024 because the Super Bowl follows the regular season. MLB seasons are 2000 through 2025.
 
 Each championship is a Contest with two placed Contestants and a TitleAward. The entries enumerate the finalists, not the whole playoff field. No individual Games, scores, appearances, player rosters, or exact affiliation dates are generated. Only NFL awards have exact dates in this capture. Other awards retain their championship year and season without an invented day. TitleAward is the award record; this batch does not populate the older Season.champion field.
 
 ## Sources and capture meaning
 
-Championship winners and runners-up were transcribed from these primary records on November 13, 2026. The NBA titles of 2001–2015 were added from the same NBA page on November 22, 2026, and those rows carry their own `captured_on`:
+Championship winners and runners-up were transcribed from these primary records on November 13, 2026. The NBA titles of 2001–2015 were added from the same NBA page on November 22, 2026, and the NFL, NHL and MLB titles before 2016 from the same pages on December 11, 2026; those rows carry their own `captured_on`:
 
 - [NBA champions](https://www.nba.com/news/history-nba-champions), with original split-year season labels.
 - [NHL 2026 Stanley Cup Final media guide](https://media.nhl.com/site/asset/public/ext/2025-26/2026StanleyCupFinal.pdf#page=43), page 43, “Stanley Cup Champions and Runners-Up.”
 - [Pro Football Hall of Fame Super Bowl history](https://www.profootballhof.com/football-history/hall-of-famers-in-the-super-bowl), including the game dates.
 - [MLB World Series history](https://www.mlb.com/postseason/history/world-series).
 
-`championships.json` preserves the selected facts, source URLs, capture date, championship year, and separate season starting year. It includes one award per year in each league's window: 2001–2025 for the NBA and 2016–2025 for the others (`WINDOWS` in both scripts). A later or earlier award on a source page does not extend the selected window. The NBA page also lists the 2025–26 title; it is outside this batch's window and not yet in the catalog.
+`championships.json` preserves the selected facts, source URLs, capture date, championship year, and separate season starting year. It includes one award per year in each league's window: 2001–2025 for the NBA, NFL and NHL (no 2005 for the NHL) and 2000–2025 for MLB (`WINDOWS` in both scripts). A later or earlier award on a source page does not extend the selected window. The NBA page also lists the 2025–26 title; it is outside this batch's window and not yet in the catalog.
 
 The four `*_alignments.json` captures enumerate every team in each selected season and its recorded conference and division. NBA, NFL, and ordinary NHL seasons use ESPN's season-specific standings hierarchy. Returned season years and distinct team counts are checked. Historical NFL names, Vegas and Seattle expansion, and the separate Arizona and Utah teams provide checks against accidentally receiving current standings.
 
@@ -33,7 +33,19 @@ These fifteen alignment listings come from the same ESPN endpoint, observed Nove
 - Abbreviation and name corrections from Basketball Reference's franchise pages, in `display_name_corrections.json`: CHH for the 2000–02 Hornets (ESPN reuses CHA), NOH for New Orleans (2002–05, 2007–13), NOK and the full name New Orleans/Oklahoma City Hornets for 2005–07 (ESPN shortens it, with a stray line break in 2005–06), and NJN for New Jersey (ESPN gives NJ).
 - ESPN calls the Clippers "Los Angeles Clippers" in 2000–01 and "LA Clippers" afterwards; both are kept as listed.
 
-Known gaps: no Finals MVPs or other person-level honors, no playoff brackets or Finals games, no home venues or colors on the new Campaigns, and no NFL, NHL, or MLB titles before 2016.
+Known gaps: no Finals MVPs or other person-level honors, no playoff brackets or Finals games, and no home venues or colors on the new Campaigns.
+
+### NFL, NHL and MLB seasons before 2015
+
+The alignments for NFL 2000–2014, NHL 2000–01 to 2014–15 (without 2004–05) and MLB 2000–2015 were captured on December 11, 2026 with the same endpoints, and each season carries its own `as_of`. The capture now keeps a season captured earlier when the source returns the same listing, and stops if a listing changed.
+
+- **Season checks.** Where ESPN's listing echoes no season year, every team's name, conference and division is compared with ESPN's season-specific team record (`sports.core.api.espn.com/.../seasons/{year}/teams/{id}`), and the capture stops on any difference. NFL seasons before 2002 have 31 teams (Houston joined in 2002); NHL seasons before 2017–18 have 30 (Vegas joined), 31 until Seattle joined.
+- **Older NHL listings** stop at the conferences. Each team's division then comes from ESPN's season-specific team record, which must name a division under the same conference.
+- **Retired divisions.** The AFC Central and NFC Central (used in 2000 and 2001) and the NHL's Northeast, Southeast and Northwest divisions (2000–01 to 2012–13) are new retired Division identities under their conferences, like the NBA's Midwest Division.
+- **Atlanta Thrashers, 2000–01 to 2010–11.** ESPN keeps team 28 from the Thrashers through today's Jets, and the NHL's 2026 Stanley Cup Final media guide ([page 197](https://media.nhl.com/site/asset/public/ext/2025-26/2026StanleyCupFinal.pdf#page=197)) lists the Thrashers under the Winnipeg Jets franchise record. `identity_overrides.json` binds them to `HCK-NHL-TEAM-WPG`.
+- **Phoenix Coyotes, 2000–01 to 2013–14.** The same guide's abbreviations ([page 372](https://media.nhl.com/site/asset/public/ext/2025-26/2026StanleyCupFinal.pdf#page=372)) list PHX as the Phoenix Coyotes (1996–2014) and ARI as the Arizona Coyotes (2014–24), and ESPN keeps one team through both names. They are reviewed as one franchise renamed for 2014–15 and bound to `HCK-NHL-TEAM-ARI`; the guide has no franchise page for the Coyotes. Utah's team stays a separate identity.
+- **Mighty Ducks of Anaheim, 2000–01 to 2005–06.** ESPN calls them the Anaheim Mighty Ducks; the media guide ([page 123](https://media.nhl.com/site/asset/public/ext/2025-26/2026StanleyCupFinal.pdf#page=123)) gives the franchise's name as Mighty Ducks of Anaheim, which `display_name_corrections.json` records.
+- MLB names each club as its season-specific team record does, including the Montreal Expos (to 2004), the Tampa Bay Devil Rays (to 2007), the Florida Marlins (to 2011), the Anaheim Angels (to 2004) and the Los Angeles Angels from 2005, the name MLB's record gives for those seasons. The NFL's Rams, Chargers and Raiders keep their continuing identities with the city on each Campaign.
 
 ## Inclusive year ranges
 
