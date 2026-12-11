@@ -9,12 +9,28 @@ class ChampionshipHistoryBuilder
   TITLES = { "NBA" => [ "nba_championship", "NBA championship" ], "NFL" => [ "super_bowl", "Super Bowl" ],
     "NHL" => [ "stanley_cup", "Stanley Cup" ], "MLB" => [ "world_series", "World Series" ] }.freeze
   # Championship years selected for each league; the alignment captures cover the same seasons.
-  WINDOWS = { "NBA" => 2001..2025, "NFL" => 2016..2025, "NHL" => 2016..2025, "MLB" => 2016..2025 }.freeze
+  # No Stanley Cup was awarded in 2005; that season was cancelled.
+  WINDOWS = { "NBA" => (2001..2025).to_a, "NFL" => (2001..2025).to_a, "NHL" => (2001..2025).to_a - [ 2005 ], "MLB" => (2000..2025).to_a }.freeze
   # Divisions that no longer exist, reviewed from the season listings that use them.
   RETIRED_DIVISIONS = {
     "BKT-NBA-DIVISION-MIDWEST_DIVISION" => { "name" => "Midwest Division", "conference" => "BKT-NBA-CONFERENCE-WESTERN_CONFERENCE",
       "source" => { "url" => "https://site.web.api.espn.com/apis/v2/sports/basketball/nba/standings?season=2004&level=3", "captured_on" => "2026-11-22",
-        "note" => "Western Conference division in the captured listings through 2003-04; the 2004-05 listings replace it with the Northwest and Southwest divisions." } }
+        "note" => "Western Conference division in the captured listings through 2003-04; the 2004-05 listings replace it with the Northwest and Southwest divisions." } },
+    "FTB-NFL-DIVISION-AFC_CENTRAL" => { "name" => "AFC Central", "conference" => "FTB-NFL-CONFERENCE-AMERICAN_FOOTBALL_CONFERENCE",
+      "source" => { "url" => "https://site.web.api.espn.com/apis/v2/sports/football/nfl/standings?season=2001&level=3", "captured_on" => "2026-12-11",
+        "note" => "American Football Conference division in the captured listings for 2000 and 2001; the 2002 listings replace it with the North and South divisions." } },
+    "FTB-NFL-DIVISION-NFC_CENTRAL" => { "name" => "NFC Central", "conference" => "FTB-NFL-CONFERENCE-NATIONAL_FOOTBALL_CONFERENCE",
+      "source" => { "url" => "https://site.web.api.espn.com/apis/v2/sports/football/nfl/standings?season=2001&level=3", "captured_on" => "2026-12-11",
+        "note" => "National Football Conference division in the captured listings for 2000 and 2001; the 2002 listings replace it with the North and South divisions." } },
+    "HCK-NHL-DIVISION-NORTHEAST_DIVISION" => { "name" => "Northeast Division", "conference" => "HCK-NHL-CONFERENCE-EASTERN_CONFERENCE",
+      "source" => { "url" => "https://site.web.api.espn.com/apis/v2/sports/hockey/nhl/standings?season=2013&level=3", "captured_on" => "2026-12-11",
+        "note" => "Eastern Conference division in the captured listings from 2000-01 through 2012-13; the 2013-14 listings no longer use it." } },
+    "HCK-NHL-DIVISION-SOUTHEAST_DIVISION" => { "name" => "Southeast Division", "conference" => "HCK-NHL-CONFERENCE-EASTERN_CONFERENCE",
+      "source" => { "url" => "https://site.web.api.espn.com/apis/v2/sports/hockey/nhl/standings?season=2013&level=3", "captured_on" => "2026-12-11",
+        "note" => "Eastern Conference division in the captured listings from 2000-01 through 2012-13; the 2013-14 listings no longer use it." } },
+    "HCK-NHL-DIVISION-NORTHWEST_DIVISION" => { "name" => "Northwest Division", "conference" => "HCK-NHL-CONFERENCE-WESTERN_CONFERENCE",
+      "source" => { "url" => "https://site.web.api.espn.com/apis/v2/sports/hockey/nhl/standings?season=2013&level=3", "captured_on" => "2026-12-11",
+        "note" => "Western Conference division in the captured listings from 2000-01 through 2012-13; the 2013-14 listings no longer use it." } }
   }.freeze
 
   def initialize(check: false, source: File.join(ROOT, "sources/championship_history"), output: File.join(ROOT, "yaml/championship_history"))

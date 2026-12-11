@@ -189,6 +189,11 @@ records:
     text: Devils
   references: {}
 - type: Nickname
+  code: NICKNAME-DEVIL_RAYS
+  attributes:
+    text: Devil Rays
+  references: {}
+- type: Nickname
   code: NICKNAME-DIAMONDBACKS
   attributes:
     text: Diamondbacks
@@ -212,6 +217,11 @@ records:
   code: NICKNAME-EAGLES
   attributes:
     text: Eagles
+  references: {}
+- type: Nickname
+  code: NICKNAME-EXPOS
+  attributes:
+    text: Expos
   references: {}
 - type: Nickname
   code: NICKNAME-FALCONS
@@ -557,6 +567,11 @@ records:
   code: NICKNAME-TEXANS
   attributes:
     text: Texans
+  references: {}
+- type: Nickname
+  code: NICKNAME-THRASHERS
+  attributes:
+    text: Thrashers
   references: {}
 - type: Nickname
   code: NICKNAME-THUNDER
@@ -1314,15 +1329,17 @@ records:
     team: BKT-NBA-TEAM-WAS
     nickname: NICKNAME-WIZARDS
 - type: TeamNaming
-  code: BSB-MLB-TEAM-ATH-NAMING-2016
+  code: BSB-MLB-TEAM-ATH-NAMING-2000
+  aliases:
+  - BSB-MLB-TEAM-ATH-NAMING-2016
   attributes:
     territory: Oakland
     abbreviation: OAK
-    start_date: '2016-04-03'
+    start_date: '2000-03-29'
     end_date: '2025-03-17'
     details:
       bounds: season_level
-      first_season: BSB-MLB-SEASON_2016
+      first_season: BSB-MLB-SEASON_2000
       last_season: BSB-MLB-SEASON_2024
     source:
       note: 'Season-level bounds: the naming starts on the start date of the first
@@ -1350,14 +1367,16 @@ records:
   references:
     team: BSB-MLB-TEAM-ATH
 - type: TeamNaming
-  code: BSB-MLB-TEAM-ATL-NAMING-2016
+  code: BSB-MLB-TEAM-ATL-NAMING-2000
+  aliases:
+  - BSB-MLB-TEAM-ATL-NAMING-2016
   attributes:
     territory: Atlanta
     abbreviation: ATL
-    start_date: '2016-04-03'
+    start_date: '2000-03-29'
     details:
       bounds: season_level
-      first_season: BSB-MLB-SEASON_2016
+      first_season: BSB-MLB-SEASON_2000
       last_season: BSB-MLB-SEASON_2026
     source:
       note: 'Season-level bounds: the naming starts on the start date of the first
@@ -1368,14 +1387,16 @@ records:
     team: BSB-MLB-TEAM-ATL
     nickname: NICKNAME-BRAVES
 - type: TeamNaming
-  code: BSB-MLB-TEAM-AZ-NAMING-2016
+  code: BSB-MLB-TEAM-AZ-NAMING-2000
+  aliases:
+  - BSB-MLB-TEAM-AZ-NAMING-2016
   attributes:
     territory: Arizona
     abbreviation: AZ
-    start_date: '2016-04-03'
+    start_date: '2000-03-29'
     details:
       bounds: season_level
-      first_season: BSB-MLB-SEASON_2016
+      first_season: BSB-MLB-SEASON_2000
       last_season: BSB-MLB-SEASON_2026
     source:
       note: 'Season-level bounds: the naming starts on the start date of the first
@@ -1386,14 +1407,16 @@ records:
     team: BSB-MLB-TEAM-AZ
     nickname: NICKNAME-DIAMONDBACKS
 - type: TeamNaming
-  code: BSB-MLB-TEAM-BAL-NAMING-2016
+  code: BSB-MLB-TEAM-BAL-NAMING-2000
+  aliases:
+  - BSB-MLB-TEAM-BAL-NAMING-2016
   attributes:
     territory: Baltimore
     abbreviation: BAL
-    start_date: '2016-04-03'
+    start_date: '2000-03-29'
     details:
       bounds: season_level
-      first_season: BSB-MLB-SEASON_2016
+      first_season: BSB-MLB-SEASON_2000
       last_season: BSB-MLB-SEASON_2026
     source:
       note: 'Season-level bounds: the naming starts on the start date of the first
@@ -1404,14 +1427,16 @@ records:
     team: BSB-MLB-TEAM-BAL
     nickname: NICKNAME-ORIOLES
 - type: TeamNaming
-  code: BSB-MLB-TEAM-BOS-NAMING-2016
+  code: BSB-MLB-TEAM-BOS-NAMING-2000
+  aliases:
+  - BSB-MLB-TEAM-BOS-NAMING-2016
   attributes:
     territory: Boston
     abbreviation: BOS
-    start_date: '2016-04-03'
+    start_date: '2000-03-29'
     details:
       bounds: season_level
-      first_season: BSB-MLB-SEASON_2016
+      first_season: BSB-MLB-SEASON_2000
       last_season: BSB-MLB-SEASON_2026
     source:
       note: 'Season-level bounds: the naming starts on the start date of the first
@@ -1422,14 +1447,16 @@ records:
     team: BSB-MLB-TEAM-BOS
     nickname: NICKNAME-RED_SOX
 - type: TeamNaming
-  code: BSB-MLB-TEAM-CHC-NAMING-2016
+  code: BSB-MLB-TEAM-CHC-NAMING-2000
+  aliases:
+  - BSB-MLB-TEAM-CHC-NAMING-2016
   attributes:
     territory: Chicago
     abbreviation: CHC
-    start_date: '2016-04-03'
+    start_date: '2000-03-29'
     details:
       bounds: season_level
-      first_season: BSB-MLB-SEASON_2016
+      first_season: BSB-MLB-SEASON_2000
       last_season: BSB-MLB-SEASON_2026
     source:
       note: 'Season-level bounds: the naming starts on the start date of the first
@@ -1440,14 +1467,16 @@ records:
     team: BSB-MLB-TEAM-CHC
     nickname: NICKNAME-CUBS
 - type: TeamNaming
-  code: BSB-MLB-TEAM-CIN-NAMING-2016
+  code: BSB-MLB-TEAM-CIN-NAMING-2000
+  aliases:
+  - BSB-MLB-TEAM-CIN-NAMING-2016
   attributes:
     territory: Cincinnati
     abbreviation: CIN
-    start_date: '2016-04-03'
+    start_date: '2000-03-29'
     details:
       bounds: season_level
-      first_season: BSB-MLB-SEASON_2016
+      first_season: BSB-MLB-SEASON_2000
       last_season: BSB-MLB-SEASON_2026
     source:
       note: 'Season-level bounds: the naming starts on the start date of the first
@@ -1458,15 +1487,17 @@ records:
     team: BSB-MLB-TEAM-CIN
     nickname: NICKNAME-REDS
 - type: TeamNaming
-  code: BSB-MLB-TEAM-CLE-NAMING-2016
+  code: BSB-MLB-TEAM-CLE-NAMING-2000
+  aliases:
+  - BSB-MLB-TEAM-CLE-NAMING-2016
   attributes:
     territory: Cleveland
     abbreviation: CLE
-    start_date: '2016-04-03'
+    start_date: '2000-03-29'
     end_date: '2022-04-06'
     details:
       bounds: season_level
-      first_season: BSB-MLB-SEASON_2016
+      first_season: BSB-MLB-SEASON_2000
       last_season: BSB-MLB-SEASON_2021
     source:
       note: 'Season-level bounds: the naming starts on the start date of the first
@@ -1495,14 +1526,16 @@ records:
     team: BSB-MLB-TEAM-CLE
     nickname: NICKNAME-GUARDIANS
 - type: TeamNaming
-  code: BSB-MLB-TEAM-COL-NAMING-2016
+  code: BSB-MLB-TEAM-COL-NAMING-2000
+  aliases:
+  - BSB-MLB-TEAM-COL-NAMING-2016
   attributes:
     territory: Colorado
     abbreviation: COL
-    start_date: '2016-04-03'
+    start_date: '2000-03-29'
     details:
       bounds: season_level
-      first_season: BSB-MLB-SEASON_2016
+      first_season: BSB-MLB-SEASON_2000
       last_season: BSB-MLB-SEASON_2026
     source:
       note: 'Season-level bounds: the naming starts on the start date of the first
@@ -1513,14 +1546,16 @@ records:
     team: BSB-MLB-TEAM-COL
     nickname: NICKNAME-ROCKIES
 - type: TeamNaming
-  code: BSB-MLB-TEAM-CWS-NAMING-2016
+  code: BSB-MLB-TEAM-CWS-NAMING-2000
+  aliases:
+  - BSB-MLB-TEAM-CWS-NAMING-2016
   attributes:
     territory: Chicago
     abbreviation: CWS
-    start_date: '2016-04-03'
+    start_date: '2000-03-29'
     details:
       bounds: season_level
-      first_season: BSB-MLB-SEASON_2016
+      first_season: BSB-MLB-SEASON_2000
       last_season: BSB-MLB-SEASON_2026
     source:
       note: 'Season-level bounds: the naming starts on the start date of the first
@@ -1531,14 +1566,16 @@ records:
     team: BSB-MLB-TEAM-CWS
     nickname: NICKNAME-WHITE_SOX
 - type: TeamNaming
-  code: BSB-MLB-TEAM-DET-NAMING-2016
+  code: BSB-MLB-TEAM-DET-NAMING-2000
+  aliases:
+  - BSB-MLB-TEAM-DET-NAMING-2016
   attributes:
     territory: Detroit
     abbreviation: DET
-    start_date: '2016-04-03'
+    start_date: '2000-03-29'
     details:
       bounds: season_level
-      first_season: BSB-MLB-SEASON_2016
+      first_season: BSB-MLB-SEASON_2000
       last_season: BSB-MLB-SEASON_2026
     source:
       note: 'Season-level bounds: the naming starts on the start date of the first
@@ -1549,14 +1586,16 @@ records:
     team: BSB-MLB-TEAM-DET
     nickname: NICKNAME-TIGERS
 - type: TeamNaming
-  code: BSB-MLB-TEAM-HOU-NAMING-2016
+  code: BSB-MLB-TEAM-HOU-NAMING-2000
+  aliases:
+  - BSB-MLB-TEAM-HOU-NAMING-2016
   attributes:
     territory: Houston
     abbreviation: HOU
-    start_date: '2016-04-03'
+    start_date: '2000-03-29'
     details:
       bounds: season_level
-      first_season: BSB-MLB-SEASON_2016
+      first_season: BSB-MLB-SEASON_2000
       last_season: BSB-MLB-SEASON_2026
     source:
       note: 'Season-level bounds: the naming starts on the start date of the first
@@ -1567,14 +1606,16 @@ records:
     team: BSB-MLB-TEAM-HOU
     nickname: NICKNAME-ASTROS
 - type: TeamNaming
-  code: BSB-MLB-TEAM-KC-NAMING-2016
+  code: BSB-MLB-TEAM-KC-NAMING-2000
+  aliases:
+  - BSB-MLB-TEAM-KC-NAMING-2016
   attributes:
     territory: Kansas City
     abbreviation: KC
-    start_date: '2016-04-03'
+    start_date: '2000-03-29'
     details:
       bounds: season_level
-      first_season: BSB-MLB-SEASON_2016
+      first_season: BSB-MLB-SEASON_2000
       last_season: BSB-MLB-SEASON_2026
     source:
       note: 'Season-level bounds: the naming starts on the start date of the first
@@ -1585,14 +1626,35 @@ records:
     team: BSB-MLB-TEAM-KC
     nickname: NICKNAME-ROYALS
 - type: TeamNaming
-  code: BSB-MLB-TEAM-LAA-NAMING-2016
+  code: BSB-MLB-TEAM-LAA-NAMING-2000
+  attributes:
+    territory: Anaheim
+    abbreviation: ANA
+    start_date: '2000-03-29'
+    end_date: '2005-04-02'
+    details:
+      bounds: season_level
+      first_season: BSB-MLB-SEASON_2000
+      last_season: BSB-MLB-SEASON_2004
+    source:
+      note: 'Season-level bounds: the naming starts on the start date of the first
+        season whose Campaign uses this name and ends the day before the next naming
+        starts. They are not announcement or approval dates.'
+      generator: scripts/build_team_namings.rb
+  references:
+    team: BSB-MLB-TEAM-LAA
+    nickname: NICKNAME-ANGELS
+- type: TeamNaming
+  code: BSB-MLB-TEAM-LAA-NAMING-2005
+  aliases:
+  - BSB-MLB-TEAM-LAA-NAMING-2016
   attributes:
     territory: Los Angeles
     abbreviation: LAA
-    start_date: '2016-04-03'
+    start_date: '2005-04-03'
     details:
       bounds: season_level
-      first_season: BSB-MLB-SEASON_2016
+      first_season: BSB-MLB-SEASON_2005
       last_season: BSB-MLB-SEASON_2026
     source:
       note: 'Season-level bounds: the naming starts on the start date of the first
@@ -1603,14 +1665,35 @@ records:
     team: BSB-MLB-TEAM-LAA
     nickname: NICKNAME-ANGELS
 - type: TeamNaming
-  code: BSB-MLB-TEAM-LAD-NAMING-2016
+  code: BSB-MLB-TEAM-LAD-NAMING-2000
+  attributes:
+    territory: Los Angeles
+    abbreviation: LA
+    start_date: '2000-03-29'
+    end_date: '2005-04-02'
+    details:
+      bounds: season_level
+      first_season: BSB-MLB-SEASON_2000
+      last_season: BSB-MLB-SEASON_2004
+    source:
+      note: 'Season-level bounds: the naming starts on the start date of the first
+        season whose Campaign uses this name and ends the day before the next naming
+        starts. They are not announcement or approval dates.'
+      generator: scripts/build_team_namings.rb
+  references:
+    team: BSB-MLB-TEAM-LAD
+    nickname: NICKNAME-DODGERS
+- type: TeamNaming
+  code: BSB-MLB-TEAM-LAD-NAMING-2005
+  aliases:
+  - BSB-MLB-TEAM-LAD-NAMING-2016
   attributes:
     territory: Los Angeles
     abbreviation: LAD
-    start_date: '2016-04-03'
+    start_date: '2005-04-03'
     details:
       bounds: season_level
-      first_season: BSB-MLB-SEASON_2016
+      first_season: BSB-MLB-SEASON_2005
       last_season: BSB-MLB-SEASON_2026
     source:
       note: 'Season-level bounds: the naming starts on the start date of the first
@@ -1621,14 +1704,35 @@ records:
     team: BSB-MLB-TEAM-LAD
     nickname: NICKNAME-DODGERS
 - type: TeamNaming
-  code: BSB-MLB-TEAM-MIA-NAMING-2016
+  code: BSB-MLB-TEAM-MIA-NAMING-2000
+  attributes:
+    territory: Florida
+    abbreviation: FLA
+    start_date: '2000-03-29'
+    end_date: '2012-03-27'
+    details:
+      bounds: season_level
+      first_season: BSB-MLB-SEASON_2000
+      last_season: BSB-MLB-SEASON_2011
+    source:
+      note: 'Season-level bounds: the naming starts on the start date of the first
+        season whose Campaign uses this name and ends the day before the next naming
+        starts. They are not announcement or approval dates.'
+      generator: scripts/build_team_namings.rb
+  references:
+    team: BSB-MLB-TEAM-MIA
+    nickname: NICKNAME-MARLINS
+- type: TeamNaming
+  code: BSB-MLB-TEAM-MIA-NAMING-2012
+  aliases:
+  - BSB-MLB-TEAM-MIA-NAMING-2016
   attributes:
     territory: Miami
     abbreviation: MIA
-    start_date: '2016-04-03'
+    start_date: '2012-03-28'
     details:
       bounds: season_level
-      first_season: BSB-MLB-SEASON_2016
+      first_season: BSB-MLB-SEASON_2012
       last_season: BSB-MLB-SEASON_2026
     source:
       note: 'Season-level bounds: the naming starts on the start date of the first
@@ -1639,14 +1743,16 @@ records:
     team: BSB-MLB-TEAM-MIA
     nickname: NICKNAME-MARLINS
 - type: TeamNaming
-  code: BSB-MLB-TEAM-MIL-NAMING-2016
+  code: BSB-MLB-TEAM-MIL-NAMING-2000
+  aliases:
+  - BSB-MLB-TEAM-MIL-NAMING-2016
   attributes:
     territory: Milwaukee
     abbreviation: MIL
-    start_date: '2016-04-03'
+    start_date: '2000-03-29'
     details:
       bounds: season_level
-      first_season: BSB-MLB-SEASON_2016
+      first_season: BSB-MLB-SEASON_2000
       last_season: BSB-MLB-SEASON_2026
     source:
       note: 'Season-level bounds: the naming starts on the start date of the first
@@ -1657,14 +1763,16 @@ records:
     team: BSB-MLB-TEAM-MIL
     nickname: NICKNAME-BREWERS
 - type: TeamNaming
-  code: BSB-MLB-TEAM-MIN-NAMING-2016
+  code: BSB-MLB-TEAM-MIN-NAMING-2000
+  aliases:
+  - BSB-MLB-TEAM-MIN-NAMING-2016
   attributes:
     territory: Minnesota
     abbreviation: MIN
-    start_date: '2016-04-03'
+    start_date: '2000-03-29'
     details:
       bounds: season_level
-      first_season: BSB-MLB-SEASON_2016
+      first_season: BSB-MLB-SEASON_2000
       last_season: BSB-MLB-SEASON_2026
     source:
       note: 'Season-level bounds: the naming starts on the start date of the first
@@ -1675,14 +1783,16 @@ records:
     team: BSB-MLB-TEAM-MIN
     nickname: NICKNAME-TWINS
 - type: TeamNaming
-  code: BSB-MLB-TEAM-NYM-NAMING-2016
+  code: BSB-MLB-TEAM-NYM-NAMING-2000
+  aliases:
+  - BSB-MLB-TEAM-NYM-NAMING-2016
   attributes:
     territory: New York
     abbreviation: NYM
-    start_date: '2016-04-03'
+    start_date: '2000-03-29'
     details:
       bounds: season_level
-      first_season: BSB-MLB-SEASON_2016
+      first_season: BSB-MLB-SEASON_2000
       last_season: BSB-MLB-SEASON_2026
     source:
       note: 'Season-level bounds: the naming starts on the start date of the first
@@ -1693,14 +1803,16 @@ records:
     team: BSB-MLB-TEAM-NYM
     nickname: NICKNAME-METS
 - type: TeamNaming
-  code: BSB-MLB-TEAM-NYY-NAMING-2016
+  code: BSB-MLB-TEAM-NYY-NAMING-2000
+  aliases:
+  - BSB-MLB-TEAM-NYY-NAMING-2016
   attributes:
     territory: New York
     abbreviation: NYY
-    start_date: '2016-04-03'
+    start_date: '2000-03-29'
     details:
       bounds: season_level
-      first_season: BSB-MLB-SEASON_2016
+      first_season: BSB-MLB-SEASON_2000
       last_season: BSB-MLB-SEASON_2026
     source:
       note: 'Season-level bounds: the naming starts on the start date of the first
@@ -1711,14 +1823,16 @@ records:
     team: BSB-MLB-TEAM-NYY
     nickname: NICKNAME-YANKEES
 - type: TeamNaming
-  code: BSB-MLB-TEAM-PHI-NAMING-2016
+  code: BSB-MLB-TEAM-PHI-NAMING-2000
+  aliases:
+  - BSB-MLB-TEAM-PHI-NAMING-2016
   attributes:
     territory: Philadelphia
     abbreviation: PHI
-    start_date: '2016-04-03'
+    start_date: '2000-03-29'
     details:
       bounds: season_level
-      first_season: BSB-MLB-SEASON_2016
+      first_season: BSB-MLB-SEASON_2000
       last_season: BSB-MLB-SEASON_2026
     source:
       note: 'Season-level bounds: the naming starts on the start date of the first
@@ -1729,14 +1843,16 @@ records:
     team: BSB-MLB-TEAM-PHI
     nickname: NICKNAME-PHILLIES
 - type: TeamNaming
-  code: BSB-MLB-TEAM-PIT-NAMING-2016
+  code: BSB-MLB-TEAM-PIT-NAMING-2000
+  aliases:
+  - BSB-MLB-TEAM-PIT-NAMING-2016
   attributes:
     territory: Pittsburgh
     abbreviation: PIT
-    start_date: '2016-04-03'
+    start_date: '2000-03-29'
     details:
       bounds: season_level
-      first_season: BSB-MLB-SEASON_2016
+      first_season: BSB-MLB-SEASON_2000
       last_season: BSB-MLB-SEASON_2026
     source:
       note: 'Season-level bounds: the naming starts on the start date of the first
@@ -1747,14 +1863,16 @@ records:
     team: BSB-MLB-TEAM-PIT
     nickname: NICKNAME-PIRATES
 - type: TeamNaming
-  code: BSB-MLB-TEAM-SD-NAMING-2016
+  code: BSB-MLB-TEAM-SD-NAMING-2000
+  aliases:
+  - BSB-MLB-TEAM-SD-NAMING-2016
   attributes:
     territory: San Diego
     abbreviation: SD
-    start_date: '2016-04-03'
+    start_date: '2000-03-29'
     details:
       bounds: season_level
-      first_season: BSB-MLB-SEASON_2016
+      first_season: BSB-MLB-SEASON_2000
       last_season: BSB-MLB-SEASON_2026
     source:
       note: 'Season-level bounds: the naming starts on the start date of the first
@@ -1765,14 +1883,16 @@ records:
     team: BSB-MLB-TEAM-SD
     nickname: NICKNAME-PADRES
 - type: TeamNaming
-  code: BSB-MLB-TEAM-SEA-NAMING-2016
+  code: BSB-MLB-TEAM-SEA-NAMING-2000
+  aliases:
+  - BSB-MLB-TEAM-SEA-NAMING-2016
   attributes:
     territory: Seattle
     abbreviation: SEA
-    start_date: '2016-04-03'
+    start_date: '2000-03-29'
     details:
       bounds: season_level
-      first_season: BSB-MLB-SEASON_2016
+      first_season: BSB-MLB-SEASON_2000
       last_season: BSB-MLB-SEASON_2026
     source:
       note: 'Season-level bounds: the naming starts on the start date of the first
@@ -1783,14 +1903,16 @@ records:
     team: BSB-MLB-TEAM-SEA
     nickname: NICKNAME-MARINERS
 - type: TeamNaming
-  code: BSB-MLB-TEAM-SF-NAMING-2016
+  code: BSB-MLB-TEAM-SF-NAMING-2000
+  aliases:
+  - BSB-MLB-TEAM-SF-NAMING-2016
   attributes:
     territory: San Francisco
     abbreviation: SF
-    start_date: '2016-04-03'
+    start_date: '2000-03-29'
     details:
       bounds: season_level
-      first_season: BSB-MLB-SEASON_2016
+      first_season: BSB-MLB-SEASON_2000
       last_season: BSB-MLB-SEASON_2026
     source:
       note: 'Season-level bounds: the naming starts on the start date of the first
@@ -1801,14 +1923,16 @@ records:
     team: BSB-MLB-TEAM-SF
     nickname: NICKNAME-GIANTS
 - type: TeamNaming
-  code: BSB-MLB-TEAM-STL-NAMING-2016
+  code: BSB-MLB-TEAM-STL-NAMING-2000
+  aliases:
+  - BSB-MLB-TEAM-STL-NAMING-2016
   attributes:
     territory: St. Louis
     abbreviation: STL
-    start_date: '2016-04-03'
+    start_date: '2000-03-29'
     details:
       bounds: season_level
-      first_season: BSB-MLB-SEASON_2016
+      first_season: BSB-MLB-SEASON_2000
       last_season: BSB-MLB-SEASON_2026
     source:
       note: 'Season-level bounds: the naming starts on the start date of the first
@@ -1819,14 +1943,35 @@ records:
     team: BSB-MLB-TEAM-STL
     nickname: NICKNAME-CARDINALS
 - type: TeamNaming
-  code: BSB-MLB-TEAM-TB-NAMING-2016
+  code: BSB-MLB-TEAM-TB-NAMING-2000
   attributes:
     territory: Tampa Bay
     abbreviation: TB
-    start_date: '2016-04-03'
+    start_date: '2000-03-29'
+    end_date: '2008-03-24'
     details:
       bounds: season_level
-      first_season: BSB-MLB-SEASON_2016
+      first_season: BSB-MLB-SEASON_2000
+      last_season: BSB-MLB-SEASON_2007
+    source:
+      note: 'Season-level bounds: the naming starts on the start date of the first
+        season whose Campaign uses this name and ends the day before the next naming
+        starts. They are not announcement or approval dates.'
+      generator: scripts/build_team_namings.rb
+  references:
+    team: BSB-MLB-TEAM-TB
+    nickname: NICKNAME-DEVIL_RAYS
+- type: TeamNaming
+  code: BSB-MLB-TEAM-TB-NAMING-2008
+  aliases:
+  - BSB-MLB-TEAM-TB-NAMING-2016
+  attributes:
+    territory: Tampa Bay
+    abbreviation: TB
+    start_date: '2008-03-25'
+    details:
+      bounds: season_level
+      first_season: BSB-MLB-SEASON_2008
       last_season: BSB-MLB-SEASON_2026
     source:
       note: 'Season-level bounds: the naming starts on the start date of the first
@@ -1837,14 +1982,16 @@ records:
     team: BSB-MLB-TEAM-TB
     nickname: NICKNAME-RAYS
 - type: TeamNaming
-  code: BSB-MLB-TEAM-TEX-NAMING-2016
+  code: BSB-MLB-TEAM-TEX-NAMING-2000
+  aliases:
+  - BSB-MLB-TEAM-TEX-NAMING-2016
   attributes:
     territory: Texas
     abbreviation: TEX
-    start_date: '2016-04-03'
+    start_date: '2000-03-29'
     details:
       bounds: season_level
-      first_season: BSB-MLB-SEASON_2016
+      first_season: BSB-MLB-SEASON_2000
       last_season: BSB-MLB-SEASON_2026
     source:
       note: 'Season-level bounds: the naming starts on the start date of the first
@@ -1855,14 +2002,16 @@ records:
     team: BSB-MLB-TEAM-TEX
     nickname: NICKNAME-RANGERS
 - type: TeamNaming
-  code: BSB-MLB-TEAM-TOR-NAMING-2016
+  code: BSB-MLB-TEAM-TOR-NAMING-2000
+  aliases:
+  - BSB-MLB-TEAM-TOR-NAMING-2016
   attributes:
     territory: Toronto
     abbreviation: TOR
-    start_date: '2016-04-03'
+    start_date: '2000-03-29'
     details:
       bounds: season_level
-      first_season: BSB-MLB-SEASON_2016
+      first_season: BSB-MLB-SEASON_2000
       last_season: BSB-MLB-SEASON_2026
     source:
       note: 'Season-level bounds: the naming starts on the start date of the first
@@ -1873,14 +2022,35 @@ records:
     team: BSB-MLB-TEAM-TOR
     nickname: NICKNAME-BLUE_JAYS
 - type: TeamNaming
-  code: BSB-MLB-TEAM-WSH-NAMING-2016
+  code: BSB-MLB-TEAM-WSH-NAMING-2000
+  attributes:
+    territory: Montreal
+    abbreviation: MON
+    start_date: '2000-03-29'
+    end_date: '2005-04-02'
+    details:
+      bounds: season_level
+      first_season: BSB-MLB-SEASON_2000
+      last_season: BSB-MLB-SEASON_2004
+    source:
+      note: 'Season-level bounds: the naming starts on the start date of the first
+        season whose Campaign uses this name and ends the day before the next naming
+        starts. They are not announcement or approval dates.'
+      generator: scripts/build_team_namings.rb
+  references:
+    team: BSB-MLB-TEAM-WSH
+    nickname: NICKNAME-EXPOS
+- type: TeamNaming
+  code: BSB-MLB-TEAM-WSH-NAMING-2005
+  aliases:
+  - BSB-MLB-TEAM-WSH-NAMING-2016
   attributes:
     territory: Washington
     abbreviation: WSH
-    start_date: '2016-04-03'
+    start_date: '2005-04-03'
     details:
       bounds: season_level
-      first_season: BSB-MLB-SEASON_2016
+      first_season: BSB-MLB-SEASON_2005
       last_season: BSB-MLB-SEASON_2026
     source:
       note: 'Season-level bounds: the naming starts on the start date of the first
@@ -1891,14 +2061,16 @@ records:
     team: BSB-MLB-TEAM-WSH
     nickname: NICKNAME-NATIONALS
 - type: TeamNaming
-  code: FTB-NFL-TEAM-ARI-NAMING-2015
+  code: FTB-NFL-TEAM-ARI-NAMING-2000
+  aliases:
+  - FTB-NFL-TEAM-ARI-NAMING-2015
   attributes:
     territory: Arizona
     abbreviation: ARI
-    start_date: '2015-09-10'
+    start_date: '2000-09-03'
     details:
       bounds: season_level
-      first_season: FTB-NFL-SEASON_2015
+      first_season: FTB-NFL-SEASON_2000
       last_season: FTB-NFL-SEASON_2026
     source:
       note: 'Season-level bounds: the naming starts on the start date of the first
@@ -1909,14 +2081,16 @@ records:
     team: FTB-NFL-TEAM-ARI
     nickname: NICKNAME-CARDINALS
 - type: TeamNaming
-  code: FTB-NFL-TEAM-ATL-NAMING-2015
+  code: FTB-NFL-TEAM-ATL-NAMING-2000
+  aliases:
+  - FTB-NFL-TEAM-ATL-NAMING-2015
   attributes:
     territory: Atlanta
     abbreviation: ATL
-    start_date: '2015-09-10'
+    start_date: '2000-09-03'
     details:
       bounds: season_level
-      first_season: FTB-NFL-SEASON_2015
+      first_season: FTB-NFL-SEASON_2000
       last_season: FTB-NFL-SEASON_2026
     source:
       note: 'Season-level bounds: the naming starts on the start date of the first
@@ -1927,14 +2101,16 @@ records:
     team: FTB-NFL-TEAM-ATL
     nickname: NICKNAME-FALCONS
 - type: TeamNaming
-  code: FTB-NFL-TEAM-BAL-NAMING-2015
+  code: FTB-NFL-TEAM-BAL-NAMING-2000
+  aliases:
+  - FTB-NFL-TEAM-BAL-NAMING-2015
   attributes:
     territory: Baltimore
     abbreviation: BAL
-    start_date: '2015-09-10'
+    start_date: '2000-09-03'
     details:
       bounds: season_level
-      first_season: FTB-NFL-SEASON_2015
+      first_season: FTB-NFL-SEASON_2000
       last_season: FTB-NFL-SEASON_2026
     source:
       note: 'Season-level bounds: the naming starts on the start date of the first
@@ -1945,14 +2121,16 @@ records:
     team: FTB-NFL-TEAM-BAL
     nickname: NICKNAME-RAVENS
 - type: TeamNaming
-  code: FTB-NFL-TEAM-BUF-NAMING-2015
+  code: FTB-NFL-TEAM-BUF-NAMING-2000
+  aliases:
+  - FTB-NFL-TEAM-BUF-NAMING-2015
   attributes:
     territory: Buffalo
     abbreviation: BUF
-    start_date: '2015-09-10'
+    start_date: '2000-09-03'
     details:
       bounds: season_level
-      first_season: FTB-NFL-SEASON_2015
+      first_season: FTB-NFL-SEASON_2000
       last_season: FTB-NFL-SEASON_2026
     source:
       note: 'Season-level bounds: the naming starts on the start date of the first
@@ -1963,14 +2141,16 @@ records:
     team: FTB-NFL-TEAM-BUF
     nickname: NICKNAME-BILLS
 - type: TeamNaming
-  code: FTB-NFL-TEAM-CAR-NAMING-2015
+  code: FTB-NFL-TEAM-CAR-NAMING-2000
+  aliases:
+  - FTB-NFL-TEAM-CAR-NAMING-2015
   attributes:
     territory: Carolina
     abbreviation: CAR
-    start_date: '2015-09-10'
+    start_date: '2000-09-03'
     details:
       bounds: season_level
-      first_season: FTB-NFL-SEASON_2015
+      first_season: FTB-NFL-SEASON_2000
       last_season: FTB-NFL-SEASON_2026
     source:
       note: 'Season-level bounds: the naming starts on the start date of the first
@@ -1981,14 +2161,16 @@ records:
     team: FTB-NFL-TEAM-CAR
     nickname: NICKNAME-PANTHERS
 - type: TeamNaming
-  code: FTB-NFL-TEAM-CHI-NAMING-2015
+  code: FTB-NFL-TEAM-CHI-NAMING-2000
+  aliases:
+  - FTB-NFL-TEAM-CHI-NAMING-2015
   attributes:
     territory: Chicago
     abbreviation: CHI
-    start_date: '2015-09-10'
+    start_date: '2000-09-03'
     details:
       bounds: season_level
-      first_season: FTB-NFL-SEASON_2015
+      first_season: FTB-NFL-SEASON_2000
       last_season: FTB-NFL-SEASON_2026
     source:
       note: 'Season-level bounds: the naming starts on the start date of the first
@@ -1999,14 +2181,16 @@ records:
     team: FTB-NFL-TEAM-CHI
     nickname: NICKNAME-BEARS
 - type: TeamNaming
-  code: FTB-NFL-TEAM-CIN-NAMING-2015
+  code: FTB-NFL-TEAM-CIN-NAMING-2000
+  aliases:
+  - FTB-NFL-TEAM-CIN-NAMING-2015
   attributes:
     territory: Cincinnati
     abbreviation: CIN
-    start_date: '2015-09-10'
+    start_date: '2000-09-03'
     details:
       bounds: season_level
-      first_season: FTB-NFL-SEASON_2015
+      first_season: FTB-NFL-SEASON_2000
       last_season: FTB-NFL-SEASON_2026
     source:
       note: 'Season-level bounds: the naming starts on the start date of the first
@@ -2017,14 +2201,16 @@ records:
     team: FTB-NFL-TEAM-CIN
     nickname: NICKNAME-BENGALS
 - type: TeamNaming
-  code: FTB-NFL-TEAM-CLE-NAMING-2015
+  code: FTB-NFL-TEAM-CLE-NAMING-2000
+  aliases:
+  - FTB-NFL-TEAM-CLE-NAMING-2015
   attributes:
     territory: Cleveland
     abbreviation: CLE
-    start_date: '2015-09-10'
+    start_date: '2000-09-03'
     details:
       bounds: season_level
-      first_season: FTB-NFL-SEASON_2015
+      first_season: FTB-NFL-SEASON_2000
       last_season: FTB-NFL-SEASON_2026
     source:
       note: 'Season-level bounds: the naming starts on the start date of the first
@@ -2035,14 +2221,16 @@ records:
     team: FTB-NFL-TEAM-CLE
     nickname: NICKNAME-BROWNS
 - type: TeamNaming
-  code: FTB-NFL-TEAM-DAL-NAMING-2015
+  code: FTB-NFL-TEAM-DAL-NAMING-2000
+  aliases:
+  - FTB-NFL-TEAM-DAL-NAMING-2015
   attributes:
     territory: Dallas
     abbreviation: DAL
-    start_date: '2015-09-10'
+    start_date: '2000-09-03'
     details:
       bounds: season_level
-      first_season: FTB-NFL-SEASON_2015
+      first_season: FTB-NFL-SEASON_2000
       last_season: FTB-NFL-SEASON_2026
     source:
       note: 'Season-level bounds: the naming starts on the start date of the first
@@ -2053,14 +2241,16 @@ records:
     team: FTB-NFL-TEAM-DAL
     nickname: NICKNAME-COWBOYS
 - type: TeamNaming
-  code: FTB-NFL-TEAM-DEN-NAMING-2015
+  code: FTB-NFL-TEAM-DEN-NAMING-2000
+  aliases:
+  - FTB-NFL-TEAM-DEN-NAMING-2015
   attributes:
     territory: Denver
     abbreviation: DEN
-    start_date: '2015-09-10'
+    start_date: '2000-09-03'
     details:
       bounds: season_level
-      first_season: FTB-NFL-SEASON_2015
+      first_season: FTB-NFL-SEASON_2000
       last_season: FTB-NFL-SEASON_2026
     source:
       note: 'Season-level bounds: the naming starts on the start date of the first
@@ -2071,14 +2261,16 @@ records:
     team: FTB-NFL-TEAM-DEN
     nickname: NICKNAME-BRONCOS
 - type: TeamNaming
-  code: FTB-NFL-TEAM-DET-NAMING-2015
+  code: FTB-NFL-TEAM-DET-NAMING-2000
+  aliases:
+  - FTB-NFL-TEAM-DET-NAMING-2015
   attributes:
     territory: Detroit
     abbreviation: DET
-    start_date: '2015-09-10'
+    start_date: '2000-09-03'
     details:
       bounds: season_level
-      first_season: FTB-NFL-SEASON_2015
+      first_season: FTB-NFL-SEASON_2000
       last_season: FTB-NFL-SEASON_2026
     source:
       note: 'Season-level bounds: the naming starts on the start date of the first
@@ -2089,14 +2281,16 @@ records:
     team: FTB-NFL-TEAM-DET
     nickname: NICKNAME-LIONS
 - type: TeamNaming
-  code: FTB-NFL-TEAM-GB-NAMING-2015
+  code: FTB-NFL-TEAM-GB-NAMING-2000
+  aliases:
+  - FTB-NFL-TEAM-GB-NAMING-2015
   attributes:
     territory: Green Bay
     abbreviation: GB
-    start_date: '2015-09-10'
+    start_date: '2000-09-03'
     details:
       bounds: season_level
-      first_season: FTB-NFL-SEASON_2015
+      first_season: FTB-NFL-SEASON_2000
       last_season: FTB-NFL-SEASON_2026
     source:
       note: 'Season-level bounds: the naming starts on the start date of the first
@@ -2107,14 +2301,16 @@ records:
     team: FTB-NFL-TEAM-GB
     nickname: NICKNAME-PACKERS
 - type: TeamNaming
-  code: FTB-NFL-TEAM-HOU-NAMING-2015
+  code: FTB-NFL-TEAM-HOU-NAMING-2002
+  aliases:
+  - FTB-NFL-TEAM-HOU-NAMING-2015
   attributes:
     territory: Houston
     abbreviation: HOU
-    start_date: '2015-09-10'
+    start_date: '2002-09-05'
     details:
       bounds: season_level
-      first_season: FTB-NFL-SEASON_2015
+      first_season: FTB-NFL-SEASON_2002
       last_season: FTB-NFL-SEASON_2026
     source:
       note: 'Season-level bounds: the naming starts on the start date of the first
@@ -2125,14 +2321,16 @@ records:
     team: FTB-NFL-TEAM-HOU
     nickname: NICKNAME-TEXANS
 - type: TeamNaming
-  code: FTB-NFL-TEAM-IND-NAMING-2015
+  code: FTB-NFL-TEAM-IND-NAMING-2000
+  aliases:
+  - FTB-NFL-TEAM-IND-NAMING-2015
   attributes:
     territory: Indianapolis
     abbreviation: IND
-    start_date: '2015-09-10'
+    start_date: '2000-09-03'
     details:
       bounds: season_level
-      first_season: FTB-NFL-SEASON_2015
+      first_season: FTB-NFL-SEASON_2000
       last_season: FTB-NFL-SEASON_2026
     source:
       note: 'Season-level bounds: the naming starts on the start date of the first
@@ -2143,14 +2341,16 @@ records:
     team: FTB-NFL-TEAM-IND
     nickname: NICKNAME-COLTS
 - type: TeamNaming
-  code: FTB-NFL-TEAM-JAX-NAMING-2015
+  code: FTB-NFL-TEAM-JAX-NAMING-2000
+  aliases:
+  - FTB-NFL-TEAM-JAX-NAMING-2015
   attributes:
     territory: Jacksonville
     abbreviation: JAX
-    start_date: '2015-09-10'
+    start_date: '2000-09-03'
     details:
       bounds: season_level
-      first_season: FTB-NFL-SEASON_2015
+      first_season: FTB-NFL-SEASON_2000
       last_season: FTB-NFL-SEASON_2026
     source:
       note: 'Season-level bounds: the naming starts on the start date of the first
@@ -2161,14 +2361,16 @@ records:
     team: FTB-NFL-TEAM-JAX
     nickname: NICKNAME-JAGUARS
 - type: TeamNaming
-  code: FTB-NFL-TEAM-KC-NAMING-2015
+  code: FTB-NFL-TEAM-KC-NAMING-2000
+  aliases:
+  - FTB-NFL-TEAM-KC-NAMING-2015
   attributes:
     territory: Kansas City
     abbreviation: KC
-    start_date: '2015-09-10'
+    start_date: '2000-09-03'
     details:
       bounds: season_level
-      first_season: FTB-NFL-SEASON_2015
+      first_season: FTB-NFL-SEASON_2000
       last_season: FTB-NFL-SEASON_2026
     source:
       note: 'Season-level bounds: the naming starts on the start date of the first
@@ -2179,15 +2381,17 @@ records:
     team: FTB-NFL-TEAM-KC
     nickname: NICKNAME-CHIEFS
 - type: TeamNaming
-  code: FTB-NFL-TEAM-LAC-NAMING-2015
+  code: FTB-NFL-TEAM-LAC-NAMING-2000
+  aliases:
+  - FTB-NFL-TEAM-LAC-NAMING-2015
   attributes:
     territory: San Diego
     abbreviation: SD
-    start_date: '2015-09-10'
+    start_date: '2000-09-03'
     end_date: '2017-09-06'
     details:
       bounds: season_level
-      first_season: FTB-NFL-SEASON_2015
+      first_season: FTB-NFL-SEASON_2000
       last_season: FTB-NFL-SEASON_2016
     source:
       note: 'Season-level bounds: the naming starts on the start date of the first
@@ -2216,15 +2420,17 @@ records:
     team: FTB-NFL-TEAM-LAC
     nickname: NICKNAME-CHARGERS
 - type: TeamNaming
-  code: FTB-NFL-TEAM-LAR-NAMING-2015
+  code: FTB-NFL-TEAM-LAR-NAMING-2000
+  aliases:
+  - FTB-NFL-TEAM-LAR-NAMING-2015
   attributes:
     territory: St. Louis
     abbreviation: STL
-    start_date: '2015-09-10'
+    start_date: '2000-09-03'
     end_date: '2016-09-07'
     details:
       bounds: season_level
-      first_season: FTB-NFL-SEASON_2015
+      first_season: FTB-NFL-SEASON_2000
       last_season: FTB-NFL-SEASON_2015
     source:
       note: 'Season-level bounds: the naming starts on the start date of the first
@@ -2253,14 +2459,16 @@ records:
     team: FTB-NFL-TEAM-LAR
     nickname: NICKNAME-RAMS
 - type: TeamNaming
-  code: FTB-NFL-TEAM-MIA-NAMING-2015
+  code: FTB-NFL-TEAM-MIA-NAMING-2000
+  aliases:
+  - FTB-NFL-TEAM-MIA-NAMING-2015
   attributes:
     territory: Miami
     abbreviation: MIA
-    start_date: '2015-09-10'
+    start_date: '2000-09-03'
     details:
       bounds: season_level
-      first_season: FTB-NFL-SEASON_2015
+      first_season: FTB-NFL-SEASON_2000
       last_season: FTB-NFL-SEASON_2026
     source:
       note: 'Season-level bounds: the naming starts on the start date of the first
@@ -2271,14 +2479,16 @@ records:
     team: FTB-NFL-TEAM-MIA
     nickname: NICKNAME-DOLPHINS
 - type: TeamNaming
-  code: FTB-NFL-TEAM-MIN-NAMING-2015
+  code: FTB-NFL-TEAM-MIN-NAMING-2000
+  aliases:
+  - FTB-NFL-TEAM-MIN-NAMING-2015
   attributes:
     territory: Minnesota
     abbreviation: MIN
-    start_date: '2015-09-10'
+    start_date: '2000-09-03'
     details:
       bounds: season_level
-      first_season: FTB-NFL-SEASON_2015
+      first_season: FTB-NFL-SEASON_2000
       last_season: FTB-NFL-SEASON_2026
     source:
       note: 'Season-level bounds: the naming starts on the start date of the first
@@ -2289,14 +2499,16 @@ records:
     team: FTB-NFL-TEAM-MIN
     nickname: NICKNAME-VIKINGS
 - type: TeamNaming
-  code: FTB-NFL-TEAM-NE-NAMING-2015
+  code: FTB-NFL-TEAM-NE-NAMING-2000
+  aliases:
+  - FTB-NFL-TEAM-NE-NAMING-2015
   attributes:
     territory: New England
     abbreviation: NE
-    start_date: '2015-09-10'
+    start_date: '2000-09-03'
     details:
       bounds: season_level
-      first_season: FTB-NFL-SEASON_2015
+      first_season: FTB-NFL-SEASON_2000
       last_season: FTB-NFL-SEASON_2026
     source:
       note: 'Season-level bounds: the naming starts on the start date of the first
@@ -2307,14 +2519,16 @@ records:
     team: FTB-NFL-TEAM-NE
     nickname: NICKNAME-PATRIOTS
 - type: TeamNaming
-  code: FTB-NFL-TEAM-NO-NAMING-2015
+  code: FTB-NFL-TEAM-NO-NAMING-2000
+  aliases:
+  - FTB-NFL-TEAM-NO-NAMING-2015
   attributes:
     territory: New Orleans
     abbreviation: 'NO'
-    start_date: '2015-09-10'
+    start_date: '2000-09-03'
     details:
       bounds: season_level
-      first_season: FTB-NFL-SEASON_2015
+      first_season: FTB-NFL-SEASON_2000
       last_season: FTB-NFL-SEASON_2026
     source:
       note: 'Season-level bounds: the naming starts on the start date of the first
@@ -2325,14 +2539,16 @@ records:
     team: FTB-NFL-TEAM-NO
     nickname: NICKNAME-SAINTS
 - type: TeamNaming
-  code: FTB-NFL-TEAM-NYG-NAMING-2015
+  code: FTB-NFL-TEAM-NYG-NAMING-2000
+  aliases:
+  - FTB-NFL-TEAM-NYG-NAMING-2015
   attributes:
     territory: New York
     abbreviation: NYG
-    start_date: '2015-09-10'
+    start_date: '2000-09-03'
     details:
       bounds: season_level
-      first_season: FTB-NFL-SEASON_2015
+      first_season: FTB-NFL-SEASON_2000
       last_season: FTB-NFL-SEASON_2026
     source:
       note: 'Season-level bounds: the naming starts on the start date of the first
@@ -2343,14 +2559,16 @@ records:
     team: FTB-NFL-TEAM-NYG
     nickname: NICKNAME-GIANTS
 - type: TeamNaming
-  code: FTB-NFL-TEAM-NYJ-NAMING-2015
+  code: FTB-NFL-TEAM-NYJ-NAMING-2000
+  aliases:
+  - FTB-NFL-TEAM-NYJ-NAMING-2015
   attributes:
     territory: New York
     abbreviation: NYJ
-    start_date: '2015-09-10'
+    start_date: '2000-09-03'
     details:
       bounds: season_level
-      first_season: FTB-NFL-SEASON_2015
+      first_season: FTB-NFL-SEASON_2000
       last_season: FTB-NFL-SEASON_2026
     source:
       note: 'Season-level bounds: the naming starts on the start date of the first
@@ -2361,14 +2579,16 @@ records:
     team: FTB-NFL-TEAM-NYJ
     nickname: NICKNAME-JETS
 - type: TeamNaming
-  code: FTB-NFL-TEAM-PHI-NAMING-2015
+  code: FTB-NFL-TEAM-PHI-NAMING-2000
+  aliases:
+  - FTB-NFL-TEAM-PHI-NAMING-2015
   attributes:
     territory: Philadelphia
     abbreviation: PHI
-    start_date: '2015-09-10'
+    start_date: '2000-09-03'
     details:
       bounds: season_level
-      first_season: FTB-NFL-SEASON_2015
+      first_season: FTB-NFL-SEASON_2000
       last_season: FTB-NFL-SEASON_2026
     source:
       note: 'Season-level bounds: the naming starts on the start date of the first
@@ -2379,14 +2599,16 @@ records:
     team: FTB-NFL-TEAM-PHI
     nickname: NICKNAME-EAGLES
 - type: TeamNaming
-  code: FTB-NFL-TEAM-PIT-NAMING-2015
+  code: FTB-NFL-TEAM-PIT-NAMING-2000
+  aliases:
+  - FTB-NFL-TEAM-PIT-NAMING-2015
   attributes:
     territory: Pittsburgh
     abbreviation: PIT
-    start_date: '2015-09-10'
+    start_date: '2000-09-03'
     details:
       bounds: season_level
-      first_season: FTB-NFL-SEASON_2015
+      first_season: FTB-NFL-SEASON_2000
       last_season: FTB-NFL-SEASON_2026
     source:
       note: 'Season-level bounds: the naming starts on the start date of the first
@@ -2397,15 +2619,17 @@ records:
     team: FTB-NFL-TEAM-PIT
     nickname: NICKNAME-STEELERS
 - type: TeamNaming
-  code: FTB-NFL-TEAM-RAIDERS-NAMING-2015
+  code: FTB-NFL-TEAM-RAIDERS-NAMING-2000
+  aliases:
+  - FTB-NFL-TEAM-RAIDERS-NAMING-2015
   attributes:
     territory: Oakland
     abbreviation: OAK
-    start_date: '2015-09-10'
+    start_date: '2000-09-03'
     end_date: '2020-09-09'
     details:
       bounds: season_level
-      first_season: FTB-NFL-SEASON_2015
+      first_season: FTB-NFL-SEASON_2000
       last_season: FTB-NFL-SEASON_2019
     source:
       note: 'Season-level bounds: the naming starts on the start date of the first
@@ -2434,14 +2658,16 @@ records:
     team: FTB-NFL-TEAM-RAIDERS
     nickname: NICKNAME-RAIDERS
 - type: TeamNaming
-  code: FTB-NFL-TEAM-SEA-NAMING-2015
+  code: FTB-NFL-TEAM-SEA-NAMING-2000
+  aliases:
+  - FTB-NFL-TEAM-SEA-NAMING-2015
   attributes:
     territory: Seattle
     abbreviation: SEA
-    start_date: '2015-09-10'
+    start_date: '2000-09-03'
     details:
       bounds: season_level
-      first_season: FTB-NFL-SEASON_2015
+      first_season: FTB-NFL-SEASON_2000
       last_season: FTB-NFL-SEASON_2026
     source:
       note: 'Season-level bounds: the naming starts on the start date of the first
@@ -2452,14 +2678,16 @@ records:
     team: FTB-NFL-TEAM-SEA
     nickname: NICKNAME-SEAHAWKS
 - type: TeamNaming
-  code: FTB-NFL-TEAM-SF-NAMING-2015
+  code: FTB-NFL-TEAM-SF-NAMING-2000
+  aliases:
+  - FTB-NFL-TEAM-SF-NAMING-2015
   attributes:
     territory: San Francisco
     abbreviation: SF
-    start_date: '2015-09-10'
+    start_date: '2000-09-03'
     details:
       bounds: season_level
-      first_season: FTB-NFL-SEASON_2015
+      first_season: FTB-NFL-SEASON_2000
       last_season: FTB-NFL-SEASON_2026
     source:
       note: 'Season-level bounds: the naming starts on the start date of the first
@@ -2470,14 +2698,16 @@ records:
     team: FTB-NFL-TEAM-SF
     nickname: NICKNAME-49ERS
 - type: TeamNaming
-  code: FTB-NFL-TEAM-TB-NAMING-2015
+  code: FTB-NFL-TEAM-TB-NAMING-2000
+  aliases:
+  - FTB-NFL-TEAM-TB-NAMING-2015
   attributes:
     territory: Tampa Bay
     abbreviation: TB
-    start_date: '2015-09-10'
+    start_date: '2000-09-03'
     details:
       bounds: season_level
-      first_season: FTB-NFL-SEASON_2015
+      first_season: FTB-NFL-SEASON_2000
       last_season: FTB-NFL-SEASON_2026
     source:
       note: 'Season-level bounds: the naming starts on the start date of the first
@@ -2488,14 +2718,16 @@ records:
     team: FTB-NFL-TEAM-TB
     nickname: NICKNAME-BUCCANEERS
 - type: TeamNaming
-  code: FTB-NFL-TEAM-TEN-NAMING-2015
+  code: FTB-NFL-TEAM-TEN-NAMING-2000
+  aliases:
+  - FTB-NFL-TEAM-TEN-NAMING-2015
   attributes:
     territory: Tennessee
     abbreviation: TEN
-    start_date: '2015-09-10'
+    start_date: '2000-09-03'
     details:
       bounds: season_level
-      first_season: FTB-NFL-SEASON_2015
+      first_season: FTB-NFL-SEASON_2000
       last_season: FTB-NFL-SEASON_2026
     source:
       note: 'Season-level bounds: the naming starts on the start date of the first
@@ -2506,15 +2738,17 @@ records:
     team: FTB-NFL-TEAM-TEN
     nickname: NICKNAME-TITANS
 - type: TeamNaming
-  code: FTB-NFL-TEAM-WAS-NAMING-2015
+  code: FTB-NFL-TEAM-WAS-NAMING-2000
+  aliases:
+  - FTB-NFL-TEAM-WAS-NAMING-2015
   attributes:
     territory: Washington
     abbreviation: WAS
-    start_date: '2015-09-10'
+    start_date: '2000-09-03'
     end_date: '2020-09-09'
     details:
       bounds: season_level
-      first_season: FTB-NFL-SEASON_2015
+      first_season: FTB-NFL-SEASON_2000
       last_season: FTB-NFL-SEASON_2019
     source:
       note: 'Season-level bounds: the naming starts on the start date of the first
@@ -2561,14 +2795,34 @@ records:
     team: FTB-NFL-TEAM-WAS
     nickname: NICKNAME-COMMANDERS
 - type: TeamNaming
-  code: HCK-NHL-TEAM-ANA-NAMING-2015_2016
+  code: HCK-NHL-TEAM-ANA-NAMING-2000_2001
+  attributes:
+    abbreviation: ANA
+    start_date: '2000-10-04'
+    display_name: Mighty Ducks of Anaheim
+    end_date: '2006-10-03'
+    details:
+      bounds: season_level
+      first_season: HCK-NHL-SEASON_2000_2001
+      last_season: HCK-NHL-SEASON_2005_2006
+    source:
+      note: 'Season-level bounds: the naming starts on the start date of the first
+        season whose Campaign uses this name and ends the day before the next naming
+        starts. They are not announcement or approval dates.'
+      generator: scripts/build_team_namings.rb
+  references:
+    team: HCK-NHL-TEAM-ANA
+- type: TeamNaming
+  code: HCK-NHL-TEAM-ANA-NAMING-2006_2007
+  aliases:
+  - HCK-NHL-TEAM-ANA-NAMING-2015_2016
   attributes:
     territory: Anaheim
     abbreviation: ANA
-    start_date: '2015-10-07'
+    start_date: '2006-10-04'
     details:
       bounds: season_level
-      first_season: HCK-NHL-SEASON_2015_2016
+      first_season: HCK-NHL-SEASON_2006_2007
       last_season: HCK-NHL-SEASON_2026_2027
     source:
       note: 'Season-level bounds: the naming starts on the start date of the first
@@ -2579,14 +2833,35 @@ records:
     team: HCK-NHL-TEAM-ANA
     nickname: NICKNAME-DUCKS
 - type: TeamNaming
-  code: HCK-NHL-TEAM-ARI-NAMING-2015_2016
+  code: HCK-NHL-TEAM-ARI-NAMING-2000_2001
+  attributes:
+    territory: Phoenix
+    abbreviation: PHX
+    start_date: '2000-10-04'
+    end_date: '2014-10-07'
+    details:
+      bounds: season_level
+      first_season: HCK-NHL-SEASON_2000_2001
+      last_season: HCK-NHL-SEASON_2013_2014
+    source:
+      note: 'Season-level bounds: the naming starts on the start date of the first
+        season whose Campaign uses this name and ends the day before the next naming
+        starts. They are not announcement or approval dates.'
+      generator: scripts/build_team_namings.rb
+  references:
+    team: HCK-NHL-TEAM-ARI
+    nickname: NICKNAME-COYOTES
+- type: TeamNaming
+  code: HCK-NHL-TEAM-ARI-NAMING-2014_2015
+  aliases:
+  - HCK-NHL-TEAM-ARI-NAMING-2015_2016
   attributes:
     territory: Arizona
     abbreviation: ARI
-    start_date: '2015-10-07'
+    start_date: '2014-10-08'
     details:
       bounds: season_level
-      first_season: HCK-NHL-SEASON_2015_2016
+      first_season: HCK-NHL-SEASON_2014_2015
       last_season: HCK-NHL-SEASON_2023_2024
     source:
       note: 'Season-level bounds: the naming starts on the start date of the first
@@ -2597,14 +2872,16 @@ records:
     team: HCK-NHL-TEAM-ARI
     nickname: NICKNAME-COYOTES
 - type: TeamNaming
-  code: HCK-NHL-TEAM-BOS-NAMING-2015_2016
+  code: HCK-NHL-TEAM-BOS-NAMING-2000_2001
+  aliases:
+  - HCK-NHL-TEAM-BOS-NAMING-2015_2016
   attributes:
     territory: Boston
     abbreviation: BOS
-    start_date: '2015-10-07'
+    start_date: '2000-10-04'
     details:
       bounds: season_level
-      first_season: HCK-NHL-SEASON_2015_2016
+      first_season: HCK-NHL-SEASON_2000_2001
       last_season: HCK-NHL-SEASON_2026_2027
     source:
       note: 'Season-level bounds: the naming starts on the start date of the first
@@ -2615,14 +2892,16 @@ records:
     team: HCK-NHL-TEAM-BOS
     nickname: NICKNAME-BRUINS
 - type: TeamNaming
-  code: HCK-NHL-TEAM-BUF-NAMING-2015_2016
+  code: HCK-NHL-TEAM-BUF-NAMING-2000_2001
+  aliases:
+  - HCK-NHL-TEAM-BUF-NAMING-2015_2016
   attributes:
     territory: Buffalo
     abbreviation: BUF
-    start_date: '2015-10-07'
+    start_date: '2000-10-04'
     details:
       bounds: season_level
-      first_season: HCK-NHL-SEASON_2015_2016
+      first_season: HCK-NHL-SEASON_2000_2001
       last_season: HCK-NHL-SEASON_2026_2027
     source:
       note: 'Season-level bounds: the naming starts on the start date of the first
@@ -2633,14 +2912,16 @@ records:
     team: HCK-NHL-TEAM-BUF
     nickname: NICKNAME-SABRES
 - type: TeamNaming
-  code: HCK-NHL-TEAM-CAR-NAMING-2015_2016
+  code: HCK-NHL-TEAM-CAR-NAMING-2000_2001
+  aliases:
+  - HCK-NHL-TEAM-CAR-NAMING-2015_2016
   attributes:
     territory: Carolina
     abbreviation: CAR
-    start_date: '2015-10-07'
+    start_date: '2000-10-04'
     details:
       bounds: season_level
-      first_season: HCK-NHL-SEASON_2015_2016
+      first_season: HCK-NHL-SEASON_2000_2001
       last_season: HCK-NHL-SEASON_2026_2027
     source:
       note: 'Season-level bounds: the naming starts on the start date of the first
@@ -2651,14 +2932,16 @@ records:
     team: HCK-NHL-TEAM-CAR
     nickname: NICKNAME-HURRICANES
 - type: TeamNaming
-  code: HCK-NHL-TEAM-CBJ-NAMING-2015_2016
+  code: HCK-NHL-TEAM-CBJ-NAMING-2000_2001
+  aliases:
+  - HCK-NHL-TEAM-CBJ-NAMING-2015_2016
   attributes:
     territory: Columbus
     abbreviation: CBJ
-    start_date: '2015-10-07'
+    start_date: '2000-10-04'
     details:
       bounds: season_level
-      first_season: HCK-NHL-SEASON_2015_2016
+      first_season: HCK-NHL-SEASON_2000_2001
       last_season: HCK-NHL-SEASON_2026_2027
     source:
       note: 'Season-level bounds: the naming starts on the start date of the first
@@ -2669,14 +2952,16 @@ records:
     team: HCK-NHL-TEAM-CBJ
     nickname: NICKNAME-BLUE_JACKETS
 - type: TeamNaming
-  code: HCK-NHL-TEAM-CGY-NAMING-2015_2016
+  code: HCK-NHL-TEAM-CGY-NAMING-2000_2001
+  aliases:
+  - HCK-NHL-TEAM-CGY-NAMING-2015_2016
   attributes:
     territory: Calgary
     abbreviation: CGY
-    start_date: '2015-10-07'
+    start_date: '2000-10-04'
     details:
       bounds: season_level
-      first_season: HCK-NHL-SEASON_2015_2016
+      first_season: HCK-NHL-SEASON_2000_2001
       last_season: HCK-NHL-SEASON_2026_2027
     source:
       note: 'Season-level bounds: the naming starts on the start date of the first
@@ -2687,14 +2972,16 @@ records:
     team: HCK-NHL-TEAM-CGY
     nickname: NICKNAME-FLAMES
 - type: TeamNaming
-  code: HCK-NHL-TEAM-CHI-NAMING-2015_2016
+  code: HCK-NHL-TEAM-CHI-NAMING-2000_2001
+  aliases:
+  - HCK-NHL-TEAM-CHI-NAMING-2015_2016
   attributes:
     territory: Chicago
     abbreviation: CHI
-    start_date: '2015-10-07'
+    start_date: '2000-10-04'
     details:
       bounds: season_level
-      first_season: HCK-NHL-SEASON_2015_2016
+      first_season: HCK-NHL-SEASON_2000_2001
       last_season: HCK-NHL-SEASON_2026_2027
     source:
       note: 'Season-level bounds: the naming starts on the start date of the first
@@ -2705,14 +2992,16 @@ records:
     team: HCK-NHL-TEAM-CHI
     nickname: NICKNAME-BLACKHAWKS
 - type: TeamNaming
-  code: HCK-NHL-TEAM-COL-NAMING-2015_2016
+  code: HCK-NHL-TEAM-COL-NAMING-2000_2001
+  aliases:
+  - HCK-NHL-TEAM-COL-NAMING-2015_2016
   attributes:
     territory: Colorado
     abbreviation: COL
-    start_date: '2015-10-07'
+    start_date: '2000-10-04'
     details:
       bounds: season_level
-      first_season: HCK-NHL-SEASON_2015_2016
+      first_season: HCK-NHL-SEASON_2000_2001
       last_season: HCK-NHL-SEASON_2026_2027
     source:
       note: 'Season-level bounds: the naming starts on the start date of the first
@@ -2723,14 +3012,16 @@ records:
     team: HCK-NHL-TEAM-COL
     nickname: NICKNAME-AVALANCHE
 - type: TeamNaming
-  code: HCK-NHL-TEAM-DAL-NAMING-2015_2016
+  code: HCK-NHL-TEAM-DAL-NAMING-2000_2001
+  aliases:
+  - HCK-NHL-TEAM-DAL-NAMING-2015_2016
   attributes:
     territory: Dallas
     abbreviation: DAL
-    start_date: '2015-10-07'
+    start_date: '2000-10-04'
     details:
       bounds: season_level
-      first_season: HCK-NHL-SEASON_2015_2016
+      first_season: HCK-NHL-SEASON_2000_2001
       last_season: HCK-NHL-SEASON_2026_2027
     source:
       note: 'Season-level bounds: the naming starts on the start date of the first
@@ -2741,14 +3032,16 @@ records:
     team: HCK-NHL-TEAM-DAL
     nickname: NICKNAME-STARS
 - type: TeamNaming
-  code: HCK-NHL-TEAM-DET-NAMING-2015_2016
+  code: HCK-NHL-TEAM-DET-NAMING-2000_2001
+  aliases:
+  - HCK-NHL-TEAM-DET-NAMING-2015_2016
   attributes:
     territory: Detroit
     abbreviation: DET
-    start_date: '2015-10-07'
+    start_date: '2000-10-04'
     details:
       bounds: season_level
-      first_season: HCK-NHL-SEASON_2015_2016
+      first_season: HCK-NHL-SEASON_2000_2001
       last_season: HCK-NHL-SEASON_2026_2027
     source:
       note: 'Season-level bounds: the naming starts on the start date of the first
@@ -2759,14 +3052,16 @@ records:
     team: HCK-NHL-TEAM-DET
     nickname: NICKNAME-RED_WINGS
 - type: TeamNaming
-  code: HCK-NHL-TEAM-EDM-NAMING-2015_2016
+  code: HCK-NHL-TEAM-EDM-NAMING-2000_2001
+  aliases:
+  - HCK-NHL-TEAM-EDM-NAMING-2015_2016
   attributes:
     territory: Edmonton
     abbreviation: EDM
-    start_date: '2015-10-07'
+    start_date: '2000-10-04'
     details:
       bounds: season_level
-      first_season: HCK-NHL-SEASON_2015_2016
+      first_season: HCK-NHL-SEASON_2000_2001
       last_season: HCK-NHL-SEASON_2026_2027
     source:
       note: 'Season-level bounds: the naming starts on the start date of the first
@@ -2777,14 +3072,16 @@ records:
     team: HCK-NHL-TEAM-EDM
     nickname: NICKNAME-OILERS
 - type: TeamNaming
-  code: HCK-NHL-TEAM-FLA-NAMING-2015_2016
+  code: HCK-NHL-TEAM-FLA-NAMING-2000_2001
+  aliases:
+  - HCK-NHL-TEAM-FLA-NAMING-2015_2016
   attributes:
     territory: Florida
     abbreviation: FLA
-    start_date: '2015-10-07'
+    start_date: '2000-10-04'
     details:
       bounds: season_level
-      first_season: HCK-NHL-SEASON_2015_2016
+      first_season: HCK-NHL-SEASON_2000_2001
       last_season: HCK-NHL-SEASON_2026_2027
     source:
       note: 'Season-level bounds: the naming starts on the start date of the first
@@ -2795,14 +3092,16 @@ records:
     team: HCK-NHL-TEAM-FLA
     nickname: NICKNAME-PANTHERS
 - type: TeamNaming
-  code: HCK-NHL-TEAM-LAK-NAMING-2015_2016
+  code: HCK-NHL-TEAM-LAK-NAMING-2000_2001
+  aliases:
+  - HCK-NHL-TEAM-LAK-NAMING-2015_2016
   attributes:
     territory: Los Angeles
     abbreviation: LAK
-    start_date: '2015-10-07'
+    start_date: '2000-10-04'
     details:
       bounds: season_level
-      first_season: HCK-NHL-SEASON_2015_2016
+      first_season: HCK-NHL-SEASON_2000_2001
       last_season: HCK-NHL-SEASON_2026_2027
     source:
       note: 'Season-level bounds: the naming starts on the start date of the first
@@ -2813,14 +3112,16 @@ records:
     team: HCK-NHL-TEAM-LAK
     nickname: NICKNAME-KINGS
 - type: TeamNaming
-  code: HCK-NHL-TEAM-MIN-NAMING-2015_2016
+  code: HCK-NHL-TEAM-MIN-NAMING-2000_2001
+  aliases:
+  - HCK-NHL-TEAM-MIN-NAMING-2015_2016
   attributes:
     territory: Minnesota
     abbreviation: MIN
-    start_date: '2015-10-07'
+    start_date: '2000-10-04'
     details:
       bounds: season_level
-      first_season: HCK-NHL-SEASON_2015_2016
+      first_season: HCK-NHL-SEASON_2000_2001
       last_season: HCK-NHL-SEASON_2026_2027
     source:
       note: 'Season-level bounds: the naming starts on the start date of the first
@@ -2831,14 +3132,16 @@ records:
     team: HCK-NHL-TEAM-MIN
     nickname: NICKNAME-WILD
 - type: TeamNaming
-  code: HCK-NHL-TEAM-MTL-NAMING-2015_2016
+  code: HCK-NHL-TEAM-MTL-NAMING-2000_2001
+  aliases:
+  - HCK-NHL-TEAM-MTL-NAMING-2015_2016
   attributes:
     territory: Montréal
     abbreviation: MTL
-    start_date: '2015-10-07'
+    start_date: '2000-10-04'
     details:
       bounds: season_level
-      first_season: HCK-NHL-SEASON_2015_2016
+      first_season: HCK-NHL-SEASON_2000_2001
       last_season: HCK-NHL-SEASON_2026_2027
       campaign_spellings:
       - Montreal Canadiens
@@ -2852,14 +3155,16 @@ records:
     team: HCK-NHL-TEAM-MTL
     nickname: NICKNAME-CANADIENS
 - type: TeamNaming
-  code: HCK-NHL-TEAM-NJD-NAMING-2015_2016
+  code: HCK-NHL-TEAM-NJD-NAMING-2000_2001
+  aliases:
+  - HCK-NHL-TEAM-NJD-NAMING-2015_2016
   attributes:
     territory: New Jersey
     abbreviation: NJD
-    start_date: '2015-10-07'
+    start_date: '2000-10-04'
     details:
       bounds: season_level
-      first_season: HCK-NHL-SEASON_2015_2016
+      first_season: HCK-NHL-SEASON_2000_2001
       last_season: HCK-NHL-SEASON_2026_2027
     source:
       note: 'Season-level bounds: the naming starts on the start date of the first
@@ -2870,14 +3175,16 @@ records:
     team: HCK-NHL-TEAM-NJD
     nickname: NICKNAME-DEVILS
 - type: TeamNaming
-  code: HCK-NHL-TEAM-NSH-NAMING-2015_2016
+  code: HCK-NHL-TEAM-NSH-NAMING-2000_2001
+  aliases:
+  - HCK-NHL-TEAM-NSH-NAMING-2015_2016
   attributes:
     territory: Nashville
     abbreviation: NSH
-    start_date: '2015-10-07'
+    start_date: '2000-10-04'
     details:
       bounds: season_level
-      first_season: HCK-NHL-SEASON_2015_2016
+      first_season: HCK-NHL-SEASON_2000_2001
       last_season: HCK-NHL-SEASON_2026_2027
     source:
       note: 'Season-level bounds: the naming starts on the start date of the first
@@ -2888,14 +3195,16 @@ records:
     team: HCK-NHL-TEAM-NSH
     nickname: NICKNAME-PREDATORS
 - type: TeamNaming
-  code: HCK-NHL-TEAM-NYI-NAMING-2015_2016
+  code: HCK-NHL-TEAM-NYI-NAMING-2000_2001
+  aliases:
+  - HCK-NHL-TEAM-NYI-NAMING-2015_2016
   attributes:
     territory: New York
     abbreviation: NYI
-    start_date: '2015-10-07'
+    start_date: '2000-10-04'
     details:
       bounds: season_level
-      first_season: HCK-NHL-SEASON_2015_2016
+      first_season: HCK-NHL-SEASON_2000_2001
       last_season: HCK-NHL-SEASON_2026_2027
     source:
       note: 'Season-level bounds: the naming starts on the start date of the first
@@ -2906,14 +3215,16 @@ records:
     team: HCK-NHL-TEAM-NYI
     nickname: NICKNAME-ISLANDERS
 - type: TeamNaming
-  code: HCK-NHL-TEAM-NYR-NAMING-2015_2016
+  code: HCK-NHL-TEAM-NYR-NAMING-2000_2001
+  aliases:
+  - HCK-NHL-TEAM-NYR-NAMING-2015_2016
   attributes:
     territory: New York
     abbreviation: NYR
-    start_date: '2015-10-07'
+    start_date: '2000-10-04'
     details:
       bounds: season_level
-      first_season: HCK-NHL-SEASON_2015_2016
+      first_season: HCK-NHL-SEASON_2000_2001
       last_season: HCK-NHL-SEASON_2026_2027
     source:
       note: 'Season-level bounds: the naming starts on the start date of the first
@@ -2924,14 +3235,16 @@ records:
     team: HCK-NHL-TEAM-NYR
     nickname: NICKNAME-RANGERS
 - type: TeamNaming
-  code: HCK-NHL-TEAM-OTT-NAMING-2015_2016
+  code: HCK-NHL-TEAM-OTT-NAMING-2000_2001
+  aliases:
+  - HCK-NHL-TEAM-OTT-NAMING-2015_2016
   attributes:
     territory: Ottawa
     abbreviation: OTT
-    start_date: '2015-10-07'
+    start_date: '2000-10-04'
     details:
       bounds: season_level
-      first_season: HCK-NHL-SEASON_2015_2016
+      first_season: HCK-NHL-SEASON_2000_2001
       last_season: HCK-NHL-SEASON_2026_2027
     source:
       note: 'Season-level bounds: the naming starts on the start date of the first
@@ -2942,14 +3255,16 @@ records:
     team: HCK-NHL-TEAM-OTT
     nickname: NICKNAME-SENATORS
 - type: TeamNaming
-  code: HCK-NHL-TEAM-PHI-NAMING-2015_2016
+  code: HCK-NHL-TEAM-PHI-NAMING-2000_2001
+  aliases:
+  - HCK-NHL-TEAM-PHI-NAMING-2015_2016
   attributes:
     territory: Philadelphia
     abbreviation: PHI
-    start_date: '2015-10-07'
+    start_date: '2000-10-04'
     details:
       bounds: season_level
-      first_season: HCK-NHL-SEASON_2015_2016
+      first_season: HCK-NHL-SEASON_2000_2001
       last_season: HCK-NHL-SEASON_2026_2027
     source:
       note: 'Season-level bounds: the naming starts on the start date of the first
@@ -2960,14 +3275,16 @@ records:
     team: HCK-NHL-TEAM-PHI
     nickname: NICKNAME-FLYERS
 - type: TeamNaming
-  code: HCK-NHL-TEAM-PIT-NAMING-2015_2016
+  code: HCK-NHL-TEAM-PIT-NAMING-2000_2001
+  aliases:
+  - HCK-NHL-TEAM-PIT-NAMING-2015_2016
   attributes:
     territory: Pittsburgh
     abbreviation: PIT
-    start_date: '2015-10-07'
+    start_date: '2000-10-04'
     details:
       bounds: season_level
-      first_season: HCK-NHL-SEASON_2015_2016
+      first_season: HCK-NHL-SEASON_2000_2001
       last_season: HCK-NHL-SEASON_2026_2027
     source:
       note: 'Season-level bounds: the naming starts on the start date of the first
@@ -2996,14 +3313,16 @@ records:
     team: HCK-NHL-TEAM-SEA
     nickname: NICKNAME-KRAKEN
 - type: TeamNaming
-  code: HCK-NHL-TEAM-SJS-NAMING-2015_2016
+  code: HCK-NHL-TEAM-SJS-NAMING-2000_2001
+  aliases:
+  - HCK-NHL-TEAM-SJS-NAMING-2015_2016
   attributes:
     territory: San Jose
     abbreviation: SJS
-    start_date: '2015-10-07'
+    start_date: '2000-10-04'
     details:
       bounds: season_level
-      first_season: HCK-NHL-SEASON_2015_2016
+      first_season: HCK-NHL-SEASON_2000_2001
       last_season: HCK-NHL-SEASON_2026_2027
     source:
       note: 'Season-level bounds: the naming starts on the start date of the first
@@ -3014,14 +3333,16 @@ records:
     team: HCK-NHL-TEAM-SJS
     nickname: NICKNAME-SHARKS
 - type: TeamNaming
-  code: HCK-NHL-TEAM-STL-NAMING-2015_2016
+  code: HCK-NHL-TEAM-STL-NAMING-2000_2001
+  aliases:
+  - HCK-NHL-TEAM-STL-NAMING-2015_2016
   attributes:
     territory: St. Louis
     abbreviation: STL
-    start_date: '2015-10-07'
+    start_date: '2000-10-04'
     details:
       bounds: season_level
-      first_season: HCK-NHL-SEASON_2015_2016
+      first_season: HCK-NHL-SEASON_2000_2001
       last_season: HCK-NHL-SEASON_2026_2027
     source:
       note: 'Season-level bounds: the naming starts on the start date of the first
@@ -3032,14 +3353,16 @@ records:
     team: HCK-NHL-TEAM-STL
     nickname: NICKNAME-BLUES
 - type: TeamNaming
-  code: HCK-NHL-TEAM-TBL-NAMING-2015_2016
+  code: HCK-NHL-TEAM-TBL-NAMING-2000_2001
+  aliases:
+  - HCK-NHL-TEAM-TBL-NAMING-2015_2016
   attributes:
     territory: Tampa Bay
     abbreviation: TBL
-    start_date: '2015-10-07'
+    start_date: '2000-10-04'
     details:
       bounds: season_level
-      first_season: HCK-NHL-SEASON_2015_2016
+      first_season: HCK-NHL-SEASON_2000_2001
       last_season: HCK-NHL-SEASON_2026_2027
     source:
       note: 'Season-level bounds: the naming starts on the start date of the first
@@ -3050,14 +3373,16 @@ records:
     team: HCK-NHL-TEAM-TBL
     nickname: NICKNAME-LIGHTNING
 - type: TeamNaming
-  code: HCK-NHL-TEAM-TOR-NAMING-2015_2016
+  code: HCK-NHL-TEAM-TOR-NAMING-2000_2001
+  aliases:
+  - HCK-NHL-TEAM-TOR-NAMING-2015_2016
   attributes:
     territory: Toronto
     abbreviation: TOR
-    start_date: '2015-10-07'
+    start_date: '2000-10-04'
     details:
       bounds: season_level
-      first_season: HCK-NHL-SEASON_2015_2016
+      first_season: HCK-NHL-SEASON_2000_2001
       last_season: HCK-NHL-SEASON_2026_2027
     source:
       note: 'Season-level bounds: the naming starts on the start date of the first
@@ -3104,14 +3429,16 @@ records:
     team: HCK-NHL-TEAM-UTA
     nickname: NICKNAME-MAMMOTH
 - type: TeamNaming
-  code: HCK-NHL-TEAM-VAN-NAMING-2015_2016
+  code: HCK-NHL-TEAM-VAN-NAMING-2000_2001
+  aliases:
+  - HCK-NHL-TEAM-VAN-NAMING-2015_2016
   attributes:
     territory: Vancouver
     abbreviation: VAN
-    start_date: '2015-10-07'
+    start_date: '2000-10-04'
     details:
       bounds: season_level
-      first_season: HCK-NHL-SEASON_2015_2016
+      first_season: HCK-NHL-SEASON_2000_2001
       last_season: HCK-NHL-SEASON_2026_2027
     source:
       note: 'Season-level bounds: the naming starts on the start date of the first
@@ -3140,14 +3467,35 @@ records:
     team: HCK-NHL-TEAM-VGK
     nickname: NICKNAME-GOLDEN_KNIGHTS
 - type: TeamNaming
-  code: HCK-NHL-TEAM-WPG-NAMING-2015_2016
+  code: HCK-NHL-TEAM-WPG-NAMING-2000_2001
+  attributes:
+    territory: Atlanta
+    abbreviation: ATL
+    start_date: '2000-10-04'
+    end_date: '2011-10-05'
+    details:
+      bounds: season_level
+      first_season: HCK-NHL-SEASON_2000_2001
+      last_season: HCK-NHL-SEASON_2010_2011
+    source:
+      note: 'Season-level bounds: the naming starts on the start date of the first
+        season whose Campaign uses this name and ends the day before the next naming
+        starts. They are not announcement or approval dates.'
+      generator: scripts/build_team_namings.rb
+  references:
+    team: HCK-NHL-TEAM-WPG
+    nickname: NICKNAME-THRASHERS
+- type: TeamNaming
+  code: HCK-NHL-TEAM-WPG-NAMING-2011_2012
+  aliases:
+  - HCK-NHL-TEAM-WPG-NAMING-2015_2016
   attributes:
     territory: Winnipeg
     abbreviation: WPG
-    start_date: '2015-10-07'
+    start_date: '2011-10-06'
     details:
       bounds: season_level
-      first_season: HCK-NHL-SEASON_2015_2016
+      first_season: HCK-NHL-SEASON_2011_2012
       last_season: HCK-NHL-SEASON_2026_2027
     source:
       note: 'Season-level bounds: the naming starts on the start date of the first
@@ -3158,14 +3506,16 @@ records:
     team: HCK-NHL-TEAM-WPG
     nickname: NICKNAME-JETS
 - type: TeamNaming
-  code: HCK-NHL-TEAM-WSH-NAMING-2015_2016
+  code: HCK-NHL-TEAM-WSH-NAMING-2000_2001
+  aliases:
+  - HCK-NHL-TEAM-WSH-NAMING-2015_2016
   attributes:
     territory: Washington
     abbreviation: WSH
-    start_date: '2015-10-07'
+    start_date: '2000-10-04'
     details:
       bounds: season_level
-      first_season: HCK-NHL-SEASON_2015_2016
+      first_season: HCK-NHL-SEASON_2000_2001
       last_season: HCK-NHL-SEASON_2026_2027
     source:
       note: 'Season-level bounds: the naming starts on the start date of the first
@@ -3175,3 +3525,907 @@ records:
   references:
     team: HCK-NHL-TEAM-WSH
     nickname: NICKNAME-CAPITALS
+- type: TeamNaming
+  code: SOC-EPL-TEAM-ARS-NAMING-2025_2026
+  attributes:
+    abbreviation: ARS
+    start_date: '2025-08-15'
+    display_name: Arsenal
+    details:
+      bounds: season_level
+      first_season: SOC-EPL-SEASON_2025_2026
+      last_season: SOC-EPL-SEASON_2026_2027
+    source:
+      note: 'Season-level bounds: the naming starts on the start date of the first
+        season whose Campaign uses this name and ends the day before the next naming
+        starts. They are not announcement or approval dates.'
+      generator: scripts/build_team_namings.rb
+  references:
+    team: SOC-EPL-TEAM-ARS
+- type: TeamNaming
+  code: SOC-EPL-TEAM-AVL-NAMING-2025_2026
+  attributes:
+    abbreviation: AVL
+    start_date: '2025-08-15'
+    display_name: Aston Villa
+    details:
+      bounds: season_level
+      first_season: SOC-EPL-SEASON_2025_2026
+      last_season: SOC-EPL-SEASON_2026_2027
+    source:
+      note: 'Season-level bounds: the naming starts on the start date of the first
+        season whose Campaign uses this name and ends the day before the next naming
+        starts. They are not announcement or approval dates.'
+      generator: scripts/build_team_namings.rb
+  references:
+    team: SOC-EPL-TEAM-AVL
+- type: TeamNaming
+  code: SOC-EPL-TEAM-BHA-NAMING-2025_2026
+  attributes:
+    abbreviation: BHA
+    start_date: '2025-08-15'
+    display_name: Brighton & Hove Albion
+    details:
+      bounds: season_level
+      first_season: SOC-EPL-SEASON_2025_2026
+      last_season: SOC-EPL-SEASON_2026_2027
+    source:
+      note: 'Season-level bounds: the naming starts on the start date of the first
+        season whose Campaign uses this name and ends the day before the next naming
+        starts. They are not announcement or approval dates.'
+      generator: scripts/build_team_namings.rb
+  references:
+    team: SOC-EPL-TEAM-BHA
+- type: TeamNaming
+  code: SOC-EPL-TEAM-BOU-NAMING-2025_2026
+  attributes:
+    abbreviation: BOU
+    start_date: '2025-08-15'
+    display_name: AFC Bournemouth
+    details:
+      bounds: season_level
+      first_season: SOC-EPL-SEASON_2025_2026
+      last_season: SOC-EPL-SEASON_2026_2027
+    source:
+      note: 'Season-level bounds: the naming starts on the start date of the first
+        season whose Campaign uses this name and ends the day before the next naming
+        starts. They are not announcement or approval dates.'
+      generator: scripts/build_team_namings.rb
+  references:
+    team: SOC-EPL-TEAM-BOU
+- type: TeamNaming
+  code: SOC-EPL-TEAM-BRE-NAMING-2025_2026
+  attributes:
+    abbreviation: BRE
+    start_date: '2025-08-15'
+    display_name: Brentford
+    details:
+      bounds: season_level
+      first_season: SOC-EPL-SEASON_2025_2026
+      last_season: SOC-EPL-SEASON_2026_2027
+    source:
+      note: 'Season-level bounds: the naming starts on the start date of the first
+        season whose Campaign uses this name and ends the day before the next naming
+        starts. They are not announcement or approval dates.'
+      generator: scripts/build_team_namings.rb
+  references:
+    team: SOC-EPL-TEAM-BRE
+- type: TeamNaming
+  code: SOC-EPL-TEAM-BUR-NAMING-2025_2026
+  attributes:
+    abbreviation: BUR
+    start_date: '2025-08-15'
+    display_name: Burnley
+    details:
+      bounds: season_level
+      first_season: SOC-EPL-SEASON_2025_2026
+      last_season: SOC-EPL-SEASON_2025_2026
+    source:
+      note: 'Season-level bounds: the naming starts on the start date of the first
+        season whose Campaign uses this name and ends the day before the next naming
+        starts. They are not announcement or approval dates.'
+      generator: scripts/build_team_namings.rb
+  references:
+    team: SOC-EPL-TEAM-BUR
+- type: TeamNaming
+  code: SOC-EPL-TEAM-CHE-NAMING-2025_2026
+  attributes:
+    abbreviation: CHE
+    start_date: '2025-08-15'
+    display_name: Chelsea
+    details:
+      bounds: season_level
+      first_season: SOC-EPL-SEASON_2025_2026
+      last_season: SOC-EPL-SEASON_2026_2027
+    source:
+      note: 'Season-level bounds: the naming starts on the start date of the first
+        season whose Campaign uses this name and ends the day before the next naming
+        starts. They are not announcement or approval dates.'
+      generator: scripts/build_team_namings.rb
+  references:
+    team: SOC-EPL-TEAM-CHE
+- type: TeamNaming
+  code: SOC-EPL-TEAM-COV-NAMING-2026_2027
+  attributes:
+    abbreviation: COV
+    start_date: '2026-08-21'
+    display_name: Coventry City
+    details:
+      bounds: season_level
+      first_season: SOC-EPL-SEASON_2026_2027
+      last_season: SOC-EPL-SEASON_2026_2027
+    source:
+      note: 'Season-level bounds: the naming starts on the start date of the first
+        season whose Campaign uses this name and ends the day before the next naming
+        starts. They are not announcement or approval dates.'
+      generator: scripts/build_team_namings.rb
+  references:
+    team: SOC-EPL-TEAM-COV
+- type: TeamNaming
+  code: SOC-EPL-TEAM-CRY-NAMING-2025_2026
+  attributes:
+    abbreviation: CRY
+    start_date: '2025-08-15'
+    display_name: Crystal Palace
+    details:
+      bounds: season_level
+      first_season: SOC-EPL-SEASON_2025_2026
+      last_season: SOC-EPL-SEASON_2026_2027
+    source:
+      note: 'Season-level bounds: the naming starts on the start date of the first
+        season whose Campaign uses this name and ends the day before the next naming
+        starts. They are not announcement or approval dates.'
+      generator: scripts/build_team_namings.rb
+  references:
+    team: SOC-EPL-TEAM-CRY
+- type: TeamNaming
+  code: SOC-EPL-TEAM-EVE-NAMING-2025_2026
+  attributes:
+    abbreviation: EVE
+    start_date: '2025-08-15'
+    display_name: Everton
+    details:
+      bounds: season_level
+      first_season: SOC-EPL-SEASON_2025_2026
+      last_season: SOC-EPL-SEASON_2026_2027
+    source:
+      note: 'Season-level bounds: the naming starts on the start date of the first
+        season whose Campaign uses this name and ends the day before the next naming
+        starts. They are not announcement or approval dates.'
+      generator: scripts/build_team_namings.rb
+  references:
+    team: SOC-EPL-TEAM-EVE
+- type: TeamNaming
+  code: SOC-EPL-TEAM-FUL-NAMING-2022_2023
+  attributes:
+    abbreviation: FUL
+    start_date: '2022-08-05'
+    display_name: Fulham
+    details:
+      bounds: season_level
+      first_season: SOC-EPL-SEASON_2022_2023
+      last_season: SOC-EPL-SEASON_2026_2027
+      campaign_spellings:
+      - Fulham
+      - Fulham FC
+    source:
+      note: 'Season-level bounds: the naming starts on the start date of the first
+        season whose Campaign uses this name and ends the day before the next naming
+        starts. They are not announcement or approval dates.'
+      generator: scripts/build_team_namings.rb
+  references:
+    team: SOC-EPL-TEAM-FUL
+- type: TeamNaming
+  code: SOC-EPL-TEAM-HUL-NAMING-2026_2027
+  attributes:
+    abbreviation: HUL
+    start_date: '2026-08-21'
+    display_name: Hull City
+    details:
+      bounds: season_level
+      first_season: SOC-EPL-SEASON_2026_2027
+      last_season: SOC-EPL-SEASON_2026_2027
+    source:
+      note: 'Season-level bounds: the naming starts on the start date of the first
+        season whose Campaign uses this name and ends the day before the next naming
+        starts. They are not announcement or approval dates.'
+      generator: scripts/build_team_namings.rb
+  references:
+    team: SOC-EPL-TEAM-HUL
+- type: TeamNaming
+  code: SOC-EPL-TEAM-IPS-NAMING-2026_2027
+  attributes:
+    abbreviation: IPS
+    start_date: '2026-08-21'
+    display_name: Ipswich Town
+    details:
+      bounds: season_level
+      first_season: SOC-EPL-SEASON_2026_2027
+      last_season: SOC-EPL-SEASON_2026_2027
+    source:
+      note: 'Season-level bounds: the naming starts on the start date of the first
+        season whose Campaign uses this name and ends the day before the next naming
+        starts. They are not announcement or approval dates.'
+      generator: scripts/build_team_namings.rb
+  references:
+    team: SOC-EPL-TEAM-IPS
+- type: TeamNaming
+  code: SOC-EPL-TEAM-LEE-NAMING-2025_2026
+  attributes:
+    abbreviation: LEE
+    start_date: '2025-08-15'
+    display_name: Leeds United
+    details:
+      bounds: season_level
+      first_season: SOC-EPL-SEASON_2025_2026
+      last_season: SOC-EPL-SEASON_2026_2027
+    source:
+      note: 'Season-level bounds: the naming starts on the start date of the first
+        season whose Campaign uses this name and ends the day before the next naming
+        starts. They are not announcement or approval dates.'
+      generator: scripts/build_team_namings.rb
+  references:
+    team: SOC-EPL-TEAM-LEE
+- type: TeamNaming
+  code: SOC-EPL-TEAM-LIV-NAMING-2025_2026
+  attributes:
+    abbreviation: LIV
+    start_date: '2025-08-15'
+    display_name: Liverpool
+    details:
+      bounds: season_level
+      first_season: SOC-EPL-SEASON_2025_2026
+      last_season: SOC-EPL-SEASON_2026_2027
+    source:
+      note: 'Season-level bounds: the naming starts on the start date of the first
+        season whose Campaign uses this name and ends the day before the next naming
+        starts. They are not announcement or approval dates.'
+      generator: scripts/build_team_namings.rb
+  references:
+    team: SOC-EPL-TEAM-LIV
+- type: TeamNaming
+  code: SOC-EPL-TEAM-MCI-NAMING-2025_2026
+  attributes:
+    abbreviation: MCI
+    start_date: '2025-08-15'
+    display_name: Manchester City
+    details:
+      bounds: season_level
+      first_season: SOC-EPL-SEASON_2025_2026
+      last_season: SOC-EPL-SEASON_2026_2027
+    source:
+      note: 'Season-level bounds: the naming starts on the start date of the first
+        season whose Campaign uses this name and ends the day before the next naming
+        starts. They are not announcement or approval dates.'
+      generator: scripts/build_team_namings.rb
+  references:
+    team: SOC-EPL-TEAM-MCI
+- type: TeamNaming
+  code: SOC-EPL-TEAM-MUN-NAMING-2025_2026
+  attributes:
+    abbreviation: MUN
+    start_date: '2025-08-15'
+    display_name: Manchester United
+    details:
+      bounds: season_level
+      first_season: SOC-EPL-SEASON_2025_2026
+      last_season: SOC-EPL-SEASON_2026_2027
+    source:
+      note: 'Season-level bounds: the naming starts on the start date of the first
+        season whose Campaign uses this name and ends the day before the next naming
+        starts. They are not announcement or approval dates.'
+      generator: scripts/build_team_namings.rb
+  references:
+    team: SOC-EPL-TEAM-MUN
+- type: TeamNaming
+  code: SOC-EPL-TEAM-NEW-NAMING-2025_2026
+  attributes:
+    abbreviation: NEW
+    start_date: '2025-08-15'
+    display_name: Newcastle United
+    details:
+      bounds: season_level
+      first_season: SOC-EPL-SEASON_2025_2026
+      last_season: SOC-EPL-SEASON_2026_2027
+    source:
+      note: 'Season-level bounds: the naming starts on the start date of the first
+        season whose Campaign uses this name and ends the day before the next naming
+        starts. They are not announcement or approval dates.'
+      generator: scripts/build_team_namings.rb
+  references:
+    team: SOC-EPL-TEAM-NEW
+- type: TeamNaming
+  code: SOC-EPL-TEAM-NFO-NAMING-2025_2026
+  attributes:
+    abbreviation: NFO
+    start_date: '2025-08-15'
+    display_name: Nottingham Forest
+    details:
+      bounds: season_level
+      first_season: SOC-EPL-SEASON_2025_2026
+      last_season: SOC-EPL-SEASON_2026_2027
+    source:
+      note: 'Season-level bounds: the naming starts on the start date of the first
+        season whose Campaign uses this name and ends the day before the next naming
+        starts. They are not announcement or approval dates.'
+      generator: scripts/build_team_namings.rb
+  references:
+    team: SOC-EPL-TEAM-NFO
+- type: TeamNaming
+  code: SOC-EPL-TEAM-SUN-NAMING-2025_2026
+  attributes:
+    abbreviation: SUN
+    start_date: '2025-08-15'
+    display_name: Sunderland
+    details:
+      bounds: season_level
+      first_season: SOC-EPL-SEASON_2025_2026
+      last_season: SOC-EPL-SEASON_2026_2027
+    source:
+      note: 'Season-level bounds: the naming starts on the start date of the first
+        season whose Campaign uses this name and ends the day before the next naming
+        starts. They are not announcement or approval dates.'
+      generator: scripts/build_team_namings.rb
+  references:
+    team: SOC-EPL-TEAM-SUN
+- type: TeamNaming
+  code: SOC-EPL-TEAM-TOT-NAMING-2025_2026
+  attributes:
+    abbreviation: TOT
+    start_date: '2025-08-15'
+    display_name: Tottenham Hotspur
+    details:
+      bounds: season_level
+      first_season: SOC-EPL-SEASON_2025_2026
+      last_season: SOC-EPL-SEASON_2026_2027
+    source:
+      note: 'Season-level bounds: the naming starts on the start date of the first
+        season whose Campaign uses this name and ends the day before the next naming
+        starts. They are not announcement or approval dates.'
+      generator: scripts/build_team_namings.rb
+  references:
+    team: SOC-EPL-TEAM-TOT
+- type: TeamNaming
+  code: SOC-EPL-TEAM-WHU-NAMING-2025_2026
+  attributes:
+    abbreviation: WHU
+    start_date: '2025-08-15'
+    display_name: West Ham United
+    details:
+      bounds: season_level
+      first_season: SOC-EPL-SEASON_2025_2026
+      last_season: SOC-EPL-SEASON_2025_2026
+    source:
+      note: 'Season-level bounds: the naming starts on the start date of the first
+        season whose Campaign uses this name and ends the day before the next naming
+        starts. They are not announcement or approval dates.'
+      generator: scripts/build_team_namings.rb
+  references:
+    team: SOC-EPL-TEAM-WHU
+- type: TeamNaming
+  code: SOC-EPL-TEAM-WOL-NAMING-2025_2026
+  attributes:
+    abbreviation: WOL
+    start_date: '2025-08-15'
+    display_name: Wolverhampton Wanderers
+    details:
+      bounds: season_level
+      first_season: SOC-EPL-SEASON_2025_2026
+      last_season: SOC-EPL-SEASON_2025_2026
+    source:
+      note: 'Season-level bounds: the naming starts on the start date of the first
+        season whose Campaign uses this name and ends the day before the next naming
+        starts. They are not announcement or approval dates.'
+      generator: scripts/build_team_namings.rb
+  references:
+    team: SOC-EPL-TEAM-WOL
+- type: TeamNaming
+  code: SOC-MLS-TEAM-ATL-NAMING-2026
+  attributes:
+    abbreviation: ATL
+    start_date: '2026-02-21'
+    display_name: Atlanta United FC
+    details:
+      bounds: season_level
+      first_season: SOC-MLS-SEASON_2026
+      last_season: SOC-MLS-SEASON_2026
+    source:
+      note: 'Season-level bounds: the naming starts on the start date of the first
+        season whose Campaign uses this name and ends the day before the next naming
+        starts. They are not announcement or approval dates.'
+      generator: scripts/build_team_namings.rb
+  references:
+    team: SOC-MLS-TEAM-ATL
+- type: TeamNaming
+  code: SOC-MLS-TEAM-ATX-NAMING-2026
+  attributes:
+    abbreviation: ATX
+    start_date: '2026-02-21'
+    display_name: Austin FC
+    details:
+      bounds: season_level
+      first_season: SOC-MLS-SEASON_2026
+      last_season: SOC-MLS-SEASON_2026
+    source:
+      note: 'Season-level bounds: the naming starts on the start date of the first
+        season whose Campaign uses this name and ends the day before the next naming
+        starts. They are not announcement or approval dates.'
+      generator: scripts/build_team_namings.rb
+  references:
+    team: SOC-MLS-TEAM-ATX
+- type: TeamNaming
+  code: SOC-MLS-TEAM-CHI-NAMING-2026
+  attributes:
+    abbreviation: CHI
+    start_date: '2026-02-21'
+    display_name: Chicago Fire FC
+    details:
+      bounds: season_level
+      first_season: SOC-MLS-SEASON_2026
+      last_season: SOC-MLS-SEASON_2026
+    source:
+      note: 'Season-level bounds: the naming starts on the start date of the first
+        season whose Campaign uses this name and ends the day before the next naming
+        starts. They are not announcement or approval dates.'
+      generator: scripts/build_team_namings.rb
+  references:
+    team: SOC-MLS-TEAM-CHI
+- type: TeamNaming
+  code: SOC-MLS-TEAM-CIN-NAMING-2026
+  attributes:
+    abbreviation: CIN
+    start_date: '2026-02-21'
+    display_name: FC Cincinnati
+    details:
+      bounds: season_level
+      first_season: SOC-MLS-SEASON_2026
+      last_season: SOC-MLS-SEASON_2026
+    source:
+      note: 'Season-level bounds: the naming starts on the start date of the first
+        season whose Campaign uses this name and ends the day before the next naming
+        starts. They are not announcement or approval dates.'
+      generator: scripts/build_team_namings.rb
+  references:
+    team: SOC-MLS-TEAM-CIN
+- type: TeamNaming
+  code: SOC-MLS-TEAM-CLB-NAMING-2026
+  attributes:
+    abbreviation: CLB
+    start_date: '2026-02-21'
+    display_name: Columbus Crew
+    details:
+      bounds: season_level
+      first_season: SOC-MLS-SEASON_2026
+      last_season: SOC-MLS-SEASON_2026
+    source:
+      note: 'Season-level bounds: the naming starts on the start date of the first
+        season whose Campaign uses this name and ends the day before the next naming
+        starts. They are not announcement or approval dates.'
+      generator: scripts/build_team_namings.rb
+  references:
+    team: SOC-MLS-TEAM-CLB
+- type: TeamNaming
+  code: SOC-MLS-TEAM-CLT-NAMING-2026
+  attributes:
+    abbreviation: CLT
+    start_date: '2026-02-21'
+    display_name: Charlotte FC
+    details:
+      bounds: season_level
+      first_season: SOC-MLS-SEASON_2026
+      last_season: SOC-MLS-SEASON_2026
+    source:
+      note: 'Season-level bounds: the naming starts on the start date of the first
+        season whose Campaign uses this name and ends the day before the next naming
+        starts. They are not announcement or approval dates.'
+      generator: scripts/build_team_namings.rb
+  references:
+    team: SOC-MLS-TEAM-CLT
+- type: TeamNaming
+  code: SOC-MLS-TEAM-COL-NAMING-2026
+  attributes:
+    abbreviation: COL
+    start_date: '2026-02-21'
+    display_name: Colorado Rapids
+    details:
+      bounds: season_level
+      first_season: SOC-MLS-SEASON_2026
+      last_season: SOC-MLS-SEASON_2026
+    source:
+      note: 'Season-level bounds: the naming starts on the start date of the first
+        season whose Campaign uses this name and ends the day before the next naming
+        starts. They are not announcement or approval dates.'
+      generator: scripts/build_team_namings.rb
+  references:
+    team: SOC-MLS-TEAM-COL
+- type: TeamNaming
+  code: SOC-MLS-TEAM-DAL-NAMING-2026
+  attributes:
+    abbreviation: DAL
+    start_date: '2026-02-21'
+    display_name: FC Dallas
+    details:
+      bounds: season_level
+      first_season: SOC-MLS-SEASON_2026
+      last_season: SOC-MLS-SEASON_2026
+    source:
+      note: 'Season-level bounds: the naming starts on the start date of the first
+        season whose Campaign uses this name and ends the day before the next naming
+        starts. They are not announcement or approval dates.'
+      generator: scripts/build_team_namings.rb
+  references:
+    team: SOC-MLS-TEAM-DAL
+- type: TeamNaming
+  code: SOC-MLS-TEAM-DC-NAMING-2026
+  attributes:
+    abbreviation: DC
+    start_date: '2026-02-21'
+    display_name: D.C. United
+    details:
+      bounds: season_level
+      first_season: SOC-MLS-SEASON_2026
+      last_season: SOC-MLS-SEASON_2026
+    source:
+      note: 'Season-level bounds: the naming starts on the start date of the first
+        season whose Campaign uses this name and ends the day before the next naming
+        starts. They are not announcement or approval dates.'
+      generator: scripts/build_team_namings.rb
+  references:
+    team: SOC-MLS-TEAM-DC
+- type: TeamNaming
+  code: SOC-MLS-TEAM-HOU-NAMING-2026
+  attributes:
+    abbreviation: HOU
+    start_date: '2026-02-21'
+    display_name: Houston Dynamo FC
+    details:
+      bounds: season_level
+      first_season: SOC-MLS-SEASON_2026
+      last_season: SOC-MLS-SEASON_2026
+    source:
+      note: 'Season-level bounds: the naming starts on the start date of the first
+        season whose Campaign uses this name and ends the day before the next naming
+        starts. They are not announcement or approval dates.'
+      generator: scripts/build_team_namings.rb
+  references:
+    team: SOC-MLS-TEAM-HOU
+- type: TeamNaming
+  code: SOC-MLS-TEAM-LA-NAMING-2026
+  attributes:
+    abbreviation: LA
+    start_date: '2026-02-21'
+    display_name: LA Galaxy
+    details:
+      bounds: season_level
+      first_season: SOC-MLS-SEASON_2026
+      last_season: SOC-MLS-SEASON_2026
+    source:
+      note: 'Season-level bounds: the naming starts on the start date of the first
+        season whose Campaign uses this name and ends the day before the next naming
+        starts. They are not announcement or approval dates.'
+      generator: scripts/build_team_namings.rb
+  references:
+    team: SOC-MLS-TEAM-LA
+- type: TeamNaming
+  code: SOC-MLS-TEAM-LAFC-NAMING-2026
+  attributes:
+    abbreviation: LAFC
+    start_date: '2026-02-21'
+    display_name: Los Angeles Football Club
+    details:
+      bounds: season_level
+      first_season: SOC-MLS-SEASON_2026
+      last_season: SOC-MLS-SEASON_2026
+    source:
+      note: 'Season-level bounds: the naming starts on the start date of the first
+        season whose Campaign uses this name and ends the day before the next naming
+        starts. They are not announcement or approval dates.'
+      generator: scripts/build_team_namings.rb
+  references:
+    team: SOC-MLS-TEAM-LAFC
+- type: TeamNaming
+  code: SOC-MLS-TEAM-MIA-NAMING-2026
+  attributes:
+    abbreviation: MIA
+    start_date: '2026-02-21'
+    display_name: Inter Miami CF
+    details:
+      bounds: season_level
+      first_season: SOC-MLS-SEASON_2026
+      last_season: SOC-MLS-SEASON_2026
+    source:
+      note: 'Season-level bounds: the naming starts on the start date of the first
+        season whose Campaign uses this name and ends the day before the next naming
+        starts. They are not announcement or approval dates.'
+      generator: scripts/build_team_namings.rb
+  references:
+    team: SOC-MLS-TEAM-MIA
+- type: TeamNaming
+  code: SOC-MLS-TEAM-MIN-NAMING-2026
+  attributes:
+    abbreviation: MIN
+    start_date: '2026-02-21'
+    display_name: Minnesota United FC
+    details:
+      bounds: season_level
+      first_season: SOC-MLS-SEASON_2026
+      last_season: SOC-MLS-SEASON_2026
+    source:
+      note: 'Season-level bounds: the naming starts on the start date of the first
+        season whose Campaign uses this name and ends the day before the next naming
+        starts. They are not announcement or approval dates.'
+      generator: scripts/build_team_namings.rb
+  references:
+    team: SOC-MLS-TEAM-MIN
+- type: TeamNaming
+  code: SOC-MLS-TEAM-MTL-NAMING-2026
+  attributes:
+    abbreviation: MTL
+    start_date: '2026-02-21'
+    display_name: CF Montréal
+    details:
+      bounds: season_level
+      first_season: SOC-MLS-SEASON_2026
+      last_season: SOC-MLS-SEASON_2026
+    source:
+      note: 'Season-level bounds: the naming starts on the start date of the first
+        season whose Campaign uses this name and ends the day before the next naming
+        starts. They are not announcement or approval dates.'
+      generator: scripts/build_team_namings.rb
+  references:
+    team: SOC-MLS-TEAM-MTL
+- type: TeamNaming
+  code: SOC-MLS-TEAM-NE-NAMING-2026
+  attributes:
+    abbreviation: NE
+    start_date: '2026-02-21'
+    display_name: New England Revolution
+    details:
+      bounds: season_level
+      first_season: SOC-MLS-SEASON_2026
+      last_season: SOC-MLS-SEASON_2026
+    source:
+      note: 'Season-level bounds: the naming starts on the start date of the first
+        season whose Campaign uses this name and ends the day before the next naming
+        starts. They are not announcement or approval dates.'
+      generator: scripts/build_team_namings.rb
+  references:
+    team: SOC-MLS-TEAM-NE
+- type: TeamNaming
+  code: SOC-MLS-TEAM-NSH-NAMING-2026
+  attributes:
+    abbreviation: NSH
+    start_date: '2026-02-21'
+    display_name: Nashville SC
+    details:
+      bounds: season_level
+      first_season: SOC-MLS-SEASON_2026
+      last_season: SOC-MLS-SEASON_2026
+    source:
+      note: 'Season-level bounds: the naming starts on the start date of the first
+        season whose Campaign uses this name and ends the day before the next naming
+        starts. They are not announcement or approval dates.'
+      generator: scripts/build_team_namings.rb
+  references:
+    team: SOC-MLS-TEAM-NSH
+- type: TeamNaming
+  code: SOC-MLS-TEAM-NYC-NAMING-2026
+  attributes:
+    abbreviation: NYC
+    start_date: '2026-02-21'
+    display_name: New York City FC
+    details:
+      bounds: season_level
+      first_season: SOC-MLS-SEASON_2026
+      last_season: SOC-MLS-SEASON_2026
+    source:
+      note: 'Season-level bounds: the naming starts on the start date of the first
+        season whose Campaign uses this name and ends the day before the next naming
+        starts. They are not announcement or approval dates.'
+      generator: scripts/build_team_namings.rb
+  references:
+    team: SOC-MLS-TEAM-NYC
+- type: TeamNaming
+  code: SOC-MLS-TEAM-ORL-NAMING-2026
+  attributes:
+    abbreviation: ORL
+    start_date: '2026-02-21'
+    display_name: Orlando City SC
+    details:
+      bounds: season_level
+      first_season: SOC-MLS-SEASON_2026
+      last_season: SOC-MLS-SEASON_2026
+    source:
+      note: 'Season-level bounds: the naming starts on the start date of the first
+        season whose Campaign uses this name and ends the day before the next naming
+        starts. They are not announcement or approval dates.'
+      generator: scripts/build_team_namings.rb
+  references:
+    team: SOC-MLS-TEAM-ORL
+- type: TeamNaming
+  code: SOC-MLS-TEAM-PHI-NAMING-2026
+  attributes:
+    abbreviation: PHI
+    start_date: '2026-02-21'
+    display_name: Philadelphia Union
+    details:
+      bounds: season_level
+      first_season: SOC-MLS-SEASON_2026
+      last_season: SOC-MLS-SEASON_2026
+    source:
+      note: 'Season-level bounds: the naming starts on the start date of the first
+        season whose Campaign uses this name and ends the day before the next naming
+        starts. They are not announcement or approval dates.'
+      generator: scripts/build_team_namings.rb
+  references:
+    team: SOC-MLS-TEAM-PHI
+- type: TeamNaming
+  code: SOC-MLS-TEAM-POR-NAMING-2026
+  attributes:
+    abbreviation: POR
+    start_date: '2026-02-21'
+    display_name: Portland Timbers
+    details:
+      bounds: season_level
+      first_season: SOC-MLS-SEASON_2026
+      last_season: SOC-MLS-SEASON_2026
+    source:
+      note: 'Season-level bounds: the naming starts on the start date of the first
+        season whose Campaign uses this name and ends the day before the next naming
+        starts. They are not announcement or approval dates.'
+      generator: scripts/build_team_namings.rb
+  references:
+    team: SOC-MLS-TEAM-POR
+- type: TeamNaming
+  code: SOC-MLS-TEAM-RBNY-NAMING-2026
+  attributes:
+    abbreviation: RBNY
+    start_date: '2026-02-21'
+    display_name: Red Bull New York
+    details:
+      bounds: season_level
+      first_season: SOC-MLS-SEASON_2026
+      last_season: SOC-MLS-SEASON_2026
+    source:
+      note: 'Season-level bounds: the naming starts on the start date of the first
+        season whose Campaign uses this name and ends the day before the next naming
+        starts. They are not announcement or approval dates.'
+      generator: scripts/build_team_namings.rb
+  references:
+    team: SOC-MLS-TEAM-RBNY
+- type: TeamNaming
+  code: SOC-MLS-TEAM-RSL-NAMING-2026
+  attributes:
+    abbreviation: RSL
+    start_date: '2026-02-21'
+    display_name: Real Salt Lake
+    details:
+      bounds: season_level
+      first_season: SOC-MLS-SEASON_2026
+      last_season: SOC-MLS-SEASON_2026
+    source:
+      note: 'Season-level bounds: the naming starts on the start date of the first
+        season whose Campaign uses this name and ends the day before the next naming
+        starts. They are not announcement or approval dates.'
+      generator: scripts/build_team_namings.rb
+  references:
+    team: SOC-MLS-TEAM-RSL
+- type: TeamNaming
+  code: SOC-MLS-TEAM-SD-NAMING-2026
+  attributes:
+    abbreviation: SD
+    start_date: '2026-02-21'
+    display_name: San Diego FC
+    details:
+      bounds: season_level
+      first_season: SOC-MLS-SEASON_2026
+      last_season: SOC-MLS-SEASON_2026
+    source:
+      note: 'Season-level bounds: the naming starts on the start date of the first
+        season whose Campaign uses this name and ends the day before the next naming
+        starts. They are not announcement or approval dates.'
+      generator: scripts/build_team_namings.rb
+  references:
+    team: SOC-MLS-TEAM-SD
+- type: TeamNaming
+  code: SOC-MLS-TEAM-SEA-NAMING-2026
+  attributes:
+    abbreviation: SEA
+    start_date: '2026-02-21'
+    display_name: Seattle Sounders FC
+    details:
+      bounds: season_level
+      first_season: SOC-MLS-SEASON_2026
+      last_season: SOC-MLS-SEASON_2026
+    source:
+      note: 'Season-level bounds: the naming starts on the start date of the first
+        season whose Campaign uses this name and ends the day before the next naming
+        starts. They are not announcement or approval dates.'
+      generator: scripts/build_team_namings.rb
+  references:
+    team: SOC-MLS-TEAM-SEA
+- type: TeamNaming
+  code: SOC-MLS-TEAM-SJ-NAMING-2026
+  attributes:
+    abbreviation: SJ
+    start_date: '2026-02-21'
+    display_name: San Jose Earthquakes
+    details:
+      bounds: season_level
+      first_season: SOC-MLS-SEASON_2026
+      last_season: SOC-MLS-SEASON_2026
+    source:
+      note: 'Season-level bounds: the naming starts on the start date of the first
+        season whose Campaign uses this name and ends the day before the next naming
+        starts. They are not announcement or approval dates.'
+      generator: scripts/build_team_namings.rb
+  references:
+    team: SOC-MLS-TEAM-SJ
+- type: TeamNaming
+  code: SOC-MLS-TEAM-SKC-NAMING-2026
+  attributes:
+    abbreviation: SKC
+    start_date: '2026-02-21'
+    display_name: Sporting Kansas City
+    details:
+      bounds: season_level
+      first_season: SOC-MLS-SEASON_2026
+      last_season: SOC-MLS-SEASON_2026
+    source:
+      note: 'Season-level bounds: the naming starts on the start date of the first
+        season whose Campaign uses this name and ends the day before the next naming
+        starts. They are not announcement or approval dates.'
+      generator: scripts/build_team_namings.rb
+  references:
+    team: SOC-MLS-TEAM-SKC
+- type: TeamNaming
+  code: SOC-MLS-TEAM-STL-NAMING-2026
+  attributes:
+    abbreviation: STL
+    start_date: '2026-02-21'
+    display_name: St. Louis CITY SC
+    details:
+      bounds: season_level
+      first_season: SOC-MLS-SEASON_2026
+      last_season: SOC-MLS-SEASON_2026
+    source:
+      note: 'Season-level bounds: the naming starts on the start date of the first
+        season whose Campaign uses this name and ends the day before the next naming
+        starts. They are not announcement or approval dates.'
+      generator: scripts/build_team_namings.rb
+  references:
+    team: SOC-MLS-TEAM-STL
+- type: TeamNaming
+  code: SOC-MLS-TEAM-TOR-NAMING-2026
+  attributes:
+    abbreviation: TOR
+    start_date: '2026-02-21'
+    display_name: Toronto FC
+    details:
+      bounds: season_level
+      first_season: SOC-MLS-SEASON_2026
+      last_season: SOC-MLS-SEASON_2026
+    source:
+      note: 'Season-level bounds: the naming starts on the start date of the first
+        season whose Campaign uses this name and ends the day before the next naming
+        starts. They are not announcement or approval dates.'
+      generator: scripts/build_team_namings.rb
+  references:
+    team: SOC-MLS-TEAM-TOR
+- type: TeamNaming
+  code: SOC-MLS-TEAM-VAN-NAMING-2026
+  attributes:
+    abbreviation: VAN
+    start_date: '2026-02-21'
+    display_name: Vancouver Whitecaps
+    details:
+      bounds: season_level
+      first_season: SOC-MLS-SEASON_2026
+      last_season: SOC-MLS-SEASON_2026
+    source:
+      note: 'Season-level bounds: the naming starts on the start date of the first
+        season whose Campaign uses this name and ends the day before the next naming
+        starts. They are not announcement or approval dates.'
+      generator: scripts/build_team_namings.rb
+  references:
+    team: SOC-MLS-TEAM-VAN

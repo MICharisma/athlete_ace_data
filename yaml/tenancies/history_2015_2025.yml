@@ -1,0 +1,1008 @@
+---
+format: micharisma-seeds/v1
+namespace: MIC
+catalog: ALA
+records:
+- type: Tenancy
+  code: BKT-NBA-TEAM-DET-TENANCY-2015_10_28
+  attributes:
+    role: home
+    start_date: '2015-10-28'
+    end_date: '2017-10-17'
+    details:
+      bounds: observed
+      first_season: BKT-NBA-SEASON_2015_2016
+      first_observed_event: '400827894'
+      last_season: BKT-NBA-SEASON_2016_2017
+      last_observed_game: '2017-04-10'
+    source:
+      url: https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/8/schedule?season=2016&seasontype=2
+      captured_on: '2026-12-11'
+      note: 'Home venue from observed regular-season home games: the tenancy starts
+        on the first observed home game at this venue and ends the day before the
+        team''s next home tenancy starts.'
+  references:
+    team: BKT-NBA-TEAM-DET
+    stadium: STADIUM-US-MI-AUBURN_HILLS-THE_PALACE_OF_AUBURN_HILLS
+- type: Tenancy
+  code: BKT-NBA-TEAM-DET-TENANCY-2017_10_18
+  attributes:
+    role: home
+    start_date: '2017-10-18'
+    end_date: '2026-10-19'
+    details:
+      bounds: observed
+      first_season: BKT-NBA-SEASON_2017_2018
+      first_observed_event: '400974700'
+      last_season: BKT-NBA-SEASON_2025_2026
+      last_observed_game: '2026-04-08'
+    source:
+      url: https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/8/schedule?season=2018&seasontype=2
+      captured_on: '2026-12-11'
+      note: 'Home venue from observed regular-season home games: the tenancy starts
+        on the first observed home game at this venue and ends the day before the
+        team''s next home tenancy starts.'
+      corroboration:
+        url: https://www.nba.com/pistons/features/history-repeats-itself-charlotte-again-help-pistons-open-new-arena
+        published_on: '2017-08-14'
+  references:
+    team: BKT-NBA-TEAM-DET
+    stadium: STADIUM-US-MI-DETROIT-LITTLE_CAESARS_ARENA
+- type: Tenancy
+  code: BKT-NBA-TEAM-GSW-TENANCY-2015_10_27
+  attributes:
+    role: home
+    start_date: '2015-10-27'
+    end_date: '2019-10-23'
+    details:
+      bounds: observed
+      first_season: BKT-NBA-SEASON_2015_2016
+      first_observed_event: '400827890'
+      last_season: BKT-NBA-SEASON_2018_2019
+      last_observed_game: '2019-04-07'
+    source:
+      url: https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/9/schedule?season=2016&seasontype=2
+      captured_on: '2026-12-11'
+      note: 'Home venue from observed regular-season home games: the tenancy starts
+        on the first observed home game at this venue and ends the day before the
+        team''s next home tenancy starts.'
+  references:
+    team: BKT-NBA-TEAM-GSW
+    stadium: STADIUM-US-CA-OAKLAND-ORACLE_ARENA
+- type: Tenancy
+  code: BKT-NBA-TEAM-GSW-TENANCY-2019_10_24
+  attributes:
+    role: home
+    start_date: '2019-10-24'
+    end_date: '2026-10-22'
+    details:
+      bounds: observed
+      first_season: BKT-NBA-SEASON_2019_2020
+      first_observed_event: '401160658'
+      last_season: BKT-NBA-SEASON_2025_2026
+      last_observed_game: '2026-04-09'
+    source:
+      url: https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/9/schedule?season=2020&seasontype=2
+      captured_on: '2026-12-11'
+      note: 'Home venue from observed regular-season home games: the tenancy starts
+        on the first observed home game at this venue and ends the day before the
+        team''s next home tenancy starts.'
+      corroboration:
+        url: https://www.nba.com/warriors/news-blogs/opening-night-activities-20191024
+        published_on: '2019-10-24'
+  references:
+    team: BKT-NBA-TEAM-GSW
+    stadium: STADIUM-US-CA-SAN_FRANCISCO-CHASE_CENTER
+- type: Tenancy
+  code: BKT-NBA-TEAM-LAC-TENANCY-2015_10_29
+  attributes:
+    role: home
+    start_date: '2015-10-29'
+    end_date: '2024-10-22'
+    details:
+      bounds: observed
+      first_season: BKT-NBA-SEASON_2015_2016
+      first_observed_event: '400827907'
+      last_season: BKT-NBA-SEASON_2023_2024
+      last_observed_game: '2024-04-14'
+    source:
+      url: https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/12/schedule?season=2016&seasontype=2
+      captured_on: '2026-12-11'
+      note: 'Home venue from observed regular-season home games: the tenancy starts
+        on the first observed home game at this venue and ends the day before the
+        team''s next home tenancy starts.'
+  references:
+    team: BKT-NBA-TEAM-LAC
+    stadium: STADIUM-US-CA-LOS_ANGELES-CRYPTO_COM_ARENA
+- type: Tenancy
+  code: BKT-NBA-TEAM-LAC-TENANCY-2024_10_23
+  attributes:
+    role: home
+    start_date: '2024-10-23'
+    end_date: '2026-10-20'
+    details:
+      bounds: observed
+      first_season: BKT-NBA-SEASON_2024_2025
+      first_observed_event: '401704637'
+      last_season: BKT-NBA-SEASON_2025_2026
+      last_observed_game: '2026-04-12'
+    source:
+      url: https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/12/schedule?season=2025&seasontype=2
+      captured_on: '2026-12-11'
+      note: 'Home venue from observed regular-season home games: the tenancy starts
+        on the first observed home game at this venue and ends the day before the
+        team''s next home tenancy starts.'
+      corroboration:
+        url: https://www.nba.com/news/5-takeaways-suns-clippers-intuit-dome-opener
+        published_on: '2024-10-24'
+  references:
+    team: BKT-NBA-TEAM-LAC
+    stadium: STADIUM-US-CA-INGLEWOOD-INTUIT_DOME
+- type: Tenancy
+  code: BKT-NBA-TEAM-MIL-TENANCY-2015_10_28
+  attributes:
+    role: home
+    start_date: '2015-10-28'
+    end_date: '2018-10-18'
+    details:
+      bounds: observed
+      first_season: BKT-NBA-SEASON_2015_2016
+      first_observed_event: '400827899'
+      last_season: BKT-NBA-SEASON_2017_2018
+      last_observed_game: '2018-04-09'
+    source:
+      url: https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/15/schedule?season=2016&seasontype=2
+      captured_on: '2026-12-11'
+      note: 'Home venue from observed regular-season home games: the tenancy starts
+        on the first observed home game at this venue and ends the day before the
+        team''s next home tenancy starts.'
+  references:
+    team: BKT-NBA-TEAM-MIL
+    stadium: STADIUM-US-WI-MILWAUKEE-BMO_HARRIS_BRADLEY_CENTER
+- type: Tenancy
+  code: BKT-NBA-TEAM-MIL-TENANCY-2018_10_19
+  attributes:
+    role: home
+    start_date: '2018-10-19'
+    end_date: '2026-10-22'
+    details:
+      bounds: observed
+      first_season: BKT-NBA-SEASON_2018_2019
+      first_observed_event: '401070708'
+      last_season: BKT-NBA-SEASON_2025_2026
+      last_observed_game: '2026-04-10'
+    source:
+      url: https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/15/schedule?season=2019&seasontype=2
+      captured_on: '2026-12-11'
+      note: 'Home venue from observed regular-season home games: the tenancy starts
+        on the first observed home game at this venue and ends the day before the
+        team''s next home tenancy starts.'
+      corroboration:
+        url: https://www.nba.com/bucks/news/fox-sports-wisconsin-announces-2018-19-bucks-telecast-schedule-and-broadcast-team
+        published_on: '2018-09-07'
+  references:
+    team: BKT-NBA-TEAM-MIL
+    stadium: STADIUM-US-WI-MILWAUKEE-FISERV_FORUM
+- type: Tenancy
+  code: BKT-NBA-TEAM-SAC-TENANCY-2015_10_28
+  attributes:
+    role: home
+    start_date: '2015-10-28'
+    end_date: '2016-10-26'
+    details:
+      bounds: observed
+      first_season: BKT-NBA-SEASON_2015_2016
+      first_observed_event: '400827903'
+      last_season: BKT-NBA-SEASON_2015_2016
+      last_observed_game: '2016-04-09'
+    source:
+      url: https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/23/schedule?season=2016&seasontype=2
+      captured_on: '2026-12-11'
+      note: 'Home venue from observed regular-season home games: the tenancy starts
+        on the first observed home game at this venue and ends the day before the
+        team''s next home tenancy starts.'
+  references:
+    team: BKT-NBA-TEAM-SAC
+    stadium: STADIUM-US-CA-SACRAMENTO-SLEEP_TRAIN_ARENA
+- type: Tenancy
+  code: BKT-NBA-TEAM-SAC-TENANCY-2016_10_27
+  attributes:
+    role: home
+    start_date: '2016-10-27'
+    end_date: '2026-10-22'
+    details:
+      bounds: observed
+      first_season: BKT-NBA-SEASON_2016_2017
+      first_observed_event: '400899424'
+      last_season: BKT-NBA-SEASON_2025_2026
+      last_observed_game: '2026-04-10'
+    source:
+      url: https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/23/schedule?season=2017&seasontype=2
+      captured_on: '2026-12-11'
+      note: 'Home venue from observed regular-season home games: the tenancy starts
+        on the first observed home game at this venue and ends the day before the
+        team''s next home tenancy starts.'
+      corroboration:
+        url: https://www.nba.com/kings/news/press-release-081116
+  references:
+    team: BKT-NBA-TEAM-SAC
+    stadium: STADIUM-US-CA-SACRAMENTO-GOLDEN_1_CENTER
+- type: Tenancy
+  code: BKT-NBA-TEAM-TOR-TENANCY-2020_12_23
+  attributes:
+    role: temporary
+    start_date: '2020-12-23'
+    end_date: '2021-05-16'
+    details:
+      bounds: observed
+      season: BKT-NBA-SEASON_2020_2021
+      first_observed_event: '401267174'
+      last_observed_event: '401307893'
+      games: 35
+    source:
+      url: https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/28/schedule?season=2021&seasontype=2
+      captured_on: '2026-12-11'
+      note: Interim home venue from observed regular-season home games, first to last.
+        The Raptors played the 2020-21 season in Tampa while border restrictions kept
+        them out of Toronto, then returned to Scotiabank Arena.
+      corroboration:
+        url: https://www.nba.com/news/raptors-to-finish-2020-21-season-in-tampa
+        published_on: '2021-02-11'
+  references:
+    team: BKT-NBA-TEAM-TOR
+    stadium: STADIUM-US-FL-TAMPA-BENCHMARK_INTERNATIONAL_ARENA
+- type: Tenancy
+  code: BSB-MLB-TEAM-ATH-TENANCY-2015_04_06
+  attributes:
+    role: home
+    start_date: '2015-04-06'
+    end_date: '2025-03-30'
+    details:
+      bounds: observed
+      first_season: BSB-MLB-SEASON_2015
+      first_observed_event: '413662'
+      last_season: BSB-MLB-SEASON_2024
+      last_observed_game: '2024-09-26'
+    source:
+      url: https://statsapi.mlb.com/api/v1/schedule?sportId=1&season=2015&gameType=R&hydrate=venue(location)
+      captured_on: '2026-12-11'
+      note: 'Home venue from observed regular-season home games: the tenancy starts
+        on the first observed home game at this venue and ends the day before the
+        team''s next home tenancy starts.'
+  references:
+    team: BSB-MLB-TEAM-ATH
+    stadium: STADIUM-US-CA-OAKLAND-OAKLAND_COLISEUM
+- type: Tenancy
+  code: BSB-MLB-TEAM-ATH-TENANCY-2025_03_31
+  attributes:
+    role: home
+    start_date: '2025-03-31'
+    end_date: '2026-03-24'
+    details:
+      bounds: observed
+      first_season: BSB-MLB-SEASON_2025
+      first_observed_event: '778501'
+      last_season: BSB-MLB-SEASON_2025
+      last_observed_game: '2025-09-28'
+    source:
+      url: https://statsapi.mlb.com/api/v1/schedule?sportId=1&season=2025&gameType=R&hydrate=venue(location)
+      captured_on: '2026-12-11'
+      note: 'Home venue from observed regular-season home games: the tenancy starts
+        on the first observed home game at this venue and ends the day before the
+        team''s next home tenancy starts.'
+      corroboration:
+        url: https://www.mlb.com/press-release/press-release-a-s-announce-2025-regular-season-schedule
+        published_on: '2024-07-18'
+  references:
+    team: BSB-MLB-TEAM-ATH
+    stadium: STADIUM-US-CA-WEST_SACRAMENTO-SUTTER_HEALTH_PARK
+- type: Tenancy
+  code: BSB-MLB-TEAM-ATL-TENANCY-2015_04_10
+  attributes:
+    role: home
+    start_date: '2015-04-10'
+    end_date: '2017-04-13'
+    details:
+      bounds: observed
+      first_season: BSB-MLB-SEASON_2015
+      first_observed_event: '413703'
+      last_season: BSB-MLB-SEASON_2016
+      last_observed_game: '2016-10-02'
+    source:
+      url: https://statsapi.mlb.com/api/v1/schedule?sportId=1&season=2015&gameType=R&hydrate=venue(location)
+      captured_on: '2026-12-11'
+      note: 'Home venue from observed regular-season home games: the tenancy starts
+        on the first observed home game at this venue and ends the day before the
+        team''s next home tenancy starts.'
+  references:
+    team: BSB-MLB-TEAM-ATL
+    stadium: STADIUM-US-GA-ATLANTA-TURNER_FIELD
+- type: Tenancy
+  code: BSB-MLB-TEAM-ATL-TENANCY-2017_04_14
+  attributes:
+    role: home
+    start_date: '2017-04-14'
+    end_date: '2026-03-24'
+    details:
+      bounds: observed
+      first_season: BSB-MLB-SEASON_2017
+      first_observed_event: '490251'
+      last_season: BSB-MLB-SEASON_2025
+      last_observed_game: '2025-09-28'
+    source:
+      url: https://statsapi.mlb.com/api/v1/schedule?sportId=1&season=2017&gameType=R&hydrate=venue(location)
+      captured_on: '2026-12-11'
+      note: 'Home venue from observed regular-season home games: the tenancy starts
+        on the first observed home game at this venue and ends the day before the
+        team''s next home tenancy starts.'
+      corroboration:
+        url: https://www.mlb.com/cut4/braves-play-first-game-at-suntrust-park-against-padres-c224351182
+        published_on: '2017-04-14'
+  references:
+    team: BSB-MLB-TEAM-ATL
+    stadium: STADIUM-US-GA-ATLANTA-TRUIST_PARK
+- type: Tenancy
+  code: BSB-MLB-TEAM-TB-TENANCY-2025_03_28
+  attributes:
+    role: temporary
+    start_date: '2025-03-28'
+    end_date: '2025-09-21'
+    details:
+      bounds: observed
+      season: BSB-MLB-SEASON_2025
+      first_observed_event: '778560'
+      last_observed_event: '776236'
+      games: 81
+    source:
+      url: https://statsapi.mlb.com/api/v1/schedule?sportId=1&season=2025&gameType=R&hydrate=venue(location)
+      captured_on: '2026-12-11'
+      note: Interim home venue from observed regular-season home games, first to last.
+        The Rays played 2025 in Tampa; their 2026 home tenancy is Tropicana Field
+        again.
+      corroboration:
+        url: https://www.mlb.com/news/rays-announce-opening-day-2025-schedule-change
+        published_on: '2024-12-09'
+  references:
+    team: BSB-MLB-TEAM-TB
+    stadium: STADIUM-US-FL-TAMPA-GEORGE_M_STEINBRENNER_FIELD
+- type: Tenancy
+  code: BSB-MLB-TEAM-TEX-TENANCY-2015_04_10
+  attributes:
+    role: home
+    start_date: '2015-04-10'
+    end_date: '2020-07-23'
+    details:
+      bounds: observed
+      first_season: BSB-MLB-SEASON_2015
+      first_observed_event: '413699'
+      last_season: BSB-MLB-SEASON_2019
+      last_observed_game: '2019-09-29'
+    source:
+      url: https://statsapi.mlb.com/api/v1/schedule?sportId=1&season=2015&gameType=R&hydrate=venue(location)
+      captured_on: '2026-12-11'
+      note: 'Home venue from observed regular-season home games: the tenancy starts
+        on the first observed home game at this venue and ends the day before the
+        team''s next home tenancy starts.'
+  references:
+    team: BSB-MLB-TEAM-TEX
+    stadium: STADIUM-US-TX-ARLINGTON-GLOBE_LIFE_PARK_IN_ARLINGTON
+- type: Tenancy
+  code: BSB-MLB-TEAM-TEX-TENANCY-2020_07_24
+  attributes:
+    role: home
+    start_date: '2020-07-24'
+    end_date: '2026-03-24'
+    details:
+      bounds: observed
+      first_season: BSB-MLB-SEASON_2020
+      first_observed_event: '630941'
+      last_season: BSB-MLB-SEASON_2025
+      last_observed_game: '2025-09-25'
+    source:
+      url: https://statsapi.mlb.com/api/v1/schedule?sportId=1&season=2020&gameType=R&hydrate=venue(location)
+      captured_on: '2026-12-11'
+      note: 'Home venue from observed regular-season home games: the tenancy starts
+        on the first observed home game at this venue and ends the day before the
+        team''s next home tenancy starts.'
+      corroboration:
+        url: https://www.mlb.com/press-release/press-release-texas-rangers-scheduled-to-play-colorado-rockies-in-first-regular-
+        published_on: '2020-07-06'
+  references:
+    team: BSB-MLB-TEAM-TEX
+    stadium: STADIUM-US-TX-ARLINGTON-GLOBE_LIFE_FIELD
+- type: Tenancy
+  code: BSB-MLB-TEAM-TOR-TENANCY-2020_08_11
+  attributes:
+    role: temporary
+    start_date: '2020-08-11'
+    end_date: '2020-09-27'
+    details:
+      bounds: observed
+      season: BSB-MLB-SEASON_2020
+      first_observed_event: '630901'
+      last_observed_event: '630858'
+      games: 27
+    source:
+      url: https://statsapi.mlb.com/api/v1/schedule?sportId=1&season=2020&gameType=R&hydrate=venue(location)
+      captured_on: '2026-12-11'
+      note: Interim home venue from observed regular-season home games, first to last.
+        Interim home in Buffalo during the 2020 season; the Blue Jays returned to
+        Rogers Centre in July 2021.
+      corroboration:
+        url: https://www.mlb.com/press-release/press-release-blue-jays-finalize-2020-home-schedule
+        published_on: '2020-07-26'
+  references:
+    team: BSB-MLB-TEAM-TOR
+    stadium: STADIUM-US-NY-BUFFALO-SAHLEN_FIELD
+- type: Tenancy
+  code: BSB-MLB-TEAM-TOR-TENANCY-2021_04_08
+  attributes:
+    role: temporary
+    start_date: '2021-04-08'
+    end_date: '2021-05-24'
+    details:
+      bounds: observed
+      season: BSB-MLB-SEASON_2021
+      first_observed_event: '634545'
+      last_observed_event: '633963'
+      games: 21
+    source:
+      url: https://statsapi.mlb.com/api/v1/schedule?sportId=1&season=2021&gameType=R&hydrate=venue(location)
+      captured_on: '2026-12-11'
+      note: Interim home venue from observed regular-season home games, first to last.
+        Interim home in Dunedin at the start of 2021.
+      corroboration:
+        url: https://www.mlb.com/press-release/press-release-blue-jays-home-opener-at-td-ballpark-vs-angels-on-thursday-april-8
+        published_on: '2021-04-07'
+  references:
+    team: BSB-MLB-TEAM-TOR
+    stadium: STADIUM-US-FL-DUNEDIN-TD_BALLPARK
+- type: Tenancy
+  code: BSB-MLB-TEAM-TOR-TENANCY-2021_06_01
+  attributes:
+    role: temporary
+    start_date: '2021-06-01'
+    end_date: '2021-07-21'
+    details:
+      bounds: observed
+      season: BSB-MLB-SEASON_2021
+      first_observed_event: '633857'
+      last_observed_event: '633187'
+      games: 23
+    source:
+      url: https://statsapi.mlb.com/api/v1/schedule?sportId=1&season=2021&gameType=R&hydrate=venue(location)
+      captured_on: '2026-12-11'
+      note: Interim home venue from observed regular-season home games, first to last.
+        Interim home in Buffalo in June and July 2021, before the return to Rogers
+        Centre.
+      corroboration:
+        url: https://www.mlb.com/press-release/press-release-blue-jays-open-home-games-on-june-1-in-buffalo-ny
+        published_on: '2021-06-01'
+  references:
+    team: BSB-MLB-TEAM-TOR
+    stadium: STADIUM-US-NY-BUFFALO-SAHLEN_FIELD
+- type: Tenancy
+  code: FTB-NFL-TEAM-ATL-TENANCY-2015_09_14
+  attributes:
+    role: home
+    start_date: '2015-09-14'
+    end_date: '2017-09-16'
+    details:
+      bounds: observed
+      first_season: FTB-NFL-SEASON_2015
+      first_observed_event: '400791596'
+      last_season: FTB-NFL-SEASON_2016
+      last_observed_game: '2017-01-01'
+    source:
+      url: https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/1/schedule?season=2015&seasontype=2
+      captured_on: '2026-12-11'
+      note: 'Home venue from observed regular-season home games: the tenancy starts
+        on the first observed home game at this venue and ends the day before the
+        team''s next home tenancy starts.'
+  references:
+    team: FTB-NFL-TEAM-ATL
+    stadium: STADIUM-US-GA-ATLANTA-GEORGIA_DOME
+- type: Tenancy
+  code: FTB-NFL-TEAM-ATL-TENANCY-2017_09_17
+  attributes:
+    role: home
+    start_date: '2017-09-17'
+    end_date: '2026-09-19'
+    details:
+      bounds: observed
+      first_season: FTB-NFL-SEASON_2017
+      first_observed_event: '400951679'
+      last_season: FTB-NFL-SEASON_2025
+      last_observed_game: '2026-01-04'
+    source:
+      url: https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/1/schedule?season=2017&seasontype=2
+      captured_on: '2026-12-11'
+      note: 'Home venue from observed regular-season home games: the tenancy starts
+        on the first observed home game at this venue and ends the day before the
+        team''s next home tenancy starts.'
+      corroboration:
+        url: https://www.atlantafalcons.com/news/mercedes-benz-stadium-makes-regular-season-debut-against-packers-18758139
+        published_on: '2017-04-20'
+  references:
+    team: FTB-NFL-TEAM-ATL
+    stadium: STADIUM-US-GA-ATLANTA-MERCEDES_BENZ_STADIUM
+- type: Tenancy
+  code: FTB-NFL-TEAM-BUF-TENANCY-2015_09_13
+  attributes:
+    role: home
+    start_date: '2015-09-13'
+    end_date: '2026-09-16'
+    details:
+      bounds: observed
+      first_season: FTB-NFL-SEASON_2015
+      first_observed_event: '400791541'
+      last_season: FTB-NFL-SEASON_2025
+      last_observed_game: '2026-01-04'
+    source:
+      url: https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/2/schedule?season=2015&seasontype=2
+      captured_on: '2026-12-11'
+      note: 'Home venue from observed regular-season home games: the tenancy starts
+        on the first observed home game at this venue and ends the day before the
+        team''s next home tenancy starts.'
+  references:
+    team: FTB-NFL-TEAM-BUF
+    stadium: STADIUM-US-NY-ORCHARD_PARK-HIGHMARK_STADIUM
+- type: Tenancy
+  code: FTB-NFL-TEAM-LAC-TENANCY-2015_09_13
+  attributes:
+    role: home
+    start_date: '2015-09-13'
+    end_date: '2017-09-16'
+    details:
+      bounds: observed
+      first_season: FTB-NFL-SEASON_2015
+      first_observed_event: '400791558'
+      last_season: FTB-NFL-SEASON_2016
+      last_observed_game: '2017-01-01'
+    source:
+      url: https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/24/schedule?season=2015&seasontype=2
+      captured_on: '2026-12-11'
+      note: 'Home venue from observed regular-season home games: the tenancy starts
+        on the first observed home game at this venue and ends the day before the
+        team''s next home tenancy starts.'
+  references:
+    team: FTB-NFL-TEAM-LAC
+    stadium: STADIUM-US-CA-SAN_DIEGO-SDCCU_STADIUM
+- type: Tenancy
+  code: FTB-NFL-TEAM-LAC-TENANCY-2017_09_17
+  attributes:
+    role: home
+    start_date: '2017-09-17'
+    end_date: '2020-09-19'
+    details:
+      bounds: observed
+      first_season: FTB-NFL-SEASON_2017
+      first_observed_event: '400951666'
+      last_season: FTB-NFL-SEASON_2019
+      last_observed_game: '2019-12-22'
+    source:
+      url: https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/24/schedule?season=2017&seasontype=2
+      captured_on: '2026-12-11'
+      note: 'Home venue from observed regular-season home games: the tenancy starts
+        on the first observed home game at this venue and ends the day before the
+        team''s next home tenancy starts.'
+      corroboration:
+        url: https://www.chargers.com/news/ladainian-tomlinson-ring-ceremony-jordin-sparks-national-anthem-among-the-154011
+        published_on: '2017-09-14'
+  references:
+    team: FTB-NFL-TEAM-LAC
+    stadium: STADIUM-US-CA-CARSON-DIGNITY_HEALTH_SPORTS_PARK
+- type: Tenancy
+  code: FTB-NFL-TEAM-LAC-TENANCY-2020_09_20
+  attributes:
+    role: home
+    start_date: '2020-09-20'
+    end_date: '2026-09-12'
+    details:
+      bounds: observed
+      first_season: FTB-NFL-SEASON_2020
+      first_observed_event: '401220235'
+      last_season: FTB-NFL-SEASON_2025
+      last_observed_game: '2025-12-27'
+    source:
+      url: https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/24/schedule?season=2020&seasontype=2
+      captured_on: '2026-12-11'
+      note: 'Home venue from observed regular-season home games: the tenancy starts
+        on the first observed home game at this venue and ends the day before the
+        team''s next home tenancy starts.'
+      corroboration:
+        url: https://www.chargers.com/news/chargers-open-new-sofi-stadium-home-against-kansas-city-chiefs
+        published_on: '2020-09-20'
+  references:
+    team: FTB-NFL-TEAM-LAC
+    stadium: STADIUM-US-CA-INGLEWOOD-SOFI_STADIUM
+- type: Tenancy
+  code: FTB-NFL-TEAM-LAR-TENANCY-2015_09_13
+  attributes:
+    role: home
+    start_date: '2015-09-13'
+    end_date: '2016-09-17'
+    details:
+      bounds: observed
+      first_season: FTB-NFL-SEASON_2015
+      first_observed_event: '400791550'
+      last_season: FTB-NFL-SEASON_2015
+      last_observed_game: '2015-12-17'
+    source:
+      url: https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/14/schedule?season=2015&seasontype=2
+      captured_on: '2026-12-11'
+      note: 'Home venue from observed regular-season home games: the tenancy starts
+        on the first observed home game at this venue and ends the day before the
+        team''s next home tenancy starts.'
+  references:
+    team: FTB-NFL-TEAM-LAR
+    stadium: STADIUM-US-MO-ST_LOUIS-THE_DOME_AT_AMERICA_S_CENTER
+- type: Tenancy
+  code: FTB-NFL-TEAM-LAR-TENANCY-2016_09_18
+  attributes:
+    role: home
+    start_date: '2016-09-18'
+    end_date: '2020-09-12'
+    details:
+      bounds: observed
+      first_season: FTB-NFL-SEASON_2016
+      first_observed_event: '400874514'
+      last_season: FTB-NFL-SEASON_2019
+      last_observed_game: '2019-12-29'
+    source:
+      url: https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/14/schedule?season=2016&seasontype=2
+      captured_on: '2026-12-11'
+      note: 'Home venue from observed regular-season home games: the tenancy starts
+        on the first observed home game at this venue and ends the day before the
+        team''s next home tenancy starts.'
+      corroboration:
+        url: https://www.therams.com/schedule/2016/
+  references:
+    team: FTB-NFL-TEAM-LAR
+    stadium: STADIUM-US-CA-LOS_ANGELES-LOS_ANGELES_MEMORIAL_COLISEUM
+- type: Tenancy
+  code: FTB-NFL-TEAM-LAR-TENANCY-2020_09_13
+  attributes:
+    role: home
+    start_date: '2020-09-13'
+    end_date: '2026-09-20'
+    details:
+      bounds: observed
+      first_season: FTB-NFL-SEASON_2020
+      first_observed_event: '401220347'
+      last_season: FTB-NFL-SEASON_2025
+      last_observed_game: '2026-01-04'
+    source:
+      url: https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/14/schedule?season=2020&seasontype=2
+      captured_on: '2026-12-11'
+      note: 'Home venue from observed regular-season home games: the tenancy starts
+        on the first observed home game at this venue and ends the day before the
+        team''s next home tenancy starts.'
+      corroboration:
+        url: https://www.therams.com/news/game-recap-rams-cowboys-week-1
+        published_on: '2020-09-13'
+  references:
+    team: FTB-NFL-TEAM-LAR
+    stadium: STADIUM-US-CA-INGLEWOOD-SOFI_STADIUM
+- type: Tenancy
+  code: FTB-NFL-TEAM-MIN-TENANCY-2015_09_20
+  attributes:
+    role: home
+    start_date: '2015-09-20'
+    end_date: '2016-09-17'
+    details:
+      bounds: observed
+      first_season: FTB-NFL-SEASON_2015
+      first_observed_event: '400791638'
+      last_season: FTB-NFL-SEASON_2015
+      last_observed_game: '2015-12-27'
+    source:
+      url: https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/16/schedule?season=2015&seasontype=2
+      captured_on: '2026-12-11'
+      note: 'Home venue from observed regular-season home games: the tenancy starts
+        on the first observed home game at this venue and ends the day before the
+        team''s next home tenancy starts.'
+  references:
+    team: FTB-NFL-TEAM-MIN
+    stadium: STADIUM-US-MN-MINNEAPOLIS-HUNTINGTON_BANK_STADIUM
+- type: Tenancy
+  code: FTB-NFL-TEAM-MIN-TENANCY-2016_09_18
+  attributes:
+    role: home
+    start_date: '2016-09-18'
+    end_date: '2026-09-12'
+    details:
+      bounds: observed
+      first_season: FTB-NFL-SEASON_2016
+      first_observed_event: '400874545'
+      last_season: FTB-NFL-SEASON_2025
+      last_observed_game: '2026-01-04'
+    source:
+      url: https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/16/schedule?season=2016&seasontype=2
+      captured_on: '2026-12-11'
+      note: 'Home venue from observed regular-season home games: the tenancy starts
+        on the first observed home game at this venue and ends the day before the
+        team''s next home tenancy starts.'
+      corroboration:
+        url: https://www.vikings.com/news/vikings-top-packers-17-14-to-open-u-s-bank-stadium-17717049
+        published_on: '2016-09-18'
+  references:
+    team: FTB-NFL-TEAM-MIN
+    stadium: STADIUM-US-MN-MINNEAPOLIS-U_S_BANK_STADIUM
+- type: Tenancy
+  code: FTB-NFL-TEAM-RAIDERS-TENANCY-2015_09_13
+  attributes:
+    role: home
+    start_date: '2015-09-13'
+    end_date: '2020-09-20'
+    details:
+      bounds: observed
+      first_season: FTB-NFL-SEASON_2015
+      first_observed_event: '400791585'
+      last_season: FTB-NFL-SEASON_2019
+      last_observed_game: '2019-12-15'
+    source:
+      url: https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/13/schedule?season=2015&seasontype=2
+      captured_on: '2026-12-11'
+      note: 'Home venue from observed regular-season home games: the tenancy starts
+        on the first observed home game at this venue and ends the day before the
+        team''s next home tenancy starts.'
+  references:
+    team: FTB-NFL-TEAM-RAIDERS
+    stadium: STADIUM-US-CA-OAKLAND-OAKLAND_COLISEUM
+- type: Tenancy
+  code: FTB-NFL-TEAM-RAIDERS-TENANCY-2020_09_21
+  attributes:
+    role: home
+    start_date: '2020-09-21'
+    end_date: '2026-09-12'
+    details:
+      bounds: observed
+      first_season: FTB-NFL-SEASON_2020
+      first_observed_event: '401220231'
+      last_season: FTB-NFL-SEASON_2025
+      last_observed_game: '2026-01-04'
+    source:
+      url: https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/13/schedule?season=2020&seasontype=2
+      captured_on: '2026-12-11'
+      note: 'Home venue from observed regular-season home games: the tenancy starts
+        on the first observed home game at this venue and ends the day before the
+        team''s next home tenancy starts.'
+      corroboration:
+        url: https://www.raiders.com/news/raiders-vs-saints-how-to-watch-the-las-vegas-raiders-first-home-game
+        published_on: '2020-09-18'
+  references:
+    team: FTB-NFL-TEAM-RAIDERS
+    stadium: STADIUM-US-NV-LAS_VEGAS-ALLEGIANT_STADIUM
+- type: Tenancy
+  code: HCK-NHL-TEAM-ARI-TENANCY-2015_10_10
+  attributes:
+    role: home
+    start_date: '2015-10-10'
+    end_date: '2022-10-27'
+    details:
+      bounds: observed
+      first_season: HCK-NHL-SEASON_2015_2016
+      first_observed_event: '400814785'
+      last_season: HCK-NHL-SEASON_2021_2022
+      last_observed_game: '2022-04-29'
+    source:
+      url: https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/teams/24/schedule?season=2016&seasontype=2
+      captured_on: '2026-12-11'
+      note: 'Home venue from observed regular-season home games: the tenancy starts
+        on the first observed home game at this venue and ends the day before the
+        team''s next home tenancy starts.'
+  references:
+    team: HCK-NHL-TEAM-ARI
+    stadium: STADIUM-US-AZ-GLENDALE-DESERT_DIAMOND_ARENA
+- type: Tenancy
+  code: HCK-NHL-TEAM-ARI-TENANCY-2022_10_28
+  attributes:
+    role: home
+    start_date: '2022-10-28'
+    end_date: '2024-04-17'
+    details:
+      bounds: observed
+      first_season: HCK-NHL-SEASON_2022_2023
+      first_observed_event: '401458710'
+      last_season: HCK-NHL-SEASON_2023_2024
+      last_observed_game: '2024-04-17'
+    source:
+      url: https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/teams/24/schedule?season=2023&seasontype=2
+      captured_on: '2026-12-11'
+      note: 'Home venue from observed regular-season home games: the tenancy starts
+        on the first observed home game at this venue and ends on the last observed
+        one; the team has no later tenancy in this library.'
+      corroboration:
+        url: https://www.nhl.com/news/winnipeg-jets-arizona-coyotes-game-recap-336805580
+        published_on: '2022-10-29'
+  references:
+    team: HCK-NHL-TEAM-ARI
+    stadium: STADIUM-US-AZ-TEMPE-MULLETT_ARENA
+- type: Tenancy
+  code: HCK-NHL-TEAM-DET-TENANCY-2015_10_09
+  attributes:
+    role: home
+    start_date: '2015-10-09'
+    end_date: '2017-10-04'
+    details:
+      bounds: observed
+      first_season: HCK-NHL-SEASON_2015_2016
+      first_observed_event: '400814782'
+      last_season: HCK-NHL-SEASON_2016_2017
+      last_observed_game: '2017-04-09'
+    source:
+      url: https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/teams/5/schedule?season=2016&seasontype=2
+      captured_on: '2026-12-11'
+      note: 'Home venue from observed regular-season home games: the tenancy starts
+        on the first observed home game at this venue and ends the day before the
+        team''s next home tenancy starts.'
+  references:
+    team: HCK-NHL-TEAM-DET
+    stadium: STADIUM-US-MI-DETROIT-JOE_LOUIS_ARENA
+- type: Tenancy
+  code: HCK-NHL-TEAM-DET-TENANCY-2017_10_05
+  attributes:
+    role: home
+    start_date: '2017-10-05'
+    end_date: '2026-10-01'
+    details:
+      bounds: observed
+      first_season: HCK-NHL-SEASON_2017_2018
+      first_observed_event: '400961612'
+      last_season: HCK-NHL-SEASON_2025_2026
+      last_observed_game: '2026-04-11'
+    source:
+      url: https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/teams/5/schedule?season=2018&seasontype=2
+      captured_on: '2026-12-11'
+      note: 'Home venue from observed regular-season home games: the tenancy starts
+        on the first observed home game at this venue and ends the day before the
+        team''s next home tenancy starts.'
+      corroboration:
+        url: https://www.nhl.com/news/minnesota-wild-detroit-red-wings-game-recap-291628240
+        published_on: '2017-10-06'
+  references:
+    team: HCK-NHL-TEAM-DET
+    stadium: STADIUM-US-MI-DETROIT-LITTLE_CAESARS_ARENA
+- type: Tenancy
+  code: HCK-NHL-TEAM-EDM-TENANCY-2015_10_15
+  attributes:
+    role: home
+    start_date: '2015-10-15'
+    end_date: '2016-10-11'
+    details:
+      bounds: observed
+      first_season: HCK-NHL-SEASON_2015_2016
+      first_observed_event: '400814797'
+      last_season: HCK-NHL-SEASON_2015_2016
+      last_observed_game: '2016-04-06'
+    source:
+      url: https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/teams/6/schedule?season=2016&seasontype=2
+      captured_on: '2026-12-11'
+      note: 'Home venue from observed regular-season home games: the tenancy starts
+        on the first observed home game at this venue and ends the day before the
+        team''s next home tenancy starts.'
+  references:
+    team: HCK-NHL-TEAM-EDM
+    stadium: STADIUM-CA-AB-EDMONTON-REXALL_PLACE
+- type: Tenancy
+  code: HCK-NHL-TEAM-EDM-TENANCY-2016_10_12
+  attributes:
+    role: home
+    start_date: '2016-10-12'
+    end_date: '2026-09-28'
+    details:
+      bounds: observed
+      first_season: HCK-NHL-SEASON_2016_2017
+      first_observed_event: '400884399'
+      last_season: HCK-NHL-SEASON_2025_2026
+      last_observed_game: '2026-04-16'
+    source:
+      url: https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/teams/6/schedule?season=2017&seasontype=2
+      captured_on: '2026-12-11'
+      note: 'Home venue from observed regular-season home games: the tenancy starts
+        on the first observed home game at this venue and ends the day before the
+        team''s next home tenancy starts.'
+      corroboration:
+        url: https://www.nhl.com/news/oilers-open-rogers-place-with-win-over-flames-282164070
+        published_on: '2016-09-27'
+  references:
+    team: HCK-NHL-TEAM-EDM
+    stadium: STADIUM-CA-AB-EDMONTON-ROGERS_PLACE
+- type: Tenancy
+  code: HCK-NHL-TEAM-NYI-TENANCY-2015_10_09
+  attributes:
+    role: home
+    start_date: '2015-10-09'
+    end_date: '2018-11-30'
+    details:
+      bounds: observed
+      first_season: HCK-NHL-SEASON_2015_2016
+      first_observed_event: '400814784'
+      last_season: HCK-NHL-SEASON_2017_2018
+      last_observed_game: '2018-04-05'
+    source:
+      url: https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/teams/12/schedule?season=2016&seasontype=2
+      captured_on: '2026-12-11'
+      note: 'Home venue from observed regular-season home games: the tenancy starts
+        on the first observed home game at this venue and ends the day before the
+        team''s next home tenancy starts.'
+  references:
+    team: HCK-NHL-TEAM-NYI
+    stadium: STADIUM-US-NY-NEW_YORK-BARCLAYS_CENTER
+- type: Tenancy
+  code: HCK-NHL-TEAM-NYI-TENANCY-2018_12_01
+  attributes:
+    role: home
+    start_date: '2018-12-01'
+    end_date: '2021-11-19'
+    details:
+      bounds: observed
+      first_season: HCK-NHL-SEASON_2018_2019
+      first_observed_event: '401044721'
+      last_season: HCK-NHL-SEASON_2020_2021
+      last_observed_game: '2021-05-08'
+      corrected_seasons:
+      - HCK-NHL-SEASON_2020_2021
+    source:
+      url: https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/teams/12/schedule?season=2019&seasontype=2
+      captured_on: '2026-12-11'
+      note: 'Home venue from observed regular-season home games: the tenancy starts
+        on the first observed home game at this venue and ends the day before the
+        team''s next home tenancy starts. ESPN''s 2020-21 schedule and game summaries
+        name Barclays Center. The Islanders'' own account calls 2020-21 their (second)
+        final season at the Coliseum, played without fans for its first part, and
+        dates their return there to 1 December 2018. Correction source: https://www.nhl.com/islanders/news/islanders-close-coliseum-with-crescendo-325495662'
+      corroboration:
+        url: https://www.nhl.com/islanders/news/islanders-close-coliseum-with-crescendo-325495662
+        published_on: '2021-06-28'
+  references:
+    team: HCK-NHL-TEAM-NYI
+    stadium: STADIUM-US-NY-UNIONDALE-NASSAU_VETERANS_MEMORIAL_COLISEUM
+- type: Tenancy
+  code: HCK-NHL-TEAM-NYI-TENANCY-2018_12_04
+  attributes:
+    role: shared
+    start_date: '2018-12-04'
+    end_date: '2020-03-03'
+    details:
+      bounds: observed
+      first_season: HCK-NHL-SEASON_2018_2019
+      first_observed_event: '401044738'
+      last_season: HCK-NHL-SEASON_2019_2020
+      last_observed_event: '401146061'
+    source:
+      url: https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/teams/12/schedule?season=2019&seasontype=2
+      captured_on: '2026-12-11'
+      note: 'Shared venue from observed regular-season home games. The Islanders moved
+        back to Nassau Coliseum on 1 December 2018 and kept playing part of each season
+        at Barclays Center until March 2020. The shared tenancy starts at the first
+        Barclays Center home game after that move, from the same ESPN schedule, and
+        ends at the last observed one. Move date source: https://www.nhl.com/islanders/news/islanders-close-coliseum-with-crescendo-325495662'
+  references:
+    team: HCK-NHL-TEAM-NYI
+    stadium: STADIUM-US-NY-NEW_YORK-BARCLAYS_CENTER
+- type: Tenancy
+  code: HCK-NHL-TEAM-NYI-TENANCY-2021_11_20
+  attributes:
+    role: home
+    start_date: '2021-11-20'
+    end_date: '2026-10-02'
+    details:
+      bounds: observed
+      first_season: HCK-NHL-SEASON_2021_2022
+      first_observed_event: '401349399'
+      last_season: HCK-NHL-SEASON_2025_2026
+      last_observed_game: '2026-04-14'
+    source:
+      url: https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/teams/12/schedule?season=2022&seasontype=2
+      captured_on: '2026-12-11'
+      note: 'Home venue from observed regular-season home games: the tenancy starts
+        on the first observed home game at this venue and ends the day before the
+        team''s next home tenancy starts.'
+      corroboration:
+        url: https://www.nhl.com/news/calgary-flames-new-york-islanders-game-recap-327996086
+        published_on: '2021-11-21'
+  references:
+    team: HCK-NHL-TEAM-NYI
+    stadium: STADIUM-US-NY-ELMONT-UBS_ARENA

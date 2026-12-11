@@ -14,15 +14,17 @@ require_relative "lib/seed_catalog"
 # unknown dates are never filled in.
 class TeamNamingsBuilder
   ROOT = File.expand_path("..", __dir__)
-  LEAGUES = %w[BKT-LEAGUE-NBA FTB-LEAGUE-NFL HCK-LEAGUE-NHL BSB-LEAGUE-MLB].freeze
+  LEAGUES = %w[BKT-LEAGUE-NBA FTB-LEAGUE-NFL HCK-LEAGUE-NHL BSB-LEAGUE-MLB SOC-LEAGUE-MLS SOC-LEAGUE-EPL].freeze
   NOTE = "Season-level bounds: the naming starts on the start date of the first season whose Campaign uses this name " \
     "and ends the day before the next naming starts. They are not announcement or approval dates.".freeze
 
   attr_reader :unsplit
 
   def initialize(check: false, library: File.join(ROOT, "yaml"), output: File.join(ROOT, "yaml/team_namings/team_namings.yml"),
-    nicknames: File.join(ROOT, "sources/team_namings/nicknames.yml"), variants: File.join(ROOT, "sources/team_namings/spelling_variants.yml"), leagues: LEAGUES)
+    nicknames: File.join(ROOT, "sources/team_namings/nicknames.yml"), variants: File.join(ROOT, "sources/team_namings/spelling_variants.yml"), leagues: LEAGUES,
+    earlier_codes: File.join(ROOT, "sources/team_namings/earlier_codes.yml"))
     @check, @output, @leagues = check, output, leagues
+    @earlier = File.file?(earlier_codes) ? YAML.safe_load(File.read(earlier_codes)).fetch("codes").to_h { [ it.fetch("code"), it.fetch("earlier") ] } : {}
     @historical = File.file?(nicknames) ? YAML.safe_load(File.read(nicknames)).fetch("nicknames").map { it.fetch("text") } : []
     @preferred = (File.file?(variants) ? YAML.safe_load(File.read(variants, encoding: "UTF-8")).fetch("variants") : [])
       .flat_map { |entry| entry.fetch("spellings").map { [ it, entry.fetch("preferred") ] } }.to_h
@@ -50,7 +52,8 @@ class TeamNamingsBuilder
     campaigns = @rows.fetch("Campaign", {}).select { |_, campaign| seasons.key?(campaign.dig("references", "season")) }
     undated = campaigns.values.map { |campaign| campaign.dig("references", "season") }.uniq.reject { |code| seasons.dig(code, "attributes", "start_date") }
     raise "Seasons without a start date: #{undated.sort.join(', ')}" if undated.any?
-    abbreviated = campaigns.select { |_, campaign| campaign.dig("attributes", "display_name").to_s.match?(/\A[A-Z]{2,4}\z/) }.keys
+    # A reviewed spelling variant can give an abbreviation-only name its full spelling.
+    abbreviated = campaigns.select { |_, campaign| name_key(campaign).first.to_s.match?(/\A[A-Z]{2,4}\z/) }.keys
     raise "Campaigns whose display name is an abbreviation: #{abbreviated.sort.join(', ')}" if abbreviated.any?
 
     nicknames = {}
@@ -62,6 +65,10 @@ class TeamNamingsBuilder
         naming(team, run.map(&:last), seasons, following && start_of(seasons, following.first.last) - 1, nicknames)
       end
     end
+    # A naming whose first season moved earlier keeps its earlier code as an alias.
+    stale = @earlier.keys - namings.map { it.fetch("code") }
+    raise "Earlier codes listed for namings that no longer exist: #{stale.sort.join(', ')}" if stale.any?
+    namings = namings.map { |naming| @earlier.key?(naming.fetch("code")) ? SeedCatalog.order(naming.merge("aliases" => @earlier.fetch(naming.fetch("code")))) : naming }
     write nicknames.values.sort_by { it.fetch("code") } + namings
   end
 
