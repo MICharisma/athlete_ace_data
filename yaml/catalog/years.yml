@@ -4,6 +4,19 @@ namespace: MIC
 catalog: ALA
 records:
 - type: Year
+  code: YEAR-1958
+  attributes:
+    number: 1958
+  references: {}
+  source:
+    url: https://api.jolpi.ca/ergast/f1/1958.json
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1958 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Year
   code: YEAR-2000
   attributes:
     number: 2000

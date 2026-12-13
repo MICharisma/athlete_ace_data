@@ -1,26 +1,36 @@
 {
   "policy": "City is the provider locality from Jolpica, as for the home-venue capture. The subdivision is the ISO 3166-2 code containing that locality. Known gaps between the provider locality and the circuit's municipality are listed under locality_notes for a later sourced correction; none is corrected here without a source.",
   "iso_source": "https://www.iso.org/obp/ui/#iso:code:3166:",
-  "provider_countries": { "Canada": "CA", "UK": "GB", "USA": "US", "UAE": "AE" },
+  "provider_countries": { "Canada": "CA", "Germany": "DE", "UAE": "AE", "UK": "GB", "USA": "US" },
   "countries": {
-    "AE": "United Arab Emirates", "AT": "Austria", "AU": "Australia", "AZ": "Azerbaijan", "BE": "Belgium", "BR": "Brazil",
-    "CN": "China", "ES": "Spain", "HU": "Hungary", "IT": "Italy", "JP": "Japan", "MC": "Monaco", "MX": "Mexico",
-    "MY": "Malaysia", "NL": "Netherlands", "QA": "Qatar", "SG": "Singapore"
+    "AE": "United Arab Emirates", "AR": "Argentina", "AT": "Austria", "AU": "Australia", "AZ": "Azerbaijan",
+    "BE": "Belgium", "BH": "Bahrain", "BR": "Brazil", "CN": "China", "ES": "Spain", "FR": "France", "HU": "Hungary",
+    "IT": "Italy", "JP": "Japan", "MA": "Morocco", "MC": "Monaco", "MX": "Mexico", "MY": "Malaysia", "NL": "Netherlands",
+    "PT": "Portugal", "QA": "Qatar", "SA": "Saudi Arabia", "SG": "Singapore"
   },
   "circuits": {
+    "ain-diab": { "country": "MA", "subdivision": "06", "subdivision_name": "Casablanca-Settat" },
     "albert_park": { "country": "AU", "subdivision": "VIC", "subdivision_name": "Victoria" },
     "americas": { "country": "US", "subdivision": "TX", "city_code": "CITY-US-TX-AUSTIN" },
+    "bahrain": { "country": "BH", "subdivision": "14", "subdivision_name": "Southern Governorate" },
     "baku": { "country": "AZ", "subdivision": "BA", "subdivision_name": "Baku" },
+    "boavista": { "country": "PT", "subdivision": "13", "subdivision_name": "Porto" },
     "catalunya": { "country": "ES", "subdivision": "CT", "subdivision_name": "Catalonia" },
+    "galvez": { "country": "AR", "subdivision": "C", "subdivision_name": "Ciudad Autónoma de Buenos Aires" },
     "hungaroring": { "country": "HU", "subdivision": "BU", "subdivision_name": "Budapest" },
+    "imola": { "country": "IT", "subdivision": "45", "subdivision_name": "Emilia-Romagna" },
+    "indianapolis": { "country": "US", "subdivision": "IN", "city_code": "CITY-US-IN-INDIANAPOLIS" },
     "interlagos": { "country": "BR", "subdivision": "SP", "subdivision_name": "São Paulo" },
+    "jeddah": { "country": "SA", "subdivision": "02", "subdivision_name": "Makkah" },
     "losail": { "country": "QA", "subdivision": "ZA", "subdivision_name": "Al Daayen" },
     "madring": { "country": "ES", "subdivision": "MD", "subdivision_name": "Community of Madrid" },
     "marina_bay": { "country": "SG", "subdivision": "01", "subdivision_name": "Central Singapore" },
     "miami": { "country": "US", "subdivision": "FL", "city_code": "CITY-US-FL-MIAMI" },
     "monaco": { "country": "MC", "subdivision": "MC", "subdivision_name": "Monte-Carlo" },
     "monza": { "country": "IT", "subdivision": "25", "subdivision_name": "Lombardy" },
+    "nurburgring": { "country": "DE", "subdivision": "RP", "subdivision_name": "Rhineland-Palatinate" },
     "red_bull_ring": { "country": "AT", "subdivision": "6", "subdivision_name": "Styria" },
+    "reims": { "country": "FR", "subdivision": "GES", "subdivision_name": "Grand Est" },
     "rodriguez": { "country": "MX", "subdivision": "CMX", "subdivision_name": "Mexico City" },
     "sepang": { "country": "MY", "subdivision": "14", "subdivision_name": "Kuala Lumpur" },
     "shanghai": { "country": "CN", "subdivision": "SH", "subdivision_name": "Shanghai" },
@@ -33,10 +43,13 @@
     "zandvoort": { "country": "NL", "subdivision": "NH", "subdivision_name": "North Holland" }
   },
   "locality_notes": {
+    "boavista": "Jolpica says Oporto, the English name for Porto; the street circuit was in the city of Porto.",
     "catalunya": "Jolpica says Barcelona; the circuit is in Montmeló, also in Catalonia.",
     "hungaroring": "Jolpica says Budapest; the circuit is in Mogyoród, Pest County (HU-PE), outside Budapest.",
+    "indianapolis": "Jolpica says Indianapolis; the speedway is in the town of Speedway, an enclave within Indianapolis.",
     "marina_bay": "Jolpica's locality is the Marina Bay district of Singapore, a city-state.",
     "miami": "Jolpica says Miami; the autodrome surrounds Hard Rock Stadium in Miami Gardens, which the catalog already has as a city.",
+    "reims": "Jolpica says Reims; the Reims-Gueux circuit was on public roads in Gueux, west of Reims, in Grand Est (Champagne-Ardenne until 2016).",
     "sepang": "Jolpica says Kuala Lumpur; the circuit is in Sepang, Selangor (MY-10), outside the federal territory.",
     "spa": "Jolpica says Spa; the circuit lies mostly in Stavelot, Liège Province, Wallonia."
   }

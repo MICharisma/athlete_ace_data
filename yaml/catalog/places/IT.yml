@@ -16,6 +16,20 @@ records:
       with every published race and sprint result as of the capture date. The driver
       table includes practice and reserve drivers; only drivers with race or sprint
       results are race entrants. Races after the capture date have no results.
+- type: City
+  code: CITY-IT-45-IMOLA
+  attributes:
+    name: Imola
+  references:
+    state: STATE-IT-45
+  source:
+    url: https://api.jolpi.ca/ergast/f1/circuits/imola.json
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 2025 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
 - type: Country
   code: COUNTRY-IT
   attributes:
@@ -43,3 +57,18 @@ records:
       with every published race and sprint result as of the capture date. The driver
       table includes practice and reserve drivers; only drivers with race or sprint
       results are race entrants. Races after the capture date have no results.
+- type: State
+  code: STATE-IT-45
+  attributes:
+    name: Emilia-Romagna
+    abbreviation: '45'
+  references:
+    country: COUNTRY-IT
+  source:
+    url: https://www.iso.org/obp/ui/#iso:code:3166:IT
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 2025 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.

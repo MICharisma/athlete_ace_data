@@ -1,0 +1,48 @@
+---
+format: micharisma-seeds/v1
+namespace: MIC
+catalog: ALA
+records:
+- type: City
+  code: CITY-PT-13-OPORTO
+  attributes:
+    name: Oporto
+  references:
+    state: STATE-PT-13
+  source:
+    url: https://api.jolpi.ca/ergast/f1/circuits/boavista.json
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1958 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Country
+  code: COUNTRY-PT
+  attributes:
+    name: Portugal
+    abbreviation: PT
+  references: {}
+  source:
+    url: https://www.iso.org/obp/ui/#iso:code:3166:PT
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1958 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: State
+  code: STATE-PT-13
+  attributes:
+    name: Porto
+    abbreviation: '13'
+  references:
+    country: COUNTRY-PT
+  source:
+    url: https://www.iso.org/obp/ui/#iso:code:3166:PT
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1958 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.

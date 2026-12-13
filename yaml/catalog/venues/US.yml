@@ -451,6 +451,21 @@ records:
     url: https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/18/schedule?season=2027&seasontype=2
     captured_on: '2026-10-27'
 - type: Stadium
+  code: STADIUM-US-IN-INDIANAPOLIS-INDIANAPOLIS_MOTOR_SPEEDWAY
+  attributes:
+    name: Indianapolis Motor Speedway
+    url: https://en.wikipedia.org/wiki/Indianapolis_Motor_Speedway
+  references:
+    city: CITY-US-IN-INDIANAPOLIS
+  source:
+    url: https://api.jolpi.ca/ergast/f1/circuits/indianapolis.json
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1958 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Stadium
   code: STADIUM-US-IN-INDIANAPOLIS-LUCAS_OIL_STADIUM
   attributes:
     name: Lucas Oil Stadium

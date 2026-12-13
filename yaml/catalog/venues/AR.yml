@@ -1,0 +1,20 @@
+---
+format: micharisma-seeds/v1
+namespace: MIC
+catalog: ALA
+records:
+- type: Stadium
+  code: STADIUM-AR-C-BUENOS_AIRES-AUTODROMO_JUAN_Y_OSCAR_GALVEZ
+  attributes:
+    name: Autódromo Juan y Oscar Gálvez
+    url: https://en.wikipedia.org/wiki/Autódromo_Oscar_y_Juan_Gálvez
+  references:
+    city: CITY-AR-C-BUENOS_AIRES
+  source:
+    url: https://api.jolpi.ca/ergast/f1/circuits/galvez.json
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1958 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.

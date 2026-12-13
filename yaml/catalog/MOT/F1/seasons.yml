@@ -4,10 +4,45 @@ namespace: MIC
 catalog: ALA
 records:
 - type: Season
+  code: MOT-F1-SEASON_1958
+  attributes:
+    label: '1958'
+    start_date: '1958-01-19'
+    end_date: '1958-10-19'
+  references:
+    league: MOT-LEAGUE-F1
+    year: YEAR-1958
+  source:
+    url: https://api.jolpi.ca/ergast/f1/1958.json
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1958 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Season
+  code: MOT-F1-SEASON_2025
+  attributes:
+    label: '2025'
+    start_date: '2025-03-16'
+    end_date: '2025-12-07'
+  references:
+    league: MOT-LEAGUE-F1
+    year: YEAR-2025
+  source:
+    url: https://api.jolpi.ca/ergast/f1/2025.json
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 2025 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Season
   code: MOT-F1-SEASON_2026
   attributes:
     label: '2026'
     start_date: '2026-03-08'
+    end_date: '2026-12-06'
   references:
     league: MOT-LEAGUE-F1
     year: YEAR-2026

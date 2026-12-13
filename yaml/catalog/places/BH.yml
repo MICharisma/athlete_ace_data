@@ -1,0 +1,48 @@
+---
+format: micharisma-seeds/v1
+namespace: MIC
+catalog: ALA
+records:
+- type: City
+  code: CITY-BH-14-SAKHIR
+  attributes:
+    name: Sakhir
+  references:
+    state: STATE-BH-14
+  source:
+    url: https://api.jolpi.ca/ergast/f1/circuits/bahrain.json
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 2025 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Country
+  code: COUNTRY-BH
+  attributes:
+    name: Bahrain
+    abbreviation: BH
+  references: {}
+  source:
+    url: https://www.iso.org/obp/ui/#iso:code:3166:BH
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 2025 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: State
+  code: STATE-BH-14
+  attributes:
+    name: Southern Governorate
+    abbreviation: '14'
+  references:
+    country: COUNTRY-BH
+  source:
+    url: https://www.iso.org/obp/ui/#iso:code:3166:BH
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 2025 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.

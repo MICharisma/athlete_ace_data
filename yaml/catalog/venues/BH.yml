@@ -1,0 +1,20 @@
+---
+format: micharisma-seeds/v1
+namespace: MIC
+catalog: ALA
+records:
+- type: Stadium
+  code: STADIUM-BH-14-SAKHIR-BAHRAIN_INTERNATIONAL_CIRCUIT
+  attributes:
+    name: Bahrain International Circuit
+    url: https://en.wikipedia.org/wiki/Bahrain_International_Circuit
+  references:
+    city: CITY-BH-14-SAKHIR
+  source:
+    url: https://api.jolpi.ca/ergast/f1/circuits/bahrain.json
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 2025 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.

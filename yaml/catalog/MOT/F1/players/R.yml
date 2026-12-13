@@ -4,6 +4,60 @@ namespace: MIC
 catalog: ALA
 records:
 - type: Player
+  code: MOT-F1-PLAYER-RATHMANN_DICK
+  aliases:
+  - MOT-JOLPICA-DRIVER_DICK_RATHMANN
+  attributes:
+    first_name: Dick
+    last_name: Rathmann
+    birthdate: '1924-01-06'
+  references:
+    sport: SPORT-MOT
+  source:
+    url: https://api.jolpi.ca/ergast/f1/1958.json
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1958 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Player
+  code: MOT-F1-PLAYER-RATHMANN_JIM
+  aliases:
+  - MOT-JOLPICA-DRIVER_RATHMANN
+  attributes:
+    first_name: Jim
+    last_name: Rathmann
+    birthdate: '1928-07-16'
+  references:
+    sport: SPORT-MOT
+  source:
+    url: https://api.jolpi.ca/ergast/f1/1958.json
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1958 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Player
+  code: MOT-F1-PLAYER-REECE_JIMMY
+  aliases:
+  - MOT-JOLPICA-DRIVER_REECE
+  attributes:
+    first_name: Jimmy
+    last_name: Reece
+    birthdate: '1929-11-17'
+  references:
+    sport: SPORT-MOT
+  source:
+    url: https://api.jolpi.ca/ergast/f1/1958.json
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1958 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Player
   code: MOT-F1-PLAYER-RUSSELL_GEORGE
   aliases:
   - MOT-JOLPICA-DRIVER_RUSSELL
@@ -20,3 +74,39 @@ records:
       with every published race and sprint result as of the capture date. The driver
       table includes practice and reserve drivers; only drivers with race or sprint
       results are race entrants. Races after the capture date have no results.
+- type: Player
+  code: MOT-F1-PLAYER-RUSSO_PAUL
+  aliases:
+  - MOT-JOLPICA-DRIVER_PAUL_RUSSO
+  attributes:
+    first_name: Paul
+    last_name: Russo
+    birthdate: '1914-04-10'
+  references:
+    sport: SPORT-MOT
+  source:
+    url: https://api.jolpi.ca/ergast/f1/1958.json
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1958 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Player
+  code: MOT-F1-PLAYER-RUTTMAN_TROY
+  aliases:
+  - MOT-JOLPICA-DRIVER_RUTTMAN
+  attributes:
+    first_name: Troy
+    last_name: Ruttman
+    birthdate: '1930-03-11'
+  references:
+    sport: SPORT-MOT
+  source:
+    url: https://api.jolpi.ca/ergast/f1/1958.json
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1958 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.

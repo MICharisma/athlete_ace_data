@@ -4,11 +4,12 @@ namespace: MIC
 catalog: ALA
 source:
   url: https://api.jolpi.ca/ergast/f1/2026.json
-  captured_on: '2026-11-13'
+  captured_on: '2026-12-13'
   note: Jolpica-F1 calendar, circuits, constructors and drivers for the 2026 season,
-    with every published race and sprint result as of the capture date. The driver
-    table includes practice and reserve drivers; only drivers with race or sprint
-    results are race entrants. Races after the capture date have no results.
+    with every published race and sprint result and the latest standings as of the
+    capture date. The driver table includes drivers who entered but never started;
+    only drivers with results are race entrants. Races after the capture date have
+    no results.
 records:
 - type: Contest
   code: MOT-F1-SEASON_2026-CHAMPIONSHIP
@@ -22,74 +23,86 @@ records:
     season: MOT-F1-SEASON_2026
   source:
     url: https://api.jolpi.ca/ergast/f1/2026.json
-    captured_on: '2026-11-13'
+    captured_on: '2026-12-13'
     note: Jolpica-F1 calendar, circuits, constructors and drivers for the 2026 season,
-      with every published race and sprint result as of the capture date. The driver
-      table includes practice and reserve drivers; only drivers with race or sprint
-      results are race entrants. Races after the capture date have no results.
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
 - type: Contestant
   code: MOT-F1-SEASON_2026-CHAMPIONSHIP-TEAM-ALPINE
-  attributes: {}
+  attributes:
+    placing: 6
   references:
     contest: MOT-F1-SEASON_2026-CHAMPIONSHIP
     campaign: MOT-F1-SEASON_2026-TEAM-ALPINE
 - type: Contestant
   code: MOT-F1-SEASON_2026-CHAMPIONSHIP-TEAM-ASTON_MARTIN
-  attributes: {}
+  attributes:
+    placing: 10
   references:
     contest: MOT-F1-SEASON_2026-CHAMPIONSHIP
     campaign: MOT-F1-SEASON_2026-TEAM-ASTON_MARTIN
 - type: Contestant
   code: MOT-F1-SEASON_2026-CHAMPIONSHIP-TEAM-AUDI
-  attributes: {}
+  attributes:
+    placing: 8
   references:
     contest: MOT-F1-SEASON_2026-CHAMPIONSHIP
     campaign: MOT-F1-SEASON_2026-TEAM-AUDI
 - type: Contestant
   code: MOT-F1-SEASON_2026-CHAMPIONSHIP-TEAM-CADILLAC
-  attributes: {}
+  attributes:
+    placing: 11
   references:
     contest: MOT-F1-SEASON_2026-CHAMPIONSHIP
     campaign: MOT-F1-SEASON_2026-TEAM-CADILLAC
 - type: Contestant
   code: MOT-F1-SEASON_2026-CHAMPIONSHIP-TEAM-FERRARI
-  attributes: {}
+  attributes:
+    placing: 2
   references:
     contest: MOT-F1-SEASON_2026-CHAMPIONSHIP
     campaign: MOT-F1-SEASON_2026-TEAM-FERRARI
 - type: Contestant
   code: MOT-F1-SEASON_2026-CHAMPIONSHIP-TEAM-HAAS
-  attributes: {}
+  attributes:
+    placing: 7
   references:
     contest: MOT-F1-SEASON_2026-CHAMPIONSHIP
     campaign: MOT-F1-SEASON_2026-TEAM-HAAS
 - type: Contestant
   code: MOT-F1-SEASON_2026-CHAMPIONSHIP-TEAM-MCLAREN
-  attributes: {}
+  attributes:
+    placing: 4
   references:
     contest: MOT-F1-SEASON_2026-CHAMPIONSHIP
     campaign: MOT-F1-SEASON_2026-TEAM-MCLAREN
 - type: Contestant
   code: MOT-F1-SEASON_2026-CHAMPIONSHIP-TEAM-MERCEDES
-  attributes: {}
+  attributes:
+    placing: 1
   references:
     contest: MOT-F1-SEASON_2026-CHAMPIONSHIP
     campaign: MOT-F1-SEASON_2026-TEAM-MERCEDES
 - type: Contestant
   code: MOT-F1-SEASON_2026-CHAMPIONSHIP-TEAM-RB
-  attributes: {}
+  attributes:
+    placing: 5
   references:
     contest: MOT-F1-SEASON_2026-CHAMPIONSHIP
     campaign: MOT-F1-SEASON_2026-TEAM-RB
 - type: Contestant
   code: MOT-F1-SEASON_2026-CHAMPIONSHIP-TEAM-RED_BULL
-  attributes: {}
+  attributes:
+    placing: 3
   references:
     contest: MOT-F1-SEASON_2026-CHAMPIONSHIP
     campaign: MOT-F1-SEASON_2026-TEAM-RED_BULL
 - type: Contestant
   code: MOT-F1-SEASON_2026-CHAMPIONSHIP-TEAM-WILLIAMS
-  attributes: {}
+  attributes:
+    placing: 9
   references:
     contest: MOT-F1-SEASON_2026-CHAMPIONSHIP
     campaign: MOT-F1-SEASON_2026-TEAM-WILLIAMS
@@ -110,7 +123,7 @@ records:
     stadium: STADIUM-AU-VIC-MELBOURNE-ALBERT_PARK_GRAND_PRIX_CIRCUIT
   source:
     url: https://en.wikipedia.org/wiki/2026_Australian_Grand_Prix
-    captured_on: '2026-11-13'
+    captured_on: '2026-12-13'
 - type: ContestGame
   code: MOT-F1-SEASON_2026-ROUND_01-RACE-CHAMPIONSHIP
   attributes:
@@ -510,7 +523,7 @@ records:
     stadium: STADIUM-CN-SH-SHANGHAI-SHANGHAI_INTERNATIONAL_CIRCUIT
   source:
     url: https://en.wikipedia.org/wiki/2026_Chinese_Grand_Prix
-    captured_on: '2026-11-13'
+    captured_on: '2026-12-13'
 - type: ContestGame
   code: MOT-F1-SEASON_2026-ROUND_02-SPRINT-CHAMPIONSHIP
   attributes:
@@ -911,7 +924,7 @@ records:
     stadium: STADIUM-CN-SH-SHANGHAI-SHANGHAI_INTERNATIONAL_CIRCUIT
   source:
     url: https://en.wikipedia.org/wiki/2026_Chinese_Grand_Prix
-    captured_on: '2026-11-13'
+    captured_on: '2026-12-13'
 - type: ContestGame
   code: MOT-F1-SEASON_2026-ROUND_02-RACE-CHAMPIONSHIP
   attributes:
@@ -1311,7 +1324,7 @@ records:
     stadium: STADIUM-JP-24-SUZUKA-SUZUKA_CIRCUIT
   source:
     url: https://en.wikipedia.org/wiki/2026_Japanese_Grand_Prix
-    captured_on: '2026-11-13'
+    captured_on: '2026-12-13'
 - type: ContestGame
   code: MOT-F1-SEASON_2026-ROUND_03-RACE-CHAMPIONSHIP
   attributes:
@@ -1711,7 +1724,7 @@ records:
     stadium: STADIUM-US-FL-MIAMI-MIAMI_INTERNATIONAL_AUTODROME
   source:
     url: https://en.wikipedia.org/wiki/2026_Miami_Grand_Prix
-    captured_on: '2026-11-13'
+    captured_on: '2026-12-13'
 - type: ContestGame
   code: MOT-F1-SEASON_2026-ROUND_04-SPRINT-CHAMPIONSHIP
   attributes:
@@ -2112,7 +2125,7 @@ records:
     stadium: STADIUM-US-FL-MIAMI-MIAMI_INTERNATIONAL_AUTODROME
   source:
     url: https://en.wikipedia.org/wiki/2026_Miami_Grand_Prix
-    captured_on: '2026-11-13'
+    captured_on: '2026-12-13'
 - type: ContestGame
   code: MOT-F1-SEASON_2026-ROUND_04-RACE-CHAMPIONSHIP
   attributes:
@@ -2512,7 +2525,7 @@ records:
     stadium: STADIUM-CA-QC-MONTREAL-CIRCUIT_GILLES_VILLENEUVE
   source:
     url: https://en.wikipedia.org/wiki/2026_Canadian_Grand_Prix
-    captured_on: '2026-11-13'
+    captured_on: '2026-12-13'
 - type: ContestGame
   code: MOT-F1-SEASON_2026-ROUND_05-SPRINT-CHAMPIONSHIP
   attributes:
@@ -2913,7 +2926,7 @@ records:
     stadium: STADIUM-CA-QC-MONTREAL-CIRCUIT_GILLES_VILLENEUVE
   source:
     url: https://en.wikipedia.org/wiki/2026_Canadian_Grand_Prix
-    captured_on: '2026-11-13'
+    captured_on: '2026-12-13'
 - type: ContestGame
   code: MOT-F1-SEASON_2026-ROUND_05-RACE-CHAMPIONSHIP
   attributes:
@@ -3313,7 +3326,7 @@ records:
     stadium: STADIUM-MC-MC-MONTE_CARLO-CIRCUIT_DE_MONACO
   source:
     url: https://en.wikipedia.org/wiki/2026_Monaco_Grand_Prix
-    captured_on: '2026-11-13'
+    captured_on: '2026-12-13'
 - type: ContestGame
   code: MOT-F1-SEASON_2026-ROUND_06-RACE-CHAMPIONSHIP
   attributes:
@@ -3713,7 +3726,7 @@ records:
     stadium: STADIUM-ES-CT-BARCELONA-CIRCUIT_DE_BARCELONA_CATALUNYA
   source:
     url: https://en.wikipedia.org/wiki/2026_Barcelona-Catalunya
-    captured_on: '2026-11-13'
+    captured_on: '2026-12-13'
 - type: ContestGame
   code: MOT-F1-SEASON_2026-ROUND_07-RACE-CHAMPIONSHIP
   attributes:
@@ -4113,7 +4126,7 @@ records:
     stadium: STADIUM-AT-6-SPIELBERG-RED_BULL_RING
   source:
     url: https://en.wikipedia.org/wiki/2026_Austrian_Grand_Prix
-    captured_on: '2026-11-13'
+    captured_on: '2026-12-13'
 - type: ContestGame
   code: MOT-F1-SEASON_2026-ROUND_08-RACE-CHAMPIONSHIP
   attributes:
@@ -4513,7 +4526,7 @@ records:
     stadium: STADIUM-GB-ENG-SILVERSTONE-SILVERSTONE_CIRCUIT
   source:
     url: https://en.wikipedia.org/wiki/2026_British_Grand_Prix
-    captured_on: '2026-11-13'
+    captured_on: '2026-12-13'
 - type: ContestGame
   code: MOT-F1-SEASON_2026-ROUND_09-SPRINT-CHAMPIONSHIP
   attributes:
@@ -4914,7 +4927,7 @@ records:
     stadium: STADIUM-GB-ENG-SILVERSTONE-SILVERSTONE_CIRCUIT
   source:
     url: https://en.wikipedia.org/wiki/2026_British_Grand_Prix
-    captured_on: '2026-11-13'
+    captured_on: '2026-12-13'
 - type: ContestGame
   code: MOT-F1-SEASON_2026-ROUND_09-RACE-CHAMPIONSHIP
   attributes:
@@ -5314,7 +5327,7 @@ records:
     stadium: STADIUM-BE-WAL-SPA-CIRCUIT_DE_SPA_FRANCORCHAMPS
   source:
     url: https://en.wikipedia.org/wiki/2026_Belgian_Grand_Prix
-    captured_on: '2026-11-13'
+    captured_on: '2026-12-13'
 - type: ContestGame
   code: MOT-F1-SEASON_2026-ROUND_10-RACE-CHAMPIONSHIP
   attributes:
@@ -5714,7 +5727,7 @@ records:
     stadium: STADIUM-HU-BU-BUDAPEST-HUNGARORING
   source:
     url: https://en.wikipedia.org/wiki/2026_Hungarian_Grand_Prix
-    captured_on: '2026-11-13'
+    captured_on: '2026-12-13'
 - type: ContestGame
   code: MOT-F1-SEASON_2026-ROUND_11-RACE-CHAMPIONSHIP
   attributes:
@@ -6114,7 +6127,7 @@ records:
     stadium: STADIUM-NL-NH-ZANDVOORT-CIRCUIT_PARK_ZANDVOORT
   source:
     url: https://en.wikipedia.org/wiki/2026_Dutch_Grand_Prix
-    captured_on: '2026-11-13'
+    captured_on: '2026-12-13'
 - type: ContestGame
   code: MOT-F1-SEASON_2026-ROUND_12-SPRINT-CHAMPIONSHIP
   attributes:
@@ -6515,7 +6528,7 @@ records:
     stadium: STADIUM-NL-NH-ZANDVOORT-CIRCUIT_PARK_ZANDVOORT
   source:
     url: https://en.wikipedia.org/wiki/2026_Dutch_Grand_Prix
-    captured_on: '2026-11-13'
+    captured_on: '2026-12-13'
 - type: ContestGame
   code: MOT-F1-SEASON_2026-ROUND_12-RACE-CHAMPIONSHIP
   attributes:
@@ -6915,7 +6928,7 @@ records:
     stadium: STADIUM-IT-25-MONZA-AUTODROMO_NAZIONALE_DI_MONZA
   source:
     url: https://en.wikipedia.org/wiki/2026_Italian_Grand_Prix
-    captured_on: '2026-11-13'
+    captured_on: '2026-12-13'
 - type: ContestGame
   code: MOT-F1-SEASON_2026-ROUND_13-RACE-CHAMPIONSHIP
   attributes:
@@ -7315,7 +7328,7 @@ records:
     stadium: STADIUM-ES-MD-MADRID-MADRING
   source:
     url: https://en.wikipedia.org/wiki/2026_Spanish_Grand_Prix
-    captured_on: '2026-11-13'
+    captured_on: '2026-12-13'
 - type: ContestGame
   code: MOT-F1-SEASON_2026-ROUND_14-RACE-CHAMPIONSHIP
   attributes:
@@ -7715,7 +7728,7 @@ records:
     stadium: STADIUM-AZ-BA-BAKU-BAKU_CITY_CIRCUIT
   source:
     url: https://en.wikipedia.org/wiki/2026_Azerbaijan_Grand_Prix
-    captured_on: '2026-11-13'
+    captured_on: '2026-12-13'
 - type: ContestGame
   code: MOT-F1-SEASON_2026-ROUND_15-RACE-CHAMPIONSHIP
   attributes:
@@ -8115,7 +8128,7 @@ records:
     stadium: STADIUM-MY-14-KUALA_LUMPUR-SEPANG_INTERNATIONAL_CIRCUIT
   source:
     url: https://en.wikipedia.org/wiki/2026_Bahrain_Grand_Prix
-    captured_on: '2026-11-13'
+    captured_on: '2026-12-13'
 - type: ContestGame
   code: MOT-F1-SEASON_2026-ROUND_16-RACE-CHAMPIONSHIP
   attributes:
@@ -8515,7 +8528,7 @@ records:
     stadium: STADIUM-SG-01-MARINA_BAY-MARINA_BAY_STREET_CIRCUIT
   source:
     url: https://en.wikipedia.org/wiki/2026_Singapore_Grand_Prix
-    captured_on: '2026-11-13'
+    captured_on: '2026-12-13'
 - type: ContestGame
   code: MOT-F1-SEASON_2026-ROUND_17-SPRINT-CHAMPIONSHIP
   attributes:
@@ -8916,7 +8929,7 @@ records:
     stadium: STADIUM-SG-01-MARINA_BAY-MARINA_BAY_STREET_CIRCUIT
   source:
     url: https://en.wikipedia.org/wiki/2026_Singapore_Grand_Prix
-    captured_on: '2026-11-13'
+    captured_on: '2026-12-13'
 - type: ContestGame
   code: MOT-F1-SEASON_2026-ROUND_17-RACE-CHAMPIONSHIP
   attributes:
@@ -9316,7 +9329,7 @@ records:
     stadium: STADIUM-US-TX-AUSTIN-CIRCUIT_OF_THE_AMERICAS
   source:
     url: https://en.wikipedia.org/wiki/2026_United_States_Grand_Prix
-    captured_on: '2026-11-13'
+    captured_on: '2026-12-13'
 - type: ContestGame
   code: MOT-F1-SEASON_2026-ROUND_18-RACE-CHAMPIONSHIP
   attributes:
@@ -9716,7 +9729,7 @@ records:
     stadium: STADIUM-MX-CMX-MEXICO_CITY-AUTODROMO_HERMANOS_RODRIGUEZ
   source:
     url: https://en.wikipedia.org/wiki/2026_Mexico_City_Grand_Prix
-    captured_on: '2026-11-13'
+    captured_on: '2026-12-13'
 - type: ContestGame
   code: MOT-F1-SEASON_2026-ROUND_19-RACE-CHAMPIONSHIP
   attributes:
@@ -10116,7 +10129,7 @@ records:
     stadium: STADIUM-BR-SP-SAO_PAULO-AUTODROMO_JOSE_CARLOS_PACE
   source:
     url: https://en.wikipedia.org/wiki/2026_Brazilian_Grand_Prix
-    captured_on: '2026-11-13'
+    captured_on: '2026-12-13'
 - type: ContestGame
   code: MOT-F1-SEASON_2026-ROUND_20-RACE-CHAMPIONSHIP
   attributes:
@@ -10516,7 +10529,7 @@ records:
     stadium: STADIUM-US-NV-LAS_VEGAS-LAS_VEGAS_STRIP_STREET_CIRCUIT
   source:
     url: https://en.wikipedia.org/wiki/2026_Las_Vegas_Grand_Prix
-    captured_on: '2026-11-13'
+    captured_on: '2026-12-13'
 - type: ContestGame
   code: MOT-F1-SEASON_2026-ROUND_21-RACE-CHAMPIONSHIP
   attributes:
@@ -10525,6 +10538,380 @@ records:
   references:
     contest: MOT-F1-SEASON_2026-CHAMPIONSHIP
     game: MOT-F1-SEASON_2026-ROUND_21-RACE
+- type: Contestant
+  code: MOT-F1-SEASON_2026-ROUND_21-RACE-TEAM-ALPINE
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_2026-ROUND_21-RACE
+    campaign: MOT-F1-SEASON_2026-TEAM-ALPINE
+- type: Contestant
+  code: MOT-F1-SEASON_2026-ROUND_21-RACE-TEAM-ASTON_MARTIN
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_2026-ROUND_21-RACE
+    campaign: MOT-F1-SEASON_2026-TEAM-ASTON_MARTIN
+- type: Contestant
+  code: MOT-F1-SEASON_2026-ROUND_21-RACE-TEAM-AUDI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_2026-ROUND_21-RACE
+    campaign: MOT-F1-SEASON_2026-TEAM-AUDI
+- type: Contestant
+  code: MOT-F1-SEASON_2026-ROUND_21-RACE-TEAM-CADILLAC
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_2026-ROUND_21-RACE
+    campaign: MOT-F1-SEASON_2026-TEAM-CADILLAC
+- type: Contestant
+  code: MOT-F1-SEASON_2026-ROUND_21-RACE-TEAM-FERRARI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_2026-ROUND_21-RACE
+    campaign: MOT-F1-SEASON_2026-TEAM-FERRARI
+- type: Contestant
+  code: MOT-F1-SEASON_2026-ROUND_21-RACE-TEAM-HAAS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_2026-ROUND_21-RACE
+    campaign: MOT-F1-SEASON_2026-TEAM-HAAS
+- type: Contestant
+  code: MOT-F1-SEASON_2026-ROUND_21-RACE-TEAM-MCLAREN
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_2026-ROUND_21-RACE
+    campaign: MOT-F1-SEASON_2026-TEAM-MCLAREN
+- type: Contestant
+  code: MOT-F1-SEASON_2026-ROUND_21-RACE-TEAM-MERCEDES
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_2026-ROUND_21-RACE
+    campaign: MOT-F1-SEASON_2026-TEAM-MERCEDES
+- type: Contestant
+  code: MOT-F1-SEASON_2026-ROUND_21-RACE-TEAM-RB
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_2026-ROUND_21-RACE
+    campaign: MOT-F1-SEASON_2026-TEAM-RB
+- type: Contestant
+  code: MOT-F1-SEASON_2026-ROUND_21-RACE-TEAM-RED_BULL
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_2026-ROUND_21-RACE
+    campaign: MOT-F1-SEASON_2026-TEAM-RED_BULL
+- type: Contestant
+  code: MOT-F1-SEASON_2026-ROUND_21-RACE-TEAM-WILLIAMS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_2026-ROUND_21-RACE
+    campaign: MOT-F1-SEASON_2026-TEAM-WILLIAMS
+- type: Appearance
+  code: MOT-F1-SEASON_2026-ROUND_21-RACE-PLAYER-VERSTAPPEN_MAX
+  attributes:
+    jersey_number: '3'
+    statistics:
+      finish_position: 1
+      position_text: '1'
+      grid: 1
+      laps: 50
+      points: 25
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-VERSTAPPEN_MAX
+    contestant: MOT-F1-SEASON_2026-ROUND_21-RACE-TEAM-RED_BULL
+- type: Appearance
+  code: MOT-F1-SEASON_2026-ROUND_21-RACE-PLAYER-NORRIS_LANDO
+  attributes:
+    jersey_number: '1'
+    statistics:
+      finish_position: 2
+      position_text: '2'
+      grid: 3
+      laps: 50
+      points: 18
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-NORRIS_LANDO
+    contestant: MOT-F1-SEASON_2026-ROUND_21-RACE-TEAM-MCLAREN
+- type: Appearance
+  code: MOT-F1-SEASON_2026-ROUND_21-RACE-PLAYER-PIASTRI_OSCAR
+  attributes:
+    jersey_number: '81'
+    statistics:
+      finish_position: 3
+      position_text: '3'
+      grid: 17
+      laps: 50
+      points: 15
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-PIASTRI_OSCAR
+    contestant: MOT-F1-SEASON_2026-ROUND_21-RACE-TEAM-MCLAREN
+- type: Appearance
+  code: MOT-F1-SEASON_2026-ROUND_21-RACE-PLAYER-ANTONELLI_ANDREA_KIMI
+  attributes:
+    jersey_number: '12'
+    statistics:
+      finish_position: 4
+      position_text: '4'
+      grid: 6
+      laps: 50
+      points: 12
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-ANTONELLI_ANDREA_KIMI
+    contestant: MOT-F1-SEASON_2026-ROUND_21-RACE-TEAM-MERCEDES
+- type: Appearance
+  code: MOT-F1-SEASON_2026-ROUND_21-RACE-PLAYER-GASLY_PIERRE
+  attributes:
+    jersey_number: '10'
+    statistics:
+      finish_position: 5
+      position_text: '5'
+      grid: 8
+      laps: 50
+      points: 10
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-GASLY_PIERRE
+    contestant: MOT-F1-SEASON_2026-ROUND_21-RACE-TEAM-ALPINE
+- type: Appearance
+  code: MOT-F1-SEASON_2026-ROUND_21-RACE-PLAYER-COLAPINTO_FRANCO
+  attributes:
+    jersey_number: '43'
+    statistics:
+      finish_position: 6
+      position_text: '6'
+      grid: 9
+      laps: 50
+      points: 8
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-COLAPINTO_FRANCO
+    contestant: MOT-F1-SEASON_2026-ROUND_21-RACE-TEAM-ALPINE
+- type: Appearance
+  code: MOT-F1-SEASON_2026-ROUND_21-RACE-PLAYER-HAMILTON_LEWIS
+  attributes:
+    jersey_number: '44'
+    statistics:
+      finish_position: 7
+      position_text: '7'
+      grid: 11
+      laps: 50
+      points: 6
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-HAMILTON_LEWIS
+    contestant: MOT-F1-SEASON_2026-ROUND_21-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_2026-ROUND_21-RACE-PLAYER-SAINZ_CARLOS
+  attributes:
+    jersey_number: '55'
+    statistics:
+      finish_position: 8
+      position_text: '8'
+      grid: 20
+      laps: 50
+      points: 4
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-SAINZ_CARLOS
+    contestant: MOT-F1-SEASON_2026-ROUND_21-RACE-TEAM-WILLIAMS
+- type: Appearance
+  code: MOT-F1-SEASON_2026-ROUND_21-RACE-PLAYER-RUSSELL_GEORGE
+  attributes:
+    jersey_number: '63'
+    statistics:
+      finish_position: 9
+      position_text: '9'
+      grid: 2
+      laps: 50
+      points: 2
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-RUSSELL_GEORGE
+    contestant: MOT-F1-SEASON_2026-ROUND_21-RACE-TEAM-MERCEDES
+- type: Appearance
+  code: MOT-F1-SEASON_2026-ROUND_21-RACE-PLAYER-LECLERC_CHARLES
+  attributes:
+    jersey_number: '16'
+    statistics:
+      finish_position: 10
+      position_text: '10'
+      grid: 10
+      laps: 50
+      points: 1
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-LECLERC_CHARLES
+    contestant: MOT-F1-SEASON_2026-ROUND_21-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_2026-ROUND_21-RACE-PLAYER-HULKENBERG_NICO
+  attributes:
+    jersey_number: '27'
+    statistics:
+      finish_position: 11
+      position_text: '11'
+      grid: 12
+      laps: 50
+      points: 0
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-HULKENBERG_NICO
+    contestant: MOT-F1-SEASON_2026-ROUND_21-RACE-TEAM-AUDI
+- type: Appearance
+  code: MOT-F1-SEASON_2026-ROUND_21-RACE-PLAYER-BORTOLETO_GABRIEL
+  attributes:
+    jersey_number: '5'
+    statistics:
+      finish_position: 12
+      position_text: '12'
+      grid: 13
+      laps: 50
+      points: 0
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-BORTOLETO_GABRIEL
+    contestant: MOT-F1-SEASON_2026-ROUND_21-RACE-TEAM-AUDI
+- type: Appearance
+  code: MOT-F1-SEASON_2026-ROUND_21-RACE-PLAYER-BEARMAN_OLIVER
+  attributes:
+    jersey_number: '87'
+    statistics:
+      finish_position: 13
+      position_text: '13'
+      grid: 22
+      laps: 50
+      points: 0
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-BEARMAN_OLIVER
+    contestant: MOT-F1-SEASON_2026-ROUND_21-RACE-TEAM-HAAS
+- type: Appearance
+  code: MOT-F1-SEASON_2026-ROUND_21-RACE-PLAYER-LAWSON_LIAM
+  attributes:
+    jersey_number: '30'
+    statistics:
+      finish_position: 14
+      position_text: '14'
+      grid: 7
+      laps: 50
+      points: 0
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-LAWSON_LIAM
+    contestant: MOT-F1-SEASON_2026-ROUND_21-RACE-TEAM-RB
+- type: Appearance
+  code: MOT-F1-SEASON_2026-ROUND_21-RACE-PLAYER-HADJAR_ISACK
+  attributes:
+    jersey_number: '6'
+    statistics:
+      finish_position: 15
+      position_text: '15'
+      grid: 4
+      laps: 50
+      points: 0
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-HADJAR_ISACK
+    contestant: MOT-F1-SEASON_2026-ROUND_21-RACE-TEAM-RED_BULL
+- type: Appearance
+  code: MOT-F1-SEASON_2026-ROUND_21-RACE-PLAYER-CAMARA_RAFAEL
+  attributes:
+    jersey_number: '51'
+    statistics:
+      finish_position: 16
+      position_text: '16'
+      grid: 15
+      laps: 50
+      points: 0
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-CAMARA_RAFAEL
+    contestant: MOT-F1-SEASON_2026-ROUND_21-RACE-TEAM-HAAS
+- type: Appearance
+  code: MOT-F1-SEASON_2026-ROUND_21-RACE-PLAYER-STROLL_LANCE
+  attributes:
+    jersey_number: '18'
+    statistics:
+      finish_position: 17
+      position_text: '17'
+      grid: 21
+      laps: 50
+      points: 0
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-STROLL_LANCE
+    contestant: MOT-F1-SEASON_2026-ROUND_21-RACE-TEAM-ASTON_MARTIN
+- type: Appearance
+  code: MOT-F1-SEASON_2026-ROUND_21-RACE-PLAYER-BOTTAS_VALTTERI
+  attributes:
+    jersey_number: '77'
+    statistics:
+      finish_position: 18
+      position_text: '18'
+      grid: 19
+      laps: 50
+      points: 0
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-BOTTAS_VALTTERI
+    contestant: MOT-F1-SEASON_2026-ROUND_21-RACE-TEAM-CADILLAC
+- type: Appearance
+  code: MOT-F1-SEASON_2026-ROUND_21-RACE-PLAYER-ALONSO_FERNANDO
+  attributes:
+    jersey_number: '14'
+    statistics:
+      finish_position: 19
+      position_text: '19'
+      grid: 18
+      laps: 49
+      points: 0
+      status: Retired
+  references:
+    player: MOT-F1-PLAYER-ALONSO_FERNANDO
+    contestant: MOT-F1-SEASON_2026-ROUND_21-RACE-TEAM-ASTON_MARTIN
+- type: Appearance
+  code: MOT-F1-SEASON_2026-ROUND_21-RACE-PLAYER-LINDBLAD_ARVID
+  attributes:
+    jersey_number: '41'
+    statistics:
+      finish_position: 20
+      position_text: R
+      grid: 5
+      laps: 19
+      points: 0
+      status: Retired
+  references:
+    player: MOT-F1-PLAYER-LINDBLAD_ARVID
+    contestant: MOT-F1-SEASON_2026-ROUND_21-RACE-TEAM-RB
+- type: Appearance
+  code: MOT-F1-SEASON_2026-ROUND_21-RACE-PLAYER-PEREZ_SERGIO
+  attributes:
+    jersey_number: '11'
+    statistics:
+      finish_position: 21
+      position_text: R
+      grid: 16
+      laps: 17
+      points: 0
+      status: Retired
+  references:
+    player: MOT-F1-PLAYER-PEREZ_SERGIO
+    contestant: MOT-F1-SEASON_2026-ROUND_21-RACE-TEAM-CADILLAC
+- type: Appearance
+  code: MOT-F1-SEASON_2026-ROUND_21-RACE-PLAYER-ALBON_ALEXANDER
+  attributes:
+    jersey_number: '23'
+    statistics:
+      finish_position: 22
+      position_text: W
+      grid: 14
+      laps: 0
+      points: 0
+      status: Did not start
+  references:
+    player: MOT-F1-PLAYER-ALBON_ALEXANDER
+    contestant: MOT-F1-SEASON_2026-ROUND_21-RACE-TEAM-WILLIAMS
 - type: Game
   code: MOT-F1-SEASON_2026-ROUND_22-RACE
   attributes:
@@ -10542,7 +10929,7 @@ records:
     stadium: STADIUM-QA-ZA-LUSAIL-LUSAIL_INTERNATIONAL_CIRCUIT
   source:
     url: https://en.wikipedia.org/wiki/2026_Qatar_Grand_Prix
-    captured_on: '2026-11-13'
+    captured_on: '2026-12-13'
 - type: ContestGame
   code: MOT-F1-SEASON_2026-ROUND_22-RACE-CHAMPIONSHIP
   attributes:
@@ -10551,6 +10938,380 @@ records:
   references:
     contest: MOT-F1-SEASON_2026-CHAMPIONSHIP
     game: MOT-F1-SEASON_2026-ROUND_22-RACE
+- type: Contestant
+  code: MOT-F1-SEASON_2026-ROUND_22-RACE-TEAM-ALPINE
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_2026-ROUND_22-RACE
+    campaign: MOT-F1-SEASON_2026-TEAM-ALPINE
+- type: Contestant
+  code: MOT-F1-SEASON_2026-ROUND_22-RACE-TEAM-ASTON_MARTIN
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_2026-ROUND_22-RACE
+    campaign: MOT-F1-SEASON_2026-TEAM-ASTON_MARTIN
+- type: Contestant
+  code: MOT-F1-SEASON_2026-ROUND_22-RACE-TEAM-AUDI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_2026-ROUND_22-RACE
+    campaign: MOT-F1-SEASON_2026-TEAM-AUDI
+- type: Contestant
+  code: MOT-F1-SEASON_2026-ROUND_22-RACE-TEAM-CADILLAC
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_2026-ROUND_22-RACE
+    campaign: MOT-F1-SEASON_2026-TEAM-CADILLAC
+- type: Contestant
+  code: MOT-F1-SEASON_2026-ROUND_22-RACE-TEAM-FERRARI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_2026-ROUND_22-RACE
+    campaign: MOT-F1-SEASON_2026-TEAM-FERRARI
+- type: Contestant
+  code: MOT-F1-SEASON_2026-ROUND_22-RACE-TEAM-HAAS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_2026-ROUND_22-RACE
+    campaign: MOT-F1-SEASON_2026-TEAM-HAAS
+- type: Contestant
+  code: MOT-F1-SEASON_2026-ROUND_22-RACE-TEAM-MCLAREN
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_2026-ROUND_22-RACE
+    campaign: MOT-F1-SEASON_2026-TEAM-MCLAREN
+- type: Contestant
+  code: MOT-F1-SEASON_2026-ROUND_22-RACE-TEAM-MERCEDES
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_2026-ROUND_22-RACE
+    campaign: MOT-F1-SEASON_2026-TEAM-MERCEDES
+- type: Contestant
+  code: MOT-F1-SEASON_2026-ROUND_22-RACE-TEAM-RB
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_2026-ROUND_22-RACE
+    campaign: MOT-F1-SEASON_2026-TEAM-RB
+- type: Contestant
+  code: MOT-F1-SEASON_2026-ROUND_22-RACE-TEAM-RED_BULL
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_2026-ROUND_22-RACE
+    campaign: MOT-F1-SEASON_2026-TEAM-RED_BULL
+- type: Contestant
+  code: MOT-F1-SEASON_2026-ROUND_22-RACE-TEAM-WILLIAMS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_2026-ROUND_22-RACE
+    campaign: MOT-F1-SEASON_2026-TEAM-WILLIAMS
+- type: Appearance
+  code: MOT-F1-SEASON_2026-ROUND_22-RACE-PLAYER-ANTONELLI_ANDREA_KIMI
+  attributes:
+    jersey_number: '12'
+    statistics:
+      finish_position: 1
+      position_text: '1'
+      grid: 2
+      laps: 57
+      points: 25
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-ANTONELLI_ANDREA_KIMI
+    contestant: MOT-F1-SEASON_2026-ROUND_22-RACE-TEAM-MERCEDES
+- type: Appearance
+  code: MOT-F1-SEASON_2026-ROUND_22-RACE-PLAYER-RUSSELL_GEORGE
+  attributes:
+    jersey_number: '63'
+    statistics:
+      finish_position: 2
+      position_text: '2'
+      grid: 1
+      laps: 57
+      points: 18
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-RUSSELL_GEORGE
+    contestant: MOT-F1-SEASON_2026-ROUND_22-RACE-TEAM-MERCEDES
+- type: Appearance
+  code: MOT-F1-SEASON_2026-ROUND_22-RACE-PLAYER-PIASTRI_OSCAR
+  attributes:
+    jersey_number: '81'
+    statistics:
+      finish_position: 3
+      position_text: '3'
+      grid: 4
+      laps: 57
+      points: 15
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-PIASTRI_OSCAR
+    contestant: MOT-F1-SEASON_2026-ROUND_22-RACE-TEAM-MCLAREN
+- type: Appearance
+  code: MOT-F1-SEASON_2026-ROUND_22-RACE-PLAYER-VERSTAPPEN_MAX
+  attributes:
+    jersey_number: '3'
+    statistics:
+      finish_position: 4
+      position_text: '4'
+      grid: 6
+      laps: 57
+      points: 12
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-VERSTAPPEN_MAX
+    contestant: MOT-F1-SEASON_2026-ROUND_22-RACE-TEAM-RED_BULL
+- type: Appearance
+  code: MOT-F1-SEASON_2026-ROUND_22-RACE-PLAYER-NORRIS_LANDO
+  attributes:
+    jersey_number: '1'
+    statistics:
+      finish_position: 5
+      position_text: '5'
+      grid: 3
+      laps: 57
+      points: 10
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-NORRIS_LANDO
+    contestant: MOT-F1-SEASON_2026-ROUND_22-RACE-TEAM-MCLAREN
+- type: Appearance
+  code: MOT-F1-SEASON_2026-ROUND_22-RACE-PLAYER-HAMILTON_LEWIS
+  attributes:
+    jersey_number: '44'
+    statistics:
+      finish_position: 6
+      position_text: '6'
+      grid: 9
+      laps: 57
+      points: 8
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-HAMILTON_LEWIS
+    contestant: MOT-F1-SEASON_2026-ROUND_22-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_2026-ROUND_22-RACE-PLAYER-LECLERC_CHARLES
+  attributes:
+    jersey_number: '16'
+    statistics:
+      finish_position: 7
+      position_text: '7'
+      grid: 7
+      laps: 57
+      points: 6
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-LECLERC_CHARLES
+    contestant: MOT-F1-SEASON_2026-ROUND_22-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_2026-ROUND_22-RACE-PLAYER-HADJAR_ISACK
+  attributes:
+    jersey_number: '6'
+    statistics:
+      finish_position: 8
+      position_text: '8'
+      grid: 5
+      laps: 57
+      points: 4
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-HADJAR_ISACK
+    contestant: MOT-F1-SEASON_2026-ROUND_22-RACE-TEAM-RED_BULL
+- type: Appearance
+  code: MOT-F1-SEASON_2026-ROUND_22-RACE-PLAYER-LAWSON_LIAM
+  attributes:
+    jersey_number: '30'
+    statistics:
+      finish_position: 9
+      position_text: '9'
+      grid: 10
+      laps: 56
+      points: 2
+      status: Lapped
+  references:
+    player: MOT-F1-PLAYER-LAWSON_LIAM
+    contestant: MOT-F1-SEASON_2026-ROUND_22-RACE-TEAM-RB
+- type: Appearance
+  code: MOT-F1-SEASON_2026-ROUND_22-RACE-PLAYER-BORTOLETO_GABRIEL
+  attributes:
+    jersey_number: '5'
+    statistics:
+      finish_position: 10
+      position_text: '10'
+      grid: 13
+      laps: 56
+      points: 1
+      status: Lapped
+  references:
+    player: MOT-F1-PLAYER-BORTOLETO_GABRIEL
+    contestant: MOT-F1-SEASON_2026-ROUND_22-RACE-TEAM-AUDI
+- type: Appearance
+  code: MOT-F1-SEASON_2026-ROUND_22-RACE-PLAYER-BEARMAN_OLIVER
+  attributes:
+    jersey_number: '87'
+    statistics:
+      finish_position: 11
+      position_text: '11'
+      grid: 11
+      laps: 56
+      points: 0
+      status: Lapped
+  references:
+    player: MOT-F1-PLAYER-BEARMAN_OLIVER
+    contestant: MOT-F1-SEASON_2026-ROUND_22-RACE-TEAM-HAAS
+- type: Appearance
+  code: MOT-F1-SEASON_2026-ROUND_22-RACE-PLAYER-HULKENBERG_NICO
+  attributes:
+    jersey_number: '27'
+    statistics:
+      finish_position: 12
+      position_text: '12'
+      grid: 15
+      laps: 56
+      points: 0
+      status: Lapped
+  references:
+    player: MOT-F1-PLAYER-HULKENBERG_NICO
+    contestant: MOT-F1-SEASON_2026-ROUND_22-RACE-TEAM-AUDI
+- type: Appearance
+  code: MOT-F1-SEASON_2026-ROUND_22-RACE-PLAYER-COLAPINTO_FRANCO
+  attributes:
+    jersey_number: '43'
+    statistics:
+      finish_position: 13
+      position_text: '13'
+      grid: 14
+      laps: 56
+      points: 0
+      status: Lapped
+  references:
+    player: MOT-F1-PLAYER-COLAPINTO_FRANCO
+    contestant: MOT-F1-SEASON_2026-ROUND_22-RACE-TEAM-ALPINE
+- type: Appearance
+  code: MOT-F1-SEASON_2026-ROUND_22-RACE-PLAYER-GASLY_PIERRE
+  attributes:
+    jersey_number: '10'
+    statistics:
+      finish_position: 14
+      position_text: '14'
+      grid: 12
+      laps: 56
+      points: 0
+      status: Lapped
+  references:
+    player: MOT-F1-PLAYER-GASLY_PIERRE
+    contestant: MOT-F1-SEASON_2026-ROUND_22-RACE-TEAM-ALPINE
+- type: Appearance
+  code: MOT-F1-SEASON_2026-ROUND_22-RACE-PLAYER-SAINZ_CARLOS
+  attributes:
+    jersey_number: '55'
+    statistics:
+      finish_position: 15
+      position_text: '15'
+      grid: 16
+      laps: 56
+      points: 0
+      status: Lapped
+  references:
+    player: MOT-F1-PLAYER-SAINZ_CARLOS
+    contestant: MOT-F1-SEASON_2026-ROUND_22-RACE-TEAM-WILLIAMS
+- type: Appearance
+  code: MOT-F1-SEASON_2026-ROUND_22-RACE-PLAYER-CAMARA_RAFAEL
+  attributes:
+    jersey_number: '51'
+    statistics:
+      finish_position: 16
+      position_text: '16'
+      grid: 18
+      laps: 56
+      points: 0
+      status: Lapped
+  references:
+    player: MOT-F1-PLAYER-CAMARA_RAFAEL
+    contestant: MOT-F1-SEASON_2026-ROUND_22-RACE-TEAM-HAAS
+- type: Appearance
+  code: MOT-F1-SEASON_2026-ROUND_22-RACE-PLAYER-ALBON_ALEXANDER
+  attributes:
+    jersey_number: '23'
+    statistics:
+      finish_position: 17
+      position_text: '17'
+      grid: 17
+      laps: 55
+      points: 0
+      status: Lapped
+  references:
+    player: MOT-F1-PLAYER-ALBON_ALEXANDER
+    contestant: MOT-F1-SEASON_2026-ROUND_22-RACE-TEAM-WILLIAMS
+- type: Appearance
+  code: MOT-F1-SEASON_2026-ROUND_22-RACE-PLAYER-PEREZ_SERGIO
+  attributes:
+    jersey_number: '11'
+    statistics:
+      finish_position: 18
+      position_text: '18'
+      grid: 22
+      laps: 55
+      points: 0
+      status: Lapped
+  references:
+    player: MOT-F1-PLAYER-PEREZ_SERGIO
+    contestant: MOT-F1-SEASON_2026-ROUND_22-RACE-TEAM-CADILLAC
+- type: Appearance
+  code: MOT-F1-SEASON_2026-ROUND_22-RACE-PLAYER-BOTTAS_VALTTERI
+  attributes:
+    jersey_number: '77'
+    statistics:
+      finish_position: 19
+      position_text: '19'
+      grid: 21
+      laps: 54
+      points: 0
+      status: Lapped
+  references:
+    player: MOT-F1-PLAYER-BOTTAS_VALTTERI
+    contestant: MOT-F1-SEASON_2026-ROUND_22-RACE-TEAM-CADILLAC
+- type: Appearance
+  code: MOT-F1-SEASON_2026-ROUND_22-RACE-PLAYER-ALONSO_FERNANDO
+  attributes:
+    jersey_number: '14'
+    statistics:
+      finish_position: 20
+      position_text: R
+      grid: 19
+      laps: 34
+      points: 0
+      status: Retired
+  references:
+    player: MOT-F1-PLAYER-ALONSO_FERNANDO
+    contestant: MOT-F1-SEASON_2026-ROUND_22-RACE-TEAM-ASTON_MARTIN
+- type: Appearance
+  code: MOT-F1-SEASON_2026-ROUND_22-RACE-PLAYER-STROLL_LANCE
+  attributes:
+    jersey_number: '18'
+    statistics:
+      finish_position: 21
+      position_text: R
+      grid: 20
+      laps: 25
+      points: 0
+      status: Retired
+  references:
+    player: MOT-F1-PLAYER-STROLL_LANCE
+    contestant: MOT-F1-SEASON_2026-ROUND_22-RACE-TEAM-ASTON_MARTIN
+- type: Appearance
+  code: MOT-F1-SEASON_2026-ROUND_22-RACE-PLAYER-LINDBLAD_ARVID
+  attributes:
+    jersey_number: '41'
+    statistics:
+      finish_position: 22
+      position_text: R
+      grid: 8
+      laps: 12
+      points: 0
+      status: Retired
+  references:
+    player: MOT-F1-PLAYER-LINDBLAD_ARVID
+    contestant: MOT-F1-SEASON_2026-ROUND_22-RACE-TEAM-RB
 - type: Game
   code: MOT-F1-SEASON_2026-ROUND_23-RACE
   attributes:
@@ -10568,7 +11329,7 @@ records:
     stadium: STADIUM-AE-AZ-ABU_DHABI-YAS_MARINA_CIRCUIT
   source:
     url: https://en.wikipedia.org/wiki/2026_Abu_Dhabi_Grand_Prix
-    captured_on: '2026-11-13'
+    captured_on: '2026-12-13'
 - type: ContestGame
   code: MOT-F1-SEASON_2026-ROUND_23-RACE-CHAMPIONSHIP
   attributes:
@@ -10577,3 +11338,405 @@ records:
   references:
     contest: MOT-F1-SEASON_2026-CHAMPIONSHIP
     game: MOT-F1-SEASON_2026-ROUND_23-RACE
+- type: Contestant
+  code: MOT-F1-SEASON_2026-ROUND_23-RACE-TEAM-ALPINE
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_2026-ROUND_23-RACE
+    campaign: MOT-F1-SEASON_2026-TEAM-ALPINE
+- type: Contestant
+  code: MOT-F1-SEASON_2026-ROUND_23-RACE-TEAM-ASTON_MARTIN
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_2026-ROUND_23-RACE
+    campaign: MOT-F1-SEASON_2026-TEAM-ASTON_MARTIN
+- type: Contestant
+  code: MOT-F1-SEASON_2026-ROUND_23-RACE-TEAM-AUDI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_2026-ROUND_23-RACE
+    campaign: MOT-F1-SEASON_2026-TEAM-AUDI
+- type: Contestant
+  code: MOT-F1-SEASON_2026-ROUND_23-RACE-TEAM-CADILLAC
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_2026-ROUND_23-RACE
+    campaign: MOT-F1-SEASON_2026-TEAM-CADILLAC
+- type: Contestant
+  code: MOT-F1-SEASON_2026-ROUND_23-RACE-TEAM-FERRARI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_2026-ROUND_23-RACE
+    campaign: MOT-F1-SEASON_2026-TEAM-FERRARI
+- type: Contestant
+  code: MOT-F1-SEASON_2026-ROUND_23-RACE-TEAM-HAAS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_2026-ROUND_23-RACE
+    campaign: MOT-F1-SEASON_2026-TEAM-HAAS
+- type: Contestant
+  code: MOT-F1-SEASON_2026-ROUND_23-RACE-TEAM-MCLAREN
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_2026-ROUND_23-RACE
+    campaign: MOT-F1-SEASON_2026-TEAM-MCLAREN
+- type: Contestant
+  code: MOT-F1-SEASON_2026-ROUND_23-RACE-TEAM-MERCEDES
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_2026-ROUND_23-RACE
+    campaign: MOT-F1-SEASON_2026-TEAM-MERCEDES
+- type: Contestant
+  code: MOT-F1-SEASON_2026-ROUND_23-RACE-TEAM-RB
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_2026-ROUND_23-RACE
+    campaign: MOT-F1-SEASON_2026-TEAM-RB
+- type: Contestant
+  code: MOT-F1-SEASON_2026-ROUND_23-RACE-TEAM-RED_BULL
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_2026-ROUND_23-RACE
+    campaign: MOT-F1-SEASON_2026-TEAM-RED_BULL
+- type: Contestant
+  code: MOT-F1-SEASON_2026-ROUND_23-RACE-TEAM-WILLIAMS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_2026-ROUND_23-RACE
+    campaign: MOT-F1-SEASON_2026-TEAM-WILLIAMS
+- type: Appearance
+  code: MOT-F1-SEASON_2026-ROUND_23-RACE-PLAYER-VERSTAPPEN_MAX
+  attributes:
+    jersey_number: '3'
+    statistics:
+      finish_position: 1
+      position_text: '1'
+      grid: 4
+      laps: 58
+      points: 25
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-VERSTAPPEN_MAX
+    contestant: MOT-F1-SEASON_2026-ROUND_23-RACE-TEAM-RED_BULL
+- type: Appearance
+  code: MOT-F1-SEASON_2026-ROUND_23-RACE-PLAYER-PIASTRI_OSCAR
+  attributes:
+    jersey_number: '81'
+    statistics:
+      finish_position: 2
+      position_text: '2'
+      grid: 5
+      laps: 58
+      points: 18
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-PIASTRI_OSCAR
+    contestant: MOT-F1-SEASON_2026-ROUND_23-RACE-TEAM-MCLAREN
+- type: Appearance
+  code: MOT-F1-SEASON_2026-ROUND_23-RACE-PLAYER-ANTONELLI_ANDREA_KIMI
+  attributes:
+    jersey_number: '12'
+    statistics:
+      finish_position: 3
+      position_text: '3'
+      grid: 2
+      laps: 58
+      points: 15
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-ANTONELLI_ANDREA_KIMI
+    contestant: MOT-F1-SEASON_2026-ROUND_23-RACE-TEAM-MERCEDES
+- type: Appearance
+  code: MOT-F1-SEASON_2026-ROUND_23-RACE-PLAYER-RUSSELL_GEORGE
+  attributes:
+    jersey_number: '63'
+    statistics:
+      finish_position: 4
+      position_text: '4'
+      grid: 3
+      laps: 58
+      points: 12
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-RUSSELL_GEORGE
+    contestant: MOT-F1-SEASON_2026-ROUND_23-RACE-TEAM-MERCEDES
+- type: Appearance
+  code: MOT-F1-SEASON_2026-ROUND_23-RACE-PLAYER-NORRIS_LANDO
+  attributes:
+    jersey_number: '1'
+    statistics:
+      finish_position: 5
+      position_text: '5'
+      grid: 7
+      laps: 58
+      points: 10
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-NORRIS_LANDO
+    contestant: MOT-F1-SEASON_2026-ROUND_23-RACE-TEAM-MCLAREN
+- type: Appearance
+  code: MOT-F1-SEASON_2026-ROUND_23-RACE-PLAYER-HAMILTON_LEWIS
+  attributes:
+    jersey_number: '44'
+    statistics:
+      finish_position: 6
+      position_text: '6'
+      grid: 6
+      laps: 58
+      points: 8
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-HAMILTON_LEWIS
+    contestant: MOT-F1-SEASON_2026-ROUND_23-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_2026-ROUND_23-RACE-PLAYER-LECLERC_CHARLES
+  attributes:
+    jersey_number: '16'
+    statistics:
+      finish_position: 7
+      position_text: '7'
+      grid: 8
+      laps: 58
+      points: 6
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-LECLERC_CHARLES
+    contestant: MOT-F1-SEASON_2026-ROUND_23-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_2026-ROUND_23-RACE-PLAYER-HADJAR_ISACK
+  attributes:
+    jersey_number: '6'
+    statistics:
+      finish_position: 8
+      position_text: '8'
+      grid: 1
+      laps: 58
+      points: 4
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-HADJAR_ISACK
+    contestant: MOT-F1-SEASON_2026-ROUND_23-RACE-TEAM-RED_BULL
+- type: Appearance
+  code: MOT-F1-SEASON_2026-ROUND_23-RACE-PLAYER-GASLY_PIERRE
+  attributes:
+    jersey_number: '10'
+    statistics:
+      finish_position: 9
+      position_text: '9'
+      grid: 11
+      laps: 58
+      points: 2
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-GASLY_PIERRE
+    contestant: MOT-F1-SEASON_2026-ROUND_23-RACE-TEAM-ALPINE
+- type: Appearance
+  code: MOT-F1-SEASON_2026-ROUND_23-RACE-PLAYER-BEARMAN_OLIVER
+  attributes:
+    jersey_number: '87'
+    statistics:
+      finish_position: 10
+      position_text: '10'
+      grid: 14
+      laps: 58
+      points: 1
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-BEARMAN_OLIVER
+    contestant: MOT-F1-SEASON_2026-ROUND_23-RACE-TEAM-HAAS
+- type: Appearance
+  code: MOT-F1-SEASON_2026-ROUND_23-RACE-PLAYER-COLAPINTO_FRANCO
+  attributes:
+    jersey_number: '43'
+    statistics:
+      finish_position: 11
+      position_text: '11'
+      grid: 13
+      laps: 58
+      points: 0
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-COLAPINTO_FRANCO
+    contestant: MOT-F1-SEASON_2026-ROUND_23-RACE-TEAM-ALPINE
+- type: Appearance
+  code: MOT-F1-SEASON_2026-ROUND_23-RACE-PLAYER-HULKENBERG_NICO
+  attributes:
+    jersey_number: '27'
+    statistics:
+      finish_position: 12
+      position_text: '12'
+      grid: 12
+      laps: 58
+      points: 0
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-HULKENBERG_NICO
+    contestant: MOT-F1-SEASON_2026-ROUND_23-RACE-TEAM-AUDI
+- type: Appearance
+  code: MOT-F1-SEASON_2026-ROUND_23-RACE-PLAYER-LAWSON_LIAM
+  attributes:
+    jersey_number: '30'
+    statistics:
+      finish_position: 13
+      position_text: '13'
+      grid: 10
+      laps: 58
+      points: 0
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-LAWSON_LIAM
+    contestant: MOT-F1-SEASON_2026-ROUND_23-RACE-TEAM-RB
+- type: Appearance
+  code: MOT-F1-SEASON_2026-ROUND_23-RACE-PLAYER-SAINZ_CARLOS
+  attributes:
+    jersey_number: '55'
+    statistics:
+      finish_position: 14
+      position_text: '14'
+      grid: 15
+      laps: 57
+      points: 0
+      status: Lapped
+  references:
+    player: MOT-F1-PLAYER-SAINZ_CARLOS
+    contestant: MOT-F1-SEASON_2026-ROUND_23-RACE-TEAM-WILLIAMS
+- type: Appearance
+  code: MOT-F1-SEASON_2026-ROUND_23-RACE-PLAYER-CAMARA_RAFAEL
+  attributes:
+    jersey_number: '51'
+    statistics:
+      finish_position: 15
+      position_text: '15'
+      grid: 18
+      laps: 57
+      points: 0
+      status: Lapped
+  references:
+    player: MOT-F1-PLAYER-CAMARA_RAFAEL
+    contestant: MOT-F1-SEASON_2026-ROUND_23-RACE-TEAM-HAAS
+- type: Appearance
+  code: MOT-F1-SEASON_2026-ROUND_23-RACE-PLAYER-ALONSO_FERNANDO
+  attributes:
+    jersey_number: '14'
+    statistics:
+      finish_position: 16
+      position_text: '16'
+      grid: 19
+      laps: 57
+      points: 0
+      status: Lapped
+  references:
+    player: MOT-F1-PLAYER-ALONSO_FERNANDO
+    contestant: MOT-F1-SEASON_2026-ROUND_23-RACE-TEAM-ASTON_MARTIN
+- type: Appearance
+  code: MOT-F1-SEASON_2026-ROUND_23-RACE-PLAYER-ALBON_ALEXANDER
+  attributes:
+    jersey_number: '23'
+    statistics:
+      finish_position: 17
+      position_text: '17'
+      grid: 17
+      laps: 57
+      points: 0
+      status: Lapped
+  references:
+    player: MOT-F1-PLAYER-ALBON_ALEXANDER
+    contestant: MOT-F1-SEASON_2026-ROUND_23-RACE-TEAM-WILLIAMS
+- type: Appearance
+  code: MOT-F1-SEASON_2026-ROUND_23-RACE-PLAYER-STROLL_LANCE
+  attributes:
+    jersey_number: '18'
+    statistics:
+      finish_position: 18
+      position_text: '18'
+      grid: 20
+      laps: 57
+      points: 0
+      status: Lapped
+  references:
+    player: MOT-F1-PLAYER-STROLL_LANCE
+    contestant: MOT-F1-SEASON_2026-ROUND_23-RACE-TEAM-ASTON_MARTIN
+- type: Appearance
+  code: MOT-F1-SEASON_2026-ROUND_23-RACE-PLAYER-PEREZ_SERGIO
+  attributes:
+    jersey_number: '11'
+    statistics:
+      finish_position: 19
+      position_text: '19'
+      grid: 22
+      laps: 56
+      points: 0
+      status: Lapped
+  references:
+    player: MOT-F1-PLAYER-PEREZ_SERGIO
+    contestant: MOT-F1-SEASON_2026-ROUND_23-RACE-TEAM-CADILLAC
+- type: Appearance
+  code: MOT-F1-SEASON_2026-ROUND_23-RACE-PLAYER-BORTOLETO_GABRIEL
+  attributes:
+    jersey_number: '5'
+    statistics:
+      finish_position: 20
+      position_text: R
+      grid: 16
+      laps: 36
+      points: 0
+      status: Retired
+  references:
+    player: MOT-F1-PLAYER-BORTOLETO_GABRIEL
+    contestant: MOT-F1-SEASON_2026-ROUND_23-RACE-TEAM-AUDI
+- type: Appearance
+  code: MOT-F1-SEASON_2026-ROUND_23-RACE-PLAYER-BOTTAS_VALTTERI
+  attributes:
+    jersey_number: '77'
+    statistics:
+      finish_position: 21
+      position_text: R
+      grid: 21
+      laps: 23
+      points: 0
+      status: Retired
+  references:
+    player: MOT-F1-PLAYER-BOTTAS_VALTTERI
+    contestant: MOT-F1-SEASON_2026-ROUND_23-RACE-TEAM-CADILLAC
+- type: Appearance
+  code: MOT-F1-SEASON_2026-ROUND_23-RACE-PLAYER-LINDBLAD_ARVID
+  attributes:
+    jersey_number: '41'
+    statistics:
+      finish_position: 22
+      position_text: R
+      grid: 9
+      laps: 0
+      points: 0
+      status: Retired
+  references:
+    player: MOT-F1-PLAYER-LINDBLAD_ARVID
+    contestant: MOT-F1-SEASON_2026-ROUND_23-RACE-TEAM-RB
+- type: TitleAward
+  code: MOT-F1-SEASON_2026-CHAMPIONSHIP-DRIVERS_TITLE
+  attributes:
+    key: f1_drivers_championship
+    name: World Drivers' Championship
+    details:
+      points: 442
+      wins: 10
+  references:
+    contest: MOT-F1-SEASON_2026-CHAMPIONSHIP
+    player: MOT-F1-PLAYER-ANTONELLI_ANDREA_KIMI
+  source:
+    url: https://api.jolpi.ca/ergast/f1/2026/driverstandings.json
+    captured_on: '2026-12-13'
+- type: TitleAward
+  code: MOT-F1-SEASON_2026-CHAMPIONSHIP-CONSTRUCTORS_TITLE
+  attributes:
+    key: f1_constructors_championship
+    name: World Constructors' Championship
+    details:
+      points: 736
+      wins: 13
+  references:
+    contest: MOT-F1-SEASON_2026-CHAMPIONSHIP
+    winner: MOT-F1-SEASON_2026-CHAMPIONSHIP-TEAM-MERCEDES
+  source:
+    url: https://api.jolpi.ca/ergast/f1/2026/constructorstandings.json
+    captured_on: '2026-12-13'

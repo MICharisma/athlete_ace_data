@@ -1,6 +1,6 @@
 # Seed data batches to collect
 
-As of 2026-11-14.
+As of 2026-12-13.
 
 ## How a batch works
 
@@ -44,7 +44,7 @@ Proposal: full coverage for every season since 2000 in the oldest leagues, and s
 | UEFA Champions League | 1955–56 (as the European Cup) | 72 | 1992–93 on (35) | Complete squads 2026–27 for 36 clubs |
 | MLS | 1996 | 31 | Since founding (31) | Complete rosters 2026 |
 | WNBA | 1997 | 30 | Since founding (30) | Nothing yet |
-| Formula One | 1950 | 77 | Since founding (77); Jolpica-F1 has every season | 2026 through round 20 |
+| Formula One | 1950 | 77 | Since founding (77); Jolpica-F1 has every season | Every race, result and title for 1958, 2025 and 2026 |
 | NCAA Division I men's basketball | 1938–39 (first tournament) | 89 | Current season, adding conferences | Ivy League 2026–27 |
 | NCAA Division I women's basketball | 1981–82 (first NCAA tournament) | 46 | Current season, adding conferences | Ivy League 2026–27 |
 
@@ -69,7 +69,7 @@ These extend data already in the catalog, so each one reuses an existing source 
 
 | Batch | Source | What it adds | When |
 | --- | --- | --- | --- |
-| F1 2026 season refresh | Jolpica-F1 | Rounds 21–23, the Drivers' and Constructors' titles | After Abu Dhabi, Dec 6 |
+| F1 history by era | Jolpica-F1 (`scripts/capture_f1.rb`) | Every remaining season from 1950, with titles; each era reviews its circuits and constructor lineage first | Any time |
 | Finals MVPs and season awards | League sites | First real person-level titles for seasons in championship history | Any time |
 | Positions for all MLB and NFL rosters | 2026 coverage captures | Listed positions for every team, not just four | Any time |
 | Ivy basketball positions | Ivy 2026 capture | Positions moved out of roster details into assignments | Next Ivy rebuild |

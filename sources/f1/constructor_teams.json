@@ -1,0 +1,24 @@
+{
+  "policy": "A constructor that is renamed or changes owner while the same team keeps racing from the same base continues one Team; each season's name is the Campaign display name (skills/seed-identity). Every other Jolpica constructor ID is its own Team, MOT-F1-TEAM-{ID}. A member with from/through applies only in those seasons, for a Jolpica ID that also names a different team in other eras; such IDs are not Team aliases. Lineages not listed here have not been reviewed yet.",
+  "teams": {
+    "MOT-F1-TEAM-AUDI": {
+      "name": "Audi",
+      "source": "https://en.wikipedia.org/wiki/Sauber_Motorsport",
+      "members": [
+        { "constructor_id": "sauber" },
+        { "constructor_id": "bmw_sauber" },
+        { "constructor_id": "alfa", "from": 2019, "through": 2023 },
+        { "constructor_id": "audi" }
+      ]
+    },
+    "MOT-F1-TEAM-RB": {
+      "name": "RB F1 Team",
+      "source": "https://en.wikipedia.org/wiki/Racing_Bulls",
+      "members": [
+        { "constructor_id": "toro_rosso" },
+        { "constructor_id": "alphatauri" },
+        { "constructor_id": "rb" }
+      ]
+    }
+  }
+}
