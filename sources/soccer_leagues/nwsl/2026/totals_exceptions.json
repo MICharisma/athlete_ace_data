@@ -1,0 +1,50 @@
+{
+  "reviewed_on": "2026-12-14",
+  "omit_dates": [
+    "2026-11-01"
+  ],
+  "omit_dates_evidence": "ESPN's 2026 season totals leave out the last regular-season matchday. Leaving out each match in turn, only the eight 1 November matches each reduce the mismatches, and leaving out all eight brings 384 of the 403 listed players into exact agreement. Every club played 30 matches; ESPN's totals for players who played all of them read 29. The 1 November matches are still in the lineups and the appearance rosters.",
+  "listing_club_only": true,
+  "listing_club_only_evidence": "Unlike LaLiga's, ESPN's NWSL totals count only the listing club's matches. Of the 18 listed players whose lineups name another club, 17 match exactly when only the listing club's lineups are counted; summing both clubs matches none of those 17. The exception is below.",
+  "rule": "ESPN's season roster totals differ from its match lineups for these players even after the two rules above. Every lineup of their club's 30 matches has eleven starters. The lineups are the record, since each appearance is tied to a match; the season-total discrepancy is noted, not corrected.",
+  "exceptions": {
+    "214254": {
+      "name": "Elizabeth Ball",
+      "club": "KC",
+      "lineups": [
+        21,
+        3
+      ],
+      "totals": [
+        22,
+        3
+      ]
+    },
+    "412680": {
+      "name": "Maddie Dimaria",
+      "club": "LA",
+      "lineups": [
+        0,
+        0
+      ],
+      "totals": [
+        1,
+        1
+      ],
+      "note": "Listed on Angel City's season roster but in no match lineup, so not in the appearance roster."
+    },
+    "310652": {
+      "name": "Racheal Kundananji",
+      "club": "CHI",
+      "lineups": [
+        0,
+        0
+      ],
+      "totals": [
+        18,
+        4
+      ],
+      "note": "Every lineup appearance is for Bay FC (18, 4 sub-ins); Chicago Stars FC's listing carries those totals with no Chicago appearance, consistent with a move after her last match. Her appearance roster is Bay FC's."
+    }
+  }
+}

@@ -1,0 +1,81 @@
+---
+format: micharisma-seeds/v1
+namespace: MIC
+catalog: ALA
+records:
+- type: Player
+  code: SOC-NWSL-PLAYER-IJEH_EVELYN
+  aliases:
+  - SOC-ESPN-PLAYER_311199
+  attributes:
+    first_name: Evelyn
+    last_name: Ijeh
+    birthdate: '2001-08-12'
+    photo_urls:
+    - https://a.espncdn.com/i/headshots/soccer/players/full/311199.png
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://sports.core.api.espn.com/v2/sports/soccer/leagues/usa.nwsl/athletes/311199
+    captured_on: '2026-12-14'
+    note: Every player who started or came on as a substitute in at least one 2026
+      regular-season match for the club, from ESPN's lineups for all 240 matches.
+      Players who moved clubs during the season are listed by each club they played
+      for. Unused substitutes and players who never got into a match are absent; playoff
+      matches are not counted.
+- type: Player
+  code: SOC-NWSL-PLAYER-IMMETHUN_JENNIE
+  aliases:
+  - SOC-ESPN-PLAYER_368269
+  attributes:
+    first_name: Jennie
+    last_name: Immethun
+    birthdate: '2004-08-25'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://sports.core.api.espn.com/v2/sports/soccer/leagues/usa.nwsl/athletes/368269
+    captured_on: '2026-12-14'
+    note: Every player who started or came on as a substitute in at least one 2026
+      regular-season match for the club, from ESPN's lineups for all 240 matches.
+      Players who moved clubs during the season are listed by each club they played
+      for. Unused substitutes and players who never got into a match are absent; playoff
+      matches are not counted.
+- type: Player
+  code: SOC-NWSL-PLAYER-IVANOVIC_MILJANA
+  aliases:
+  - SOC-ESPN-PLAYER_339635
+  attributes:
+    first_name: Miljana
+    last_name: Ivanovic
+    birthdate: '2000-05-17'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://sports.core.api.espn.com/v2/sports/soccer/leagues/usa.nwsl/athletes/339635
+    captured_on: '2026-12-14'
+    note: Every player who started or came on as a substitute in at least one 2026
+      regular-season match for the club, from ESPN's lineups for all 240 matches.
+      Players who moved clubs during the season are listed by each club they played
+      for. Unused substitutes and players who never got into a match are absent; playoff
+      matches are not counted.
+- type: Player
+  code: SOC-NWSL-PLAYER-IVORY_LAUREL
+  aliases:
+  - SOC-ESPN-PLAYER_335325
+  attributes:
+    first_name: Laurel
+    last_name: Ivory
+    birthdate: '1999-08-28'
+    photo_urls:
+    - https://a.espncdn.com/i/headshots/soccer/players/full/335325.png
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://sports.core.api.espn.com/v2/sports/soccer/leagues/usa.nwsl/athletes/335325
+    captured_on: '2026-12-14'
+    note: Every player who started or came on as a substitute in at least one 2026
+      regular-season match for the club, from ESPN's lineups for all 240 matches.
+      Players who moved clubs during the season are listed by each club they played
+      for. Unused substitutes and players who never got into a match are absent; playoff
+      matches are not counted.

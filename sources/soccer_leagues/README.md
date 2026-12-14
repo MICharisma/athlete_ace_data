@@ -1,10 +1,11 @@
 # Domestic soccer leagues
 
-Completed league seasons from ESPN: the league, its clubs with their league membership and home ground, the grounds they played at, and for each season a Campaign per club with its final table line and each club's appearance roster. One capture and one builder serve every league; each league has its own directory of reviewed files.
+Completed league seasons from ESPN: the league, its clubs with their league membership and home ground, the grounds they played at, and for each season a Campaign per club with its final table line and each club's appearance roster. A league with playoffs (the NWSL) also gets its playoff dates and champion. One capture and one builder serve every league; each league has its own directory of reviewed files.
 
 | League | Season | Clubs | Matches | Players | Roster entries | New players | Captured |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | LaLiga | 2025–26 | 20 | 380 | 600 | 611 | 459 | 2026-12-13 |
+| NWSL | 2026 | 16 | 240 | 404 | 420 | 404 | 2026-12-14 |
 
 ## Layout
 
@@ -28,10 +29,11 @@ yaml/catalog/SOC/clubs.yml                   clubs, shared with the Champions Le
 - **Matches:** each club's ESPN season schedule, `…/teams/{id}/schedule?season={start year}`. For a domestic league it lists that league's matches only. Every match must appear in both clubs' schedules and agree; the season must have `clubs × (clubs − 1)` matches, all at full time.
 - **Appearances:** each match's ESPN summary, `…/summary?event={id}`. Each side's lineup must list eleven starters. A player who started or came on as a substitute appeared; unused substitutes did not.
 - **Players:** ESPN's core athlete record, `https://sports.core.api.espn.com/v2/sports/soccer/leagues/{espn league}/athletes/{id}`, for name and birthdate.
-- **Membership evidence:** the following season's ESPN standings. A club's membership is active when it is in that table.
-- **Check:** each club's ESPN season roster, `…/teams/{id}/roster?season={start year}`, carries ESPN's season appearance and substitute-appearance totals. These are league-wide, so a player who moved between clubs carries his combined total. The build requires them to equal the lineup counts summed across clubs, apart from reviewed exceptions. This is the same provider's separately aggregated figure, not an independent source.
+- **Membership evidence:** the following season's ESPN standings. A club's membership is active when it is in that table. Where that table doesn't exist yet (the NWSL between seasons), ESPN's current list of the league's clubs, `…/teams`, captured as `current_clubs`.
+- **Playoffs and champion** (leagues with `wikipedia_final` in the capture's `LEAGUES`): the clubs' schedules' postseason matches give the playoff dates, and ESPN's final names the champion. Wikipedia's list of finals (MediaWiki API, revision recorded) must name the same club, or the build stops. Playoff matches are not counted in the appearance rosters.
+- **Check:** each club's ESPN season roster, `…/teams/{id}/roster?season={start year}`, carries ESPN's season appearance and substitute-appearance totals. For LaLiga these are league-wide, so a player who moved between clubs carries his combined total. The build requires them to equal the lineup counts summed across clubs, apart from reviewed exceptions. This is the same provider's separately aggregated figure, not an independent source. A league whose totals follow other rules records them, with the evidence, in `totals_exceptions.json`: `omit_dates` (matchdays the totals leave out) and `listing_club_only` (totals count only the listing club's matches). The NWSL uses both.
 
-Dates are the league's local calendar days (Europe/Madrid for LaLiga).
+Dates are the league's local calendar days (Europe/Madrid for LaLiga; America/Los_Angeles for the NWSL, which gives every US kickoff its local date). The NWSL's seasons are calendar years, labelled `2026`.
 
 ### Rejected
 
@@ -65,7 +67,9 @@ ESPN gives 28 players one name, sometimes a two-word name in the first-name fiel
 ## Known gaps and exceptions
 
 - Four players' ESPN season totals are one start higher than its lineups show (Marc Pubill, Pau López, Jon Aramburu, David Carmo). Every lineup of their club's matches was checked and none shows the missing appearance. The lineups are the record; see `laliga/2025_2026/totals_exceptions.json`.
-- Not recorded: matches, scores and venues as Contests; appearances per match; shirt-number periods; club colors and crests; coaches; honors (the champion is first in the table but no title is recorded); earlier seasons; the promoted clubs.
+- NWSL 2026: ESPN's season totals leave out the last regular-season matchday (1 November, eight matches) and count only the listing club's matches. With those two rules, 400 of the 403 listed players match exactly. The three exceptions: Elizabeth Ball has one more start in the totals than in any lineup; Maddie Dimaria is credited with one substitute appearance but appears in no lineup, so she isn't on Angel City's roster; Racheal Kundananji is listed by Chicago with her Bay FC totals and no Chicago appearance. See `nwsl/2026/totals_exceptions.json`.
+- NWSL home grounds split in 2026: Boston Legacy FC played eight home matches at Gillette Stadium and seven at Centreville Bank Stadium, so Gillette is its recorded ground. Denver Summit FC played ten at Centennial Stadium, four at Dick's Sporting Goods Park and one at Empower Field. Gotham played single matches at Citi Field and Icahn Stadium, Seattle three at ONE Spokane Stadium, and Angel City one at Dignity Health Sports Park.
+- Not recorded: matches, scores and venues as Contests; appearances per match; shirt-number periods; club colors and crests; coaches; LaLiga honors (the champion is first in the table but no title is recorded); NWSL playoff results beyond the champion, and the regular-season Shield; earlier seasons; LaLiga's promoted clubs.
 
 ## Regenerate
 
@@ -80,6 +84,8 @@ mise exec -- ruby db/seeds/athlete_ace_data/scripts/build_2026.rb --check   # Ch
 mise exec -- bin/rails seeds:validate
 mise exec -- bundle exec rspec spec/services/seeds/laliga_spec.rb --tag seed_library
 ```
+
+For the NWSL, use `--league nwsl --season 2026`, `--seasons 2026` and `spec/services/seeds/nwsl_spec.rb`.
 
 ### Adding a league
 

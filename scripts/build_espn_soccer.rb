@@ -1,4 +1,5 @@
 require "json"
+require "set"
 require_relative "../../../../lib/micharisma_seeders/lib/micharisma_seeders"
 require_relative "lib/seed_catalog"
 
@@ -47,6 +48,8 @@ class EspnSoccerBuilder
     # Catalog soccer players with no ESPN ID, by name: a same-named new player needs a reviewed decision.
     unbound = rows.select { it.type == "Player" && (it.references["sport"] || it.scope["sport"]) == SPORT && it.aliases.none? { it.start_with?("SOC-ESPN-PLAYER_") } }
       .group_by { self.class.name_key(it.attributes["first_name"], it.attributes["last_name"]) }
+    # A namesake under any league prefix is a homonym, so a new code takes the provider ID.
+    names = known.values.uniq.select { it.start_with?("SOC-") && it.include?("-PLAYER-") }.map { it.split("-PLAYER-").last }.to_set
     overrides_path = File.join(@sources, "identity_overrides.json")
     overrides = File.file?(overrides_path) ? self.class.read(overrides_path).fetch("overrides") : {}
     @seasons.each do |season|
@@ -66,7 +69,7 @@ class EspnSoccerBuilder
         namesakes = unbound.fetch(self.class.name_key(player["first_name"], player["last_name"]), [])
         unresolved << { "espn_id" => id, "name" => player.fetch("display_name"), "birthdate" => player["birthdate"], "catalog" => namesakes.map(&:code) } if namesakes.any?
         code = prefix + [ player["last_name"], player["first_name"] ].map { self.class.token(it) }.reject(&:empty?).join("_")
-        code += "_SOURCE_ESPN_#{id}" if known.key?(code) || claimed.key?(code)
+        code += "_SOURCE_ESPN_#{id}" if known.key?(code) || names.include?(code.split("-PLAYER-").last) || claimed.key?(code)
         claimed[code] = id
         [ id, { "code" => code, "basis" => "new" } ]
       end
@@ -150,11 +153,21 @@ class EspnSoccerBuilder
     def league
       dates = matches.map { it.fetch("date") }.sort
       year = @label.split("_").first
+      attributes = { "label" => @label, "start_date" => dates.first, "end_date" => dates.last }
+      references = { "league" => @league, "year" => "YEAR-#{year}" }
+      note = "First and last league matches (local dates) in the clubs' ESPN season schedules."
+      if (postseason = @capture["postseason"])
+        playoffs = postseason.fetch("matches").map { it.fetch("date") }.sort
+        champion = postseason.fetch("champion_espn_id")
+        wikipedia = postseason.fetch("wikipedia")
+        raise "ESPN's champion #{club(champion).fetch('name')} is not Wikipedia's #{wikipedia.fetch('winner')}" unless club(champion).fetch("name") == wikipedia.fetch("winner")
+        attributes.merge!("playoff_start_date" => playoffs.first, "playoff_end_date" => playoffs.last)
+        references["champion"] = team_code(champion)
+        note += " Playoff dates are the first and last playoff matches; the champion won ESPN's final (event #{postseason.fetch('final')}), matching Wikipedia's #{wikipedia.fetch('url')} (revision #{wikipedia.fetch('revision')})."
+      end
       [ record("League", @league, @identity.slice("name", "abbreviation", "url"), { "sport" => SPORT, "jurisdiction" => @identity.fetch("jurisdiction") },
           source: { "url" => @identity.fetch("source"), "captured_on" => @identity.fetch("reviewed_on") }),
-        record("Season", @season, { "label" => @label, "start_date" => dates.first, "end_date" => dates.last },
-          { "league" => @league, "year" => "YEAR-#{year}" },
-          source: source(@site, "First and last league matches (local dates) in the clubs' ESPN season schedules.")) ]
+        record("Season", @season, attributes, references, source: source(@site, note)) ]
     end
 
     def places
@@ -188,12 +201,13 @@ class EspnSoccerBuilder
       @report[abbreviation] = { "home_grounds" => counts.to_h }
       team_source = source(entry.fetch("url"))
       schedule = source("#{@site}/teams/#{id}/schedule?season=#{@label.split('_').first}")
-      following = @capture.fetch("next_season") or raise "The latest season needs the following season's standings for memberships"
+      following = @capture["next_season"] || @capture["current_clubs"]&.merge("season" => "current") or raise "The latest season needs the following season's standings or ESPN's current clubs for memberships"
+      evidence = following.fetch("season") == "current" ? "ESPN's current list of the league's clubs" : "ESPN's #{following.fetch('season')} table"
       current = [
         record("Team", code, { "mascot" => name, "abbreviation" => abbreviation }, { "league" => @league, "stadium" => stadium }, source: team_source),
         record("Membership", "#{code}-MEMBERSHIP-#{@segment}", { "active" => following.fetch("clubs").include?(id) },
           { "team" => code, "league" => @league },
-          source: source(following.fetch("url"), "Active when the club is in ESPN's #{following.fetch('season')} table; no start or end date is asserted.")),
+          source: source(following.fetch("url"), "Active when the club is in #{evidence}; no start or end date is asserted.")),
         record("Tenancy", "#{code}-TENANCY-#{first_home.fetch('date').tr('-', '_')}",
           { "role" => "home", "start_date" => first_home.fetch("date"),
             "details" => { "bounds" => "observed", "season" => @season, "first_observed_event" => first_home.fetch("id") } },
@@ -249,36 +263,47 @@ class EspnSoccerBuilder
     # ESPN's season totals on each club's season roster listing are league-wide, so a player who moved between
     # clubs carries his combined total. They must equal the lineup counts summed across clubs, apart from reviewed
     # exceptions in totals_exceptions.json. Players no longer listed by any club are counted, not checked.
+    # That file can also record, with its evidence, matchdays a league's totals leave out (omit_dates) and that
+    # its totals count only the listing club's matches (listing_club_only).
     def check_totals
       path = File.join(@dir, "totals_exceptions.json")
-      exceptions = File.file?(path) ? EspnSoccerBuilder.read(path).fetch("exceptions") : {}
+      reviewed = File.file?(path) ? EspnSoccerBuilder.read(path) : {}
+      exceptions = reviewed.fetch("exceptions", {})
+      omitted = reviewed.fetch("omit_dates", [])
+      by_club = reviewed.fetch("listing_club_only", false)
       lineups = Hash.new { |hash, key| hash[key] = [ 0, 0 ] }
-      matches.each do |match|
-        match.fetch("appearances").each_value do |lines|
-          lines.each { |line| lineups[line.fetch("id")][0] += 1; lineups[line.fetch("id")][1] += 1 unless line.fetch("starter") }
+      matches.reject { omitted.include?(it.fetch("date")) }.each do |match|
+        match.fetch("appearances").each do |club, lines|
+          lines.each do |line|
+            key = by_club ? [ line.fetch("id"), club ] : line.fetch("id")
+            lineups[key][0] += 1
+            lineups[key][1] += 1 unless line.fetch("starter")
+          end
         end
       end
       totals = {}
-      @capture.fetch("season_totals").each_value do |listing|
+      @capture.fetch("season_totals").each do |club, listing|
         listing.fetch("players").each do |player|
+          key = by_club ? [ player.fetch("id"), club ] : player.fetch("id")
           value = player.values_at("appearances", "sub_ins")
-          raise "ESPN lists #{player.fetch('id')} with totals #{totals[player.fetch('id')]} and #{value}" if totals.key?(player.fetch("id")) && totals[player.fetch("id")] != value
-          totals[player.fetch("id")] = value
+          raise "ESPN lists #{player.fetch('id')} with totals #{totals[key]} and #{value}" if totals.key?(key) && totals[key] != value
+          totals[key] = value
         end
       end
-      differences = totals.filter_map do |player, theirs|
-        ours = lineups.fetch(player, [ 0, 0 ])
+      differences = totals.filter_map do |key, theirs|
+        ours = lineups.fetch(key, [ 0, 0 ])
         next if ours == theirs
+        player = Array(key).first
         expected = exceptions[player]
         next if expected && expected.values_at("lineups", "totals") == [ ours, theirs ]
         [ player, ours, theirs ]
       end
       raise "Lineups and ESPN season totals differ ([player, [apps, sub-ins] from lineups, from totals]): #{differences.inspect}" if differences.any?
-      stale = exceptions.keys.reject { |player| totals.key?(player) && lineups.fetch(player, [ 0, 0 ]) != totals[player] }
+      stale = exceptions.keys.reject { |player| totals.any? { |key, theirs| Array(key).first == player && lineups.fetch(key, [ 0, 0 ]) != theirs } }
       raise "Exceptions no longer needed: #{stale.inspect}" if stale.any?
       @report["season_totals_check"] = { "checked" => (totals.keys & lineups.keys).size, "not_listed" => (lineups.keys - totals.keys).size,
-        "reviewed_exceptions" => exceptions.size,
-        "result" => "Every listed player's league appearances and substitute appearances match ESPN's season totals, apart from the reviewed exceptions" }
+        "reviewed_exceptions" => exceptions.size, "omitted_dates" => (omitted if omitted.any?), "listing_club_only" => (true if by_club),
+        "result" => "Every listed player's league appearances and substitute appearances match ESPN's season totals, apart from the reviewed exceptions" }.compact
     end
   end
 end

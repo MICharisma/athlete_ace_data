@@ -20,9 +20,13 @@ require "uri"
 class EspnSoccerCapture
   ROOT = File.expand_path("..", __dir__)
   LEAGUES = {
-    "laliga" => { "espn" => "esp.1", "clubs" => 20, "time_zone" => "Europe/Madrid" }
+    "laliga" => { "espn" => "esp.1", "clubs" => 20, "time_zone" => "Europe/Madrid" },
+    # Matches are spread over US time zones; Pacific time gives every US kickoff its local date.
+    "nwsl" => { "espn" => "usa.nwsl", "clubs" => 16, "time_zone" => "America/Los_Angeles", "calendar_year" => true,
+      "wikipedia_final" => "NWSL_Championship" }
   }.freeze
-  HEADERS = { "User-Agent" => "Mozilla/5.0", "Accept" => "application/json" }.freeze
+  WIKIPEDIA = "https://en.wikipedia.org/w/api.php?action=parse&prop=wikitext%7Crevid&format=json&formatversion=2&page=".freeze
+  HEADERS = { "User-Agent" => "AthleteAceSeedCapture/1.0 (seed curation)", "Accept" => "application/json" }.freeze
 
   def initialize(league:, season:, as_of:, refresh: false)
     @league, @season, @as_of, @refresh = league, season, as_of, refresh
@@ -33,7 +37,7 @@ class EspnSoccerCapture
     @cache = File.join(ROOT, "sources/.http-cache/espn_soccer")
   end
 
-  def label = "#{@season}_#{@season + 1}"
+  def label = @config["calendar_year"] ? @season.to_s : "#{@season}_#{@season + 1}"
 
   def fetch(url)
     cache = File.join(@cache, "#{Digest::SHA256.hexdigest(url)}.body")
@@ -72,7 +76,13 @@ class EspnSoccerCapture
 
   def table(season)
     url = "#{@standings}?season=#{season}"
-    data = json(url)
+    data = begin
+      json(url)
+    rescue RuntimeError => e
+      raise unless e.message.end_with?("returned 404") || e.message.end_with?("returned 400")
+      return [ url, nil ]
+    end
+    return [ url, nil ] unless data.key?("children")
     groups = data.fetch("children")
     raise "#{url} has #{groups.size} tables" unless groups.one?
     standings = groups.first.fetch("standings")
@@ -102,18 +112,26 @@ class EspnSoccerCapture
   def next_season
     url, standings = table(@season + 1)
     return nil unless standings
-    { "season" => "#{@season + 1}_#{@season + 2}", "url" => url, "clubs" => standings.fetch("entries").map { it.dig("team", "id") }.sort_by(&:to_i) }
+    { "season" => @config["calendar_year"] ? (@season + 1).to_s : "#{@season + 1}_#{@season + 2}", "url" => url, "clubs" => standings.fetch("entries").map { it.dig("team", "id") }.sort_by(&:to_i) }
   end
 
-  def schedule(club)
+  # The league's clubs as ESPN lists them now: membership evidence when the following season has no table yet.
+  def current_clubs
+    url = "#{@site}/teams"
+    { "url" => url, "clubs" => json(url).fetch("sports").first.fetch("leagues").first.fetch("teams").map { it.dig("team", "id") }.sort_by(&:to_i) }
+  end
+
+  # A club's season schedule; its regular-season matches unless postseason is asked for.
+  def schedule(club, postseason: false)
     url = "#{@site}/teams/#{club.fetch('espn_id')}/schedule?season=#{@season}"
     data = json(url)
     raise "#{url} is season #{data.dig('requestedSeason', 'year')}" unless data.dig("requestedSeason", "year") == @season
-    data.fetch("events").map do |event|
+    data.fetch("events").select { (it.dig("seasonType", "id") || "1") == "1" ? !postseason : postseason }.map do |event|
       raise "#{event['id']} is season #{event.dig('season', 'year')}" unless event.dig("season", "year") == @season
       competition = event.fetch("competitions").first
       sides = competition.fetch("competitors").to_h { [ it.fetch("homeAway"), it.fetch("id") ] }
       { "id" => event.fetch("id"), "date" => local_date(event.fetch("date")), "status" => competition.dig("status", "type", "name"),
+        "stage" => event.dig("seasonType", "name"),
         "neutral_site" => competition["neutralSite"] || false, "home" => sides.fetch("home"), "away" => sides.fetch("away"),
         "schedule_url" => url }
     end
@@ -165,6 +183,23 @@ class EspnSoccerCapture
     { "url" => url, "listed" => data.fetch("athletes").size, "players" => players }
   end
 
+  # Playoff matches and the final's winner, with Wikipedia's list of finals as a second source for the champion.
+  def postseason(table)
+    matches = table.flat_map { schedule(it, postseason: true) }.group_by { it.fetch("id") }.map do |id, copies|
+      views = copies.map { it.except("schedule_url") }.uniq
+      raise "Schedules disagree about playoff match #{id}" unless views.one?
+      views.first
+    end.sort_by { [ it.fetch("date"), it.fetch("id").to_i ] }
+    finals = matches.select { it.fetch("stage").to_s.include?("Championship") }
+    raise "#{finals.size} finals" unless finals.one?
+    summary = json("#{@site}/summary?event=#{finals.first.fetch('id')}").dig("header", "competitions").first.fetch("competitors")
+    winner = summary.find { it["winner"] }.fetch("id")
+    page = json(WIKIPEDIA + @config.fetch("wikipedia_final")).fetch("parse")
+    row = page.fetch("wikitext")[/season\|#{@season}\]\]\}\}\s*\n\|\s*\[\[([^\]|]+)/, 1] or raise "No #{@season} row in Wikipedia's #{@config['wikipedia_final']}"
+    { "matches" => matches.map { it.except("schedule_url") }, "final" => finals.first.fetch("id"), "champion_espn_id" => winner,
+      "wikipedia" => { "url" => "https://en.wikipedia.org/wiki/#{@config.fetch('wikipedia_final')}", "revision" => page.fetch("revid"), "winner" => row } }
+  end
+
   def run
     table = clubs
     matches = table.flat_map { schedule(it) }.group_by { it.fetch("id") }.map do |id, copies|
@@ -181,8 +216,9 @@ class EspnSoccerCapture
     ids = matches.flat_map { it.fetch("appearances").values.flatten.map { it.fetch("id") } }.uniq.sort_by(&:to_i)
     document = {
       "provider" => "espn", "league" => @league, "espn_league" => @config.fetch("espn"), "season" => label, "as_of" => @as_of,
-      "meaning" => "Every player who started or came on as a substitute in at least one #{@season}–#{(@season + 1) % 100} league match for the club, from ESPN's lineups for all #{matches.size} matches. Players who moved clubs during the season are listed by each club they played for. Unused substitutes and players who never got into a match are absent.",
-      "clubs" => table, "next_season" => next_season, "matches" => matches, "players" => ids.map { athlete(it) },
+      "meaning" => "Every player who started or came on as a substitute in at least one #{@config['calendar_year'] ? "#{@season} regular-season" : "#{@season}–#{(@season + 1) % 100} league"} match for the club, from ESPN's lineups for all #{matches.size} matches. Players who moved clubs during the season are listed by each club they played for. Unused substitutes and players who never got into a match are absent#{'; playoff matches are not counted' if @config['calendar_year']}.",
+      "clubs" => table, "next_season" => next_season, "current_clubs" => current_clubs,
+      "postseason" => (postseason(table) if @config["wikipedia_final"]), "matches" => matches, "players" => ids.map { athlete(it) },
       "season_totals" => table.to_h { [ it.fetch("espn_id"), season_totals(it) ] }
     }
     path = File.join(ROOT, "sources/soccer_leagues/#{@league}/#{label}/season.json")

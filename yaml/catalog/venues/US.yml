@@ -203,6 +203,17 @@ records:
     captured_on: '2026-10-27'
     note: MLB gives Sacramento as a postal locality; the venue identifies West Sacramento.
 - type: Stadium
+  code: STADIUM-US-CO-CENTENNIAL-CENTENNIAL_STADIUM
+  attributes:
+    name: Centennial Stadium
+  references:
+    city: CITY-US-CO-CENTENNIAL
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/usa.nwsl
+    captured_on: '2026-12-14'
+    note: Ground locality reviewed in sources/soccer_leagues/nwsl/venues.json; ESPN's
+      city fields are kept in the capture.
+- type: Stadium
   code: STADIUM-US-CO-COMMERCE_CITY-DICK_S_SPORTING_GOODS_PARK
   attributes:
     name: Dick's Sporting Goods Park
@@ -492,6 +503,17 @@ records:
     url: https://statsapi.mlb.com/api/v1/teams?sportId=1&season=2026&hydrate=venue(location,fieldInfo)
     captured_on: '2026-10-27'
 - type: Stadium
+  code: STADIUM-US-IL-EVANSTON-MARTIN_STADIUM
+  attributes:
+    name: Northwestern Medicine Field at Martin Stadium
+  references:
+    city: CITY-US-IL-EVANSTON
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/usa.nwsl
+    captured_on: '2026-12-14'
+    note: Ground locality reviewed in sources/soccer_leagues/nwsl/venues.json; ESPN's
+      city fields are kept in the capture.
+- type: Stadium
   code: STADIUM-US-IN-INDIANAPOLIS-GAINBRIDGE_FIELDHOUSE
   attributes:
     name: Gainbridge Fieldhouse
@@ -533,6 +555,17 @@ records:
   source:
     url: https://site.api.espn.com/apis/site/v2/sports/soccer/usa.1/teams/193/schedule?season=2026
     captured_on: '2026-10-27'
+- type: Stadium
+  code: STADIUM-US-KY-LOUISVILLE-LYNN_FAMILY_STADIUM
+  attributes:
+    name: Lynn Family Stadium
+  references:
+    city: CITY-US-KY-LOUISVILLE
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/usa.nwsl
+    captured_on: '2026-12-14'
+    note: Ground locality reviewed in sources/soccer_leagues/nwsl/venues.json; ESPN's
+      city fields are kept in the capture.
 - type: Stadium
   code: STADIUM-US-LA-NEW_ORLEANS-CAESARS_SUPERDOME
   attributes:
@@ -687,6 +720,17 @@ records:
     url: https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/17/schedule?season=2026&seasontype=2
     captured_on: '2026-10-27'
 - type: Stadium
+  code: STADIUM-US-MO-KANSAS_CITY-CPKC_STADIUM
+  attributes:
+    name: CPKC Stadium
+  references:
+    city: CITY-US-MO-KANSAS_CITY
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/usa.nwsl
+    captured_on: '2026-12-14'
+    note: Ground locality reviewed in sources/soccer_leagues/nwsl/venues.json; ESPN's
+      city fields are kept in the capture.
+- type: Stadium
   code: STADIUM-US-MO-KANSAS_CITY-KAUFFMAN_STADIUM
   attributes:
     name: Kauffman Stadium
@@ -722,6 +766,17 @@ records:
   source:
     url: https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/teams/22/schedule?season=2027&seasontype=2
     captured_on: '2026-10-27'
+- type: Stadium
+  code: STADIUM-US-NC-CARY-WAKEMED_SOCCER_PARK
+  attributes:
+    name: WakeMed Soccer Park
+  references:
+    city: CITY-US-NC-CARY
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/usa.nwsl
+    captured_on: '2026-12-14'
+    note: Ground locality reviewed in sources/soccer_leagues/nwsl/venues.json; ESPN's
+      city fields are kept in the capture.
 - type: Stadium
   code: STADIUM-US-NC-CHARLOTTE-BANK_OF_AMERICA_STADIUM
   attributes:
@@ -854,6 +909,17 @@ records:
   source:
     url: https://statsapi.mlb.com/api/v1/teams?sportId=1&season=2026&hydrate=venue(location,fieldInfo)
     captured_on: '2026-10-27'
+- type: Stadium
+  code: STADIUM-US-NY-NEW_YORK-ICAHN_STADIUM
+  attributes:
+    name: Icahn Stadium
+  references:
+    city: CITY-US-NY-NEW_YORK
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/usa.nwsl
+    captured_on: '2026-12-14'
+    note: Ground locality reviewed in sources/soccer_leagues/nwsl/venues.json; ESPN's
+      city fields are kept in the capture.
 - type: Stadium
   code: STADIUM-US-NY-NEW_YORK-MADISON_SQUARE_GARDEN
   attributes:
@@ -1045,6 +1111,17 @@ records:
   source:
     url: https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/teams/20/schedule?season=2027&seasontype=2
     captured_on: '2026-10-27'
+- type: Stadium
+  code: STADIUM-US-RI-PAWTUCKET-CENTREVILLE_BANK_STADIUM
+  attributes:
+    name: Centreville Bank Stadium
+  references:
+    city: CITY-US-RI-PAWTUCKET
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/usa.nwsl
+    captured_on: '2026-12-14'
+    note: Ground locality reviewed in sources/soccer_leagues/nwsl/venues.json; ESPN's
+      city fields are kept in the capture.
 - type: Stadium
   code: STADIUM-US-TN-MEMPHIS-FEDEXFORUM
   attributes:
@@ -1260,6 +1337,17 @@ records:
   source:
     url: https://statsapi.mlb.com/api/v1/teams?sportId=1&season=2026&hydrate=venue(location,fieldInfo)
     captured_on: '2026-10-27'
+- type: Stadium
+  code: STADIUM-US-WA-SPOKANE-ONE_SPOKANE_STADIUM
+  attributes:
+    name: ONE Spokane Stadium
+  references:
+    city: CITY-US-WA-SPOKANE
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/usa.nwsl
+    captured_on: '2026-12-14'
+    note: Ground locality reviewed in sources/soccer_leagues/nwsl/venues.json; ESPN's
+      city fields are kept in the capture.
 - type: Stadium
   code: STADIUM-US-WI-GREEN_BAY-LAMBEAU_FIELD
   attributes:

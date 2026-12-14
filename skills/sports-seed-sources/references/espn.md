@@ -44,9 +44,10 @@ For historical NBA participation use Basketball Reference instead.
 
 ## Domestic soccer leagues
 
-- Sports paths `soccer/esp.1`, `ger.1`, `ita.1`, `fra.1`; `season` is the starting year. Standings for a season give its clubs and final table.
+- Sports paths `soccer/esp.1`, `ger.1`, `ita.1`, `fra.1`, `usa.nwsl`; `season` is the starting year (the calendar year for the NWSL). Standings for a season give its clubs and final table.
 - A club's `/teams/{id}/schedule?season={YEAR}` lists only that league's matches. A completed season's appearance union comes from `/summary?event={id}`: each side's `rosters[].roster` marks `starter` and `subbedIn`; unused substitutes have neither.
 - `/teams/{id}/roster?season={YEAR}` is a snapshot listing, not the players who appeared, but its `general` statistics carry league-wide season `appearances` and `subIns` (a player who moved between clubs carries his combined total). Use them as a check, not a source.
+- NWSL: a team schedule mixes regular-season and playoff events; each event's `seasonType.id` is `1` for the regular season (`2` quarterfinals, `3` semifinals; the final's `season.slug` is `playoffs---championship`). Its roster `general` totals differ from LaLiga's: they leave out the last regular-season matchday and count only the listing club's matches. Between seasons, `/standings?season={next}` has no table; `/teams` lists the current clubs.
 - ESPN keeps two venue IDs for most grounds, sometimes under old and new names, and its venue city is often wrong (Mestalla in "Manises"). Map grounds by venue ID and review localities.
 - Worked example: `sources/soccer_leagues/README.md`.
 

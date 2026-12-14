@@ -122,6 +122,17 @@ records:
     captured_on: '2026-10-27'
     note: MLB gives Sacramento as a postal locality; the venue identifies West Sacramento.
 - type: City
+  code: CITY-US-CO-CENTENNIAL
+  attributes:
+    name: Centennial
+  references:
+    state: STATE-US-CO
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/usa.nwsl
+    captured_on: '2026-12-14'
+    note: Ground locality reviewed in sources/soccer_leagues/nwsl/venues.json; ESPN's
+      city fields are kept in the capture.
+- type: City
   code: CITY-US-CO-COMMERCE_CITY
   attributes:
     name: Commerce City
@@ -260,6 +271,17 @@ records:
     url: https://statsapi.mlb.com/api/v1/teams?sportId=1&season=2026&hydrate=venue(location,fieldInfo)
     captured_on: '2026-10-27'
 - type: City
+  code: CITY-US-IL-EVANSTON
+  attributes:
+    name: Evanston
+  references:
+    state: STATE-US-IL
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/usa.nwsl
+    captured_on: '2026-12-14'
+    note: Ground locality reviewed in sources/soccer_leagues/nwsl/venues.json; ESPN's
+      city fields are kept in the capture.
+- type: City
   code: CITY-US-IN-INDIANAPOLIS
   attributes:
     name: Indianapolis
@@ -277,6 +299,17 @@ records:
   source:
     url: https://site.api.espn.com/apis/site/v2/sports/soccer/usa.1/teams/193/schedule?season=2026
     captured_on: '2026-10-27'
+- type: City
+  code: CITY-US-KY-LOUISVILLE
+  attributes:
+    name: Louisville
+  references:
+    state: STATE-US-KY
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/usa.nwsl
+    captured_on: '2026-12-14'
+    note: Ground locality reviewed in sources/soccer_leagues/nwsl/venues.json; ESPN's
+      city fields are kept in the capture.
 - type: City
   code: CITY-US-LA-NEW_ORLEANS
   attributes:
@@ -367,6 +400,17 @@ records:
   source:
     url: https://statsapi.mlb.com/api/v1/teams?sportId=1&season=2026&hydrate=venue(location,fieldInfo)
     captured_on: '2026-10-27'
+- type: City
+  code: CITY-US-NC-CARY
+  attributes:
+    name: Cary
+  references:
+    state: STATE-US-NC
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/usa.nwsl
+    captured_on: '2026-12-14'
+    note: Ground locality reviewed in sources/soccer_leagues/nwsl/venues.json; ESPN's
+      city fields are kept in the capture.
 - type: City
   code: CITY-US-NC-CHARLOTTE
   attributes:
@@ -532,6 +576,17 @@ records:
     url: https://statsapi.mlb.com/api/v1/teams?sportId=1&season=2026&hydrate=venue(location,fieldInfo)
     captured_on: '2026-10-27'
 - type: City
+  code: CITY-US-RI-PAWTUCKET
+  attributes:
+    name: Pawtucket
+  references:
+    state: STATE-US-RI
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/usa.nwsl
+    captured_on: '2026-12-14'
+    note: Ground locality reviewed in sources/soccer_leagues/nwsl/venues.json; ESPN's
+      city fields are kept in the capture.
+- type: City
   code: CITY-US-TN-MEMPHIS
   attributes:
     name: Memphis
@@ -632,6 +687,17 @@ records:
   source:
     url: https://statsapi.mlb.com/api/v1/teams?sportId=1&season=2026&hydrate=venue(location,fieldInfo)
     captured_on: '2026-10-27'
+- type: City
+  code: CITY-US-WA-SPOKANE
+  attributes:
+    name: Spokane
+  references:
+    state: STATE-US-WA
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/usa.nwsl
+    captured_on: '2026-12-14'
+    note: Ground locality reviewed in sources/soccer_leagues/nwsl/venues.json; ESPN's
+      city fields are kept in the capture.
 - type: City
   code: CITY-US-WI-GREEN_BAY
   attributes:
@@ -753,6 +819,21 @@ records:
     country: COUNTRY-US
   source:
     url: https://pe.usps.com/text/pub28/pub28apb.htm
+- type: State
+  code: STATE-US-KY
+  attributes:
+    name: Kentucky
+    abbreviation: KY
+  references:
+    country: COUNTRY-US
+  source:
+    url: https://pe.usps.com/text/pub28/pub28apb.htm
+    captured_on: '2026-12-14'
+    note: Every player who started or came on as a substitute in at least one 2026
+      regular-season match for the club, from ESPN's lineups for all 240 matches.
+      Players who moved clubs during the season are listed by each club they played
+      for. Unused substitutes and players who never got into a match are absent; playoff
+      matches are not counted.
 - type: State
   code: STATE-US-LA
   attributes:
@@ -879,6 +960,21 @@ records:
     country: COUNTRY-US
   source:
     url: https://pe.usps.com/text/pub28/pub28apb.htm
+- type: State
+  code: STATE-US-RI
+  attributes:
+    name: Rhode Island
+    abbreviation: RI
+  references:
+    country: COUNTRY-US
+  source:
+    url: https://pe.usps.com/text/pub28/pub28apb.htm
+    captured_on: '2026-12-14'
+    note: Every player who started or came on as a substitute in at least one 2026
+      regular-season match for the club, from ESPN's lineups for all 240 matches.
+      Players who moved clubs during the season are listed by each club they played
+      for. Unused substitutes and players who never got into a match are absent; playoff
+      matches are not counted.
 - type: State
   code: STATE-US-TN
   attributes:
