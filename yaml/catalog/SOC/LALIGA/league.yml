@@ -1,0 +1,21 @@
+---
+format: micharisma-seeds/v1
+namespace: MIC
+catalog: ALA
+records:
+- type: League
+  code: SOC-LEAGUE-LALIGA
+  attributes:
+    name: LaLiga
+    abbreviation: LALIGA
+    url: https://www.laliga.com/en-GB
+  references:
+    sport: SPORT-SOC
+    jurisdiction: COUNTRY-ES
+  source:
+    url: https://www.laliga.com/en-GB
+    captured_on: '2026-12-13'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 380 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.

@@ -1,0 +1,39 @@
+---
+format: micharisma-seeds/v1
+namespace: MIC
+catalog: ALA
+records:
+- type: Player
+  code: SOC-LALIGA-PLAYER-UCHE_CHRISTANTUS
+  aliases:
+  - SOC-ESPN-PLAYER_386256
+  attributes:
+    first_name: Christantus
+    last_name: Uche
+    birthdate: '2003-05-19'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://sports.core.api.espn.com/v2/sports/soccer/leagues/esp.1/athletes/386256
+    captured_on: '2026-12-13'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 380 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Player
+  code: SOC-LALIGA-PLAYER-UGRINIC_FILIP
+  aliases:
+  - SOC-ESPN-PLAYER_248681
+  attributes:
+    first_name: Filip
+    last_name: Ugrinic
+    birthdate: '1999-01-05'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://sports.core.api.espn.com/v2/sports/soccer/leagues/esp.1/athletes/248681
+    captured_on: '2026-12-13'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 380 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.

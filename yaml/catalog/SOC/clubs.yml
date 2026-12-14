@@ -4,12 +4,28 @@ namespace: MIC
 catalog: ALA
 records:
 - type: Team
+  code: SOC-CLUB-ESPN_101
+  attributes:
+    mascot: Rayo Vallecano
+    abbreviation: RAY
+  references:
+    league: SOC-LEAGUE-LALIGA
+    stadium: STADIUM-ES-MD-MADRID-ESTADIO_DE_VALLECAS
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/teams/101
+    captured_on: '2026-12-13'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 380 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Team
   code: SOC-CLUB-ESPN_102
   attributes:
     mascot: Villarreal
     abbreviation: VIL
   references:
-    league: SOC-LEAGUE-UCL
+    league: SOC-LEAGUE-LALIGA
+    stadium: STADIUM-ES-VC-VILLARREAL-ESTADIO_DE_LA_CERAMICA
   source:
     url: https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/teams/102/roster?season=2026
     captured_on: '2026-10-26'
@@ -33,7 +49,8 @@ records:
     mascot: Atlético Madrid
     abbreviation: ATM
   references:
-    league: SOC-LEAGUE-UCL
+    league: SOC-LEAGUE-LALIGA
+    stadium: STADIUM-ES-MD-MADRID-RIYADH_AIR_METROPOLITANO
   source:
     url: https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/teams/1068/roster?season=2026
     captured_on: '2026-10-26'
@@ -136,6 +153,21 @@ records:
     note: Complete source-listed season roster captured on 2026-10-26; not a complete
       historical season union or a competition registration certification.
 - type: Team
+  code: SOC-CLUB-ESPN_1538
+  attributes:
+    mascot: Levante
+    abbreviation: LEV
+  references:
+    league: SOC-LEAGUE-LALIGA
+    stadium: STADIUM-ES-VC-VALENCIA-ESTADI_CIUTAT_DE_VALENCIA
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/teams/1538
+    captured_on: '2026-12-13'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 380 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Team
   code: SOC-CLUB-ESPN_160
   attributes:
     mascot: Paris Saint-Germain
@@ -196,12 +228,28 @@ records:
     note: Complete source-listed season roster captured on 2026-10-26; not a complete
       historical season union or a competition registration certification.
 - type: Team
+  code: SOC-CLUB-ESPN_243
+  attributes:
+    mascot: Sevilla
+    abbreviation: SEV
+  references:
+    league: SOC-LEAGUE-LALIGA
+    stadium: STADIUM-ES-AN-SEVILLE-RAMON_SANCHEZ_PIZJUAN
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/teams/243
+    captured_on: '2026-12-13'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 380 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Team
   code: SOC-CLUB-ESPN_244
   attributes:
     mascot: Real Betis
     abbreviation: BET
   references:
-    league: SOC-LEAGUE-UCL
+    league: SOC-LEAGUE-LALIGA
+    stadium: STADIUM-ES-AN-SEVILLE-ESTADIO_DE_LA_CARTUJA
   source:
     url: https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/teams/244/roster?season=2026
     captured_on: '2026-10-26'
@@ -220,6 +268,21 @@ records:
     note: Complete source-listed season roster captured on 2026-10-26; not a complete
       historical season union or a competition registration certification.
 - type: Team
+  code: SOC-CLUB-ESPN_2922
+  attributes:
+    mascot: Getafe
+    abbreviation: GET
+  references:
+    league: SOC-LEAGUE-LALIGA
+    stadium: STADIUM-ES-MD-GETAFE-COLISEUM
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/teams/2922
+    captured_on: '2026-12-13'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 380 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Team
   code: SOC-CLUB-ESPN_2980
   attributes:
     mascot: Bodo/Glimt
@@ -231,6 +294,21 @@ records:
     captured_on: '2026-10-26'
     note: Complete source-listed season roster captured on 2026-10-26; not a complete
       historical season union or a competition registration certification.
+- type: Team
+  code: SOC-CLUB-ESPN_3751
+  attributes:
+    mascot: Elche
+    abbreviation: ELC
+  references:
+    league: SOC-LEAGUE-LALIGA
+    stadium: STADIUM-ES-VC-ELCHE-ESTADIO_MANUEL_MARTINEZ_VALERO
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/teams/3751
+    captured_on: '2026-12-13'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 380 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
 - type: Team
   code: SOC-CLUB-ESPN_432
   attributes:
@@ -345,24 +423,71 @@ records:
     mascot: Barcelona
     abbreviation: BAR
   references:
-    league: SOC-LEAGUE-UCL
+    league: SOC-LEAGUE-LALIGA
+    stadium: STADIUM-ES-CT-BARCELONA-SPOTIFY_CAMP_NOU
   source:
     url: https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/teams/83/roster?season=2026
     captured_on: '2026-10-26'
     note: Complete source-listed season roster captured on 2026-10-26; not a complete
       historical season union or a competition registration certification.
 - type: Team
+  code: SOC-CLUB-ESPN_84
+  attributes:
+    mascot: Mallorca
+    abbreviation: MLL
+  references:
+    league: SOC-LEAGUE-LALIGA
+    stadium: STADIUM-ES-IB-PALMA-ESTADI_MALLORCA_SON_MOIX
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/teams/84
+    captured_on: '2026-12-13'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 380 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Team
+  code: SOC-CLUB-ESPN_85
+  attributes:
+    mascot: Celta Vigo
+    abbreviation: CEL
+  references:
+    league: SOC-LEAGUE-LALIGA
+    stadium: STADIUM-ES-GA-VIGO-ABANCA_BALAIDOS
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/teams/85
+    captured_on: '2026-12-13'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 380 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Team
   code: SOC-CLUB-ESPN_86
   attributes:
     mascot: Real Madrid
     abbreviation: RMA
   references:
-    league: SOC-LEAGUE-UCL
+    league: SOC-LEAGUE-LALIGA
+    stadium: STADIUM-ES-MD-MADRID-SANTIAGO_BERNABEU
   source:
     url: https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/teams/86/roster?season=2026
     captured_on: '2026-10-26'
     note: Complete source-listed season roster captured on 2026-10-26; not a complete
       historical season union or a competition registration certification.
+- type: Team
+  code: SOC-CLUB-ESPN_88
+  attributes:
+    mascot: Espanyol
+    abbreviation: ESP
+  references:
+    league: SOC-LEAGUE-LALIGA
+    stadium: STADIUM-ES-CT-CORNELLA_DE_LLOBREGAT-RCDE_STADIUM
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/teams/88
+    captured_on: '2026-12-13'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 380 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
 - type: Team
   code: SOC-CLUB-ESPN_887
   attributes:
@@ -375,3 +500,108 @@ records:
     captured_on: '2026-10-26'
     note: Complete source-listed season roster captured on 2026-10-26; not a complete
       historical season union or a competition registration certification.
+- type: Team
+  code: SOC-CLUB-ESPN_89
+  attributes:
+    mascot: Real Sociedad
+    abbreviation: RSO
+  references:
+    league: SOC-LEAGUE-LALIGA
+    stadium: STADIUM-ES-PV-SAN_SEBASTIAN-REALE_ARENA
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/teams/89
+    captured_on: '2026-12-13'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 380 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Team
+  code: SOC-CLUB-ESPN_92
+  attributes:
+    mascot: Real Oviedo
+    abbreviation: OVI
+  references:
+    league: SOC-LEAGUE-LALIGA
+    stadium: STADIUM-ES-AS-OVIEDO-ESTADIO_CARLOS_TARTIERE
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/teams/92
+    captured_on: '2026-12-13'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 380 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Team
+  code: SOC-CLUB-ESPN_93
+  attributes:
+    mascot: Athletic Club
+    abbreviation: ATH
+  references:
+    league: SOC-LEAGUE-LALIGA
+    stadium: STADIUM-ES-PV-BILBAO-SAN_MAMES
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/teams/93
+    captured_on: '2026-12-13'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 380 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Team
+  code: SOC-CLUB-ESPN_94
+  attributes:
+    mascot: Valencia
+    abbreviation: VAL
+  references:
+    league: SOC-LEAGUE-LALIGA
+    stadium: STADIUM-ES-VC-VALENCIA-MESTALLA
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/teams/94
+    captured_on: '2026-12-13'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 380 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Team
+  code: SOC-CLUB-ESPN_96
+  attributes:
+    mascot: Alavés
+    abbreviation: ALA
+  references:
+    league: SOC-LEAGUE-LALIGA
+    stadium: STADIUM-ES-PV-VITORIA_GASTEIZ-MENDIZORROTZA
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/teams/96
+    captured_on: '2026-12-13'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 380 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Team
+  code: SOC-CLUB-ESPN_97
+  attributes:
+    mascot: Osasuna
+    abbreviation: OSA
+  references:
+    league: SOC-LEAGUE-LALIGA
+    stadium: STADIUM-ES-NC-PAMPLONA-EL_SADAR
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/teams/97
+    captured_on: '2026-12-13'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 380 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Team
+  code: SOC-CLUB-ESPN_9812
+  attributes:
+    mascot: Girona
+    abbreviation: GIR
+  references:
+    league: SOC-LEAGUE-LALIGA
+    stadium: STADIUM-ES-CT-GIRONA-ESTADI_MUNICIPAL_DE_MONTILIVI
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/teams/9812
+    captured_on: '2026-12-13'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 380 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.

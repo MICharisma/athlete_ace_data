@@ -4,6 +4,28 @@ namespace: MIC
 catalog: ALA
 records:
 - type: City
+  code: CITY-ES-AN-SEVILLE
+  attributes:
+    name: Seville
+  references:
+    state: STATE-ES-AN
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1
+    captured_on: '2026-12-13'
+    note: Ground locality reviewed in sources/soccer_leagues/laliga/venues.json; ESPN's
+      city fields are kept in the capture.
+- type: City
+  code: CITY-ES-AS-OVIEDO
+  attributes:
+    name: Oviedo
+  references:
+    state: STATE-ES-AS
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1
+    captured_on: '2026-12-13'
+    note: Ground locality reviewed in sources/soccer_leagues/laliga/venues.json; ESPN's
+      city fields are kept in the capture.
+- type: City
   code: CITY-ES-CT-BARCELONA
   attributes:
     name: Barcelona
@@ -17,6 +39,72 @@ records:
       table includes practice and reserve drivers; only drivers with race or sprint
       results are race entrants. Races after the capture date have no results.
 - type: City
+  code: CITY-ES-CT-CORNELLA_DE_LLOBREGAT
+  attributes:
+    name: Cornellà de Llobregat
+  references:
+    state: STATE-ES-CT
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1
+    captured_on: '2026-12-13'
+    note: Ground locality reviewed in sources/soccer_leagues/laliga/venues.json; ESPN's
+      city fields are kept in the capture.
+- type: City
+  code: CITY-ES-CT-GIRONA
+  attributes:
+    name: Girona
+  references:
+    state: STATE-ES-CT
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1
+    captured_on: '2026-12-13'
+    note: Ground locality reviewed in sources/soccer_leagues/laliga/venues.json; ESPN's
+      city fields are kept in the capture.
+- type: City
+  code: CITY-ES-GA-VIGO
+  attributes:
+    name: Vigo
+  references:
+    state: STATE-ES-GA
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1
+    captured_on: '2026-12-13'
+    note: Ground locality reviewed in sources/soccer_leagues/laliga/venues.json; ESPN's
+      city fields are kept in the capture.
+- type: City
+  code: CITY-ES-IB-PALMA
+  attributes:
+    name: Palma
+  references:
+    state: STATE-ES-IB
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1
+    captured_on: '2026-12-13'
+    note: Ground locality reviewed in sources/soccer_leagues/laliga/venues.json; ESPN's
+      city fields are kept in the capture.
+- type: City
+  code: CITY-ES-MD-GETAFE
+  attributes:
+    name: Getafe
+  references:
+    state: STATE-ES-MD
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1
+    captured_on: '2026-12-13'
+    note: Ground locality reviewed in sources/soccer_leagues/laliga/venues.json; ESPN's
+      city fields are kept in the capture.
+- type: City
+  code: CITY-ES-MD-LEGANES
+  attributes:
+    name: Leganés
+  references:
+    state: STATE-ES-MD
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1
+    captured_on: '2026-12-13'
+    note: Ground locality reviewed in sources/soccer_leagues/laliga/venues.json; ESPN's
+      city fields are kept in the capture.
+- type: City
   code: CITY-ES-MD-MADRID
   attributes:
     name: Madrid
@@ -29,6 +117,83 @@ records:
       with every published race and sprint result as of the capture date. The driver
       table includes practice and reserve drivers; only drivers with race or sprint
       results are race entrants. Races after the capture date have no results.
+- type: City
+  code: CITY-ES-NC-PAMPLONA
+  attributes:
+    name: Pamplona
+  references:
+    state: STATE-ES-NC
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1
+    captured_on: '2026-12-13'
+    note: Ground locality reviewed in sources/soccer_leagues/laliga/venues.json; ESPN's
+      city fields are kept in the capture.
+- type: City
+  code: CITY-ES-PV-BILBAO
+  attributes:
+    name: Bilbao
+  references:
+    state: STATE-ES-PV
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1
+    captured_on: '2026-12-13'
+    note: Ground locality reviewed in sources/soccer_leagues/laliga/venues.json; ESPN's
+      city fields are kept in the capture.
+- type: City
+  code: CITY-ES-PV-SAN_SEBASTIAN
+  attributes:
+    name: San Sebastián
+  references:
+    state: STATE-ES-PV
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1
+    captured_on: '2026-12-13'
+    note: Ground locality reviewed in sources/soccer_leagues/laliga/venues.json; ESPN's
+      city fields are kept in the capture.
+- type: City
+  code: CITY-ES-PV-VITORIA_GASTEIZ
+  attributes:
+    name: Vitoria-Gasteiz
+  references:
+    state: STATE-ES-PV
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1
+    captured_on: '2026-12-13'
+    note: Ground locality reviewed in sources/soccer_leagues/laliga/venues.json; ESPN's
+      city fields are kept in the capture.
+- type: City
+  code: CITY-ES-VC-ELCHE
+  attributes:
+    name: Elche
+  references:
+    state: STATE-ES-VC
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1
+    captured_on: '2026-12-13'
+    note: Ground locality reviewed in sources/soccer_leagues/laliga/venues.json; ESPN's
+      city fields are kept in the capture.
+- type: City
+  code: CITY-ES-VC-VALENCIA
+  attributes:
+    name: Valencia
+  references:
+    state: STATE-ES-VC
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1
+    captured_on: '2026-12-13'
+    note: Ground locality reviewed in sources/soccer_leagues/laliga/venues.json; ESPN's
+      city fields are kept in the capture.
+- type: City
+  code: CITY-ES-VC-VILLARREAL
+  attributes:
+    name: Villarreal
+  references:
+    state: STATE-ES-VC
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1
+    captured_on: '2026-12-13'
+    note: Ground locality reviewed in sources/soccer_leagues/laliga/venues.json; ESPN's
+      city fields are kept in the capture.
 - type: Country
   code: COUNTRY-ES
   attributes:
@@ -42,6 +207,34 @@ records:
       with every published race and sprint result as of the capture date. The driver
       table includes practice and reserve drivers; only drivers with race or sprint
       results are race entrants. Races after the capture date have no results.
+- type: State
+  code: STATE-ES-AN
+  attributes:
+    name: Andalusia
+    abbreviation: AN
+  references:
+    country: COUNTRY-ES
+  source:
+    url: https://www.iso.org/obp/ui/#iso:code:3166:ES
+    captured_on: '2026-12-13'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 380 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: State
+  code: STATE-ES-AS
+  attributes:
+    name: Asturias
+    abbreviation: AS
+  references:
+    country: COUNTRY-ES
+  source:
+    url: https://www.iso.org/obp/ui/#iso:code:3166:ES
+    captured_on: '2026-12-13'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 380 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
 - type: State
   code: STATE-ES-CT
   attributes:
@@ -57,6 +250,34 @@ records:
       table includes practice and reserve drivers; only drivers with race or sprint
       results are race entrants. Races after the capture date have no results.
 - type: State
+  code: STATE-ES-GA
+  attributes:
+    name: Galicia
+    abbreviation: GA
+  references:
+    country: COUNTRY-ES
+  source:
+    url: https://www.iso.org/obp/ui/#iso:code:3166:ES
+    captured_on: '2026-12-13'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 380 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: State
+  code: STATE-ES-IB
+  attributes:
+    name: Balearic Islands
+    abbreviation: IB
+  references:
+    country: COUNTRY-ES
+  source:
+    url: https://www.iso.org/obp/ui/#iso:code:3166:ES
+    captured_on: '2026-12-13'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 380 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: State
   code: STATE-ES-MD
   attributes:
     name: Community of Madrid
@@ -70,3 +291,45 @@ records:
       with every published race and sprint result as of the capture date. The driver
       table includes practice and reserve drivers; only drivers with race or sprint
       results are race entrants. Races after the capture date have no results.
+- type: State
+  code: STATE-ES-NC
+  attributes:
+    name: Navarre
+    abbreviation: NC
+  references:
+    country: COUNTRY-ES
+  source:
+    url: https://www.iso.org/obp/ui/#iso:code:3166:ES
+    captured_on: '2026-12-13'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 380 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: State
+  code: STATE-ES-PV
+  attributes:
+    name: Basque Country
+    abbreviation: PV
+  references:
+    country: COUNTRY-ES
+  source:
+    url: https://www.iso.org/obp/ui/#iso:code:3166:ES
+    captured_on: '2026-12-13'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 380 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: State
+  code: STATE-ES-VC
+  attributes:
+    name: Valencian Community
+    abbreviation: VC
+  references:
+    country: COUNTRY-ES
+  source:
+    url: https://www.iso.org/obp/ui/#iso:code:3166:ES
+    captured_on: '2026-12-13'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 380 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.

@@ -44,6 +44,7 @@ Proposal: full coverage for every season since 2000 in the oldest leagues, and s
 | UEFA Champions League | 1955–56 (as the European Cup) | 72 | 1992–93 on (35) | Complete squads 2026–27 for 36 clubs |
 | MLS | 1996 | 31 | Since founding (31) | Complete rosters 2026 |
 | WNBA | 1997 | 30 | Since founding (30) | Teams, conferences and arenas; appearance rosters for 2026 |
+| LaLiga | 1929 | 95 (no league 1936–39) | 1992–93 on (35), as for the Premier League | Clubs, grounds and memberships; appearance rosters for 2025–26 |
 | Formula One | 1950 | 77 | Since founding (77); Jolpica-F1 has every season | Every race, result and title for 1958, 2025 and 2026 |
 | NCAA Division I men's basketball | 1938–39 (first tournament) | 89 | Current season, adding conferences | Ivy League 2026–27 |
 | NCAA Division I women's basketball | 1981–82 (first NCAA tournament) | 46 | Current season, adding conferences | Ivy League 2026–27 |
@@ -83,7 +84,7 @@ These add leagues or sports the catalog doesn't have yet. Each needs a new captu
 - **WNBA history:** seasons before 2026, with relocated franchises (`sources/wnba/README.md`).
 - **NCAA basketball beyond the Ivy League:** the major conferences, men's and women's.
 - **NCAA football:** start with one conference.
-- **More soccer:** NWSL, then La Liga, Bundesliga and Serie A, sharing club identities the way the EPL and Champions League do.
+- **More soccer:** NWSL; LaLiga seasons before 2025–26; Bundesliga, Serie A and Ligue 1 with the same capture and builder, sharing club identities with the Champions League by ESPN club ID (`sources/soccer_leagues/README.md`).
 - **More motorsport:** IndyCar and NASCAR Cup as further leagues under the same sport.
 - **Earlier seasons:** back-fill NBA, NFL, NHL and MLB rosters for seasons already covered by championship history.
 

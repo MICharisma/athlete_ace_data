@@ -38,6 +38,11 @@ class Sports2026Builder
       key = [ sport, name_key(row.attributes.fetch("first_name", ""), row.attributes.fetch("last_name", "")) ]
       @names[key] |= [ row.code ]
     end
+    # A Champions League club's league is its domestic league where the catalog covers one.
+    @domestic_leagues = Dir.glob(File.join(ROOT, "sources/soccer_leagues/*/clubs.json")).each_with_object({}) do |path, leagues|
+      registry = JSON.parse(File.read(path, encoding: "UTF-8"))
+      registry.fetch("clubs").each_key { |id| leagues[id] = registry.fetch("league") }
+    end
     @providers = {}
     @claims = {}
     @identity_report = {}
@@ -147,7 +152,8 @@ class Sports2026Builder
       code = league == "UCL" ? "SOC-CLUB-ESPN_#{team.fetch('source_id')}" : "#{sport}-#{league}-TEAM-#{abbreviation}"
       raise "Historical NBA team lacks a catalog identity: #{team.inspect}" if capture.fetch("provider") == "basketball_reference"
       add("Team", code, team_names(league, team, abbreviation).merge("abbreviation" => abbreviation),
-        { "league" => "#{sport}-LEAGUE-#{league}" }, source: source_for(capture, team))
+        { "league" => league == "UCL" ? @domestic_leagues.fetch(team.fetch("source_id"), "SOC-LEAGUE-UCL") : "#{sport}-LEAGUE-#{league}" },
+        source: source_for(capture, team))
     end
     @team_ids[key] = code
     code

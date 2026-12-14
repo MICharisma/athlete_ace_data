@@ -1,0 +1,445 @@
+{
+  "reviewed_on": "2026-12-13",
+  "rule": "Grounds are mapped by ESPN venue ID; ESPN keeps two IDs for most grounds. A renamed ground keeps its code; a club's move to another ground gets a new code. Cities are where the ground is, not ESPN's city field.",
+  "places": {
+    "states": [
+      {
+        "code": "STATE-ES-VC",
+        "name": "Valencian Community",
+        "abbreviation": "VC",
+        "country": "COUNTRY-ES",
+        "source": "https://www.iso.org/obp/ui/#iso:code:3166:ES"
+      },
+      {
+        "code": "STATE-ES-AN",
+        "name": "Andalusia",
+        "abbreviation": "AN",
+        "country": "COUNTRY-ES",
+        "source": "https://www.iso.org/obp/ui/#iso:code:3166:ES"
+      },
+      {
+        "code": "STATE-ES-GA",
+        "name": "Galicia",
+        "abbreviation": "GA",
+        "country": "COUNTRY-ES",
+        "source": "https://www.iso.org/obp/ui/#iso:code:3166:ES"
+      },
+      {
+        "code": "STATE-ES-PV",
+        "name": "Basque Country",
+        "abbreviation": "PV",
+        "country": "COUNTRY-ES",
+        "source": "https://www.iso.org/obp/ui/#iso:code:3166:ES"
+      },
+      {
+        "code": "STATE-ES-NC",
+        "name": "Navarre",
+        "abbreviation": "NC",
+        "country": "COUNTRY-ES",
+        "source": "https://www.iso.org/obp/ui/#iso:code:3166:ES"
+      },
+      {
+        "code": "STATE-ES-IB",
+        "name": "Balearic Islands",
+        "abbreviation": "IB",
+        "country": "COUNTRY-ES",
+        "source": "https://www.iso.org/obp/ui/#iso:code:3166:ES"
+      },
+      {
+        "code": "STATE-ES-AS",
+        "name": "Asturias",
+        "abbreviation": "AS",
+        "country": "COUNTRY-ES",
+        "source": "https://www.iso.org/obp/ui/#iso:code:3166:ES"
+      }
+    ],
+    "cities": [
+      {
+        "code": "CITY-ES-CT-CORNELLA_DE_LLOBREGAT",
+        "name": "Cornellà de Llobregat",
+        "state": "STATE-ES-CT"
+      },
+      {
+        "code": "CITY-ES-CT-GIRONA",
+        "name": "Girona",
+        "state": "STATE-ES-CT"
+      },
+      {
+        "code": "CITY-ES-MD-GETAFE",
+        "name": "Getafe",
+        "state": "STATE-ES-MD"
+      },
+      {
+        "code": "CITY-ES-MD-LEGANES",
+        "name": "Leganés",
+        "state": "STATE-ES-MD"
+      },
+      {
+        "code": "CITY-ES-VC-VALENCIA",
+        "name": "Valencia",
+        "state": "STATE-ES-VC"
+      },
+      {
+        "code": "CITY-ES-VC-VILLARREAL",
+        "name": "Villarreal",
+        "state": "STATE-ES-VC"
+      },
+      {
+        "code": "CITY-ES-VC-ELCHE",
+        "name": "Elche",
+        "state": "STATE-ES-VC"
+      },
+      {
+        "code": "CITY-ES-AN-SEVILLE",
+        "name": "Seville",
+        "state": "STATE-ES-AN"
+      },
+      {
+        "code": "CITY-ES-GA-VIGO",
+        "name": "Vigo",
+        "state": "STATE-ES-GA"
+      },
+      {
+        "code": "CITY-ES-PV-BILBAO",
+        "name": "Bilbao",
+        "state": "STATE-ES-PV"
+      },
+      {
+        "code": "CITY-ES-PV-SAN_SEBASTIAN",
+        "name": "San Sebastián",
+        "state": "STATE-ES-PV"
+      },
+      {
+        "code": "CITY-ES-PV-VITORIA_GASTEIZ",
+        "name": "Vitoria-Gasteiz",
+        "state": "STATE-ES-PV"
+      },
+      {
+        "code": "CITY-ES-NC-PAMPLONA",
+        "name": "Pamplona",
+        "state": "STATE-ES-NC"
+      },
+      {
+        "code": "CITY-ES-IB-PALMA",
+        "name": "Palma",
+        "state": "STATE-ES-IB"
+      },
+      {
+        "code": "CITY-ES-AS-OVIEDO",
+        "name": "Oviedo",
+        "state": "STATE-ES-AS"
+      }
+    ]
+  },
+  "venues": [
+    {
+      "stadium": "STADIUM-ES-CT-BARCELONA-SPOTIFY_CAMP_NOU",
+      "name": "Spotify Camp Nou",
+      "city": "CITY-ES-CT-BARCELONA",
+      "new": true,
+      "espn_ids": [
+        "1625"
+      ],
+      "espn_names": [
+        "Spotify Camp Nou (Barcelona)"
+      ]
+    },
+    {
+      "stadium": "STADIUM-ES-CT-BARCELONA-ESTADI_OLIMPIC_LLUIS_COMPANYS",
+      "name": "Estadi Olímpic Lluís Companys",
+      "city": "CITY-ES-CT-BARCELONA",
+      "new": true,
+      "espn_ids": [
+        "1632"
+      ],
+      "espn_names": [
+        "Estadi Olímpic Lluís Companys (Barcelona)"
+      ],
+      "note": "Barcelona's temporary ground while Camp Nou was rebuilt."
+    },
+    {
+      "stadium": "STADIUM-ES-CT-BARCELONA-ESTADI_JOHAN_CRUYFF",
+      "name": "Estadi Johan Cruyff",
+      "city": "CITY-ES-CT-BARCELONA",
+      "new": true,
+      "espn_ids": [
+        "8270"
+      ],
+      "espn_names": [
+        "Estadi Johan Cruyff (Barcelona)"
+      ],
+      "note": "Barcelona's training-ground stadium, used for two 2025–26 home matches."
+    },
+    {
+      "stadium": "STADIUM-ES-CT-CORNELLA_DE_LLOBREGAT-RCDE_STADIUM",
+      "name": "RCDE Stadium",
+      "city": "CITY-ES-CT-CORNELLA_DE_LLOBREGAT",
+      "new": true,
+      "espn_ids": [
+        "4159"
+      ],
+      "espn_names": [
+        "RCDE Stadium (Barcelona)"
+      ],
+      "note": "ESPN gives Barcelona; the ground is in Cornellà de Llobregat."
+    },
+    {
+      "stadium": "STADIUM-ES-CT-GIRONA-ESTADI_MUNICIPAL_DE_MONTILIVI",
+      "name": "Estadi Municipal de Montilivi",
+      "city": "CITY-ES-CT-GIRONA",
+      "new": true,
+      "espn_ids": [
+        "3459",
+        "4021"
+      ],
+      "espn_names": [
+        "Estadi Montilivi (Girona)",
+        "Municipal de Montilivi (Girona)"
+      ]
+    },
+    {
+      "stadium": "STADIUM-ES-MD-MADRID-SANTIAGO_BERNABEU",
+      "name": "Santiago Bernabéu",
+      "city": "CITY-ES-MD-MADRID",
+      "new": true,
+      "espn_ids": [
+        "1568",
+        "10630"
+      ],
+      "espn_names": [
+        "Estadio Bernabéu (Madrid)",
+        "Santiago Bernabéu (Madrid)"
+      ]
+    },
+    {
+      "stadium": "STADIUM-ES-MD-MADRID-RIYADH_AIR_METROPOLITANO",
+      "name": "Riyadh Air Metropolitano",
+      "city": "CITY-ES-MD-MADRID",
+      "new": true,
+      "espn_ids": [
+        "7376",
+        "10633"
+      ],
+      "espn_names": [
+        "Riyadh Air Metropolitano (Madrid)"
+      ]
+    },
+    {
+      "stadium": "STADIUM-ES-MD-MADRID-ESTADIO_DE_VALLECAS",
+      "name": "Estadio de Vallecas",
+      "city": "CITY-ES-MD-MADRID",
+      "new": true,
+      "espn_ids": [
+        "4645"
+      ],
+      "espn_names": [
+        "Estadio de Vallecas (Madrid)"
+      ]
+    },
+    {
+      "stadium": "STADIUM-ES-MD-GETAFE-COLISEUM",
+      "name": "Coliseum",
+      "city": "CITY-ES-MD-GETAFE",
+      "new": true,
+      "espn_ids": [
+        "4154"
+      ],
+      "espn_names": [
+        "Estadio Coliseum (Getafe)"
+      ]
+    },
+    {
+      "stadium": "STADIUM-ES-MD-LEGANES-ESTADIO_MUNICIPAL_DE_BUTARQUE",
+      "name": "Estadio Municipal de Butarque",
+      "city": "CITY-ES-MD-LEGANES",
+      "new": true,
+      "espn_ids": [
+        "10424"
+      ],
+      "espn_names": [
+        "Estadio Municipal de Butarque (Leganés, Madrid)"
+      ],
+      "note": "Leganés's ground; Rayo Vallecano played one 2025–26 home match there. ESPN gives \"Leganés, Madrid\"."
+    },
+    {
+      "stadium": "STADIUM-ES-VC-VALENCIA-MESTALLA",
+      "name": "Mestalla",
+      "city": "CITY-ES-VC-VALENCIA",
+      "new": true,
+      "espn_ids": [
+        "1635",
+        "9659"
+      ],
+      "espn_names": [
+        "Mestalla (Manises)",
+        "Mestalla Stadium (Manises)"
+      ],
+      "note": "ESPN gives Manises; the ground is in Valencia."
+    },
+    {
+      "stadium": "STADIUM-ES-VC-VALENCIA-ESTADI_CIUTAT_DE_VALENCIA",
+      "name": "Estadi Ciutat de València",
+      "city": "CITY-ES-VC-VALENCIA",
+      "new": true,
+      "espn_ids": [
+        "1628",
+        "10018"
+      ],
+      "espn_names": [
+        "Ciutat de Valencia (Manises)",
+        "Estadi Ciutat de València (Manises)"
+      ],
+      "note": "ESPN gives Manises; the ground is in Valencia."
+    },
+    {
+      "stadium": "STADIUM-ES-VC-VILLARREAL-ESTADIO_DE_LA_CERAMICA",
+      "name": "Estadio de la Cerámica",
+      "city": "CITY-ES-VC-VILLARREAL",
+      "new": true,
+      "espn_ids": [
+        "55",
+        "1630"
+      ],
+      "espn_names": [
+        "Estadio de la Cerámica (Villarreal)"
+      ]
+    },
+    {
+      "stadium": "STADIUM-ES-VC-ELCHE-ESTADIO_MANUEL_MARTINEZ_VALERO",
+      "name": "Estadio Manuel Martínez Valero",
+      "city": "CITY-ES-VC-ELCHE",
+      "new": true,
+      "espn_ids": [
+        "3468",
+        "4016"
+      ],
+      "espn_names": [
+        "Estadio Martínez Valero (Elche)",
+        "Martínez Valero (Elche)"
+      ]
+    },
+    {
+      "stadium": "STADIUM-ES-AN-SEVILLE-ESTADIO_DE_LA_CARTUJA",
+      "name": "Estadio de La Cartuja",
+      "city": "CITY-ES-AN-SEVILLE",
+      "new": true,
+      "espn_ids": [
+        "2781"
+      ],
+      "espn_names": [
+        "Estadio La Cartuja (Sevilla)"
+      ],
+      "note": "Real Betis's ground while the Benito Villamarín is rebuilt."
+    },
+    {
+      "stadium": "STADIUM-ES-AN-SEVILLE-RAMON_SANCHEZ_PIZJUAN",
+      "name": "Ramón Sánchez-Pizjuán",
+      "city": "CITY-ES-AN-SEVILLE",
+      "new": true,
+      "espn_ids": [
+        "812",
+        "10628"
+      ],
+      "espn_names": [
+        "Ramón Sánchez Pizjuán Stadium (Sevilla)",
+        "Ramón Sánchez-Pizjuán (Sevilla)"
+      ]
+    },
+    {
+      "stadium": "STADIUM-ES-GA-VIGO-ABANCA_BALAIDOS",
+      "name": "Abanca-Balaídos",
+      "city": "CITY-ES-GA-VIGO",
+      "new": true,
+      "espn_ids": [
+        "1771",
+        "10627"
+      ],
+      "espn_names": [
+        "Balaidos (Vigo)",
+        "Estadio Abanca-Balaídos (Vigo)"
+      ]
+    },
+    {
+      "stadium": "STADIUM-ES-PV-BILBAO-SAN_MAMES",
+      "name": "San Mamés",
+      "city": "CITY-ES-PV-BILBAO",
+      "new": true,
+      "espn_ids": [
+        "2218",
+        "10634"
+      ],
+      "espn_names": [
+        "San Mamés (Bilbao)"
+      ]
+    },
+    {
+      "stadium": "STADIUM-ES-PV-SAN_SEBASTIAN-REALE_ARENA",
+      "name": "Reale Arena",
+      "city": "CITY-ES-PV-SAN_SEBASTIAN",
+      "new": true,
+      "espn_ids": [
+        "1626",
+        "10631"
+      ],
+      "espn_names": [
+        "Estadio Municipal de Anoeta (San Sebastian)",
+        "Reale Arena (San Sebastian)"
+      ],
+      "note": "ESPN also lists it as Estadio Municipal de Anoeta, its former name."
+    },
+    {
+      "stadium": "STADIUM-ES-PV-VITORIA_GASTEIZ-MENDIZORROTZA",
+      "name": "Mendizorrotza",
+      "city": "CITY-ES-PV-VITORIA_GASTEIZ",
+      "new": true,
+      "espn_ids": [
+        "1772",
+        "10022"
+      ],
+      "espn_names": [
+        "Mendizorrotza (Vitoria-Gasteiz)",
+        "Mendizorroza (Vitoria-Gasteiz)"
+      ]
+    },
+    {
+      "stadium": "STADIUM-ES-NC-PAMPLONA-EL_SADAR",
+      "name": "El Sadar",
+      "city": "CITY-ES-NC-PAMPLONA",
+      "new": true,
+      "espn_ids": [
+        "1565",
+        "10629"
+      ],
+      "espn_names": [
+        "El Sadar (Pamplona)"
+      ]
+    },
+    {
+      "stadium": "STADIUM-ES-IB-PALMA-ESTADI_MALLORCA_SON_MOIX",
+      "name": "Estadi Mallorca Son Moix",
+      "city": "CITY-ES-IB-PALMA",
+      "new": true,
+      "espn_ids": [
+        "1631"
+      ],
+      "espn_names": [
+        "Estadi Mallorca Son Moix (Palma de Mallorca)"
+      ],
+      "note": "ESPN gives Palma de Mallorca; the city is Palma."
+    },
+    {
+      "stadium": "STADIUM-ES-AS-OVIEDO-ESTADIO_CARLOS_TARTIERE",
+      "name": "Estadio Carlos Tartiere",
+      "city": "CITY-ES-AS-OVIEDO",
+      "new": true,
+      "espn_ids": [
+        "5998",
+        "10632"
+      ],
+      "espn_names": [
+        "Carlos Tartiere (Oviedo)",
+        "Estadio Carlos Tartiere (Oviedo)"
+      ]
+    }
+  ]
+}
