@@ -1,0 +1,41 @@
+---
+format: micharisma-seeds/v1
+namespace: MIC
+catalog: ALA
+records:
+- type: Player
+  code: BKT-WNBA-PLAYER-ZANDALASINI_CECILIA
+  aliases:
+  - BKT-ESPN-PLAYER_4257500
+  attributes:
+    first_name: Cecilia
+    last_name: Zandalasini
+    birthdate: '1996-03-16'
+    photo_urls:
+    - https://a.espncdn.com/i/headshots/wnba/players/full/4257500.png
+  references:
+    sport: SPORT-BKT
+  source:
+    url: https://sports.core.api.espn.com/v2/sports/basketball/leagues/wnba/athletes/4257500
+    captured_on: '2026-12-13'
+    note: Every player who got into at least one 2026 WNBA regular-season or playoff
+      game for the club, from ESPN box scores of every completed game in the clubs'
+      season schedules. Traded players are listed by each club they played for. Players
+      who never got into a game are absent.
+- type: Player
+  code: BKT-WNBA-PLAYER-ZIEGLER_LAURA
+  aliases:
+  - BKT-ESPN-PLAYER_5107515
+  attributes:
+    first_name: Laura
+    last_name: Ziegler
+    birthdate: '2002-07-23'
+  references:
+    sport: SPORT-BKT
+  source:
+    url: https://sports.core.api.espn.com/v2/sports/basketball/leagues/wnba/athletes/5107515
+    captured_on: '2026-12-13'
+    note: Every player who got into at least one 2026 WNBA regular-season or playoff
+      game for the club, from ESPN box scores of every completed game in the clubs'
+      season schedules. Traded players are listed by each club they played for. Players
+      who never got into a game are absent.

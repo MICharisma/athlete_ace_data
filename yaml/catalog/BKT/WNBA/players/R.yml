@@ -1,0 +1,81 @@
+---
+format: micharisma-seeds/v1
+namespace: MIC
+catalog: ALA
+records:
+- type: Player
+  code: BKT-WNBA-PLAYER-REESE_ANGEL
+  aliases:
+  - BKT-ESPN-PLAYER_4433402
+  attributes:
+    first_name: Angel
+    last_name: Reese
+    birthdate: '2002-05-06'
+    photo_urls:
+    - https://a.espncdn.com/i/headshots/wnba/players/full/4433402.png
+  references:
+    sport: SPORT-BKT
+  source:
+    url: https://sports.core.api.espn.com/v2/sports/basketball/leagues/wnba/athletes/4433402
+    captured_on: '2026-12-13'
+    note: Every player who got into at least one 2026 WNBA regular-season or playoff
+      game for the club, from ESPN box scores of every completed game in the clubs'
+      season schedules. Traded players are listed by each club they played for. Players
+      who never got into a game are absent.
+- type: Player
+  code: BKT-WNBA-PLAYER-RICE_KIKI
+  aliases:
+  - BKT-ESPN-PLAYER_4565505
+  attributes:
+    first_name: Kiki
+    last_name: Rice
+    birthdate: '2004-01-14'
+    photo_urls:
+    - https://a.espncdn.com/i/headshots/wnba/players/full/4565505.png
+  references:
+    sport: SPORT-BKT
+  source:
+    url: https://sports.core.api.espn.com/v2/sports/basketball/leagues/wnba/athletes/4565505
+    captured_on: '2026-12-13'
+    note: Every player who got into at least one 2026 WNBA regular-season or playoff
+      game for the club, from ESPN box scores of every completed game in the clubs'
+      season schedules. Traded players are listed by each club they played for. Players
+      who never got into a game are absent.
+- type: Player
+  code: BKT-WNBA-PLAYER-RIVERS_SANIYA
+  aliases:
+  - BKT-ESPN-PLAYER_4433514
+  attributes:
+    first_name: Saniya
+    last_name: Rivers
+    birthdate: '2003-03-04'
+    photo_urls:
+    - https://a.espncdn.com/i/headshots/wnba/players/full/4433514.png
+  references:
+    sport: SPORT-BKT
+  source:
+    url: https://sports.core.api.espn.com/v2/sports/basketball/leagues/wnba/athletes/4433514
+    captured_on: '2026-12-13'
+    note: Every player who got into at least one 2026 WNBA regular-season or playoff
+      game for the club, from ESPN box scores of every completed game in the clubs'
+      season schedules. Traded players are listed by each club they played for. Players
+      who never got into a game are absent.
+- type: Player
+  code: BKT-WNBA-PLAYER-RUSSELL_MERCEDES
+  aliases:
+  - BKT-ESPN-PLAYER_3056672
+  attributes:
+    first_name: Mercedes
+    last_name: Russell
+    birthdate: '1995-07-27'
+    photo_urls:
+    - https://a.espncdn.com/i/headshots/wnba/players/full/3056672.png
+  references:
+    sport: SPORT-BKT
+  source:
+    url: https://sports.core.api.espn.com/v2/sports/basketball/leagues/wnba/athletes/3056672
+    captured_on: '2026-12-13'
+    note: Every player who got into at least one 2026 WNBA regular-season or playoff
+      game for the club, from ESPN box scores of every completed game in the clubs'
+      season schedules. Traded players are listed by each club they played for. Players
+      who never got into a game are absent.

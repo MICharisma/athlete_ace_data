@@ -34,6 +34,14 @@ NBA and NHL use the **ending** year (2026/27 → `2027`). NFL uses the calendar 
 
 For historical NBA participation use Basketball Reference instead.
 
+## WNBA
+
+- Sports path `basketball/wnba`; seasons are calendar years. The `teams` endpoint ignores `season` and lists current teams; take a season's clubs from `/apis/v2/sports/basketball/wnba/standings?season={YEAR}`.
+- A completed season's appearance union comes from box scores: `/summary?event={id}` for every game in the clubs' schedules (`seasontype=2` and `3`). Count a line only if it has minutes: ESPN marks some inactive players `didNotPlay: false` with `--` for minutes.
+- The Commissioner's Cup final is a season-type-2 game (`gameNote` "WNBA Commissioner's Cup Championship") that doesn't count in the standings.
+- Names and birthdates: the core athlete record (`sports.core.api.espn.com/v2/sports/basketball/leagues/wnba/athletes/{id}`); the common v3 athlete record has no ISO birthdate.
+- Worked example: `sources/wnba/README.md`.
+
 ## College basketball
 
 - Sports paths are `basketball/mens-college-basketball` and `basketball/womens-college-basketball`. Team IDs are shared across the two (Harvard is `108` in both).

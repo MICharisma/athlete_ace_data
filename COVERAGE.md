@@ -43,7 +43,7 @@ Proposal: full coverage for every season since 2000 in the oldest leagues, and s
 | Premier League | 1992–93 | 35 | Since founding (35) | Complete rosters 2026–27; two-player samples 2025–26 |
 | UEFA Champions League | 1955–56 (as the European Cup) | 72 | 1992–93 on (35) | Complete squads 2026–27 for 36 clubs |
 | MLS | 1996 | 31 | Since founding (31) | Complete rosters 2026 |
-| WNBA | 1997 | 30 | Since founding (30) | Nothing yet |
+| WNBA | 1997 | 30 | Since founding (30) | Teams, conferences and arenas; appearance rosters for 2026 |
 | Formula One | 1950 | 77 | Since founding (77); Jolpica-F1 has every season | Every race, result and title for 1958, 2025 and 2026 |
 | NCAA Division I men's basketball | 1938–39 (first tournament) | 89 | Current season, adding conferences | Ivy League 2026–27 |
 | NCAA Division I women's basketball | 1981–82 (first NCAA tournament) | 46 | Current season, adding conferences | Ivy League 2026–27 |
@@ -80,7 +80,7 @@ These extend data already in the catalog, so each one reuses an existing source 
 
 These add leagues or sports the catalog doesn't have yet. Each needs a new capture and builder; the first batch for a league also adds its catalog identities.
 
-- **WNBA:** current rosters, as a separate league from the NBA.
+- **WNBA history:** seasons before 2026, with relocated franchises (`sources/wnba/README.md`).
 - **NCAA basketball beyond the Ivy League:** the major conferences, men's and women's.
 - **NCAA football:** start with one conference.
 - **More soccer:** NWSL, then La Liga, Bundesliga and Serie A, sharing club identities the way the EPL and Champions League do.

@@ -1,0 +1,24 @@
+---
+format: micharisma-seeds/v1
+namespace: MIC
+catalog: ALA
+records:
+- type: Player
+  code: BKT-WNBA-PLAYER-XU_HAN
+  aliases:
+  - BKT-ESPN-PLAYER_4337216
+  attributes:
+    first_name: Han
+    last_name: Xu
+    birthdate: '1999-10-31'
+    photo_urls:
+    - https://a.espncdn.com/i/headshots/wnba/players/full/4337216.png
+  references:
+    sport: SPORT-BKT
+  source:
+    url: https://sports.core.api.espn.com/v2/sports/basketball/leagues/wnba/athletes/4337216
+    captured_on: '2026-12-13'
+    note: Every player who got into at least one 2026 WNBA regular-season or playoff
+      game for the club, from ESPN box scores of every completed game in the clubs'
+      season schedules. Traded players are listed by each club they played for. Players
+      who never got into a game are absent.

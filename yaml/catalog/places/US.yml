@@ -140,6 +140,26 @@ records:
     url: https://statsapi.mlb.com/api/v1/teams?sportId=1&season=2026&hydrate=venue(location,fieldInfo)
     captured_on: '2026-10-27'
 - type: City
+  code: CITY-US-CT-HARTFORD
+  attributes:
+    name: Hartford
+  references:
+    state: STATE-US-CT
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/basketball/wnba
+    captured_on: '2026-12-13'
+    note: Venue locality from ESPN's 2026 WNBA season schedules, reviewed in sources/wnba/venues.json.
+- type: City
+  code: CITY-US-CT-UNCASVILLE
+  attributes:
+    name: Uncasville
+  references:
+    state: STATE-US-CT
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/basketball/wnba
+    captured_on: '2026-12-13'
+    note: Venue locality from ESPN's 2026 WNBA season schedules, reviewed in sources/wnba/venues.json.
+- type: City
   code: CITY-US-DC-WASHINGTON
   attributes:
     name: Washington
@@ -220,6 +240,16 @@ records:
   source:
     url: https://statsapi.mlb.com/api/v1/teams?sportId=1&season=2026&hydrate=venue(location,fieldInfo)
     captured_on: '2026-10-27'
+- type: City
+  code: CITY-US-GA-COLLEGE_PARK
+  attributes:
+    name: College Park
+  references:
+    state: STATE-US-GA
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/basketball/wnba
+    captured_on: '2026-12-13'
+    note: Venue locality from ESPN's 2026 WNBA season schedules, reviewed in sources/wnba/venues.json.
 - type: City
   code: CITY-US-IL-CHICAGO
   attributes:
@@ -655,6 +685,20 @@ records:
     country: COUNTRY-US
   source:
     url: https://pe.usps.com/text/pub28/pub28apb.htm
+- type: State
+  code: STATE-US-CT
+  attributes:
+    name: Connecticut
+    abbreviation: CT
+  references:
+    country: COUNTRY-US
+  source:
+    url: https://pe.usps.com/text/pub28/pub28apb.htm
+    captured_on: '2026-12-13'
+    note: Every player who got into at least one 2026 WNBA regular-season or playoff
+      game for the club, from ESPN box scores of every completed game in the clubs'
+      season schedules. Traded players are listed by each club they played for. Players
+      who never got into a game are absent.
 - type: State
   code: STATE-US-DC
   attributes:

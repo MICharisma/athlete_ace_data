@@ -1,0 +1,62 @@
+---
+format: micharisma-seeds/v1
+namespace: MIC
+catalog: ALA
+records:
+- type: Player
+  code: BKT-WNBA-PLAYER-EDWARDS_AALIYAH
+  aliases:
+  - BKT-ESPN-PLAYER_4433408
+  attributes:
+    first_name: Aaliyah
+    last_name: Edwards
+    birthdate: '2002-07-09'
+    photo_urls:
+    - https://a.espncdn.com/i/headshots/wnba/players/full/4433408.png
+  references:
+    sport: SPORT-BKT
+  source:
+    url: https://sports.core.api.espn.com/v2/sports/basketball/leagues/wnba/athletes/4433408
+    captured_on: '2026-12-13'
+    note: Every player who got into at least one 2026 WNBA regular-season or playoff
+      game for the club, from ESPN box scores of every completed game in the clubs'
+      season schedules. Traded players are listed by each club they played for. Players
+      who never got into a game are absent.
+- type: Player
+  code: BKT-WNBA-PLAYER-ENGSTLER_EMILY
+  aliases:
+  - BKT-ESPN-PLAYER_4398729
+  attributes:
+    first_name: Emily
+    last_name: Engstler
+    birthdate: '2000-05-01'
+    photo_urls:
+    - https://a.espncdn.com/i/headshots/wnba/players/full/4398729.png
+  references:
+    sport: SPORT-BKT
+  source:
+    url: https://sports.core.api.espn.com/v2/sports/basketball/leagues/wnba/athletes/4398729
+    captured_on: '2026-12-13'
+    note: Every player who got into at least one 2026 WNBA regular-season or playoff
+      game for the club, from ESPN box scores of every completed game in the clubs'
+      season schedules. Traded players are listed by each club they played for. Players
+      who never got into a game are absent.
+- type: Player
+  code: BKT-WNBA-PLAYER-EVANS_DANA
+  aliases:
+  - BKT-ESPN-PLAYER_4281190
+  attributes:
+    first_name: Dana
+    last_name: Evans
+    birthdate: '1998-08-01'
+    photo_urls:
+    - https://a.espncdn.com/i/headshots/wnba/players/full/4281190.png
+  references:
+    sport: SPORT-BKT
+  source:
+    url: https://sports.core.api.espn.com/v2/sports/basketball/leagues/wnba/athletes/4281190
+    captured_on: '2026-12-13'
+    note: Every player who got into at least one 2026 WNBA regular-season or playoff
+      game for the club, from ESPN box scores of every completed game in the clubs'
+      season schedules. Traded players are listed by each club they played for. Players
+      who never got into a game are absent.
