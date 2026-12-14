@@ -4,6 +4,39 @@ namespace: MIC
 catalog: ALA
 records:
 - type: Stadium
+  code: STADIUM-ES-AN-SEVILLE-ESTADIO_DE_LA_CARTUJA
+  attributes:
+    name: Estadio de La Cartuja
+  references:
+    city: CITY-ES-AN-SEVILLE
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1
+    captured_on: '2026-12-13'
+    note: Ground locality reviewed in sources/soccer_leagues/laliga/venues.json; ESPN's
+      city fields are kept in the capture.
+- type: Stadium
+  code: STADIUM-ES-AN-SEVILLE-RAMON_SANCHEZ_PIZJUAN
+  attributes:
+    name: Ramón Sánchez-Pizjuán
+  references:
+    city: CITY-ES-AN-SEVILLE
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1
+    captured_on: '2026-12-13'
+    note: Ground locality reviewed in sources/soccer_leagues/laliga/venues.json; ESPN's
+      city fields are kept in the capture.
+- type: Stadium
+  code: STADIUM-ES-AS-OVIEDO-ESTADIO_CARLOS_TARTIERE
+  attributes:
+    name: Estadio Carlos Tartiere
+  references:
+    city: CITY-ES-AS-OVIEDO
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1
+    captured_on: '2026-12-13'
+    note: Ground locality reviewed in sources/soccer_leagues/laliga/venues.json; ESPN's
+      city fields are kept in the capture.
+- type: Stadium
   code: STADIUM-ES-CT-BARCELONA-CIRCUIT_DE_BARCELONA_CATALUNYA
   attributes:
     name: Circuit de Barcelona-Catalunya
@@ -18,6 +51,116 @@ records:
       table includes practice and reserve drivers; only drivers with race or sprint
       results are race entrants. Races after the capture date have no results.
 - type: Stadium
+  code: STADIUM-ES-CT-BARCELONA-ESTADI_JOHAN_CRUYFF
+  attributes:
+    name: Estadi Johan Cruyff
+  references:
+    city: CITY-ES-CT-BARCELONA
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1
+    captured_on: '2026-12-13'
+    note: Ground locality reviewed in sources/soccer_leagues/laliga/venues.json; ESPN's
+      city fields are kept in the capture.
+- type: Stadium
+  code: STADIUM-ES-CT-BARCELONA-ESTADI_OLIMPIC_LLUIS_COMPANYS
+  attributes:
+    name: Estadi Olímpic Lluís Companys
+  references:
+    city: CITY-ES-CT-BARCELONA
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1
+    captured_on: '2026-12-13'
+    note: Ground locality reviewed in sources/soccer_leagues/laliga/venues.json; ESPN's
+      city fields are kept in the capture.
+- type: Stadium
+  code: STADIUM-ES-CT-BARCELONA-SPOTIFY_CAMP_NOU
+  attributes:
+    name: Spotify Camp Nou
+  references:
+    city: CITY-ES-CT-BARCELONA
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1
+    captured_on: '2026-12-13'
+    note: Ground locality reviewed in sources/soccer_leagues/laliga/venues.json; ESPN's
+      city fields are kept in the capture.
+- type: Stadium
+  code: STADIUM-ES-CT-CORNELLA_DE_LLOBREGAT-RCDE_STADIUM
+  attributes:
+    name: RCDE Stadium
+  references:
+    city: CITY-ES-CT-CORNELLA_DE_LLOBREGAT
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1
+    captured_on: '2026-12-13'
+    note: Ground locality reviewed in sources/soccer_leagues/laliga/venues.json; ESPN's
+      city fields are kept in the capture.
+- type: Stadium
+  code: STADIUM-ES-CT-GIRONA-ESTADI_MUNICIPAL_DE_MONTILIVI
+  attributes:
+    name: Estadi Municipal de Montilivi
+  references:
+    city: CITY-ES-CT-GIRONA
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1
+    captured_on: '2026-12-13'
+    note: Ground locality reviewed in sources/soccer_leagues/laliga/venues.json; ESPN's
+      city fields are kept in the capture.
+- type: Stadium
+  code: STADIUM-ES-GA-VIGO-ABANCA_BALAIDOS
+  attributes:
+    name: Abanca-Balaídos
+  references:
+    city: CITY-ES-GA-VIGO
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1
+    captured_on: '2026-12-13'
+    note: Ground locality reviewed in sources/soccer_leagues/laliga/venues.json; ESPN's
+      city fields are kept in the capture.
+- type: Stadium
+  code: STADIUM-ES-IB-PALMA-ESTADI_MALLORCA_SON_MOIX
+  attributes:
+    name: Estadi Mallorca Son Moix
+  references:
+    city: CITY-ES-IB-PALMA
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1
+    captured_on: '2026-12-13'
+    note: Ground locality reviewed in sources/soccer_leagues/laliga/venues.json; ESPN's
+      city fields are kept in the capture.
+- type: Stadium
+  code: STADIUM-ES-MD-GETAFE-COLISEUM
+  attributes:
+    name: Coliseum
+  references:
+    city: CITY-ES-MD-GETAFE
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1
+    captured_on: '2026-12-13'
+    note: Ground locality reviewed in sources/soccer_leagues/laliga/venues.json; ESPN's
+      city fields are kept in the capture.
+- type: Stadium
+  code: STADIUM-ES-MD-LEGANES-ESTADIO_MUNICIPAL_DE_BUTARQUE
+  attributes:
+    name: Estadio Municipal de Butarque
+  references:
+    city: CITY-ES-MD-LEGANES
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1
+    captured_on: '2026-12-13'
+    note: Ground locality reviewed in sources/soccer_leagues/laliga/venues.json; ESPN's
+      city fields are kept in the capture.
+- type: Stadium
+  code: STADIUM-ES-MD-MADRID-ESTADIO_DE_VALLECAS
+  attributes:
+    name: Estadio de Vallecas
+  references:
+    city: CITY-ES-MD-MADRID
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1
+    captured_on: '2026-12-13'
+    note: Ground locality reviewed in sources/soccer_leagues/laliga/venues.json; ESPN's
+      city fields are kept in the capture.
+- type: Stadium
   code: STADIUM-ES-MD-MADRID-MADRING
   attributes:
     name: Madring
@@ -31,3 +174,113 @@ records:
       with every published race and sprint result as of the capture date. The driver
       table includes practice and reserve drivers; only drivers with race or sprint
       results are race entrants. Races after the capture date have no results.
+- type: Stadium
+  code: STADIUM-ES-MD-MADRID-RIYADH_AIR_METROPOLITANO
+  attributes:
+    name: Riyadh Air Metropolitano
+  references:
+    city: CITY-ES-MD-MADRID
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1
+    captured_on: '2026-12-13'
+    note: Ground locality reviewed in sources/soccer_leagues/laliga/venues.json; ESPN's
+      city fields are kept in the capture.
+- type: Stadium
+  code: STADIUM-ES-MD-MADRID-SANTIAGO_BERNABEU
+  attributes:
+    name: Santiago Bernabéu
+  references:
+    city: CITY-ES-MD-MADRID
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1
+    captured_on: '2026-12-13'
+    note: Ground locality reviewed in sources/soccer_leagues/laliga/venues.json; ESPN's
+      city fields are kept in the capture.
+- type: Stadium
+  code: STADIUM-ES-NC-PAMPLONA-EL_SADAR
+  attributes:
+    name: El Sadar
+  references:
+    city: CITY-ES-NC-PAMPLONA
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1
+    captured_on: '2026-12-13'
+    note: Ground locality reviewed in sources/soccer_leagues/laliga/venues.json; ESPN's
+      city fields are kept in the capture.
+- type: Stadium
+  code: STADIUM-ES-PV-BILBAO-SAN_MAMES
+  attributes:
+    name: San Mamés
+  references:
+    city: CITY-ES-PV-BILBAO
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1
+    captured_on: '2026-12-13'
+    note: Ground locality reviewed in sources/soccer_leagues/laliga/venues.json; ESPN's
+      city fields are kept in the capture.
+- type: Stadium
+  code: STADIUM-ES-PV-SAN_SEBASTIAN-REALE_ARENA
+  attributes:
+    name: Reale Arena
+  references:
+    city: CITY-ES-PV-SAN_SEBASTIAN
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1
+    captured_on: '2026-12-13'
+    note: Ground locality reviewed in sources/soccer_leagues/laliga/venues.json; ESPN's
+      city fields are kept in the capture.
+- type: Stadium
+  code: STADIUM-ES-PV-VITORIA_GASTEIZ-MENDIZORROTZA
+  attributes:
+    name: Mendizorrotza
+  references:
+    city: CITY-ES-PV-VITORIA_GASTEIZ
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1
+    captured_on: '2026-12-13'
+    note: Ground locality reviewed in sources/soccer_leagues/laliga/venues.json; ESPN's
+      city fields are kept in the capture.
+- type: Stadium
+  code: STADIUM-ES-VC-ELCHE-ESTADIO_MANUEL_MARTINEZ_VALERO
+  attributes:
+    name: Estadio Manuel Martínez Valero
+  references:
+    city: CITY-ES-VC-ELCHE
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1
+    captured_on: '2026-12-13'
+    note: Ground locality reviewed in sources/soccer_leagues/laliga/venues.json; ESPN's
+      city fields are kept in the capture.
+- type: Stadium
+  code: STADIUM-ES-VC-VALENCIA-ESTADI_CIUTAT_DE_VALENCIA
+  attributes:
+    name: Estadi Ciutat de València
+  references:
+    city: CITY-ES-VC-VALENCIA
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1
+    captured_on: '2026-12-13'
+    note: Ground locality reviewed in sources/soccer_leagues/laliga/venues.json; ESPN's
+      city fields are kept in the capture.
+- type: Stadium
+  code: STADIUM-ES-VC-VALENCIA-MESTALLA
+  attributes:
+    name: Mestalla
+  references:
+    city: CITY-ES-VC-VALENCIA
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1
+    captured_on: '2026-12-13'
+    note: Ground locality reviewed in sources/soccer_leagues/laliga/venues.json; ESPN's
+      city fields are kept in the capture.
+- type: Stadium
+  code: STADIUM-ES-VC-VILLARREAL-ESTADIO_DE_LA_CERAMICA
+  attributes:
+    name: Estadio de la Cerámica
+  references:
+    city: CITY-ES-VC-VILLARREAL
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1
+    captured_on: '2026-12-13'
+    note: Ground locality reviewed in sources/soccer_leagues/laliga/venues.json; ESPN's
+      city fields are kept in the capture.

@@ -1,0 +1,44 @@
+{
+  "reviewed_on": "2026-12-13",
+  "note": "Binds the venue names in ESPN's 2026 WNBA schedules (non-neutral home games) to Stadium codes. Names match case-insensitively and exactly; anything unmapped stops the build. New places and stadiums are defined here; the rest already exist in the catalog. Montreal is listed by ESPN in province PQ, the former abbreviation for Quebec (QC). ESPN lists Barclays Center in Brooklyn, grouped under New York as elsewhere in the catalog.",
+  "places": {
+    "states": [
+      { "code": "STATE-US-CT", "name": "Connecticut", "abbreviation": "CT", "country": "COUNTRY-US", "source": "https://pe.usps.com/text/pub28/pub28apb.htm" }
+    ],
+    "cities": [
+      { "code": "CITY-US-CT-UNCASVILLE", "name": "Uncasville", "state": "STATE-US-CT" },
+      { "code": "CITY-US-CT-HARTFORD", "name": "Hartford", "state": "STATE-US-CT" },
+      { "code": "CITY-US-GA-COLLEGE_PARK", "name": "College Park", "state": "STATE-US-GA" }
+    ]
+  },
+  "venues": [
+    { "names": ["Gateway Center", "Gateway Center Arena"], "stadium": "STADIUM-US-GA-COLLEGE_PARK-GATEWAY_CENTER_ARENA", "name": "Gateway Center Arena", "city": "CITY-US-GA-COLLEGE_PARK", "new": true,
+      "note": "ESPN says Gateway Center; the WNBA's team details name it Gateway Center Arena." },
+    { "names": ["State Farm Arena"], "stadium": "STADIUM-US-GA-ATLANTA-STATE_FARM_ARENA", "city": "CITY-US-GA-ATLANTA" },
+    { "names": ["Wintrust Arena"], "stadium": "STADIUM-US-IL-CHICAGO-WINTRUST_ARENA", "name": "Wintrust Arena", "city": "CITY-US-IL-CHICAGO", "new": true },
+    { "names": ["United Center"], "stadium": "STADIUM-US-IL-CHICAGO-UNITED_CENTER", "city": "CITY-US-IL-CHICAGO" },
+    { "names": ["Mohegan Sun Arena"], "stadium": "STADIUM-US-CT-UNCASVILLE-MOHEGAN_SUN_ARENA", "name": "Mohegan Sun Arena", "city": "CITY-US-CT-UNCASVILLE", "new": true },
+    { "names": ["PeoplesBank Arena"], "stadium": "STADIUM-US-CT-HARTFORD-PEOPLESBANK_ARENA", "name": "PeoplesBank Arena", "city": "CITY-US-CT-HARTFORD", "new": true },
+    { "names": ["TD Garden"], "stadium": "STADIUM-US-MA-BOSTON-TD_GARDEN", "city": "CITY-US-MA-BOSTON" },
+    { "names": ["College Park Center"], "stadium": "STADIUM-US-TX-ARLINGTON-COLLEGE_PARK_CENTER", "name": "College Park Center", "city": "CITY-US-TX-ARLINGTON", "new": true },
+    { "names": ["American Airlines Center"], "stadium": "STADIUM-US-TX-DALLAS-AMERICAN_AIRLINES_CENTER", "city": "CITY-US-TX-DALLAS" },
+    { "names": ["Chase Center"], "stadium": "STADIUM-US-CA-SAN_FRANCISCO-CHASE_CENTER", "city": "CITY-US-CA-SAN_FRANCISCO" },
+    { "names": ["Gainbridge Fieldhouse"], "stadium": "STADIUM-US-IN-INDIANAPOLIS-GAINBRIDGE_FIELDHOUSE", "city": "CITY-US-IN-INDIANAPOLIS" },
+    { "names": ["Crypto.com Arena"], "stadium": "STADIUM-US-CA-LOS_ANGELES-CRYPTO_COM_ARENA", "city": "CITY-US-CA-LOS_ANGELES" },
+    { "names": ["Michelob ULTRA Arena"], "stadium": "STADIUM-US-NV-LAS_VEGAS-MICHELOB_ULTRA_ARENA", "name": "Michelob Ultra Arena", "city": "CITY-US-NV-LAS_VEGAS", "new": true,
+      "note": "The WNBA's team details spell it Michelob Ultra Arena." },
+    { "names": ["T-Mobile Arena"], "stadium": "STADIUM-US-NV-LAS_VEGAS-T_MOBILE_ARENA", "city": "CITY-US-NV-LAS_VEGAS" },
+    { "names": ["Target Center"], "stadium": "STADIUM-US-MN-MINNEAPOLIS-TARGET_CENTER", "city": "CITY-US-MN-MINNEAPOLIS" },
+    { "names": ["Barclays Center"], "stadium": "STADIUM-US-NY-NEW_YORK-BARCLAYS_CENTER", "city": "CITY-US-NY-NEW_YORK" },
+    { "names": ["Mortgage Matchup Center"], "stadium": "STADIUM-US-AZ-PHOENIX-MORTGAGE_MATCHUP_CENTER", "city": "CITY-US-AZ-PHOENIX" },
+    { "names": ["Moda Center"], "stadium": "STADIUM-US-OR-PORTLAND-MODA_CENTER", "city": "CITY-US-OR-PORTLAND" },
+    { "names": ["Climate Pledge Arena"], "stadium": "STADIUM-US-WA-SEATTLE-CLIMATE_PLEDGE_ARENA", "city": "CITY-US-WA-SEATTLE" },
+    { "names": ["Coca-Cola Coliseum"], "stadium": "STADIUM-CA-ON-TORONTO-COCA_COLA_COLISEUM", "name": "Coca-Cola Coliseum", "city": "CITY-CA-ON-TORONTO", "new": true },
+    { "names": ["Scotiabank Arena"], "stadium": "STADIUM-CA-ON-TORONTO-SCOTIABANK_ARENA", "city": "CITY-CA-ON-TORONTO" },
+    { "names": ["Bell Centre", "Centre Bell"], "stadium": "STADIUM-CA-QC-MONTREAL-BELL_CENTRE", "city": "CITY-CA-QC-MONTREAL" },
+    { "names": ["Rogers Arena"], "stadium": "STADIUM-CA-BC-VANCOUVER-ROGERS_ARENA", "city": "CITY-CA-BC-VANCOUVER" },
+    { "names": ["CareFirst Arena"], "stadium": "STADIUM-US-DC-WASHINGTON-CAREFIRST_ARENA", "name": "CareFirst Arena", "city": "CITY-US-DC-WASHINGTON", "new": true,
+      "note": "The WNBA's team details still call it Entertainment & Sports Arena, its earlier name; ESPN's 2026 schedule uses CareFirst Arena." },
+    { "names": ["Capital One Arena"], "stadium": "STADIUM-US-DC-WASHINGTON-CAPITAL_ONE_ARENA", "city": "CITY-US-DC-WASHINGTON" }
+  ]
+}

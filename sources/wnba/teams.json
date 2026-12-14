@@ -1,0 +1,27 @@
+{
+  "reviewed_on": "2026-12-13",
+  "note": "Maps ESPN team IDs to WNBA Teams. Codes, territories and mascots come from the WNBA's own team details on https://www.wnba.com/teams (the ABBREVIATION, CITY and NICKNAME of each team's stats background record), matched to ESPN's location and name. The same page abbreviates Portland PDX and Las Vegas LAV in other fields; the stats team details (POR, LVA) are used, matching the other WNBA codes. basketball_reference is the club's abbreviation in Basketball Reference tables, used only for the appearance check.",
+  "teams": {
+    "3": { "code": "DAL", "territory": "Dallas", "mascot": "Wings", "wnba_team_id": 1611661321, "basketball_reference": "DAL" },
+    "5": { "code": "IND", "territory": "Indiana", "mascot": "Fever", "wnba_team_id": 1611661325, "basketball_reference": "IND" },
+    "6": { "code": "LAS", "territory": "Los Angeles", "mascot": "Sparks", "wnba_team_id": 1611661320, "basketball_reference": "LAS" },
+    "8": { "code": "MIN", "territory": "Minnesota", "mascot": "Lynx", "wnba_team_id": 1611661324, "basketball_reference": "MIN" },
+    "9": { "code": "NYL", "territory": "New York", "mascot": "Liberty", "wnba_team_id": 1611661313, "basketball_reference": "NYL" },
+    "11": { "code": "PHX", "territory": "Phoenix", "mascot": "Mercury", "wnba_team_id": 1611661317, "basketball_reference": "PHO" },
+    "14": { "code": "SEA", "territory": "Seattle", "mascot": "Storm", "wnba_team_id": 1611661328, "basketball_reference": "SEA" },
+    "16": { "code": "WAS", "territory": "Washington", "mascot": "Mystics", "wnba_team_id": 1611661322, "basketball_reference": "WAS" },
+    "17": { "code": "LVA", "territory": "Las Vegas", "mascot": "Aces", "wnba_team_id": 1611661319, "basketball_reference": "LVA" },
+    "18": {
+      "code": "CON", "territory": "Connecticut", "mascot": "Sun", "basketball_reference": "CON",
+      "note": "No longer on wnba.com's teams page, and inactive at ESPN: the WNBA and NBA boards approved the franchise's sale and relocation to Houston for 2027 (https://www.wnba.com/news/wnba-nba-approve-connecticut-sun-sale). ESPN's 2026 standings and Basketball Reference both abbreviate it CON. The Houston team appears on wnba.com as the Comets with team ID 1611661316, so whether it continues this Team needs its own review."
+    },
+    "19": { "code": "CHI", "territory": "Chicago", "mascot": "Sky", "wnba_team_id": 1611661329, "basketball_reference": "CHI" },
+    "20": { "code": "ATL", "territory": "Atlanta", "mascot": "Dream", "wnba_team_id": 1611661330, "basketball_reference": "ATL" },
+    "129689": { "code": "GSV", "territory": "Golden State", "mascot": "Valkyries", "wnba_team_id": 1611661331, "basketball_reference": "GSV" },
+    "131935": { "code": "TOR", "territory": "Toronto", "mascot": "Tempo", "wnba_team_id": 1611661332, "basketball_reference": "TOR" },
+    "132052": {
+      "code": "POR", "territory": "Portland", "mascot": "Fire", "wnba_team_id": 1611661327, "basketball_reference": "POR",
+      "note": "A 2026 expansion team. The WNBA's team details give it the team ID and founding year (2000) of the original Portland Fire, which played 2000-2002; whether the two are one Team is left to the history batch."
+    }
+  }
+}

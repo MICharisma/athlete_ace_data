@@ -1,0 +1,49 @@
+---
+format: micharisma-seeds/v1
+namespace: MIC
+catalog: ALA
+records:
+- type: League
+  code: BKT-LEAGUE-WNBA
+  attributes:
+    name: Women's National Basketball Association
+    abbreviation: WNBA
+    url: https://www.wnba.com/
+  references:
+    sport: SPORT-BKT
+    jurisdiction: COUNTRY-US
+  source:
+    url: https://www.wnba.com/teams
+    captured_on: '2026-12-13'
+    note: Every player who got into at least one 2026 WNBA regular-season or playoff
+      game for the club, from ESPN box scores of every completed game in the clubs'
+      season schedules. Traded players are listed by each club they played for. Players
+      who never got into a game are absent.
+- type: Conference
+  code: BKT-WNBA-CONFERENCE-EASTERN_CONFERENCE
+  attributes:
+    name: Eastern Conference
+    abbreviation: East
+  references:
+    league: BKT-LEAGUE-WNBA
+  source:
+    url: https://site.api.espn.com/apis/v2/sports/basketball/wnba/standings?season=2026
+    captured_on: '2026-12-13'
+    note: Every player who got into at least one 2026 WNBA regular-season or playoff
+      game for the club, from ESPN box scores of every completed game in the clubs'
+      season schedules. Traded players are listed by each club they played for. Players
+      who never got into a game are absent.
+- type: Conference
+  code: BKT-WNBA-CONFERENCE-WESTERN_CONFERENCE
+  attributes:
+    name: Western Conference
+    abbreviation: West
+  references:
+    league: BKT-LEAGUE-WNBA
+  source:
+    url: https://site.api.espn.com/apis/v2/sports/basketball/wnba/standings?season=2026
+    captured_on: '2026-12-13'
+    note: Every player who got into at least one 2026 WNBA regular-season or playoff
+      game for the club, from ESPN box scores of every completed game in the clubs'
+      season schedules. Traded players are listed by each club they played for. Players
+      who never got into a game are absent.

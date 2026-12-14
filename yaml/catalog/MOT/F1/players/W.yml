@@ -1,0 +1,59 @@
+---
+format: micharisma-seeds/v1
+namespace: MIC
+catalog: ALA
+records:
+- type: Player
+  code: MOT-F1-PLAYER-WARD_RODGER
+  aliases:
+  - MOT-JOLPICA-DRIVER_WARD
+  attributes:
+    first_name: Rodger
+    last_name: Ward
+    birthdate: '1921-01-10'
+  references:
+    sport: SPORT-MOT
+  source:
+    url: https://api.jolpi.ca/ergast/f1/1958.json
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1958 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Player
+  code: MOT-F1-PLAYER-WEYANT_CHUCK
+  aliases:
+  - MOT-JOLPICA-DRIVER_WEYANT
+  attributes:
+    first_name: Chuck
+    last_name: Weyant
+    birthdate: '1923-04-03'
+  references:
+    sport: SPORT-MOT
+  source:
+    url: https://api.jolpi.ca/ergast/f1/1958.json
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1958 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Player
+  code: MOT-F1-PLAYER-WILSON_DEMPSEY
+  aliases:
+  - MOT-JOLPICA-DRIVER_DEMPSEY_WILSON
+  attributes:
+    first_name: Dempsey
+    last_name: Wilson
+    birthdate: '1927-03-11'
+  references:
+    sport: SPORT-MOT
+  source:
+    url: https://api.jolpi.ca/ergast/f1/1958.json
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1958 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.

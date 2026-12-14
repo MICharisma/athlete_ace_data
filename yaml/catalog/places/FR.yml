@@ -1,0 +1,48 @@
+---
+format: micharisma-seeds/v1
+namespace: MIC
+catalog: ALA
+records:
+- type: City
+  code: CITY-FR-GES-REIMS
+  attributes:
+    name: Reims
+  references:
+    state: STATE-FR-GES
+  source:
+    url: https://api.jolpi.ca/ergast/f1/circuits/reims.json
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1958 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Country
+  code: COUNTRY-FR
+  attributes:
+    name: France
+    abbreviation: FR
+  references: {}
+  source:
+    url: https://www.iso.org/obp/ui/#iso:code:3166:FR
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1958 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: State
+  code: STATE-FR-GES
+  attributes:
+    name: Grand Est
+    abbreviation: GES
+  references:
+    country: COUNTRY-FR
+  source:
+    url: https://www.iso.org/obp/ui/#iso:code:3166:FR
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1958 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.

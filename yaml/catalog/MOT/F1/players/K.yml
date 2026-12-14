@@ -1,0 +1,23 @@
+---
+format: micharisma-seeds/v1
+namespace: MIC
+catalog: ALA
+records:
+- type: Player
+  code: MOT-F1-PLAYER-KELLER_AL
+  aliases:
+  - MOT-JOLPICA-DRIVER_KELLER
+  attributes:
+    first_name: Al
+    last_name: Keller
+    birthdate: '1920-04-11'
+  references:
+    sport: SPORT-MOT
+  source:
+    url: https://api.jolpi.ca/ergast/f1/1958.json
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1958 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.

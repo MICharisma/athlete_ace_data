@@ -1,0 +1,48 @@
+---
+format: micharisma-seeds/v1
+namespace: MIC
+catalog: ALA
+records:
+- type: City
+  code: CITY-AR-C-BUENOS_AIRES
+  attributes:
+    name: Buenos Aires
+  references:
+    state: STATE-AR-C
+  source:
+    url: https://api.jolpi.ca/ergast/f1/circuits/galvez.json
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1958 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Country
+  code: COUNTRY-AR
+  attributes:
+    name: Argentina
+    abbreviation: AR
+  references: {}
+  source:
+    url: https://www.iso.org/obp/ui/#iso:code:3166:AR
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1958 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: State
+  code: STATE-AR-C
+  attributes:
+    name: Ciudad Autónoma de Buenos Aires
+    abbreviation: C
+  references:
+    country: COUNTRY-AR
+  source:
+    url: https://www.iso.org/obp/ui/#iso:code:3166:AR
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1958 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.

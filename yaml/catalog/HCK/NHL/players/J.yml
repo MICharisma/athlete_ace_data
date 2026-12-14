@@ -4,6 +4,66 @@ namespace: MIC
 catalog: ALA
 records:
 - type: Player
+  code: HCK-NHL-PLAYER-JACKMAN_BARRET
+  aliases:
+  - HCK-NHL-PLAYER_8467890
+  attributes:
+    first_name: Barret
+    last_name: Jackman
+    birthdate: '1981-03-05'
+    photo_urls:
+    - https://assets.nhle.com/mugs/nhl/20152016/NSH/8467890.png
+  references:
+    sport: SPORT-HCK
+  source:
+    url: https://api-web.nhle.com/v1/roster/NSH/20152016
+    captured_on: '2026-12-13'
+    note: 'Every player who appeared for the club in the 2015-16 regular season or
+      playoffs: the NHL''s season roster, checked against the club''s regular-season
+      and playoff statistics. Traded players are listed by each club they played for.
+      Players who never appeared are absent. Sweater numbers are the roster''s single
+      number per player, not dated periods.'
+- type: Player
+  code: HCK-NHL-PLAYER-JACKMAN_TIM
+  aliases:
+  - HCK-NHL-PLAYER_8469490
+  attributes:
+    first_name: Tim
+    last_name: Jackman
+    birthdate: '1981-11-14'
+    photo_urls:
+    - https://assets.nhle.com/mugs/nhl/20152016/ANA/8469490.png
+  references:
+    sport: SPORT-HCK
+  source:
+    url: https://api-web.nhle.com/v1/roster/ANA/20152016
+    captured_on: '2026-12-13'
+    note: 'Every player who appeared for the club in the 2015-16 regular season or
+      playoffs: the NHL''s season roster, checked against the club''s regular-season
+      and playoff statistics. Traded players are listed by each club they played for.
+      Players who never appeared are absent. Sweater numbers are the roster''s single
+      number per player, not dated periods.'
+- type: Player
+  code: HCK-NHL-PLAYER-JAGR_JAROMIR
+  aliases:
+  - HCK-NHL-PLAYER_8448208
+  attributes:
+    first_name: Jaromir
+    last_name: Jagr
+    birthdate: '1972-02-15'
+    photo_urls:
+    - https://assets.nhle.com/mugs/nhl/20152016/FLA/8448208.png
+  references:
+    sport: SPORT-HCK
+  source:
+    url: https://api-web.nhle.com/v1/roster/FLA/20152016
+    captured_on: '2026-12-13'
+    note: 'Every player who appeared for the club in the 2015-16 regular season or
+      playoffs: the NHL''s season roster, checked against the club''s regular-season
+      and playoff statistics. Traded players are listed by each club they played for.
+      Players who never appeared are absent. Sweater numbers are the roster''s single
+      number per player, not dated periods.'
+- type: Player
   code: HCK-NHL-PLAYER-JAMES_DOMINIC
   attributes:
     first_name: Dominic
@@ -37,6 +97,8 @@ records:
       existing catalog; existing rows are not replaced.
 - type: Player
   code: HCK-NHL-PLAYER-JANMARK_MATTIAS
+  aliases:
+  - HCK-NHL-PLAYER_8477406
   attributes:
     first_name: Mattias
     last_name: Janmark
@@ -69,6 +131,8 @@ records:
       existing catalog; existing rows are not replaced.
 - type: Player
   code: HCK-NHL-PLAYER-JARNKROK_CALLE
+  aliases:
+  - HCK-NHL-PLAYER_8475714
   attributes:
     first_name: Calle
     last_name: Jarnkrok
@@ -132,6 +196,26 @@ records:
       Every source-listed player is selected. Additional definitions supplement the
       existing catalog; existing rows are not replaced.
 - type: Player
+  code: HCK-NHL-PLAYER-JASKIN_DMITRIJ
+  aliases:
+  - HCK-NHL-PLAYER_8476436
+  attributes:
+    first_name: Dmitrij
+    last_name: Jaskin
+    birthdate: '1993-03-23'
+    photo_urls:
+    - https://assets.nhle.com/mugs/nhl/20152016/STL/8476436.png
+  references:
+    sport: SPORT-HCK
+  source:
+    url: https://api-web.nhle.com/v1/roster/STL/20152016
+    captured_on: '2026-12-13'
+    note: 'Every player who appeared for the club in the 2015-16 regular season or
+      playoffs: the NHL''s season roster, checked against the club''s regular-season
+      and playoff statistics. Traded players are listed by each club they played for.
+      Players who never appeared are absent. Sweater numbers are the roster''s single
+      number per player, not dated periods.'
+- type: Player
   code: HCK-NHL-PLAYER-JEANNOT_TANNER
   attributes:
     first_name: Tanner
@@ -148,7 +232,29 @@ records:
       Every source-listed player is selected. Additional definitions supplement the
       existing catalog; existing rows are not replaced.
 - type: Player
+  code: HCK-NHL-PLAYER-JEFFREY_DUSTIN
+  aliases:
+  - HCK-NHL-PLAYER_8474138
+  attributes:
+    first_name: Dustin
+    last_name: Jeffrey
+    birthdate: '1988-02-27'
+    photo_urls:
+    - https://assets.nhle.com/mugs/nhl/20152016/ARI/8474138.png
+  references:
+    sport: SPORT-HCK
+  source:
+    url: https://api-web.nhle.com/v1/roster/ARI/20152016
+    captured_on: '2026-12-13'
+    note: 'Every player who appeared for the club in the 2015-16 regular season or
+      playoffs: the NHL''s season roster, checked against the club''s regular-season
+      and playoff statistics. Traded players are listed by each club they played for.
+      Players who never appeared are absent. Sweater numbers are the roster''s single
+      number per player, not dated periods.'
+- type: Player
   code: HCK-NHL-PLAYER-JENNER_BOONE
+  aliases:
+  - HCK-NHL-PLAYER_8476432
   attributes:
     first_name: Boone
     last_name: Jenner
@@ -213,6 +319,26 @@ records:
       Every source-listed player is selected. Additional definitions supplement the
       existing catalog; existing rows are not replaced.
 - type: Player
+  code: HCK-NHL-PLAYER-JOHANSEN_RYAN
+  aliases:
+  - HCK-NHL-PLAYER_8475793
+  attributes:
+    first_name: Ryan
+    last_name: Johansen
+    birthdate: '1992-07-31'
+    photo_urls:
+    - https://assets.nhle.com/mugs/nhl/20152016/CBJ/8475793.png
+  references:
+    sport: SPORT-HCK
+  source:
+    url: https://api-web.nhle.com/v1/roster/CBJ/20152016
+    captured_on: '2026-12-13'
+    note: 'Every player who appeared for the club in the 2015-16 regular season or
+      playoffs: the NHL''s season roster, checked against the club''s regular-season
+      and playoff statistics. Traded players are listed by each club they played for.
+      Players who never appeared are absent. Sweater numbers are the roster''s single
+      number per player, not dated periods.'
+- type: Player
   code: HCK-NHL-PLAYER-JOHANSSON_ALBERT
   attributes:
     first_name: Albert
@@ -263,6 +389,8 @@ records:
       existing catalog; existing rows are not replaced.
 - type: Player
   code: HCK-NHL-PLAYER-JOHANSSON_MARCUS
+  aliases:
+  - HCK-NHL-PLAYER_8475149
   attributes:
     first_name: Marcus
     last_name: Johansson
@@ -277,6 +405,66 @@ records:
       NHL's archived club statistics; no contract or exact membership dates are asserted.
       Every source-listed player is selected. Additional definitions supplement the
       existing catalog; existing rows are not replaced.
+- type: Player
+  code: HCK-NHL-PLAYER-JOHNSON_CHAD
+  aliases:
+  - HCK-NHL-PLAYER_8473434
+  attributes:
+    first_name: Chad
+    last_name: Johnson
+    birthdate: '1986-06-10'
+    photo_urls:
+    - https://assets.nhle.com/mugs/nhl/20152016/BUF/8473434.png
+  references:
+    sport: SPORT-HCK
+  source:
+    url: https://api-web.nhle.com/v1/roster/BUF/20152016
+    captured_on: '2026-12-13'
+    note: 'Every player who appeared for the club in the 2015-16 regular season or
+      playoffs: the NHL''s season roster, checked against the club''s regular-season
+      and playoff statistics. Traded players are listed by each club they played for.
+      Players who never appeared are absent. Sweater numbers are the roster''s single
+      number per player, not dated periods.'
+- type: Player
+  code: HCK-NHL-PLAYER-JOHNSON_ERIK
+  aliases:
+  - HCK-NHL-PLAYER_8473446
+  attributes:
+    first_name: Erik
+    last_name: Johnson
+    birthdate: '1988-03-21'
+    photo_urls:
+    - https://assets.nhle.com/mugs/nhl/20152016/COL/8473446.png
+  references:
+    sport: SPORT-HCK
+  source:
+    url: https://api-web.nhle.com/v1/roster/COL/20152016
+    captured_on: '2026-12-13'
+    note: 'Every player who appeared for the club in the 2015-16 regular season or
+      playoffs: the NHL''s season roster, checked against the club''s regular-season
+      and playoff statistics. Traded players are listed by each club they played for.
+      Players who never appeared are absent. Sweater numbers are the roster''s single
+      number per player, not dated periods.'
+- type: Player
+  code: HCK-NHL-PLAYER-JOHNSON_JACK
+  aliases:
+  - HCK-NHL-PLAYER_8471677
+  attributes:
+    first_name: Jack
+    last_name: Johnson
+    birthdate: '1987-01-13'
+    photo_urls:
+    - https://assets.nhle.com/mugs/nhl/20152016/CBJ/8471677.png
+  references:
+    sport: SPORT-HCK
+  source:
+    url: https://api-web.nhle.com/v1/roster/CBJ/20152016
+    captured_on: '2026-12-13'
+    note: 'Every player who appeared for the club in the 2015-16 regular season or
+      playoffs: the NHL''s season roster, checked against the club''s regular-season
+      and playoff statistics. Traded players are listed by each club they played for.
+      Players who never appeared are absent. Sweater numbers are the roster''s single
+      number per player, not dated periods.'
 - type: Player
   code: HCK-NHL-PLAYER-JOHNSON_KENT
   attributes:
@@ -310,7 +498,29 @@ records:
       Every source-listed player is selected. Additional definitions supplement the
       existing catalog; existing rows are not replaced.
 - type: Player
+  code: HCK-NHL-PLAYER-JOHNSON_TYLER
+  aliases:
+  - HCK-NHL-PLAYER_8474870
+  attributes:
+    first_name: Tyler
+    last_name: Johnson
+    birthdate: '1990-07-29'
+    photo_urls:
+    - https://assets.nhle.com/mugs/nhl/20152016/TBL/8474870.png
+  references:
+    sport: SPORT-HCK
+  source:
+    url: https://api-web.nhle.com/v1/roster/TBL/20152016
+    captured_on: '2026-12-13'
+    note: 'Every player who appeared for the club in the 2015-16 regular season or
+      playoffs: the NHL''s season roster, checked against the club''s regular-season
+      and playoff statistics. Traded players are listed by each club they played for.
+      Players who never appeared are absent. Sweater numbers are the roster''s single
+      number per player, not dated periods.'
+- type: Player
   code: HCK-NHL-PLAYER-JOHNSTON_ROSS
+  aliases:
+  - HCK-NHL-PLAYER_8477527
   attributes:
     first_name: Ross
     last_name: Johnston
@@ -325,6 +535,26 @@ records:
       NHL's archived club statistics; no contract or exact membership dates are asserted.
       Every source-listed player is selected. Additional definitions supplement the
       existing catalog; existing rows are not replaced.
+- type: Player
+  code: HCK-NHL-PLAYER-JOHNSTON_RYAN
+  aliases:
+  - HCK-NHL-PLAYER_8478963
+  attributes:
+    first_name: Ryan
+    last_name: Johnston
+    birthdate: '1992-02-14'
+    photo_urls:
+    - https://assets.nhle.com/mugs/nhl/20152016/MTL/8478963.png
+  references:
+    sport: SPORT-HCK
+  source:
+    url: https://api-web.nhle.com/v1/roster/MTL/20152016
+    captured_on: '2026-12-13'
+    note: 'Every player who appeared for the club in the 2015-16 regular season or
+      playoffs: the NHL''s season roster, checked against the club''s regular-season
+      and playoff statistics. Traded players are listed by each club they played for.
+      Players who never appeared are absent. Sweater numbers are the roster''s single
+      number per player, not dated periods.'
 - type: Player
   code: HCK-NHL-PLAYER-JOHNSTON_WYATT
   attributes:
@@ -342,6 +572,26 @@ records:
       Every source-listed player is selected. Additional definitions supplement the
       existing catalog; existing rows are not replaced.
 - type: Player
+  code: HCK-NHL-PLAYER-JOHNS_STEPHEN
+  aliases:
+  - HCK-NHL-PLAYER_8475730
+  attributes:
+    first_name: Stephen
+    last_name: Johns
+    birthdate: '1992-04-18'
+    photo_urls:
+    - https://assets.nhle.com/mugs/nhl/20152016/DAL/8475730.png
+  references:
+    sport: SPORT-HCK
+  source:
+    url: https://api-web.nhle.com/v1/roster/DAL/20152016
+    captured_on: '2026-12-13'
+    note: 'Every player who appeared for the club in the 2015-16 regular season or
+      playoffs: the NHL''s season roster, checked against the club''s regular-season
+      and playoff statistics. Traded players are listed by each club they played for.
+      Players who never appeared are absent. Sweater numbers are the roster''s single
+      number per player, not dated periods.'
+- type: Player
   code: HCK-NHL-PLAYER-JOKIHARJU_HENRI
   attributes:
     first_name: Henri
@@ -357,6 +607,46 @@ records:
       NHL's archived club statistics; no contract or exact membership dates are asserted.
       Every source-listed player is selected. Additional definitions supplement the
       existing catalog; existing rows are not replaced.
+- type: Player
+  code: HCK-NHL-PLAYER-JOKINEN_JUSSI
+  aliases:
+  - HCK-NHL-PLAYER_8469638
+  attributes:
+    first_name: Jussi
+    last_name: Jokinen
+    birthdate: '1983-04-01'
+    photo_urls:
+    - https://assets.nhle.com/mugs/nhl/20152016/FLA/8469638.png
+  references:
+    sport: SPORT-HCK
+  source:
+    url: https://api-web.nhle.com/v1/roster/FLA/20152016
+    captured_on: '2026-12-13'
+    note: 'Every player who appeared for the club in the 2015-16 regular season or
+      playoffs: the NHL''s season roster, checked against the club''s regular-season
+      and playoff statistics. Traded players are listed by each club they played for.
+      Players who never appeared are absent. Sweater numbers are the roster''s single
+      number per player, not dated periods.'
+- type: Player
+  code: HCK-NHL-PLAYER-JOKIPAKKA_JYRKI
+  aliases:
+  - HCK-NHL-PLAYER_8476279
+  attributes:
+    first_name: Jyrki
+    last_name: Jokipakka
+    birthdate: '1991-08-20'
+    photo_urls:
+    - https://assets.nhle.com/mugs/nhl/20152016/CGY/8476279.png
+  references:
+    sport: SPORT-HCK
+  source:
+    url: https://api-web.nhle.com/v1/roster/CGY/20152016
+    captured_on: '2026-12-13'
+    note: 'Every player who appeared for the club in the 2015-16 regular season or
+      playoffs: the NHL''s season roster, checked against the club''s regular-season
+      and playoff statistics. Traded players are listed by each club they played for.
+      Players who never appeared are absent. Sweater numbers are the roster''s single
+      number per player, not dated periods.'
 - type: Player
   code: HCK-NHL-PLAYER-JONES_BEN
   attributes:
@@ -390,6 +680,46 @@ records:
       Every source-listed player is selected. Additional definitions supplement the
       existing catalog; existing rows are not replaced.
 - type: Player
+  code: HCK-NHL-PLAYER-JONES_DAVID
+  aliases:
+  - HCK-NHL-PLAYER_8470877
+  attributes:
+    first_name: David
+    last_name: Jones
+    birthdate: '1984-08-10'
+    photo_urls:
+    - https://assets.nhle.com/mugs/nhl/20152016/CGY/8470877.png
+  references:
+    sport: SPORT-HCK
+  source:
+    url: https://api-web.nhle.com/v1/roster/CGY/20152016
+    captured_on: '2026-12-13'
+    note: 'Every player who appeared for the club in the 2015-16 regular season or
+      playoffs: the NHL''s season roster, checked against the club''s regular-season
+      and playoff statistics. Traded players are listed by each club they played for.
+      Players who never appeared are absent. Sweater numbers are the roster''s single
+      number per player, not dated periods.'
+- type: Player
+  code: HCK-NHL-PLAYER-JONES_MARTIN
+  aliases:
+  - HCK-NHL-PLAYER_8474889
+  attributes:
+    first_name: Martin
+    last_name: Jones
+    birthdate: '1990-01-10'
+    photo_urls:
+    - https://assets.nhle.com/mugs/nhl/20152016/SJS/8474889.png
+  references:
+    sport: SPORT-HCK
+  source:
+    url: https://api-web.nhle.com/v1/roster/SJS/20152016
+    captured_on: '2026-12-13'
+    note: 'Every player who appeared for the club in the 2015-16 regular season or
+      playoffs: the NHL''s season roster, checked against the club''s regular-season
+      and playoff statistics. Traded players are listed by each club they played for.
+      Players who never appeared are absent. Sweater numbers are the roster''s single
+      number per player, not dated periods.'
+- type: Player
   code: HCK-NHL-PLAYER-JONES_MAX
   attributes:
     first_name: Max
@@ -407,6 +737,8 @@ records:
       existing catalog; existing rows are not replaced.
 - type: Player
   code: HCK-NHL-PLAYER-JONES_SETH
+  aliases:
+  - HCK-NHL-PLAYER_8477495
   attributes:
     first_name: Seth
     last_name: Jones
@@ -421,6 +753,66 @@ records:
       NHL's archived club statistics; no contract or exact membership dates are asserted.
       Every source-listed player is selected. Additional definitions supplement the
       existing catalog; existing rows are not replaced.
+- type: Player
+  code: HCK-NHL-PLAYER-JOORIS_JOSH
+  aliases:
+  - HCK-NHL-PLAYER_8477591
+  attributes:
+    first_name: Josh
+    last_name: Jooris
+    birthdate: '1990-07-14'
+    photo_urls:
+    - https://assets.nhle.com/mugs/nhl/20152016/CGY/8477591.png
+  references:
+    sport: SPORT-HCK
+  source:
+    url: https://api-web.nhle.com/v1/roster/CGY/20152016
+    captured_on: '2026-12-13'
+    note: 'Every player who appeared for the club in the 2015-16 regular season or
+      playoffs: the NHL''s season roster, checked against the club''s regular-season
+      and playoff statistics. Traded players are listed by each club they played for.
+      Players who never appeared are absent. Sweater numbers are the roster''s single
+      number per player, not dated periods.'
+- type: Player
+  code: HCK-NHL-PLAYER-JORDAN_MICHAL
+  aliases:
+  - HCK-NHL-PLAYER_8474661
+  attributes:
+    first_name: Michal
+    last_name: Jordan
+    birthdate: '1990-07-17'
+    photo_urls:
+    - https://assets.nhle.com/mugs/nhl/20152016/CAR/8474661.png
+  references:
+    sport: SPORT-HCK
+  source:
+    url: https://api-web.nhle.com/v1/roster/CAR/20152016
+    captured_on: '2026-12-13'
+    note: 'Every player who appeared for the club in the 2015-16 regular season or
+      playoffs: the NHL''s season roster, checked against the club''s regular-season
+      and playoff statistics. Traded players are listed by each club they played for.
+      Players who never appeared are absent. Sweater numbers are the roster''s single
+      number per player, not dated periods.'
+- type: Player
+  code: HCK-NHL-PLAYER-JOSEFSON_JACOB
+  aliases:
+  - HCK-NHL-PLAYER_8475185
+  attributes:
+    first_name: Jacob
+    last_name: Josefson
+    birthdate: '1991-03-02'
+    photo_urls:
+    - https://assets.nhle.com/mugs/nhl/20152016/NJD/8475185.png
+  references:
+    sport: SPORT-HCK
+  source:
+    url: https://api-web.nhle.com/v1/roster/NJD/20152016
+    captured_on: '2026-12-13'
+    note: 'Every player who appeared for the club in the 2015-16 regular season or
+      playoffs: the NHL''s season roster, checked against the club''s regular-season
+      and playoff statistics. Traded players are listed by each club they played for.
+      Players who never appeared are absent. Sweater numbers are the roster''s single
+      number per player, not dated periods.'
 - type: Player
   code: HCK-NHL-PLAYER-JOSEPH_MATHIEU
   attributes:
@@ -470,6 +862,8 @@ records:
       existing catalog; existing rows are not replaced.
 - type: Player
   code: HCK-NHL-PLAYER-JOSI_ROMAN
+  aliases:
+  - HCK-NHL-PLAYER_8474600
   attributes:
     first_name: Roman
     last_name: Josi
@@ -499,6 +893,26 @@ records:
       NHL's archived club statistics; no contract or exact membership dates are asserted.
       Every source-listed player is selected. Additional definitions supplement the
       existing catalog; existing rows are not replaced.
+- type: Player
+  code: HCK-NHL-PLAYER-JURCO_TOMAS
+  aliases:
+  - HCK-NHL-PLAYER_8476430
+  attributes:
+    first_name: Tomas
+    last_name: Jurco
+    birthdate: '1992-12-28'
+    photo_urls:
+    - https://assets.nhle.com/mugs/nhl/20152016/DET/8476430.png
+  references:
+    sport: SPORT-HCK
+  source:
+    url: https://api-web.nhle.com/v1/roster/DET/20152016
+    captured_on: '2026-12-13'
+    note: 'Every player who appeared for the club in the 2015-16 regular season or
+      playoffs: the NHL''s season roster, checked against the club''s regular-season
+      and playoff statistics. Traded players are listed by each club they played for.
+      Players who never appeared are absent. Sweater numbers are the roster''s single
+      number per player, not dated periods.'
 - type: Player
   code: HCK-NHL-PLAYER-JUULSEN_NOAH
   attributes:

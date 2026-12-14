@@ -4,6 +4,24 @@ namespace: MIC
 catalog: ALA
 records:
 - type: Player
+  code: MOT-F1-PLAYER-CABIANCA_GIULIO
+  aliases:
+  - MOT-JOLPICA-DRIVER_CABIANCA
+  attributes:
+    first_name: Giulio
+    last_name: Cabianca
+    birthdate: '1923-02-19'
+  references:
+    sport: SPORT-MOT
+  source:
+    url: https://api.jolpi.ca/ergast/f1/1958.json
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1958 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Player
   code: MOT-F1-PLAYER-CAMARA_RAFAEL
   aliases:
   - MOT-JOLPICA-DRIVER_RAFAEL_CAMARA
@@ -21,6 +39,42 @@ records:
       table includes practice and reserve drivers; only drivers with race or sprint
       results are race entrants. Races after the capture date have no results.
 - type: Player
+  code: MOT-F1-PLAYER-CHEESBOURG_BILL
+  aliases:
+  - MOT-JOLPICA-DRIVER_CHEESBOURG
+  attributes:
+    first_name: Bill
+    last_name: Cheesbourg
+    birthdate: '1927-06-12'
+  references:
+    sport: SPORT-MOT
+  source:
+    url: https://api.jolpi.ca/ergast/f1/1958.json
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1958 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Player
+  code: MOT-F1-PLAYER-CHRISTIE_BOB
+  aliases:
+  - MOT-JOLPICA-DRIVER_CHRISTIE
+  attributes:
+    first_name: Bob
+    last_name: Christie
+    birthdate: '1924-04-04'
+  references:
+    sport: SPORT-MOT
+  source:
+    url: https://api.jolpi.ca/ergast/f1/1958.json
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1958 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Player
   code: MOT-F1-PLAYER-COLAPINTO_FRANCO
   aliases:
   - MOT-JOLPICA-DRIVER_COLAPINTO
@@ -37,3 +91,21 @@ records:
       with every published race and sprint result as of the capture date. The driver
       table includes practice and reserve drivers; only drivers with race or sprint
       results are race entrants. Races after the capture date have no results.
+- type: Player
+  code: MOT-F1-PLAYER-COLLINS_PETER
+  aliases:
+  - MOT-JOLPICA-DRIVER_COLLINS
+  attributes:
+    first_name: Peter
+    last_name: Collins
+    birthdate: '1931-11-06'
+  references:
+    sport: SPORT-MOT
+  source:
+    url: https://api.jolpi.ca/ergast/f1/1958.json
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1958 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.

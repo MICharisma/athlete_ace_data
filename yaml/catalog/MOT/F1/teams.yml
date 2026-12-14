@@ -37,6 +37,8 @@ records:
   code: MOT-F1-TEAM-AUDI
   aliases:
   - MOT-JOLPICA-CONSTRUCTOR_AUDI
+  - MOT-JOLPICA-CONSTRUCTOR_BMW_SAUBER
+  - MOT-JOLPICA-CONSTRUCTOR_SAUBER
   attributes:
     mascot: Audi
   references:
@@ -48,6 +50,22 @@ records:
       with every published race and sprint result as of the capture date. The driver
       table includes practice and reserve drivers; only drivers with race or sprint
       results are race entrants. Races after the capture date have no results.
+- type: Team
+  code: MOT-F1-TEAM-BRM
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_BRM
+  attributes:
+    mascot: BRM
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/British_Racing_Motors
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1958 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
 - type: Team
   code: MOT-F1-TEAM-CADILLAC
   aliases:
@@ -63,6 +81,70 @@ records:
       with every published race and sprint result as of the capture date. The driver
       table includes practice and reserve drivers; only drivers with race or sprint
       results are race entrants. Races after the capture date have no results.
+- type: Team
+  code: MOT-F1-TEAM-CONNAUGHT
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_CONNAUGHT
+  attributes:
+    mascot: Connaught
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Connaught_Engineering
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1958 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-COOPER
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_COOPER
+  attributes:
+    mascot: Cooper
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Cooper_Car_Company
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1958 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-DUNN
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_DUNN
+  attributes:
+    mascot: Dunn
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Dunn_Engineering
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1958 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-EPPERLY
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_EPPERLY
+  attributes:
+    mascot: Epperly
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Epperly
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1958 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
 - type: Team
   code: MOT-F1-TEAM-FERRARI
   aliases:
@@ -94,6 +176,70 @@ records:
       table includes practice and reserve drivers; only drivers with race or sprint
       results are race entrants. Races after the capture date have no results.
 - type: Team
+  code: MOT-F1-TEAM-KURTIS_KRAFT
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_KURTIS_KRAFT
+  attributes:
+    mascot: Kurtis Kraft
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Kurtis_Kraft
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1958 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-KUZMA
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_KUZMA
+  attributes:
+    mascot: Kuzma
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Eddie_Kuzma
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1958 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-LESOVSKY
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_LESOVSKY
+  attributes:
+    mascot: Lesovsky
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Lesovsky
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1958 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-MASERATI
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_MASERATI
+  attributes:
+    mascot: Maserati
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Maserati
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1958 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
   code: MOT-F1-TEAM-MCLAREN
   aliases:
   - MOT-JOLPICA-CONSTRUCTOR_MCLAREN
@@ -124,9 +270,59 @@ records:
       table includes practice and reserve drivers; only drivers with race or sprint
       results are race entrants. Races after the capture date have no results.
 - type: Team
+  code: MOT-F1-TEAM-OSCA
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_OSCA
+  attributes:
+    mascot: OSCA
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/O.S.C.A.
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1958 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-PHILLIPS
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_PHILLIPS
+  attributes:
+    mascot: Phillips
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Phillips_(constructor)
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1958 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-PORSCHE
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_PORSCHE
+  attributes:
+    mascot: Porsche
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Porsche_in_motorsport
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1958 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
   code: MOT-F1-TEAM-RB
   aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_ALPHATAURI
   - MOT-JOLPICA-CONSTRUCTOR_RB
+  - MOT-JOLPICA-CONSTRUCTOR_TORO_ROSSO
   attributes:
     mascot: RB F1 Team
   references:
@@ -153,6 +349,54 @@ records:
       with every published race and sprint result as of the capture date. The driver
       table includes practice and reserve drivers; only drivers with race or sprint
       results are race entrants. Races after the capture date have no results.
+- type: Team
+  code: MOT-F1-TEAM-TEAM_LOTUS
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_TEAM_LOTUS
+  attributes:
+    mascot: Team Lotus
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Team_Lotus
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1958 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-VANWALL
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_VANWALL
+  attributes:
+    mascot: Vanwall
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Vanwall
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1958 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-WATSON
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_WATSON
+  attributes:
+    mascot: Watson
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/A._J._Watson
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1958 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
 - type: Team
   code: MOT-F1-TEAM-WILLIAMS
   aliases:

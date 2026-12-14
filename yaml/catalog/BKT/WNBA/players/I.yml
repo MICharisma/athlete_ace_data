@@ -1,0 +1,43 @@
+---
+format: micharisma-seeds/v1
+namespace: MIC
+catalog: ALA
+records:
+- type: Player
+  code: BKT-WNBA-PLAYER-IONESCU_SABRINA
+  aliases:
+  - BKT-ESPN-PLAYER_4066533
+  attributes:
+    first_name: Sabrina
+    last_name: Ionescu
+    birthdate: '1997-12-06'
+    photo_urls:
+    - https://a.espncdn.com/i/headshots/wnba/players/full/4066533.png
+  references:
+    sport: SPORT-BKT
+  source:
+    url: https://sports.core.api.espn.com/v2/sports/basketball/leagues/wnba/athletes/4066533
+    captured_on: '2026-12-13'
+    note: Every player who got into at least one 2026 WNBA regular-season or playoff
+      game for the club, from ESPN box scores of every completed game in the clubs'
+      season schedules. Traded players are listed by each club they played for. Players
+      who never got into a game are absent.
+- type: Player
+  code: BKT-WNBA-PLAYER-IRIAFEN_KIKI
+  aliases:
+  - BKT-ESPN-PLAYER_4898384
+  attributes:
+    first_name: Kiki
+    last_name: Iriafen
+    birthdate: '2003-08-26'
+    photo_urls:
+    - https://a.espncdn.com/i/headshots/wnba/players/full/4898384.png
+  references:
+    sport: SPORT-BKT
+  source:
+    url: https://sports.core.api.espn.com/v2/sports/basketball/leagues/wnba/athletes/4898384
+    captured_on: '2026-12-13'
+    note: Every player who got into at least one 2026 WNBA regular-season or playoff
+      game for the club, from ESPN box scores of every completed game in the clubs'
+      season schedules. Traded players are listed by each club they played for. Players
+      who never got into a game are absent.

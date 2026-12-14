@@ -85,6 +85,16 @@ records:
     url: https://site.api.espn.com/apis/site/v2/sports/soccer/usa.1/teams/10739/schedule?season=2026
     captured_on: '2026-10-27'
 - type: Stadium
+  code: STADIUM-CA-ON-TORONTO-COCA_COLA_COLISEUM
+  attributes:
+    name: Coca-Cola Coliseum
+  references:
+    city: CITY-CA-ON-TORONTO
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/basketball/wnba
+    captured_on: '2026-12-13'
+    note: Venue locality from ESPN's 2026 WNBA season schedules, reviewed in sources/wnba/venues.json.
+- type: Stadium
   code: STADIUM-CA-ON-TORONTO-ROGERS_CENTRE
   attributes:
     name: Rogers Centre

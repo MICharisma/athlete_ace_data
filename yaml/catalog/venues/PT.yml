@@ -1,0 +1,20 @@
+---
+format: micharisma-seeds/v1
+namespace: MIC
+catalog: ALA
+records:
+- type: Stadium
+  code: STADIUM-PT-13-OPORTO-CIRCUITO_DA_BOAVISTA
+  attributes:
+    name: Circuito da Boavista
+    url: https://en.wikipedia.org/wiki/Circuito_da_Boavista
+  references:
+    city: CITY-PT-13-OPORTO
+  source:
+    url: https://api.jolpi.ca/ergast/f1/circuits/boavista.json
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1958 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.

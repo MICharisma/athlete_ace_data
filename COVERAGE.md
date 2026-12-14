@@ -1,6 +1,6 @@
 # Seed data batches to collect
 
-As of 2026-12-11.
+As of 2026-12-13.
 
 ## How a batch works
 
@@ -39,12 +39,13 @@ Proposal: full coverage for every season since 2000 in the oldest leagues, and s
 | NFL | 1920 | 107 | 2000–2026 (27) | Teams and annual alignments 2000–2026; champions for the 2000–2024 seasons; complete rosters 2026 |
 | NBA | 1946–47 (as the BAA) | 81 | 2000–01 to 2026–27 (27) | Teams and annual alignments 2000–01 on; champions 2000–01 to 2024–25; complete rosters 2023–24, 2024–25, 2026–27 |
 | MLB | 1876 (National League) | 151 | 2000–2026 (27) | Teams and annual alignments 2000–2026; champions 2000–2025; complete rosters 2026 |
-| NHL | 1917–18 | 110 (2004–05 cancelled) | 2000–01 to 2026–27 (26 played) | Teams and annual alignments 2000–01 on; champions 2000–01 to 2024–25 (none in 2004–05); complete rosters and full schedule with venues for 2026–27 |
+| NHL | 1917–18 | 110 (2004–05 cancelled) | 2000–01 to 2026–27 (26 played) | Teams and annual alignments 2000–01 on; champions 2000–01 to 2024–25 (none in 2004–05); complete rosters and full schedule with venues for 2026–27; appearance rosters for 2015–16 |
 | Premier League | 1992–93 | 35 | Since founding (35) | Complete rosters 2026–27; two-player samples 2025–26 |
 | UEFA Champions League | 1955–56 (as the European Cup) | 72 | 1992–93 on (35) | Complete squads 2026–27 for 36 clubs |
 | MLS | 1996 | 31 | Since founding (31) | Complete rosters 2026 |
-| WNBA | 1997 | 30 | Since founding (30) | Nothing yet |
-| Formula One | 1950 | 77 | Since founding (77); Jolpica-F1 has every season | 2026 through round 20 |
+| WNBA | 1997 | 30 | Since founding (30) | Teams, conferences and arenas; appearance rosters for 2026 |
+| LaLiga | 1929 | 95 (no league 1936–39) | 1992–93 on (35), as for the Premier League | Clubs, grounds and memberships; appearance rosters for 2025–26 |
+| Formula One | 1950 | 77 | Since founding (77); Jolpica-F1 has every season | Every race, result and title for 1958, 2025 and 2026 |
 | NCAA Division I men's basketball | 1938–39 (first tournament) | 89 | Current season, adding conferences | Ivy League 2026–27 |
 | NCAA Division I women's basketball | 1981–82 (first NCAA tournament) | 46 | Current season, adding conferences | Ivy League 2026–27 |
 
@@ -69,7 +70,7 @@ These extend data already in the catalog, so each one reuses an existing source 
 
 | Batch | Source | What it adds | When |
 | --- | --- | --- | --- |
-| F1 2026 season refresh | Jolpica-F1 | Rounds 21–23, the Drivers' and Constructors' titles | After Abu Dhabi, Dec 6 |
+| F1 history by era | Jolpica-F1 (`scripts/capture_f1.rb`) | Every remaining season from 1950, with titles; each era reviews its circuits and constructor lineage first | Any time |
 | Finals MVPs and season awards | League sites | First real person-level titles for seasons in championship history | Any time |
 | Positions for all MLB and NFL rosters | 2026 coverage captures | Listed positions for every team, not just four | Any time |
 | Ivy basketball positions | Ivy 2026 capture | Positions moved out of roster details into assignments | Next Ivy rebuild |
@@ -80,10 +81,10 @@ These extend data already in the catalog, so each one reuses an existing source 
 
 These add leagues or sports the catalog doesn't have yet. Each needs a new capture and builder; the first batch for a league also adds its catalog identities.
 
-- **WNBA:** current rosters, as a separate league from the NBA.
+- **WNBA history:** seasons before 2026, with relocated franchises (`sources/wnba/README.md`).
 - **NCAA basketball beyond the Ivy League:** the major conferences, men's and women's.
 - **NCAA football:** start with one conference.
-- **More soccer:** NWSL, then La Liga, Bundesliga and Serie A, sharing club identities the way the EPL and Champions League do.
+- **More soccer:** NWSL; LaLiga seasons before 2025–26; Bundesliga, Serie A and Ligue 1 with the same capture and builder, sharing club identities with the Champions League by ESPN club ID (`sources/soccer_leagues/README.md`).
 - **More motorsport:** IndyCar and NASCAR Cup as further leagues under the same sport.
 - **Earlier seasons:** back-fill NBA, NFL, NHL and MLB rosters for seasons already covered by championship history.
 

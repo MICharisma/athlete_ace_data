@@ -1,0 +1,245 @@
+---
+format: micharisma-seeds/v1
+namespace: MIC
+catalog: ALA
+records:
+- type: Team
+  code: BKT-WNBA-TEAM-ATL
+  attributes:
+    territory: Atlanta
+    mascot: Dream
+    abbreviation: ATL
+  references:
+    league: BKT-LEAGUE-WNBA
+    stadium: STADIUM-US-GA-COLLEGE_PARK-GATEWAY_CENTER_ARENA
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/basketball/wnba/teams/20
+    captured_on: '2026-12-13'
+    note: Every player who got into at least one 2026 WNBA regular-season or playoff
+      game for the club, from ESPN box scores of every completed game in the clubs'
+      season schedules. Traded players are listed by each club they played for. Players
+      who never got into a game are absent.
+- type: Team
+  code: BKT-WNBA-TEAM-CHI
+  attributes:
+    territory: Chicago
+    mascot: Sky
+    abbreviation: CHI
+  references:
+    league: BKT-LEAGUE-WNBA
+    stadium: STADIUM-US-IL-CHICAGO-WINTRUST_ARENA
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/basketball/wnba/teams/19
+    captured_on: '2026-12-13'
+    note: Every player who got into at least one 2026 WNBA regular-season or playoff
+      game for the club, from ESPN box scores of every completed game in the clubs'
+      season schedules. Traded players are listed by each club they played for. Players
+      who never got into a game are absent.
+- type: Team
+  code: BKT-WNBA-TEAM-CON
+  attributes:
+    territory: Connecticut
+    mascot: Sun
+    abbreviation: CON
+  references:
+    league: BKT-LEAGUE-WNBA
+    stadium: STADIUM-US-CT-UNCASVILLE-MOHEGAN_SUN_ARENA
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/basketball/wnba/teams/18
+    captured_on: '2026-12-13'
+    note: Every player who got into at least one 2026 WNBA regular-season or playoff
+      game for the club, from ESPN box scores of every completed game in the clubs'
+      season schedules. Traded players are listed by each club they played for. Players
+      who never got into a game are absent.
+- type: Team
+  code: BKT-WNBA-TEAM-DAL
+  attributes:
+    territory: Dallas
+    mascot: Wings
+    abbreviation: DAL
+  references:
+    league: BKT-LEAGUE-WNBA
+    stadium: STADIUM-US-TX-ARLINGTON-COLLEGE_PARK_CENTER
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/basketball/wnba/teams/3
+    captured_on: '2026-12-13'
+    note: Every player who got into at least one 2026 WNBA regular-season or playoff
+      game for the club, from ESPN box scores of every completed game in the clubs'
+      season schedules. Traded players are listed by each club they played for. Players
+      who never got into a game are absent.
+- type: Team
+  code: BKT-WNBA-TEAM-GSV
+  attributes:
+    territory: Golden State
+    mascot: Valkyries
+    abbreviation: GSV
+  references:
+    league: BKT-LEAGUE-WNBA
+    stadium: STADIUM-US-CA-SAN_FRANCISCO-CHASE_CENTER
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/basketball/wnba/teams/129689
+    captured_on: '2026-12-13'
+    note: Every player who got into at least one 2026 WNBA regular-season or playoff
+      game for the club, from ESPN box scores of every completed game in the clubs'
+      season schedules. Traded players are listed by each club they played for. Players
+      who never got into a game are absent.
+- type: Team
+  code: BKT-WNBA-TEAM-IND
+  attributes:
+    territory: Indiana
+    mascot: Fever
+    abbreviation: IND
+  references:
+    league: BKT-LEAGUE-WNBA
+    stadium: STADIUM-US-IN-INDIANAPOLIS-GAINBRIDGE_FIELDHOUSE
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/basketball/wnba/teams/5
+    captured_on: '2026-12-13'
+    note: Every player who got into at least one 2026 WNBA regular-season or playoff
+      game for the club, from ESPN box scores of every completed game in the clubs'
+      season schedules. Traded players are listed by each club they played for. Players
+      who never got into a game are absent.
+- type: Team
+  code: BKT-WNBA-TEAM-LAS
+  attributes:
+    territory: Los Angeles
+    mascot: Sparks
+    abbreviation: LAS
+  references:
+    league: BKT-LEAGUE-WNBA
+    stadium: STADIUM-US-CA-LOS_ANGELES-CRYPTO_COM_ARENA
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/basketball/wnba/teams/6
+    captured_on: '2026-12-13'
+    note: Every player who got into at least one 2026 WNBA regular-season or playoff
+      game for the club, from ESPN box scores of every completed game in the clubs'
+      season schedules. Traded players are listed by each club they played for. Players
+      who never got into a game are absent.
+- type: Team
+  code: BKT-WNBA-TEAM-LVA
+  attributes:
+    territory: Las Vegas
+    mascot: Aces
+    abbreviation: LVA
+  references:
+    league: BKT-LEAGUE-WNBA
+    stadium: STADIUM-US-NV-LAS_VEGAS-MICHELOB_ULTRA_ARENA
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/basketball/wnba/teams/17
+    captured_on: '2026-12-13'
+    note: Every player who got into at least one 2026 WNBA regular-season or playoff
+      game for the club, from ESPN box scores of every completed game in the clubs'
+      season schedules. Traded players are listed by each club they played for. Players
+      who never got into a game are absent.
+- type: Team
+  code: BKT-WNBA-TEAM-MIN
+  attributes:
+    territory: Minnesota
+    mascot: Lynx
+    abbreviation: MIN
+  references:
+    league: BKT-LEAGUE-WNBA
+    stadium: STADIUM-US-MN-MINNEAPOLIS-TARGET_CENTER
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/basketball/wnba/teams/8
+    captured_on: '2026-12-13'
+    note: Every player who got into at least one 2026 WNBA regular-season or playoff
+      game for the club, from ESPN box scores of every completed game in the clubs'
+      season schedules. Traded players are listed by each club they played for. Players
+      who never got into a game are absent.
+- type: Team
+  code: BKT-WNBA-TEAM-NYL
+  attributes:
+    territory: New York
+    mascot: Liberty
+    abbreviation: NYL
+  references:
+    league: BKT-LEAGUE-WNBA
+    stadium: STADIUM-US-NY-NEW_YORK-BARCLAYS_CENTER
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/basketball/wnba/teams/9
+    captured_on: '2026-12-13'
+    note: Every player who got into at least one 2026 WNBA regular-season or playoff
+      game for the club, from ESPN box scores of every completed game in the clubs'
+      season schedules. Traded players are listed by each club they played for. Players
+      who never got into a game are absent.
+- type: Team
+  code: BKT-WNBA-TEAM-PHX
+  attributes:
+    territory: Phoenix
+    mascot: Mercury
+    abbreviation: PHX
+  references:
+    league: BKT-LEAGUE-WNBA
+    stadium: STADIUM-US-AZ-PHOENIX-MORTGAGE_MATCHUP_CENTER
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/basketball/wnba/teams/11
+    captured_on: '2026-12-13'
+    note: Every player who got into at least one 2026 WNBA regular-season or playoff
+      game for the club, from ESPN box scores of every completed game in the clubs'
+      season schedules. Traded players are listed by each club they played for. Players
+      who never got into a game are absent.
+- type: Team
+  code: BKT-WNBA-TEAM-POR
+  attributes:
+    territory: Portland
+    mascot: Fire
+    abbreviation: POR
+  references:
+    league: BKT-LEAGUE-WNBA
+    stadium: STADIUM-US-OR-PORTLAND-MODA_CENTER
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/basketball/wnba/teams/132052
+    captured_on: '2026-12-13'
+    note: Every player who got into at least one 2026 WNBA regular-season or playoff
+      game for the club, from ESPN box scores of every completed game in the clubs'
+      season schedules. Traded players are listed by each club they played for. Players
+      who never got into a game are absent.
+- type: Team
+  code: BKT-WNBA-TEAM-SEA
+  attributes:
+    territory: Seattle
+    mascot: Storm
+    abbreviation: SEA
+  references:
+    league: BKT-LEAGUE-WNBA
+    stadium: STADIUM-US-WA-SEATTLE-CLIMATE_PLEDGE_ARENA
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/basketball/wnba/teams/14
+    captured_on: '2026-12-13'
+    note: Every player who got into at least one 2026 WNBA regular-season or playoff
+      game for the club, from ESPN box scores of every completed game in the clubs'
+      season schedules. Traded players are listed by each club they played for. Players
+      who never got into a game are absent.
+- type: Team
+  code: BKT-WNBA-TEAM-TOR
+  attributes:
+    territory: Toronto
+    mascot: Tempo
+    abbreviation: TOR
+  references:
+    league: BKT-LEAGUE-WNBA
+    stadium: STADIUM-CA-ON-TORONTO-COCA_COLA_COLISEUM
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/basketball/wnba/teams/131935
+    captured_on: '2026-12-13'
+    note: Every player who got into at least one 2026 WNBA regular-season or playoff
+      game for the club, from ESPN box scores of every completed game in the clubs'
+      season schedules. Traded players are listed by each club they played for. Players
+      who never got into a game are absent.
+- type: Team
+  code: BKT-WNBA-TEAM-WAS
+  attributes:
+    territory: Washington
+    mascot: Mystics
+    abbreviation: WAS
+  references:
+    league: BKT-LEAGUE-WNBA
+    stadium: STADIUM-US-DC-WASHINGTON-CAREFIRST_ARENA
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/basketball/wnba/teams/16
+    captured_on: '2026-12-13'
+    note: Every player who got into at least one 2026 WNBA regular-season or playoff
+      game for the club, from ESPN box scores of every completed game in the clubs'
+      season schedules. Traded players are listed by each club they played for. Players
+      who never got into a game are absent.

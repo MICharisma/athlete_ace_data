@@ -1,0 +1,22 @@
+---
+format: micharisma-seeds/v1
+namespace: MIC
+catalog: ALA
+records:
+- type: Player
+  code: SOC-LALIGA-PLAYER-YERAY
+  aliases:
+  - SOC-ESPN-PLAYER_217225
+  attributes:
+    first_name: Yeray
+    last_name: ''
+    birthdate: '1995-01-24'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://sports.core.api.espn.com/v2/sports/soccer/leagues/esp.1/athletes/217225
+    captured_on: '2026-12-13'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 380 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.

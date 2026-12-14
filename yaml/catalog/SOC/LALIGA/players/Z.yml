@@ -1,0 +1,56 @@
+---
+format: micharisma-seeds/v1
+namespace: MIC
+catalog: ALA
+records:
+- type: Player
+  code: SOC-LALIGA-PLAYER-ZAKHARYAN_ARSEN
+  aliases:
+  - SOC-ESPN-PLAYER_307487
+  attributes:
+    first_name: Arsen
+    last_name: Zakharyan
+    birthdate: '2003-05-26'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://sports.core.api.espn.com/v2/sports/soccer/leagues/esp.1/athletes/307487
+    captured_on: '2026-12-13'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 380 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Player
+  code: SOC-LALIGA-PLAYER-ZARAGOZA_BRYAN
+  aliases:
+  - SOC-ESPN-PLAYER_311571
+  attributes:
+    first_name: Bryan
+    last_name: Zaragoza
+    birthdate: '2001-09-09'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://sports.core.api.espn.com/v2/sports/soccer/leagues/esp.1/athletes/311571
+    captured_on: '2026-12-13'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 380 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Player
+  code: SOC-LALIGA-PLAYER-ZUBELDIA_IGOR
+  aliases:
+  - SOC-ESPN-PLAYER_235693
+  attributes:
+    first_name: Igor
+    last_name: Zubeldia
+    birthdate: '1997-03-30'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://sports.core.api.espn.com/v2/sports/soccer/leagues/esp.1/athletes/235693
+    captured_on: '2026-12-13'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 380 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.

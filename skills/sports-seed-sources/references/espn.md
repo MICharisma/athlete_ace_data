@@ -34,6 +34,22 @@ NBA and NHL use the **ending** year (2026/27 → `2027`). NFL uses the calendar 
 
 For historical NBA participation use Basketball Reference instead.
 
+## WNBA
+
+- Sports path `basketball/wnba`; seasons are calendar years. The `teams` endpoint ignores `season` and lists current teams; take a season's clubs from `/apis/v2/sports/basketball/wnba/standings?season={YEAR}`.
+- A completed season's appearance union comes from box scores: `/summary?event={id}` for every game in the clubs' schedules (`seasontype=2` and `3`). Count a line only if it has minutes: ESPN marks some inactive players `didNotPlay: false` with `--` for minutes.
+- The Commissioner's Cup final is a season-type-2 game (`gameNote` "WNBA Commissioner's Cup Championship") that doesn't count in the standings.
+- Names and birthdates: the core athlete record (`sports.core.api.espn.com/v2/sports/basketball/leagues/wnba/athletes/{id}`); the common v3 athlete record has no ISO birthdate.
+- Worked example: `sources/wnba/README.md`.
+
+## Domestic soccer leagues
+
+- Sports paths `soccer/esp.1`, `ger.1`, `ita.1`, `fra.1`; `season` is the starting year. Standings for a season give its clubs and final table.
+- A club's `/teams/{id}/schedule?season={YEAR}` lists only that league's matches. A completed season's appearance union comes from `/summary?event={id}`: each side's `rosters[].roster` marks `starter` and `subbedIn`; unused substitutes have neither.
+- `/teams/{id}/roster?season={YEAR}` is a snapshot listing, not the players who appeared, but its `general` statistics carry league-wide season `appearances` and `subIns` (a player who moved between clubs carries his combined total). Use them as a check, not a source.
+- ESPN keeps two venue IDs for most grounds, sometimes under old and new names, and its venue city is often wrong (Mestalla in "Manises"). Map grounds by venue ID and review localities.
+- Worked example: `sources/soccer_leagues/README.md`.
+
 ## College basketball
 
 - Sports paths are `basketball/mens-college-basketball` and `basketball/womens-college-basketball`. Team IDs are shared across the two (Harvard is `108` in both).

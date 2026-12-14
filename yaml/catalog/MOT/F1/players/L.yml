@@ -4,6 +4,24 @@ namespace: MIC
 catalog: ALA
 records:
 - type: Player
+  code: MOT-F1-PLAYER-LARSON_JUD
+  aliases:
+  - MOT-JOLPICA-DRIVER_LARSON
+  attributes:
+    first_name: Jud
+    last_name: Larson
+    birthdate: '1923-01-21'
+  references:
+    sport: SPORT-MOT
+  source:
+    url: https://api.jolpi.ca/ergast/f1/1958.json
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1958 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Player
   code: MOT-F1-PLAYER-LAWSON_LIAM
   aliases:
   - MOT-JOLPICA-DRIVER_LAWSON
@@ -21,6 +39,24 @@ records:
       table includes practice and reserve drivers; only drivers with race or sprint
       results are race entrants. Races after the capture date have no results.
 - type: Player
+  code: MOT-F1-PLAYER-LA_CAZE_ROBERT
+  aliases:
+  - MOT-JOLPICA-DRIVER_LA_CAZE
+  attributes:
+    first_name: Robert
+    last_name: La Caze
+    birthdate: '1917-02-26'
+  references:
+    sport: SPORT-MOT
+  source:
+    url: https://api.jolpi.ca/ergast/f1/1958.json
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1958 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Player
   code: MOT-F1-PLAYER-LECLERC_CHARLES
   aliases:
   - MOT-JOLPICA-DRIVER_LECLERC
@@ -37,6 +73,24 @@ records:
       with every published race and sprint result as of the capture date. The driver
       table includes practice and reserve drivers; only drivers with race or sprint
       results are race entrants. Races after the capture date have no results.
+- type: Player
+  code: MOT-F1-PLAYER-LEWIS_EVANS_STUART
+  aliases:
+  - MOT-JOLPICA-DRIVER_LEWIS_EVANS
+  attributes:
+    first_name: Stuart
+    last_name: Lewis-Evans
+    birthdate: '1930-04-20'
+  references:
+    sport: SPORT-MOT
+  source:
+    url: https://api.jolpi.ca/ergast/f1/1958.json
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1958 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
 - type: Player
   code: MOT-F1-PLAYER-LINDBLAD_ARVID
   aliases:
