@@ -8,7 +8,7 @@ require "time"
 require "yaml"
 
 # Captures the first and last regular-season game dates for every NBA, NFL,
-# NHL and MLB season in the library. MLB's come from the official Stats API
+# NHL, MLB, MLS and Premier League season in the library. MLB's come from the official Stats API
 # season record. For the other leagues ESPN's season-type window (core API
 # types/2) starts a search: it often begins the day before the first game. The
 # dates recorded are the first and last scoreboard days (US Eastern, as ESPN's
@@ -20,7 +20,13 @@ class SeasonDatesCapture
     "NBA" => { sport: "BKT", path: "basketball/nba", core: "basketball/leagues/nba", split: true },
     "NFL" => { sport: "FTB", path: "football/nfl", core: "football/leagues/nfl", split: false },
     "NHL" => { sport: "HCK", path: "hockey/nhl", core: "hockey/leagues/nhl", split: true },
-    "MLB" => { sport: "BSB", split: false, mlb: true }
+    "MLB" => { sport: "BSB", split: false, mlb: true },
+    # ESPN files a soccer season under its starting year. The Premier League
+    # season is a single season type; MLS splits regular season from playoffs.
+    # Events carry the season type's own id, not 2, so league matches are
+    # selected by the id the window reports.
+    "MLS" => { sport: "SOC", path: "soccer/usa.1", core: "soccer/leagues/usa.1", split: false, soccer: true, type: 1, name: /\ARegular Season\z/ },
+    "EPL" => { sport: "SOC", path: "soccer/eng.1", core: "soccer/leagues/eng.1", split: true, soccer: true, type: 1, name: /\A\d{4}[-\/]\d{2,4} English Premier League\z/ }
   }.freeze
   SCAN_DAYS = 180
   GAP_DAYS = 21
@@ -42,6 +48,7 @@ class SeasonDatesCapture
       "as_of" => @as_of.iso8601,
       "meaning" => "First and last regular-season game dates. MLB: the Stats API season record's regular-season start and end dates. " \
         "NBA, NFL and NHL: the first and last US Eastern ESPN scoreboard days listing a completed regular-season (season type 2) game, " \
+        "MLS and Premier League: the same, counting completed matches in the league season type (ESPN files soccer seasons under their starting year), " \
         "searched from ESPN's season-type window; the last day extends past the window while completed regular-season games appear within 21 days. " \
         "A season in progress on the observation date has no last date.",
       "seasons" => captured
@@ -59,10 +66,20 @@ class SeasonDatesCapture
   def capture(league, config, label)
     return capture_mlb(config, label) if config[:mlb]
 
-    year = config.fetch(:split) ? label.split("_").last.to_i : label.to_i
-    window_url = "https://sports.core.api.espn.com/v2/sports/#{config.fetch(:core)}/seasons/#{year}/types/2?lang=en&region=us"
+    year = if config[:soccer] then label.split("_").first.to_i
+           elsif config.fetch(:split) then label.split("_").last.to_i
+           else label.to_i
+           end
+    window_url = "https://sports.core.api.espn.com/v2/sports/#{config.fetch(:core)}/seasons/#{year}/types/#{config.fetch(:type, 2)}?lang=en&region=us"
     window = json(window_url)
-    raise "#{league} #{label}: ESPN returned season #{window['year']}" unless window["year"] == year && window["name"] == "Regular Season"
+    if config[:soccer]
+      # Soccer season types carry no year; the scoreboard check below matches
+      # each event's season year and type id instead.
+      raise "#{league} #{label}: ESPN season type is #{window['name'].inspect}" unless window["name"].to_s.match?(config.fetch(:name))
+      config = config.merge(event_year: year, event_type: window.fetch("type"))
+    else
+      raise "#{league} #{label}: ESPN returned season #{window['year']}" unless window["year"] == year && window["name"] == "Regular Season"
+    end
 
     window_start = Date.parse(window.fetch("startDate")) - 1
     window_end = Date.parse(window.fetch("endDate"))
@@ -72,7 +89,7 @@ class SeasonDatesCapture
     last &&= extend_run(config, last, 1)
 
     { "league" => league, "season" => "#{config.fetch(:sport)}-#{league}-SEASON_#{label}", "label" => label, "provider" => "espn", "espn_year" => year,
-      "window" => { "url" => window_url, "start" => window.fetch("startDate"), "end" => window.fetch("endDate") },
+      "window" => { "url" => window_url, "name" => (window["name"] if config[:soccer]), "type" => config[:event_type], "start" => window.fetch("startDate"), "end" => window.fetch("endDate") }.compact,
       "first_game_date" => first.fetch(:date), "first_games" => first.fetch(:games), "first_url" => first.fetch(:url),
       "last_game_date" => last&.fetch(:date), "last_games" => last&.fetch(:games), "last_url" => last&.fetch(:url) }.compact
   end
@@ -115,7 +132,14 @@ class SeasonDatesCapture
   # ESPN keeps postponed and cancelled games (NHL, March 2020) in the season.
   def games_on(config, day)
     url = "https://site.api.espn.com/apis/site/v2/sports/#{config.fetch(:path)}/scoreboard?dates=#{day.strftime('%Y%m%d')}"
-    games = json(url).fetch("events", []).select { it.dig("season", "type") == 2 && it.dig("status", "type", "completed") }
+    games = json(url).fetch("events", []).select do |event|
+      league_match = if config[:soccer]
+                       event.dig("season", "type") == config.fetch(:event_type) && event.dig("season", "year") == config.fetch(:event_year)
+                     else
+                       event.dig("season", "type") == 2
+                     end
+      league_match && event.dig("status", "type", "completed")
+    end
     return if games.empty?
 
     { date: day.iso8601, url: url, games: games.map { { "id" => it.fetch("id"), "name" => it.fetch("shortName"), "date" => it.fetch("date") } }.sort_by { it["id"] } }

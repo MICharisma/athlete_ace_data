@@ -13,6 +13,15 @@ records:
     url: https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/teams/4/schedule?season=2027&seasontype=2
     captured_on: '2026-10-27'
 - type: Stadium
+  code: STADIUM-CA-AB-EDMONTON-REXALL_PLACE
+  attributes:
+    name: Rexall Place
+  references:
+    city: CITY-CA-AB-EDMONTON
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/teams/6/schedule?season=2016&seasontype=2
+    captured_on: '2026-12-11'
+- type: Stadium
   code: STADIUM-CA-AB-EDMONTON-ROGERS_PLACE
   attributes:
     name: Rogers Place
