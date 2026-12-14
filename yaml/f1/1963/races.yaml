@@ -1,0 +1,4503 @@
+---
+format: micharisma-seeds/v1
+namespace: MIC
+catalog: ALA
+source:
+  url: https://api.jolpi.ca/ergast/f1/1963.json
+  captured_on: '2026-12-14'
+  note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1963 season,
+    with every published race and sprint result and the latest standings as of the
+    capture date. The driver table includes drivers who entered but never started;
+    only drivers with results are race entrants. Races after the capture date have
+    no results.
+records:
+- type: Contest
+  code: MOT-F1-SEASON_1963-CHAMPIONSHIP
+  attributes:
+    name: 1963 FIA Formula One World Championship
+    kind: championship
+    begin_date: '1963-05-26'
+    end_date: '1963-12-28'
+  references:
+    context: MOT-LEAGUE-F1
+    season: MOT-F1-SEASON_1963
+  source:
+    url: https://api.jolpi.ca/ergast/f1/1963.json
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1963 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Contestant
+  code: MOT-F1-SEASON_1963-CHAMPIONSHIP-TEAM-ALFA_SPECIAL
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1963-TEAM-ALFA_SPECIAL
+- type: Contestant
+  code: MOT-F1-SEASON_1963-CHAMPIONSHIP-TEAM-ATS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1963-TEAM-ATS
+- type: Contestant
+  code: MOT-F1-SEASON_1963-CHAMPIONSHIP-TEAM-BRABHAM
+  attributes:
+    placing: 3
+  references:
+    contest: MOT-F1-SEASON_1963-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1963-TEAM-BRABHAM
+- type: Contestant
+  code: MOT-F1-SEASON_1963-CHAMPIONSHIP-TEAM-BRM
+  attributes:
+    placing: 2
+  references:
+    contest: MOT-F1-SEASON_1963-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1963-TEAM-BRM
+- type: Contestant
+  code: MOT-F1-SEASON_1963-CHAMPIONSHIP-TEAM-BRP
+  attributes:
+    placing: 6
+  references:
+    contest: MOT-F1-SEASON_1963-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1963-TEAM-BRP
+- type: Contestant
+  code: MOT-F1-SEASON_1963-CHAMPIONSHIP-TEAM-COOPER_CLIMAX
+  attributes:
+    placing: 5
+  references:
+    contest: MOT-F1-SEASON_1963-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1963-TEAM-COOPER_CLIMAX
+- type: Contestant
+  code: MOT-F1-SEASON_1963-CHAMPIONSHIP-TEAM-COOPER_MASERATI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1963-TEAM-COOPER_MASERATI
+- type: Contestant
+  code: MOT-F1-SEASON_1963-CHAMPIONSHIP-TEAM-DE_TOMASO_FERRARI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1963-TEAM-DE_TOMASO_FERRARI
+- type: Contestant
+  code: MOT-F1-SEASON_1963-CHAMPIONSHIP-TEAM-FERRARI
+  attributes:
+    placing: 4
+  references:
+    contest: MOT-F1-SEASON_1963-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1963-TEAM-FERRARI
+- type: Contestant
+  code: MOT-F1-SEASON_1963-CHAMPIONSHIP-TEAM-GILBY
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1963-TEAM-GILBY
+- type: Contestant
+  code: MOT-F1-SEASON_1963-CHAMPIONSHIP-TEAM-LDS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1963-TEAM-LDS
+- type: Contestant
+  code: MOT-F1-SEASON_1963-CHAMPIONSHIP-TEAM-LOLA
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1963-TEAM-LOLA
+- type: Contestant
+  code: MOT-F1-SEASON_1963-CHAMPIONSHIP-TEAM-LOTUS_BORGWARD
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1963-TEAM-LOTUS_BORGWARD
+- type: Contestant
+  code: MOT-F1-SEASON_1963-CHAMPIONSHIP-TEAM-LOTUS_BRM
+  attributes:
+    placing: 8
+  references:
+    contest: MOT-F1-SEASON_1963-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1963-TEAM-LOTUS_BRM
+- type: Contestant
+  code: MOT-F1-SEASON_1963-CHAMPIONSHIP-TEAM-LOTUS_CLIMAX
+  attributes:
+    placing: 1
+  references:
+    contest: MOT-F1-SEASON_1963-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1963-TEAM-LOTUS_CLIMAX
+- type: Contestant
+  code: MOT-F1-SEASON_1963-CHAMPIONSHIP-TEAM-LOTUS_FORD
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1963-TEAM-LOTUS_FORD
+- type: Contestant
+  code: MOT-F1-SEASON_1963-CHAMPIONSHIP-TEAM-LOTUS_MASERATI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1963-TEAM-LOTUS_MASERATI
+- type: Contestant
+  code: MOT-F1-SEASON_1963-CHAMPIONSHIP-TEAM-PORSCHE
+  attributes:
+    placing: 7
+  references:
+    contest: MOT-F1-SEASON_1963-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1963-TEAM-PORSCHE
+- type: Contestant
+  code: MOT-F1-SEASON_1963-CHAMPIONSHIP-TEAM-SCIROCCO
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1963-TEAM-SCIROCCO
+- type: Contestant
+  code: MOT-F1-SEASON_1963-CHAMPIONSHIP-TEAM-STEBRO
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1963-TEAM-STEBRO
+- type: Contestant
+  code: MOT-F1-SEASON_1963-CHAMPIONSHIP-TEAM-TEAM_LOTUS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1963-TEAM-TEAM_LOTUS
+- type: Contestant
+  code: MOT-F1-SEASON_1963-CHAMPIONSHIP-TEAM-TOMASO
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1963-TEAM-TOMASO
+- type: Game
+  code: MOT-F1-SEASON_1963-ROUND_01-RACE
+  attributes:
+    name: Monaco Grand Prix
+    begin_date: '1963-05-26'
+    end_date: '1963-05-26'
+    details:
+      provider: jolpica
+      round: 1
+      session: race
+  references:
+    context: MOT-LEAGUE-F1
+    season: MOT-F1-SEASON_1963
+    stadium: STADIUM-MC-MC-MONTE_CARLO-CIRCUIT_DE_MONACO
+  source:
+    url: https://en.wikipedia.org/wiki/1963_Monaco_Grand_Prix
+    captured_on: '2026-12-14'
+- type: ContestGame
+  code: MOT-F1-SEASON_1963-ROUND_01-RACE-CHAMPIONSHIP
+  attributes:
+    metadata:
+      round: round_1
+  references:
+    contest: MOT-F1-SEASON_1963-CHAMPIONSHIP
+    game: MOT-F1-SEASON_1963-ROUND_01-RACE
+- type: Contestant
+  code: MOT-F1-SEASON_1963-ROUND_01-RACE-TEAM-ATS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-ROUND_01-RACE
+    campaign: MOT-F1-SEASON_1963-TEAM-ATS
+- type: Contestant
+  code: MOT-F1-SEASON_1963-ROUND_01-RACE-TEAM-BRABHAM
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-ROUND_01-RACE
+    campaign: MOT-F1-SEASON_1963-TEAM-BRABHAM
+- type: Contestant
+  code: MOT-F1-SEASON_1963-ROUND_01-RACE-TEAM-BRM
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-ROUND_01-RACE
+    campaign: MOT-F1-SEASON_1963-TEAM-BRM
+- type: Contestant
+  code: MOT-F1-SEASON_1963-ROUND_01-RACE-TEAM-COOPER_CLIMAX
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-ROUND_01-RACE
+    campaign: MOT-F1-SEASON_1963-TEAM-COOPER_CLIMAX
+- type: Contestant
+  code: MOT-F1-SEASON_1963-ROUND_01-RACE-TEAM-FERRARI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-ROUND_01-RACE
+    campaign: MOT-F1-SEASON_1963-TEAM-FERRARI
+- type: Contestant
+  code: MOT-F1-SEASON_1963-ROUND_01-RACE-TEAM-LOLA
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-ROUND_01-RACE
+    campaign: MOT-F1-SEASON_1963-TEAM-LOLA
+- type: Contestant
+  code: MOT-F1-SEASON_1963-ROUND_01-RACE-TEAM-LOTUS_BRM
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-ROUND_01-RACE
+    campaign: MOT-F1-SEASON_1963-TEAM-LOTUS_BRM
+- type: Contestant
+  code: MOT-F1-SEASON_1963-ROUND_01-RACE-TEAM-LOTUS_CLIMAX
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-ROUND_01-RACE
+    campaign: MOT-F1-SEASON_1963-TEAM-LOTUS_CLIMAX
+- type: Contestant
+  code: MOT-F1-SEASON_1963-ROUND_01-RACE-TEAM-PORSCHE
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-ROUND_01-RACE
+    campaign: MOT-F1-SEASON_1963-TEAM-PORSCHE
+- type: Contestant
+  code: MOT-F1-SEASON_1963-ROUND_01-RACE-TEAM-SCIROCCO
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-ROUND_01-RACE
+    campaign: MOT-F1-SEASON_1963-TEAM-SCIROCCO
+- type: Contestant
+  code: MOT-F1-SEASON_1963-ROUND_01-RACE-TEAM-TOMASO
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-ROUND_01-RACE
+    campaign: MOT-F1-SEASON_1963-TEAM-TOMASO
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_01-RACE-PLAYER-HILL_GRAHAM
+  attributes:
+    jersey_number: '6'
+    statistics:
+      finish_position: 1
+      position_text: '1'
+      grid: 2
+      laps: 100
+      points: 9
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-HILL_GRAHAM
+    contestant: MOT-F1-SEASON_1963-ROUND_01-RACE-TEAM-BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_01-RACE-PLAYER-GINTHER_RICHIE
+  attributes:
+    jersey_number: '5'
+    statistics:
+      finish_position: 2
+      position_text: '2'
+      grid: 4
+      laps: 100
+      points: 6
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-GINTHER_RICHIE
+    contestant: MOT-F1-SEASON_1963-ROUND_01-RACE-TEAM-BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_01-RACE-PLAYER-MCLAREN_BRUCE
+  attributes:
+    jersey_number: '7'
+    statistics:
+      finish_position: 3
+      position_text: '3'
+      grid: 8
+      laps: 100
+      points: 4
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-MCLAREN_BRUCE
+    contestant: MOT-F1-SEASON_1963-ROUND_01-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_01-RACE-PLAYER-SURTEES_JOHN
+  attributes:
+    jersey_number: '21'
+    statistics:
+      finish_position: 4
+      position_text: '4'
+      grid: 3
+      laps: 100
+      points: 3
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-SURTEES_JOHN
+    contestant: MOT-F1-SEASON_1963-ROUND_01-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_01-RACE-PLAYER-MAGGS_TONY
+  attributes:
+    jersey_number: '8'
+    statistics:
+      finish_position: 5
+      position_text: '5'
+      grid: 10
+      laps: 98
+      points: 2
+      status: "+2 Laps"
+  references:
+    player: MOT-F1-PLAYER-MAGGS_TONY
+    contestant: MOT-F1-SEASON_1963-ROUND_01-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_01-RACE-PLAYER-TAYLOR_TREVOR
+  attributes:
+    jersey_number: '10'
+    statistics:
+      finish_position: 6
+      position_text: '6'
+      grid: 9
+      laps: 98
+      points: 1
+      status: "+2 Laps"
+  references:
+    player: MOT-F1-PLAYER-TAYLOR_TREVOR
+    contestant: MOT-F1-SEASON_1963-ROUND_01-RACE-TEAM-LOTUS_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_01-RACE-PLAYER-BONNIER_JO
+  attributes:
+    jersey_number: '11'
+    statistics:
+      finish_position: 7
+      position_text: '7'
+      grid: 11
+      laps: 94
+      points: 0
+      status: "+6 Laps"
+  references:
+    player: MOT-F1-PLAYER-BONNIER_JO
+    contestant: MOT-F1-SEASON_1963-ROUND_01-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_01-RACE-PLAYER-CLARK_JIM
+  attributes:
+    jersey_number: '9'
+    statistics:
+      finish_position: 8
+      position_text: '8'
+      grid: 1
+      laps: 78
+      points: 0
+      status: Gearbox
+  references:
+    player: MOT-F1-PLAYER-CLARK_JIM
+    contestant: MOT-F1-SEASON_1963-ROUND_01-RACE-TEAM-LOTUS_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_01-RACE-PLAYER-BRABHAM_JACK
+  attributes:
+    jersey_number: '3'
+    statistics:
+      finish_position: 9
+      position_text: '9'
+      grid: 16
+      laps: 77
+      points: 0
+      status: Gearbox
+  references:
+    player: MOT-F1-PLAYER-BRABHAM_JACK
+    contestant: MOT-F1-SEASON_1963-ROUND_01-RACE-TEAM-LOTUS_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_01-RACE-PLAYER-IRELAND_INNES
+  attributes:
+    jersey_number: '14'
+    statistics:
+      finish_position: 10
+      position_text: R
+      grid: 5
+      laps: 40
+      points: 0
+      status: Accident
+  references:
+    player: MOT-F1-PLAYER-IRELAND_INNES
+    contestant: MOT-F1-SEASON_1963-ROUND_01-RACE-TEAM-LOTUS_BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_01-RACE-PLAYER-MAIRESSE_WILLY
+  attributes:
+    jersey_number: '20'
+    statistics:
+      finish_position: 11
+      position_text: R
+      grid: 7
+      laps: 37
+      points: 0
+      status: Gearbox
+  references:
+    player: MOT-F1-PLAYER-MAIRESSE_WILLY
+    contestant: MOT-F1-SEASON_1963-ROUND_01-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_01-RACE-PLAYER-TRINTIGNANT_MAURICE
+  attributes:
+    jersey_number: '17'
+    statistics:
+      finish_position: 12
+      position_text: R
+      grid: 14
+      laps: 34
+      points: 0
+      status: Clutch
+  references:
+    player: MOT-F1-PLAYER-TRINTIGNANT_MAURICE
+    contestant: MOT-F1-SEASON_1963-ROUND_01-RACE-TEAM-LOLA
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_01-RACE-PLAYER-GURNEY_DAN
+  attributes:
+    jersey_number: '4'
+    statistics:
+      finish_position: 13
+      position_text: R
+      grid: 6
+      laps: 25
+      points: 0
+      status: Differential
+  references:
+    player: MOT-F1-PLAYER-GURNEY_DAN
+    contestant: MOT-F1-SEASON_1963-ROUND_01-RACE-TEAM-BRABHAM
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_01-RACE-PLAYER-HALL_JIM
+  attributes:
+    jersey_number: '12'
+    statistics:
+      finish_position: 14
+      position_text: R
+      grid: 13
+      laps: 20
+      points: 0
+      status: Gearbox
+  references:
+    player: MOT-F1-PLAYER-HALL_JIM
+    contestant: MOT-F1-SEASON_1963-ROUND_01-RACE-TEAM-LOTUS_BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_01-RACE-PLAYER-SIFFERT_JO
+  attributes:
+    jersey_number: '25'
+    statistics:
+      finish_position: 15
+      position_text: R
+      grid: 12
+      laps: 3
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-SIFFERT_JO
+    contestant: MOT-F1-SEASON_1963-ROUND_01-RACE-TEAM-LOTUS_BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_01-RACE-PLAYER-AMON_CHRIS
+  attributes:
+    jersey_number: '15'
+    statistics:
+      finish_position: 16
+      position_text: W
+      grid: 0
+      laps: 0
+      points: 0
+      status: Withdrew
+  references:
+    player: MOT-F1-PLAYER-AMON_CHRIS
+    contestant: MOT-F1-SEASON_1963-ROUND_01-RACE-TEAM-LOLA
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_01-RACE-PLAYER-HILL_PHIL
+  attributes:
+    jersey_number: '1'
+    statistics:
+      finish_position: 18
+      position_text: W
+      grid: 0
+      laps: 0
+      points: 0
+      status: Withdrew
+  references:
+    player: MOT-F1-PLAYER-HILL_PHIL
+    contestant: MOT-F1-SEASON_1963-ROUND_01-RACE-TEAM-ATS
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_01-RACE-PLAYER-BAGHETTI_GIANCARLO
+  attributes:
+    jersey_number: '2'
+    statistics:
+      finish_position: 19
+      position_text: W
+      grid: 0
+      laps: 0
+      points: 0
+      status: Withdrew
+  references:
+    player: MOT-F1-PLAYER-BAGHETTI_GIANCARLO
+    contestant: MOT-F1-SEASON_1963-ROUND_01-RACE-TEAM-ATS
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_01-RACE-PLAYER-CAMPBELL_JONES_JOHN
+  attributes:
+    jersey_number: '16'
+    statistics:
+      finish_position: 20
+      position_text: W
+      grid: 0
+      laps: 0
+      points: 0
+      status: Withdrew
+  references:
+    player: MOT-F1-PLAYER-CAMPBELL_JONES_JOHN
+    contestant: MOT-F1-SEASON_1963-ROUND_01-RACE-TEAM-LOTUS_BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_01-RACE-PLAYER-BURGESS_IAN
+  attributes:
+    jersey_number: '18'
+    statistics:
+      finish_position: 21
+      position_text: W
+      grid: 0
+      laps: 0
+      points: 0
+      status: Withdrew
+  references:
+    player: MOT-F1-PLAYER-BURGESS_IAN
+    contestant: MOT-F1-SEASON_1963-ROUND_01-RACE-TEAM-SCIROCCO
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_01-RACE-PLAYER-SETTEMBER_TONY
+  attributes:
+    jersey_number: '19'
+    statistics:
+      finish_position: 22
+      position_text: W
+      grid: 0
+      laps: 0
+      points: 0
+      status: Withdrew
+  references:
+    player: MOT-F1-PLAYER-SETTEMBER_TONY
+    contestant: MOT-F1-SEASON_1963-ROUND_01-RACE-TEAM-SCIROCCO
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_01-RACE-PLAYER-ESTEFANO_NASIF
+  attributes:
+    jersey_number: '22'
+    statistics:
+      finish_position: 23
+      position_text: W
+      grid: 0
+      laps: 0
+      points: 0
+      status: Withdrew
+  references:
+    player: MOT-F1-PLAYER-ESTEFANO_NASIF
+    contestant: MOT-F1-SEASON_1963-ROUND_01-RACE-TEAM-TOMASO
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_01-RACE-PLAYER-BANDINI_LORENZO
+  attributes:
+    jersey_number: '23'
+    statistics:
+      finish_position: 24
+      position_text: W
+      grid: 0
+      laps: 0
+      points: 0
+      status: Withdrew
+  references:
+    player: MOT-F1-PLAYER-BANDINI_LORENZO
+    contestant: MOT-F1-SEASON_1963-ROUND_01-RACE-TEAM-BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_01-RACE-PLAYER-DE_BEAUFORT_CAREL_GODIN
+  attributes:
+    jersey_number: '24'
+    statistics:
+      finish_position: 25
+      position_text: W
+      grid: 0
+      laps: 0
+      points: 0
+      status: Withdrew
+  references:
+    player: MOT-F1-PLAYER-DE_BEAUFORT_CAREL_GODIN
+    contestant: MOT-F1-SEASON_1963-ROUND_01-RACE-TEAM-PORSCHE
+- type: Game
+  code: MOT-F1-SEASON_1963-ROUND_02-RACE
+  attributes:
+    name: Belgian Grand Prix
+    begin_date: '1963-06-09'
+    end_date: '1963-06-09'
+    details:
+      provider: jolpica
+      round: 2
+      session: race
+  references:
+    context: MOT-LEAGUE-F1
+    season: MOT-F1-SEASON_1963
+    stadium: STADIUM-BE-WAL-SPA-CIRCUIT_DE_SPA_FRANCORCHAMPS
+  source:
+    url: https://en.wikipedia.org/wiki/1963_Belgian_Grand_Prix
+    captured_on: '2026-12-14'
+- type: ContestGame
+  code: MOT-F1-SEASON_1963-ROUND_02-RACE-CHAMPIONSHIP
+  attributes:
+    metadata:
+      round: round_2
+  references:
+    contest: MOT-F1-SEASON_1963-CHAMPIONSHIP
+    game: MOT-F1-SEASON_1963-ROUND_02-RACE
+- type: Contestant
+  code: MOT-F1-SEASON_1963-ROUND_02-RACE-TEAM-ATS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-ROUND_02-RACE
+    campaign: MOT-F1-SEASON_1963-TEAM-ATS
+- type: Contestant
+  code: MOT-F1-SEASON_1963-ROUND_02-RACE-TEAM-BRABHAM
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-ROUND_02-RACE
+    campaign: MOT-F1-SEASON_1963-TEAM-BRABHAM
+- type: Contestant
+  code: MOT-F1-SEASON_1963-ROUND_02-RACE-TEAM-BRM
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-ROUND_02-RACE
+    campaign: MOT-F1-SEASON_1963-TEAM-BRM
+- type: Contestant
+  code: MOT-F1-SEASON_1963-ROUND_02-RACE-TEAM-BRP
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-ROUND_02-RACE
+    campaign: MOT-F1-SEASON_1963-TEAM-BRP
+- type: Contestant
+  code: MOT-F1-SEASON_1963-ROUND_02-RACE-TEAM-COOPER_CLIMAX
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-ROUND_02-RACE
+    campaign: MOT-F1-SEASON_1963-TEAM-COOPER_CLIMAX
+- type: Contestant
+  code: MOT-F1-SEASON_1963-ROUND_02-RACE-TEAM-FERRARI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-ROUND_02-RACE
+    campaign: MOT-F1-SEASON_1963-TEAM-FERRARI
+- type: Contestant
+  code: MOT-F1-SEASON_1963-ROUND_02-RACE-TEAM-LOLA
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-ROUND_02-RACE
+    campaign: MOT-F1-SEASON_1963-TEAM-LOLA
+- type: Contestant
+  code: MOT-F1-SEASON_1963-ROUND_02-RACE-TEAM-LOTUS_BRM
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-ROUND_02-RACE
+    campaign: MOT-F1-SEASON_1963-TEAM-LOTUS_BRM
+- type: Contestant
+  code: MOT-F1-SEASON_1963-ROUND_02-RACE-TEAM-LOTUS_CLIMAX
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-ROUND_02-RACE
+    campaign: MOT-F1-SEASON_1963-TEAM-LOTUS_CLIMAX
+- type: Contestant
+  code: MOT-F1-SEASON_1963-ROUND_02-RACE-TEAM-PORSCHE
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-ROUND_02-RACE
+    campaign: MOT-F1-SEASON_1963-TEAM-PORSCHE
+- type: Contestant
+  code: MOT-F1-SEASON_1963-ROUND_02-RACE-TEAM-SCIROCCO
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-ROUND_02-RACE
+    campaign: MOT-F1-SEASON_1963-TEAM-SCIROCCO
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_02-RACE-PLAYER-CLARK_JIM
+  attributes:
+    jersey_number: '1'
+    statistics:
+      finish_position: 1
+      position_text: '1'
+      grid: 8
+      laps: 32
+      points: 9
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-CLARK_JIM
+    contestant: MOT-F1-SEASON_1963-ROUND_02-RACE-TEAM-LOTUS_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_02-RACE-PLAYER-MCLAREN_BRUCE
+  attributes:
+    jersey_number: '14'
+    statistics:
+      finish_position: 2
+      position_text: '2'
+      grid: 5
+      laps: 32
+      points: 6
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-MCLAREN_BRUCE
+    contestant: MOT-F1-SEASON_1963-ROUND_02-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_02-RACE-PLAYER-GURNEY_DAN
+  attributes:
+    jersey_number: '18'
+    statistics:
+      finish_position: 3
+      position_text: '3'
+      grid: 2
+      laps: 31
+      points: 4
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-GURNEY_DAN
+    contestant: MOT-F1-SEASON_1963-ROUND_02-RACE-TEAM-BRABHAM
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_02-RACE-PLAYER-GINTHER_RICHIE
+  attributes:
+    jersey_number: '8'
+    statistics:
+      finish_position: 4
+      position_text: '4'
+      grid: 9
+      laps: 31
+      points: 3
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-GINTHER_RICHIE
+    contestant: MOT-F1-SEASON_1963-ROUND_02-RACE-TEAM-BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_02-RACE-PLAYER-BONNIER_JO
+  attributes:
+    jersey_number: '12'
+    statistics:
+      finish_position: 5
+      position_text: '5'
+      grid: 13
+      laps: 30
+      points: 2
+      status: "+2 Laps"
+  references:
+    player: MOT-F1-PLAYER-BONNIER_JO
+    contestant: MOT-F1-SEASON_1963-ROUND_02-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_02-RACE-PLAYER-DE_BEAUFORT_CAREL_GODIN
+  attributes:
+    jersey_number: '29'
+    statistics:
+      finish_position: 6
+      position_text: '6'
+      grid: 18
+      laps: 30
+      points: 1
+      status: "+2 Laps"
+  references:
+    player: MOT-F1-PLAYER-DE_BEAUFORT_CAREL_GODIN
+    contestant: MOT-F1-SEASON_1963-ROUND_02-RACE-TEAM-PORSCHE
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_02-RACE-PLAYER-MAGGS_TONY
+  attributes:
+    jersey_number: '15'
+    statistics:
+      finish_position: 7
+      position_text: '7'
+      grid: 4
+      laps: 27
+      points: 0
+      status: Accident
+  references:
+    player: MOT-F1-PLAYER-MAGGS_TONY
+    contestant: MOT-F1-SEASON_1963-ROUND_02-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_02-RACE-PLAYER-SETTEMBER_TONY
+  attributes:
+    jersey_number: '24'
+    statistics:
+      finish_position: 8
+      position_text: '8'
+      grid: 19
+      laps: 25
+      points: 0
+      status: Accident
+  references:
+    player: MOT-F1-PLAYER-SETTEMBER_TONY
+    contestant: MOT-F1-SEASON_1963-ROUND_02-RACE-TEAM-SCIROCCO
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_02-RACE-PLAYER-SURTEES_JOHN
+  attributes:
+    jersey_number: '9'
+    statistics:
+      finish_position: 9
+      position_text: R
+      grid: 10
+      laps: 19
+      points: 0
+      status: Injection
+  references:
+    player: MOT-F1-PLAYER-SURTEES_JOHN
+    contestant: MOT-F1-SEASON_1963-ROUND_02-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_02-RACE-PLAYER-HILL_GRAHAM
+  attributes:
+    jersey_number: '7'
+    statistics:
+      finish_position: 10
+      position_text: R
+      grid: 1
+      laps: 17
+      points: 0
+      status: Gearbox
+  references:
+    player: MOT-F1-PLAYER-HILL_GRAHAM
+    contestant: MOT-F1-SEASON_1963-ROUND_02-RACE-TEAM-BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_02-RACE-PLAYER-BIANCHI_LUCIEN
+  attributes:
+    jersey_number: '22'
+    statistics:
+      finish_position: 11
+      position_text: R
+      grid: 16
+      laps: 17
+      points: 0
+      status: Accident
+  references:
+    player: MOT-F1-PLAYER-BIANCHI_LUCIEN
+    contestant: MOT-F1-SEASON_1963-ROUND_02-RACE-TEAM-LOLA
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_02-RACE-PLAYER-HALL_JIM
+  attributes:
+    jersey_number: '5'
+    statistics:
+      finish_position: 12
+      position_text: R
+      grid: 12
+      laps: 16
+      points: 0
+      status: Accident
+  references:
+    player: MOT-F1-PLAYER-HALL_JIM
+    contestant: MOT-F1-SEASON_1963-ROUND_02-RACE-TEAM-LOTUS_BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_02-RACE-PLAYER-SIFFERT_JO
+  attributes:
+    jersey_number: '28'
+    statistics:
+      finish_position: 13
+      position_text: R
+      grid: 14
+      laps: 16
+      points: 0
+      status: Accident
+  references:
+    player: MOT-F1-PLAYER-SIFFERT_JO
+    contestant: MOT-F1-SEASON_1963-ROUND_02-RACE-TEAM-LOTUS_BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_02-RACE-PLAYER-HILL_PHIL
+  attributes:
+    jersey_number: '26'
+    statistics:
+      finish_position: 14
+      position_text: R
+      grid: 17
+      laps: 13
+      points: 0
+      status: Gearbox
+  references:
+    player: MOT-F1-PLAYER-HILL_PHIL
+    contestant: MOT-F1-SEASON_1963-ROUND_02-RACE-TEAM-ATS
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_02-RACE-PLAYER-BRABHAM_JACK
+  attributes:
+    jersey_number: '17'
+    statistics:
+      finish_position: 15
+      position_text: R
+      grid: 6
+      laps: 12
+      points: 0
+      status: Injection
+  references:
+    player: MOT-F1-PLAYER-BRABHAM_JACK
+    contestant: MOT-F1-SEASON_1963-ROUND_02-RACE-TEAM-BRABHAM
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_02-RACE-PLAYER-AMON_CHRIS
+  attributes:
+    jersey_number: '21'
+    statistics:
+      finish_position: 16
+      position_text: R
+      grid: 15
+      laps: 10
+      points: 0
+      status: Oil leak
+  references:
+    player: MOT-F1-PLAYER-AMON_CHRIS
+    contestant: MOT-F1-SEASON_1963-ROUND_02-RACE-TEAM-LOLA
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_02-RACE-PLAYER-IRELAND_INNES
+  attributes:
+    jersey_number: '4'
+    statistics:
+      finish_position: 17
+      position_text: R
+      grid: 7
+      laps: 9
+      points: 0
+      status: Gearbox
+  references:
+    player: MOT-F1-PLAYER-IRELAND_INNES
+    contestant: MOT-F1-SEASON_1963-ROUND_02-RACE-TEAM-BRP
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_02-RACE-PLAYER-MAIRESSE_WILLY
+  attributes:
+    jersey_number: '10'
+    statistics:
+      finish_position: 18
+      position_text: R
+      grid: 3
+      laps: 7
+      points: 0
+      status: Injection
+  references:
+    player: MOT-F1-PLAYER-MAIRESSE_WILLY
+    contestant: MOT-F1-SEASON_1963-ROUND_02-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_02-RACE-PLAYER-BAGHETTI_GIANCARLO
+  attributes:
+    jersey_number: '27'
+    statistics:
+      finish_position: 19
+      position_text: R
+      grid: 20
+      laps: 7
+      points: 0
+      status: Gearbox
+  references:
+    player: MOT-F1-PLAYER-BAGHETTI_GIANCARLO
+    contestant: MOT-F1-SEASON_1963-ROUND_02-RACE-TEAM-ATS
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_02-RACE-PLAYER-TAYLOR_TREVOR
+  attributes:
+    jersey_number: '2'
+    statistics:
+      finish_position: 20
+      position_text: R
+      grid: 11
+      laps: 5
+      points: 0
+      status: Physical
+  references:
+    player: MOT-F1-PLAYER-TAYLOR_TREVOR
+    contestant: MOT-F1-SEASON_1963-ROUND_02-RACE-TEAM-LOTUS_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_02-RACE-PLAYER-ARUNDELL_PETER
+  attributes:
+    jersey_number: '3'
+    statistics:
+      finish_position: 21
+      position_text: W
+      grid: 0
+      laps: 0
+      points: 0
+      status: Withdrew
+  references:
+    player: MOT-F1-PLAYER-ARUNDELL_PETER
+    contestant: MOT-F1-SEASON_1963-ROUND_02-RACE-TEAM-LOTUS_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_02-RACE-PLAYER-SCARFIOTTI_LUDOVICO
+  attributes:
+    jersey_number: '11'
+    statistics:
+      finish_position: 22
+      position_text: W
+      grid: 0
+      laps: 0
+      points: 0
+      status: Withdrew
+  references:
+    player: MOT-F1-PLAYER-SCARFIOTTI_LUDOVICO
+    contestant: MOT-F1-SEASON_1963-ROUND_02-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_02-RACE-PLAYER-BANDINI_LORENZO
+  attributes:
+    jersey_number: '19'
+    statistics:
+      finish_position: 23
+      position_text: W
+      grid: 0
+      laps: 0
+      points: 0
+      status: Withdrew
+  references:
+    player: MOT-F1-PLAYER-BANDINI_LORENZO
+    contestant: MOT-F1-SEASON_1963-ROUND_02-RACE-TEAM-BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_02-RACE-PLAYER-BURGESS_IAN
+  attributes:
+    jersey_number: '25'
+    statistics:
+      finish_position: 24
+      position_text: W
+      grid: 0
+      laps: 0
+      points: 0
+      status: Withdrew
+  references:
+    player: MOT-F1-PLAYER-BURGESS_IAN
+    contestant: MOT-F1-SEASON_1963-ROUND_02-RACE-TEAM-SCIROCCO
+- type: Game
+  code: MOT-F1-SEASON_1963-ROUND_03-RACE
+  attributes:
+    name: Dutch Grand Prix
+    begin_date: '1963-06-23'
+    end_date: '1963-06-23'
+    details:
+      provider: jolpica
+      round: 3
+      session: race
+  references:
+    context: MOT-LEAGUE-F1
+    season: MOT-F1-SEASON_1963
+    stadium: STADIUM-NL-NH-ZANDVOORT-CIRCUIT_PARK_ZANDVOORT
+  source:
+    url: https://en.wikipedia.org/wiki/1963_Dutch_Grand_Prix
+    captured_on: '2026-12-14'
+- type: ContestGame
+  code: MOT-F1-SEASON_1963-ROUND_03-RACE-CHAMPIONSHIP
+  attributes:
+    metadata:
+      round: round_3
+  references:
+    contest: MOT-F1-SEASON_1963-CHAMPIONSHIP
+    game: MOT-F1-SEASON_1963-ROUND_03-RACE
+- type: Contestant
+  code: MOT-F1-SEASON_1963-ROUND_03-RACE-TEAM-ATS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-ROUND_03-RACE
+    campaign: MOT-F1-SEASON_1963-TEAM-ATS
+- type: Contestant
+  code: MOT-F1-SEASON_1963-ROUND_03-RACE-TEAM-BRABHAM
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-ROUND_03-RACE
+    campaign: MOT-F1-SEASON_1963-TEAM-BRABHAM
+- type: Contestant
+  code: MOT-F1-SEASON_1963-ROUND_03-RACE-TEAM-BRM
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-ROUND_03-RACE
+    campaign: MOT-F1-SEASON_1963-TEAM-BRM
+- type: Contestant
+  code: MOT-F1-SEASON_1963-ROUND_03-RACE-TEAM-BRP
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-ROUND_03-RACE
+    campaign: MOT-F1-SEASON_1963-TEAM-BRP
+- type: Contestant
+  code: MOT-F1-SEASON_1963-ROUND_03-RACE-TEAM-COOPER_CLIMAX
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-ROUND_03-RACE
+    campaign: MOT-F1-SEASON_1963-TEAM-COOPER_CLIMAX
+- type: Contestant
+  code: MOT-F1-SEASON_1963-ROUND_03-RACE-TEAM-FERRARI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-ROUND_03-RACE
+    campaign: MOT-F1-SEASON_1963-TEAM-FERRARI
+- type: Contestant
+  code: MOT-F1-SEASON_1963-ROUND_03-RACE-TEAM-LOLA
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-ROUND_03-RACE
+    campaign: MOT-F1-SEASON_1963-TEAM-LOLA
+- type: Contestant
+  code: MOT-F1-SEASON_1963-ROUND_03-RACE-TEAM-LOTUS_BRM
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-ROUND_03-RACE
+    campaign: MOT-F1-SEASON_1963-TEAM-LOTUS_BRM
+- type: Contestant
+  code: MOT-F1-SEASON_1963-ROUND_03-RACE-TEAM-LOTUS_CLIMAX
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-ROUND_03-RACE
+    campaign: MOT-F1-SEASON_1963-TEAM-LOTUS_CLIMAX
+- type: Contestant
+  code: MOT-F1-SEASON_1963-ROUND_03-RACE-TEAM-PORSCHE
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-ROUND_03-RACE
+    campaign: MOT-F1-SEASON_1963-TEAM-PORSCHE
+- type: Contestant
+  code: MOT-F1-SEASON_1963-ROUND_03-RACE-TEAM-SCIROCCO
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-ROUND_03-RACE
+    campaign: MOT-F1-SEASON_1963-TEAM-SCIROCCO
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_03-RACE-PLAYER-CLARK_JIM
+  attributes:
+    jersey_number: '6'
+    statistics:
+      finish_position: 1
+      position_text: '1'
+      grid: 1
+      laps: 80
+      points: 9
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-CLARK_JIM
+    contestant: MOT-F1-SEASON_1963-ROUND_03-RACE-TEAM-LOTUS_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_03-RACE-PLAYER-GURNEY_DAN
+  attributes:
+    jersey_number: '18'
+    statistics:
+      finish_position: 2
+      position_text: '2'
+      grid: 14
+      laps: 79
+      points: 6
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-GURNEY_DAN
+    contestant: MOT-F1-SEASON_1963-ROUND_03-RACE-TEAM-BRABHAM
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_03-RACE-PLAYER-SURTEES_JOHN
+  attributes:
+    jersey_number: '2'
+    statistics:
+      finish_position: 3
+      position_text: '3'
+      grid: 5
+      laps: 79
+      points: 4
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-SURTEES_JOHN
+    contestant: MOT-F1-SEASON_1963-ROUND_03-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_03-RACE-PLAYER-IRELAND_INNES
+  attributes:
+    jersey_number: '30'
+    statistics:
+      finish_position: 4
+      position_text: '4'
+      grid: 7
+      laps: 79
+      points: 3
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-IRELAND_INNES
+    contestant: MOT-F1-SEASON_1963-ROUND_03-RACE-TEAM-BRP
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_03-RACE-PLAYER-GINTHER_RICHIE
+  attributes:
+    jersey_number: '14'
+    statistics:
+      finish_position: 5
+      position_text: '5'
+      grid: 6
+      laps: 79
+      points: 2
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-GINTHER_RICHIE
+    contestant: MOT-F1-SEASON_1963-ROUND_03-RACE-TEAM-BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_03-RACE-PLAYER-SCARFIOTTI_LUDOVICO
+  attributes:
+    jersey_number: '4'
+    statistics:
+      finish_position: 6
+      position_text: '6'
+      grid: 11
+      laps: 78
+      points: 1
+      status: "+2 Laps"
+  references:
+    player: MOT-F1-PLAYER-SCARFIOTTI_LUDOVICO
+    contestant: MOT-F1-SEASON_1963-ROUND_03-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_03-RACE-PLAYER-SIFFERT_JO
+  attributes:
+    jersey_number: '36'
+    statistics:
+      finish_position: 7
+      position_text: '7'
+      grid: 17
+      laps: 77
+      points: 0
+      status: "+3 Laps"
+  references:
+    player: MOT-F1-PLAYER-SIFFERT_JO
+    contestant: MOT-F1-SEASON_1963-ROUND_03-RACE-TEAM-LOTUS_BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_03-RACE-PLAYER-HALL_JIM
+  attributes:
+    jersey_number: '42'
+    statistics:
+      finish_position: 8
+      position_text: '8'
+      grid: 18
+      laps: 77
+      points: 0
+      status: "+3 Laps"
+  references:
+    player: MOT-F1-PLAYER-HALL_JIM
+    contestant: MOT-F1-SEASON_1963-ROUND_03-RACE-TEAM-LOTUS_BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_03-RACE-PLAYER-DE_BEAUFORT_CAREL_GODIN
+  attributes:
+    jersey_number: '32'
+    statistics:
+      finish_position: 9
+      position_text: '9'
+      grid: 19
+      laps: 75
+      points: 0
+      status: "+5 Laps"
+  references:
+    player: MOT-F1-PLAYER-DE_BEAUFORT_CAREL_GODIN
+    contestant: MOT-F1-SEASON_1963-ROUND_03-RACE-TEAM-PORSCHE
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_03-RACE-PLAYER-TAYLOR_TREVOR
+  attributes:
+    jersey_number: '8'
+    statistics:
+      finish_position: 10
+      position_text: '10'
+      grid: 10
+      laps: 66
+      points: 0
+      status: "+14 Laps"
+  references:
+    player: MOT-F1-PLAYER-TAYLOR_TREVOR
+    contestant: MOT-F1-SEASON_1963-ROUND_03-RACE-TEAM-LOTUS_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_03-RACE-PLAYER-BONNIER_JO
+  attributes:
+    jersey_number: '28'
+    statistics:
+      finish_position: 11
+      position_text: '11'
+      grid: 8
+      laps: 56
+      points: 0
+      status: "+24 Laps"
+  references:
+    player: MOT-F1-PLAYER-BONNIER_JO
+    contestant: MOT-F1-SEASON_1963-ROUND_03-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_03-RACE-PLAYER-HILL_GRAHAM
+  attributes:
+    jersey_number: '12'
+    statistics:
+      finish_position: 12
+      position_text: R
+      grid: 2
+      laps: 69
+      points: 0
+      status: Overheating
+  references:
+    player: MOT-F1-PLAYER-HILL_GRAHAM
+    contestant: MOT-F1-SEASON_1963-ROUND_03-RACE-TEAM-BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_03-RACE-PLAYER-BRABHAM_JACK
+  attributes:
+    jersey_number: '16'
+    statistics:
+      finish_position: 13
+      position_text: R
+      grid: 4
+      laps: 68
+      points: 0
+      status: Accident
+  references:
+    player: MOT-F1-PLAYER-BRABHAM_JACK
+    contestant: MOT-F1-SEASON_1963-ROUND_03-RACE-TEAM-BRABHAM
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_03-RACE-PLAYER-AMON_CHRIS
+  attributes:
+    jersey_number: '10'
+    statistics:
+      finish_position: 14
+      position_text: R
+      grid: 12
+      laps: 29
+      points: 0
+      status: Water pump
+  references:
+    player: MOT-F1-PLAYER-AMON_CHRIS
+    contestant: MOT-F1-SEASON_1963-ROUND_03-RACE-TEAM-LOLA
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_03-RACE-PLAYER-BAGHETTI_GIANCARLO
+  attributes:
+    jersey_number: '26'
+    statistics:
+      finish_position: 15
+      position_text: R
+      grid: 15
+      laps: 17
+      points: 0
+      status: Ignition
+  references:
+    player: MOT-F1-PLAYER-BAGHETTI_GIANCARLO
+    contestant: MOT-F1-SEASON_1963-ROUND_03-RACE-TEAM-ATS
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_03-RACE-PLAYER-HILL_PHIL
+  attributes:
+    jersey_number: '24'
+    statistics:
+      finish_position: 16
+      position_text: R
+      grid: 13
+      laps: 15
+      points: 0
+      status: Suspension
+  references:
+    player: MOT-F1-PLAYER-HILL_PHIL
+    contestant: MOT-F1-SEASON_1963-ROUND_03-RACE-TEAM-ATS
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_03-RACE-PLAYER-MAGGS_TONY
+  attributes:
+    jersey_number: '22'
+    statistics:
+      finish_position: 17
+      position_text: R
+      grid: 9
+      laps: 14
+      points: 0
+      status: Overheating
+  references:
+    player: MOT-F1-PLAYER-MAGGS_TONY
+    contestant: MOT-F1-SEASON_1963-ROUND_03-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_03-RACE-PLAYER-MCLAREN_BRUCE
+  attributes:
+    jersey_number: '20'
+    statistics:
+      finish_position: 18
+      position_text: R
+      grid: 3
+      laps: 7
+      points: 0
+      status: Gearbox
+  references:
+    player: MOT-F1-PLAYER-MCLAREN_BRUCE
+    contestant: MOT-F1-SEASON_1963-ROUND_03-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_03-RACE-PLAYER-MITTER_GERHARD
+  attributes:
+    jersey_number: '34'
+    statistics:
+      finish_position: 19
+      position_text: R
+      grid: 16
+      laps: 2
+      points: 0
+      status: Clutch
+  references:
+    player: MOT-F1-PLAYER-MITTER_GERHARD
+    contestant: MOT-F1-SEASON_1963-ROUND_03-RACE-TEAM-PORSCHE
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_03-RACE-PLAYER-SETTEMBER_TONY
+  attributes:
+    jersey_number: '38'
+    statistics:
+      finish_position: 20
+      position_text: W
+      grid: 0
+      laps: 0
+      points: 0
+      status: Withdrew
+  references:
+    player: MOT-F1-PLAYER-SETTEMBER_TONY
+    contestant: MOT-F1-SEASON_1963-ROUND_03-RACE-TEAM-SCIROCCO
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_03-RACE-PLAYER-BURGESS_IAN
+  attributes:
+    jersey_number: '40'
+    statistics:
+      finish_position: 21
+      position_text: W
+      grid: 0
+      laps: 0
+      points: 0
+      status: Withdrew
+  references:
+    player: MOT-F1-PLAYER-BURGESS_IAN
+    contestant: MOT-F1-SEASON_1963-ROUND_03-RACE-TEAM-SCIROCCO
+- type: Game
+  code: MOT-F1-SEASON_1963-ROUND_04-RACE
+  attributes:
+    name: French Grand Prix
+    begin_date: '1963-06-30'
+    end_date: '1963-06-30'
+    details:
+      provider: jolpica
+      round: 4
+      session: race
+  references:
+    context: MOT-LEAGUE-F1
+    season: MOT-F1-SEASON_1963
+    stadium: STADIUM-FR-GES-REIMS-REIMS_GUEUX
+  source:
+    url: https://en.wikipedia.org/wiki/1963_French_Grand_Prix
+    captured_on: '2026-12-14'
+- type: ContestGame
+  code: MOT-F1-SEASON_1963-ROUND_04-RACE-CHAMPIONSHIP
+  attributes:
+    metadata:
+      round: round_4
+  references:
+    contest: MOT-F1-SEASON_1963-CHAMPIONSHIP
+    game: MOT-F1-SEASON_1963-ROUND_04-RACE
+- type: Contestant
+  code: MOT-F1-SEASON_1963-ROUND_04-RACE-TEAM-ATS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-ROUND_04-RACE
+    campaign: MOT-F1-SEASON_1963-TEAM-ATS
+- type: Contestant
+  code: MOT-F1-SEASON_1963-ROUND_04-RACE-TEAM-BRABHAM
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-ROUND_04-RACE
+    campaign: MOT-F1-SEASON_1963-TEAM-BRABHAM
+- type: Contestant
+  code: MOT-F1-SEASON_1963-ROUND_04-RACE-TEAM-BRM
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-ROUND_04-RACE
+    campaign: MOT-F1-SEASON_1963-TEAM-BRM
+- type: Contestant
+  code: MOT-F1-SEASON_1963-ROUND_04-RACE-TEAM-BRP
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-ROUND_04-RACE
+    campaign: MOT-F1-SEASON_1963-TEAM-BRP
+- type: Contestant
+  code: MOT-F1-SEASON_1963-ROUND_04-RACE-TEAM-COOPER_CLIMAX
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-ROUND_04-RACE
+    campaign: MOT-F1-SEASON_1963-TEAM-COOPER_CLIMAX
+- type: Contestant
+  code: MOT-F1-SEASON_1963-ROUND_04-RACE-TEAM-FERRARI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-ROUND_04-RACE
+    campaign: MOT-F1-SEASON_1963-TEAM-FERRARI
+- type: Contestant
+  code: MOT-F1-SEASON_1963-ROUND_04-RACE-TEAM-LOLA
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-ROUND_04-RACE
+    campaign: MOT-F1-SEASON_1963-TEAM-LOLA
+- type: Contestant
+  code: MOT-F1-SEASON_1963-ROUND_04-RACE-TEAM-LOTUS_BRM
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-ROUND_04-RACE
+    campaign: MOT-F1-SEASON_1963-TEAM-LOTUS_BRM
+- type: Contestant
+  code: MOT-F1-SEASON_1963-ROUND_04-RACE-TEAM-LOTUS_CLIMAX
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-ROUND_04-RACE
+    campaign: MOT-F1-SEASON_1963-TEAM-LOTUS_CLIMAX
+- type: Contestant
+  code: MOT-F1-SEASON_1963-ROUND_04-RACE-TEAM-SCIROCCO
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-ROUND_04-RACE
+    campaign: MOT-F1-SEASON_1963-TEAM-SCIROCCO
+- type: Contestant
+  code: MOT-F1-SEASON_1963-ROUND_04-RACE-TEAM-TOMASO
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-ROUND_04-RACE
+    campaign: MOT-F1-SEASON_1963-TEAM-TOMASO
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_04-RACE-PLAYER-CLARK_JIM
+  attributes:
+    jersey_number: '18'
+    statistics:
+      finish_position: 1
+      position_text: '1'
+      grid: 1
+      laps: 53
+      points: 9
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-CLARK_JIM
+    contestant: MOT-F1-SEASON_1963-ROUND_04-RACE-TEAM-LOTUS_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_04-RACE-PLAYER-MAGGS_TONY
+  attributes:
+    jersey_number: '12'
+    statistics:
+      finish_position: 2
+      position_text: '2'
+      grid: 8
+      laps: 53
+      points: 6
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-MAGGS_TONY
+    contestant: MOT-F1-SEASON_1963-ROUND_04-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_04-RACE-PLAYER-HILL_GRAHAM
+  attributes:
+    jersey_number: '2'
+    statistics:
+      finish_position: 3
+      position_text: '3'
+      grid: 2
+      laps: 53
+      points: 0
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-HILL_GRAHAM
+    contestant: MOT-F1-SEASON_1963-ROUND_04-RACE-TEAM-BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_04-RACE-PLAYER-BRABHAM_JACK
+  attributes:
+    jersey_number: '6'
+    statistics:
+      finish_position: 4
+      position_text: '4'
+      grid: 5
+      laps: 53
+      points: 3
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-BRABHAM_JACK
+    contestant: MOT-F1-SEASON_1963-ROUND_04-RACE-TEAM-BRABHAM
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_04-RACE-PLAYER-GURNEY_DAN
+  attributes:
+    jersey_number: '8'
+    statistics:
+      finish_position: 5
+      position_text: '5'
+      grid: 3
+      laps: 53
+      points: 2
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-GURNEY_DAN
+    contestant: MOT-F1-SEASON_1963-ROUND_04-RACE-TEAM-BRABHAM
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_04-RACE-PLAYER-SIFFERT_JO
+  attributes:
+    jersey_number: '36'
+    statistics:
+      finish_position: 6
+      position_text: '6'
+      grid: 10
+      laps: 52
+      points: 1
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-SIFFERT_JO
+    contestant: MOT-F1-SEASON_1963-ROUND_04-RACE-TEAM-LOTUS_BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_04-RACE-PLAYER-AMON_CHRIS
+  attributes:
+    jersey_number: '30'
+    statistics:
+      finish_position: 7
+      position_text: '7'
+      grid: 17
+      laps: 51
+      points: 0
+      status: "+2 Laps"
+  references:
+    player: MOT-F1-PLAYER-AMON_CHRIS
+    contestant: MOT-F1-SEASON_1963-ROUND_04-RACE-TEAM-LOLA
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_04-RACE-PLAYER-TRINTIGNANT_MAURICE
+  attributes:
+    jersey_number: '28'
+    statistics:
+      finish_position: 8
+      position_text: '8'
+      grid: 15
+      laps: 50
+      points: 0
+      status: "+3 Laps"
+  references:
+    player: MOT-F1-PLAYER-TRINTIGNANT_MAURICE
+    contestant: MOT-F1-SEASON_1963-ROUND_04-RACE-TEAM-LOTUS_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_04-RACE-PLAYER-IRELAND_INNES
+  attributes:
+    jersey_number: '32'
+    statistics:
+      finish_position: 9
+      position_text: '9'
+      grid: 9
+      laps: 49
+      points: 0
+      status: "+4 Laps"
+  references:
+    player: MOT-F1-PLAYER-IRELAND_INNES
+    contestant: MOT-F1-SEASON_1963-ROUND_04-RACE-TEAM-BRP
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_04-RACE-PLAYER-BANDINI_LORENZO
+  attributes:
+    jersey_number: '46'
+    statistics:
+      finish_position: 10
+      position_text: '10'
+      grid: 21
+      laps: 45
+      points: 0
+      status: "+8 Laps"
+  references:
+    player: MOT-F1-PLAYER-BANDINI_LORENZO
+    contestant: MOT-F1-SEASON_1963-ROUND_04-RACE-TEAM-BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_04-RACE-PLAYER-HALL_JIM
+  attributes:
+    jersey_number: '34'
+    statistics:
+      finish_position: 11
+      position_text: '11'
+      grid: 18
+      laps: 45
+      points: 0
+      status: "+8 Laps"
+  references:
+    player: MOT-F1-PLAYER-HALL_JIM
+    contestant: MOT-F1-SEASON_1963-ROUND_04-RACE-TEAM-LOTUS_BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_04-RACE-PLAYER-MCLAREN_BRUCE
+  attributes:
+    jersey_number: '10'
+    statistics:
+      finish_position: 12
+      position_text: '12'
+      grid: 6
+      laps: 42
+      points: 0
+      status: Ignition
+  references:
+    player: MOT-F1-PLAYER-MCLAREN_BRUCE
+    contestant: MOT-F1-SEASON_1963-ROUND_04-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_04-RACE-PLAYER-TAYLOR_TREVOR
+  attributes:
+    jersey_number: '20'
+    statistics:
+      finish_position: 13
+      position_text: '13'
+      grid: 7
+      laps: 41
+      points: 0
+      status: Suspension
+  references:
+    player: MOT-F1-PLAYER-TAYLOR_TREVOR
+    contestant: MOT-F1-SEASON_1963-ROUND_04-RACE-TEAM-LOTUS_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_04-RACE-PLAYER-HILL_PHIL
+  attributes:
+    jersey_number: '42'
+    statistics:
+      finish_position: 14
+      position_text: R
+      grid: 13
+      laps: 34
+      points: 0
+      status: Not classified
+  references:
+    player: MOT-F1-PLAYER-HILL_PHIL
+    contestant: MOT-F1-SEASON_1963-ROUND_04-RACE-TEAM-LOTUS_BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_04-RACE-PLAYER-BONNIER_JO
+  attributes:
+    jersey_number: '44'
+    statistics:
+      finish_position: 15
+      position_text: R
+      grid: 11
+      laps: 32
+      points: 0
+      status: Not classified
+  references:
+    player: MOT-F1-PLAYER-BONNIER_JO
+    contestant: MOT-F1-SEASON_1963-ROUND_04-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_04-RACE-PLAYER-GREGORY_MASTEN
+  attributes:
+    jersey_number: '48'
+    statistics:
+      finish_position: 16
+      position_text: R
+      grid: 19
+      laps: 30
+      points: 0
+      status: Gearbox
+  references:
+    player: MOT-F1-PLAYER-GREGORY_MASTEN
+    contestant: MOT-F1-SEASON_1963-ROUND_04-RACE-TEAM-LOTUS_BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_04-RACE-PLAYER-SURTEES_JOHN
+  attributes:
+    jersey_number: '16'
+    statistics:
+      finish_position: 17
+      position_text: R
+      grid: 4
+      laps: 12
+      points: 0
+      status: Fuel pump
+  references:
+    player: MOT-F1-PLAYER-SURTEES_JOHN
+    contestant: MOT-F1-SEASON_1963-ROUND_04-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_04-RACE-PLAYER-SETTEMBER_TONY
+  attributes:
+    jersey_number: '38'
+    statistics:
+      finish_position: 18
+      position_text: R
+      grid: 20
+      laps: 5
+      points: 0
+      status: Wheel bearing
+  references:
+    player: MOT-F1-PLAYER-SETTEMBER_TONY
+    contestant: MOT-F1-SEASON_1963-ROUND_04-RACE-TEAM-SCIROCCO
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_04-RACE-PLAYER-GINTHER_RICHIE
+  attributes:
+    jersey_number: '4'
+    statistics:
+      finish_position: 19
+      position_text: R
+      grid: 12
+      laps: 4
+      points: 0
+      status: Radiator
+  references:
+    player: MOT-F1-PLAYER-GINTHER_RICHIE
+    contestant: MOT-F1-SEASON_1963-ROUND_04-RACE-TEAM-BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_04-RACE-PLAYER-SCARFIOTTI_LUDOVICO
+  attributes:
+    jersey_number: '14'
+    statistics:
+      finish_position: 20
+      position_text: W
+      grid: 0
+      laps: 0
+      points: 0
+      status: Withdrew
+  references:
+    player: MOT-F1-PLAYER-SCARFIOTTI_LUDOVICO
+    contestant: MOT-F1-SEASON_1963-ROUND_04-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_04-RACE-PLAYER-ARUNDELL_PETER
+  attributes:
+    jersey_number: '22'
+    statistics:
+      finish_position: 21
+      position_text: W
+      grid: 0
+      laps: 0
+      points: 0
+      status: Withdrew
+  references:
+    player: MOT-F1-PLAYER-ARUNDELL_PETER
+    contestant: MOT-F1-SEASON_1963-ROUND_04-RACE-TEAM-LOTUS_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_04-RACE-PLAYER-BAGHETTI_GIANCARLO
+  attributes:
+    jersey_number: '26'
+    statistics:
+      finish_position: 22
+      position_text: W
+      grid: 0
+      laps: 0
+      points: 0
+      status: Withdrew
+  references:
+    player: MOT-F1-PLAYER-BAGHETTI_GIANCARLO
+    contestant: MOT-F1-SEASON_1963-ROUND_04-RACE-TEAM-ATS
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_04-RACE-PLAYER-BURGESS_IAN
+  attributes:
+    jersey_number: '40'
+    statistics:
+      finish_position: 23
+      position_text: W
+      grid: 0
+      laps: 0
+      points: 0
+      status: Withdrew
+  references:
+    player: MOT-F1-PLAYER-BURGESS_IAN
+    contestant: MOT-F1-SEASON_1963-ROUND_04-RACE-TEAM-SCIROCCO
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_04-RACE-PLAYER-ESTEFANO_NASIF
+  attributes:
+    jersey_number: '50'
+    statistics:
+      finish_position: 24
+      position_text: W
+      grid: 0
+      laps: 0
+      points: 0
+      status: Withdrew
+  references:
+    player: MOT-F1-PLAYER-ESTEFANO_NASIF
+    contestant: MOT-F1-SEASON_1963-ROUND_04-RACE-TEAM-TOMASO
+- type: Game
+  code: MOT-F1-SEASON_1963-ROUND_05-RACE
+  attributes:
+    name: British Grand Prix
+    begin_date: '1963-07-20'
+    end_date: '1963-07-20'
+    details:
+      provider: jolpica
+      round: 5
+      session: race
+  references:
+    context: MOT-LEAGUE-F1
+    season: MOT-F1-SEASON_1963
+    stadium: STADIUM-GB-ENG-SILVERSTONE-SILVERSTONE_CIRCUIT
+  source:
+    url: https://en.wikipedia.org/wiki/1963_British_Grand_Prix
+    captured_on: '2026-12-14'
+- type: ContestGame
+  code: MOT-F1-SEASON_1963-ROUND_05-RACE-CHAMPIONSHIP
+  attributes:
+    metadata:
+      round: round_5
+  references:
+    contest: MOT-F1-SEASON_1963-CHAMPIONSHIP
+    game: MOT-F1-SEASON_1963-ROUND_05-RACE
+- type: Contestant
+  code: MOT-F1-SEASON_1963-ROUND_05-RACE-TEAM-ATS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-ROUND_05-RACE
+    campaign: MOT-F1-SEASON_1963-TEAM-ATS
+- type: Contestant
+  code: MOT-F1-SEASON_1963-ROUND_05-RACE-TEAM-BRABHAM
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-ROUND_05-RACE
+    campaign: MOT-F1-SEASON_1963-TEAM-BRABHAM
+- type: Contestant
+  code: MOT-F1-SEASON_1963-ROUND_05-RACE-TEAM-BRM
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-ROUND_05-RACE
+    campaign: MOT-F1-SEASON_1963-TEAM-BRM
+- type: Contestant
+  code: MOT-F1-SEASON_1963-ROUND_05-RACE-TEAM-BRP
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-ROUND_05-RACE
+    campaign: MOT-F1-SEASON_1963-TEAM-BRP
+- type: Contestant
+  code: MOT-F1-SEASON_1963-ROUND_05-RACE-TEAM-COOPER_CLIMAX
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-ROUND_05-RACE
+    campaign: MOT-F1-SEASON_1963-TEAM-COOPER_CLIMAX
+- type: Contestant
+  code: MOT-F1-SEASON_1963-ROUND_05-RACE-TEAM-FERRARI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-ROUND_05-RACE
+    campaign: MOT-F1-SEASON_1963-TEAM-FERRARI
+- type: Contestant
+  code: MOT-F1-SEASON_1963-ROUND_05-RACE-TEAM-GILBY
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-ROUND_05-RACE
+    campaign: MOT-F1-SEASON_1963-TEAM-GILBY
+- type: Contestant
+  code: MOT-F1-SEASON_1963-ROUND_05-RACE-TEAM-LOLA
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-ROUND_05-RACE
+    campaign: MOT-F1-SEASON_1963-TEAM-LOLA
+- type: Contestant
+  code: MOT-F1-SEASON_1963-ROUND_05-RACE-TEAM-LOTUS_BRM
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-ROUND_05-RACE
+    campaign: MOT-F1-SEASON_1963-TEAM-LOTUS_BRM
+- type: Contestant
+  code: MOT-F1-SEASON_1963-ROUND_05-RACE-TEAM-LOTUS_CLIMAX
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-ROUND_05-RACE
+    campaign: MOT-F1-SEASON_1963-TEAM-LOTUS_CLIMAX
+- type: Contestant
+  code: MOT-F1-SEASON_1963-ROUND_05-RACE-TEAM-PORSCHE
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-ROUND_05-RACE
+    campaign: MOT-F1-SEASON_1963-TEAM-PORSCHE
+- type: Contestant
+  code: MOT-F1-SEASON_1963-ROUND_05-RACE-TEAM-SCIROCCO
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-ROUND_05-RACE
+    campaign: MOT-F1-SEASON_1963-TEAM-SCIROCCO
+- type: Contestant
+  code: MOT-F1-SEASON_1963-ROUND_05-RACE-TEAM-TOMASO
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-ROUND_05-RACE
+    campaign: MOT-F1-SEASON_1963-TEAM-TOMASO
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_05-RACE-PLAYER-CLARK_JIM
+  attributes:
+    jersey_number: '4'
+    statistics:
+      finish_position: 1
+      position_text: '1'
+      grid: 1
+      laps: 82
+      points: 9
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-CLARK_JIM
+    contestant: MOT-F1-SEASON_1963-ROUND_05-RACE-TEAM-LOTUS_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_05-RACE-PLAYER-SURTEES_JOHN
+  attributes:
+    jersey_number: '10'
+    statistics:
+      finish_position: 2
+      position_text: '2'
+      grid: 5
+      laps: 82
+      points: 6
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-SURTEES_JOHN
+    contestant: MOT-F1-SEASON_1963-ROUND_05-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_05-RACE-PLAYER-HILL_GRAHAM
+  attributes:
+    jersey_number: '1'
+    statistics:
+      finish_position: 3
+      position_text: '3'
+      grid: 3
+      laps: 82
+      points: 4
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-HILL_GRAHAM
+    contestant: MOT-F1-SEASON_1963-ROUND_05-RACE-TEAM-BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_05-RACE-PLAYER-GINTHER_RICHIE
+  attributes:
+    jersey_number: '2'
+    statistics:
+      finish_position: 4
+      position_text: '4'
+      grid: 9
+      laps: 81
+      points: 3
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-GINTHER_RICHIE
+    contestant: MOT-F1-SEASON_1963-ROUND_05-RACE-TEAM-BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_05-RACE-PLAYER-BANDINI_LORENZO
+  attributes:
+    jersey_number: '3'
+    statistics:
+      finish_position: 5
+      position_text: '5'
+      grid: 8
+      laps: 81
+      points: 2
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-BANDINI_LORENZO
+    contestant: MOT-F1-SEASON_1963-ROUND_05-RACE-TEAM-BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_05-RACE-PLAYER-HALL_JIM
+  attributes:
+    jersey_number: '12'
+    statistics:
+      finish_position: 6
+      position_text: '6'
+      grid: 13
+      laps: 80
+      points: 1
+      status: "+2 Laps"
+  references:
+    player: MOT-F1-PLAYER-HALL_JIM
+    contestant: MOT-F1-SEASON_1963-ROUND_05-RACE-TEAM-LOTUS_BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_05-RACE-PLAYER-AMON_CHRIS
+  attributes:
+    jersey_number: '19'
+    statistics:
+      finish_position: 7
+      position_text: '7'
+      grid: 14
+      laps: 80
+      points: 0
+      status: "+2 Laps"
+  references:
+    player: MOT-F1-PLAYER-AMON_CHRIS
+    contestant: MOT-F1-SEASON_1963-ROUND_05-RACE-TEAM-LOLA
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_05-RACE-PLAYER-HAILWOOD_MIKE
+  attributes:
+    jersey_number: '20'
+    statistics:
+      finish_position: 8
+      position_text: '8'
+      grid: 17
+      laps: 78
+      points: 0
+      status: "+4 Laps"
+  references:
+    player: MOT-F1-PLAYER-HAILWOOD_MIKE
+    contestant: MOT-F1-SEASON_1963-ROUND_05-RACE-TEAM-LOTUS_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_05-RACE-PLAYER-MAGGS_TONY
+  attributes:
+    jersey_number: '7'
+    statistics:
+      finish_position: 9
+      position_text: '9'
+      grid: 7
+      laps: 78
+      points: 0
+      status: "+4 Laps"
+  references:
+    player: MOT-F1-PLAYER-MAGGS_TONY
+    contestant: MOT-F1-SEASON_1963-ROUND_05-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_05-RACE-PLAYER-DE_BEAUFORT_CAREL_GODIN
+  attributes:
+    jersey_number: '23'
+    statistics:
+      finish_position: 10
+      position_text: '10'
+      grid: 21
+      laps: 76
+      points: 0
+      status: "+6 Laps"
+  references:
+    player: MOT-F1-PLAYER-DE_BEAUFORT_CAREL_GODIN
+    contestant: MOT-F1-SEASON_1963-ROUND_05-RACE-TEAM-PORSCHE
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_05-RACE-PLAYER-GREGORY_MASTEN
+  attributes:
+    jersey_number: '21'
+    statistics:
+      finish_position: 11
+      position_text: '11'
+      grid: 22
+      laps: 75
+      points: 0
+      status: "+7 Laps"
+  references:
+    player: MOT-F1-PLAYER-GREGORY_MASTEN
+    contestant: MOT-F1-SEASON_1963-ROUND_05-RACE-TEAM-LOTUS_BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_05-RACE-PLAYER-ANDERSON_BOB
+  attributes:
+    jersey_number: '22'
+    statistics:
+      finish_position: 12
+      position_text: '12'
+      grid: 16
+      laps: 75
+      points: 0
+      status: "+7 Laps"
+  references:
+    player: MOT-F1-PLAYER-ANDERSON_BOB
+    contestant: MOT-F1-SEASON_1963-ROUND_05-RACE-TEAM-LOLA
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_05-RACE-PLAYER-CAMPBELL_JONES_JOHN
+  attributes:
+    jersey_number: '24'
+    statistics:
+      finish_position: 13
+      position_text: '13'
+      grid: 23
+      laps: 74
+      points: 0
+      status: "+8 Laps"
+  references:
+    player: MOT-F1-PLAYER-CAMPBELL_JONES_JOHN
+    contestant: MOT-F1-SEASON_1963-ROUND_05-RACE-TEAM-LOLA
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_05-RACE-PLAYER-SIFFERT_JO
+  attributes:
+    jersey_number: '25'
+    statistics:
+      finish_position: 14
+      position_text: R
+      grid: 15
+      laps: 66
+      points: 0
+      status: Gearbox
+  references:
+    player: MOT-F1-PLAYER-SIFFERT_JO
+    contestant: MOT-F1-SEASON_1963-ROUND_05-RACE-TEAM-LOTUS_BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_05-RACE-PLAYER-BONNIER_JO
+  attributes:
+    jersey_number: '14'
+    statistics:
+      finish_position: 15
+      position_text: R
+      grid: 12
+      laps: 65
+      points: 0
+      status: Oil pressure
+  references:
+    player: MOT-F1-PLAYER-BONNIER_JO
+    contestant: MOT-F1-SEASON_1963-ROUND_05-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_05-RACE-PLAYER-GURNEY_DAN
+  attributes:
+    jersey_number: '9'
+    statistics:
+      finish_position: 16
+      position_text: R
+      grid: 2
+      laps: 59
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-GURNEY_DAN
+    contestant: MOT-F1-SEASON_1963-ROUND_05-RACE-TEAM-BRABHAM
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_05-RACE-PLAYER-RABY_IAN
+  attributes:
+    jersey_number: '26'
+    statistics:
+      finish_position: 17
+      position_text: R
+      grid: 19
+      laps: 59
+      points: 0
+      status: Gearbox
+  references:
+    player: MOT-F1-PLAYER-RABY_IAN
+    contestant: MOT-F1-SEASON_1963-ROUND_05-RACE-TEAM-GILBY
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_05-RACE-PLAYER-BURGESS_IAN
+  attributes:
+    jersey_number: '16'
+    statistics:
+      finish_position: 18
+      position_text: R
+      grid: 20
+      laps: 36
+      points: 0
+      status: Ignition
+  references:
+    player: MOT-F1-PLAYER-BURGESS_IAN
+    contestant: MOT-F1-SEASON_1963-ROUND_05-RACE-TEAM-SCIROCCO
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_05-RACE-PLAYER-BRABHAM_JACK
+  attributes:
+    jersey_number: '8'
+    statistics:
+      finish_position: 19
+      position_text: R
+      grid: 4
+      laps: 27
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-BRABHAM_JACK
+    contestant: MOT-F1-SEASON_1963-ROUND_05-RACE-TEAM-BRABHAM
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_05-RACE-PLAYER-IRELAND_INNES
+  attributes:
+    jersey_number: '11'
+    statistics:
+      finish_position: 20
+      position_text: R
+      grid: 11
+      laps: 26
+      points: 0
+      status: Ignition
+  references:
+    player: MOT-F1-PLAYER-IRELAND_INNES
+    contestant: MOT-F1-SEASON_1963-ROUND_05-RACE-TEAM-BRP
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_05-RACE-PLAYER-TAYLOR_TREVOR
+  attributes:
+    jersey_number: '5'
+    statistics:
+      finish_position: 21
+      position_text: R
+      grid: 10
+      laps: 23
+      points: 0
+      status: Fuel pump
+  references:
+    player: MOT-F1-PLAYER-TAYLOR_TREVOR
+    contestant: MOT-F1-SEASON_1963-ROUND_05-RACE-TEAM-LOTUS_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_05-RACE-PLAYER-SETTEMBER_TONY
+  attributes:
+    jersey_number: '15'
+    statistics:
+      finish_position: 22
+      position_text: R
+      grid: 18
+      laps: 20
+      points: 0
+      status: Ignition
+  references:
+    player: MOT-F1-PLAYER-SETTEMBER_TONY
+    contestant: MOT-F1-SEASON_1963-ROUND_05-RACE-TEAM-SCIROCCO
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_05-RACE-PLAYER-MCLAREN_BRUCE
+  attributes:
+    jersey_number: '6'
+    statistics:
+      finish_position: 23
+      position_text: R
+      grid: 6
+      laps: 6
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-MCLAREN_BRUCE
+    contestant: MOT-F1-SEASON_1963-ROUND_05-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_05-RACE-PLAYER-ESTEFANO_NASIF
+  attributes:
+    jersey_number: '27'
+    statistics:
+      finish_position: 24
+      position_text: W
+      grid: 0
+      laps: 0
+      points: 0
+      status: Withdrew
+  references:
+    player: MOT-F1-PLAYER-ESTEFANO_NASIF
+    contestant: MOT-F1-SEASON_1963-ROUND_05-RACE-TEAM-TOMASO
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_05-RACE-PLAYER-BAGHETTI_GIANCARLO
+  attributes:
+    jersey_number: '17'
+    statistics:
+      finish_position: 25
+      position_text: W
+      grid: 0
+      laps: 0
+      points: 0
+      status: Withdrew
+  references:
+    player: MOT-F1-PLAYER-BAGHETTI_GIANCARLO
+    contestant: MOT-F1-SEASON_1963-ROUND_05-RACE-TEAM-ATS
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_05-RACE-PLAYER-HILL_PHIL
+  attributes:
+    jersey_number: '18'
+    statistics:
+      finish_position: 26
+      position_text: W
+      grid: 0
+      laps: 0
+      points: 0
+      status: Withdrew
+  references:
+    player: MOT-F1-PLAYER-HILL_PHIL
+    contestant: MOT-F1-SEASON_1963-ROUND_05-RACE-TEAM-ATS
+- type: Game
+  code: MOT-F1-SEASON_1963-ROUND_06-RACE
+  attributes:
+    name: German Grand Prix
+    begin_date: '1963-08-04'
+    end_date: '1963-08-04'
+    details:
+      provider: jolpica
+      round: 6
+      session: race
+  references:
+    context: MOT-LEAGUE-F1
+    season: MOT-F1-SEASON_1963
+    stadium: STADIUM-DE-RP-NURBURG-NURBURGRING
+  source:
+    url: https://en.wikipedia.org/wiki/1963_German_Grand_Prix
+    captured_on: '2026-12-14'
+- type: ContestGame
+  code: MOT-F1-SEASON_1963-ROUND_06-RACE-CHAMPIONSHIP
+  attributes:
+    metadata:
+      round: round_6
+  references:
+    contest: MOT-F1-SEASON_1963-CHAMPIONSHIP
+    game: MOT-F1-SEASON_1963-ROUND_06-RACE
+- type: Contestant
+  code: MOT-F1-SEASON_1963-ROUND_06-RACE-TEAM-ATS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-ROUND_06-RACE
+    campaign: MOT-F1-SEASON_1963-TEAM-ATS
+- type: Contestant
+  code: MOT-F1-SEASON_1963-ROUND_06-RACE-TEAM-BRABHAM
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-ROUND_06-RACE
+    campaign: MOT-F1-SEASON_1963-TEAM-BRABHAM
+- type: Contestant
+  code: MOT-F1-SEASON_1963-ROUND_06-RACE-TEAM-BRM
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-ROUND_06-RACE
+    campaign: MOT-F1-SEASON_1963-TEAM-BRM
+- type: Contestant
+  code: MOT-F1-SEASON_1963-ROUND_06-RACE-TEAM-COOPER_CLIMAX
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-ROUND_06-RACE
+    campaign: MOT-F1-SEASON_1963-TEAM-COOPER_CLIMAX
+- type: Contestant
+  code: MOT-F1-SEASON_1963-ROUND_06-RACE-TEAM-FERRARI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-ROUND_06-RACE
+    campaign: MOT-F1-SEASON_1963-TEAM-FERRARI
+- type: Contestant
+  code: MOT-F1-SEASON_1963-ROUND_06-RACE-TEAM-LOLA
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-ROUND_06-RACE
+    campaign: MOT-F1-SEASON_1963-TEAM-LOLA
+- type: Contestant
+  code: MOT-F1-SEASON_1963-ROUND_06-RACE-TEAM-LOTUS_BRM
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-ROUND_06-RACE
+    campaign: MOT-F1-SEASON_1963-TEAM-LOTUS_BRM
+- type: Contestant
+  code: MOT-F1-SEASON_1963-ROUND_06-RACE-TEAM-LOTUS_CLIMAX
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-ROUND_06-RACE
+    campaign: MOT-F1-SEASON_1963-TEAM-LOTUS_CLIMAX
+- type: Contestant
+  code: MOT-F1-SEASON_1963-ROUND_06-RACE-TEAM-PORSCHE
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-ROUND_06-RACE
+    campaign: MOT-F1-SEASON_1963-TEAM-PORSCHE
+- type: Contestant
+  code: MOT-F1-SEASON_1963-ROUND_06-RACE-TEAM-SCIROCCO
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-ROUND_06-RACE
+    campaign: MOT-F1-SEASON_1963-TEAM-SCIROCCO
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_06-RACE-PLAYER-SURTEES_JOHN
+  attributes:
+    jersey_number: '7'
+    statistics:
+      finish_position: 1
+      position_text: '1'
+      grid: 2
+      laps: 15
+      points: 9
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-SURTEES_JOHN
+    contestant: MOT-F1-SEASON_1963-ROUND_06-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_06-RACE-PLAYER-CLARK_JIM
+  attributes:
+    jersey_number: '3'
+    statistics:
+      finish_position: 2
+      position_text: '2'
+      grid: 1
+      laps: 15
+      points: 6
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-CLARK_JIM
+    contestant: MOT-F1-SEASON_1963-ROUND_06-RACE-TEAM-LOTUS_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_06-RACE-PLAYER-GINTHER_RICHIE
+  attributes:
+    jersey_number: '2'
+    statistics:
+      finish_position: 3
+      position_text: '3'
+      grid: 6
+      laps: 15
+      points: 4
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-GINTHER_RICHIE
+    contestant: MOT-F1-SEASON_1963-ROUND_06-RACE-TEAM-BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_06-RACE-PLAYER-MITTER_GERHARD
+  attributes:
+    jersey_number: '26'
+    statistics:
+      finish_position: 4
+      position_text: '4'
+      grid: 15
+      laps: 15
+      points: 3
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-MITTER_GERHARD
+    contestant: MOT-F1-SEASON_1963-ROUND_06-RACE-TEAM-PORSCHE
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_06-RACE-PLAYER-HALL_JIM
+  attributes:
+    jersey_number: '20'
+    statistics:
+      finish_position: 5
+      position_text: '5'
+      grid: 16
+      laps: 14
+      points: 2
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-HALL_JIM
+    contestant: MOT-F1-SEASON_1963-ROUND_06-RACE-TEAM-LOTUS_BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_06-RACE-PLAYER-BONNIER_JO
+  attributes:
+    jersey_number: '16'
+    statistics:
+      finish_position: 6
+      position_text: '6'
+      grid: 12
+      laps: 14
+      points: 1
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-BONNIER_JO
+    contestant: MOT-F1-SEASON_1963-ROUND_06-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_06-RACE-PLAYER-BRABHAM_JACK
+  attributes:
+    jersey_number: '9'
+    statistics:
+      finish_position: 7
+      position_text: '7'
+      grid: 8
+      laps: 14
+      points: 0
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-BRABHAM_JACK
+    contestant: MOT-F1-SEASON_1963-ROUND_06-RACE-TEAM-BRABHAM
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_06-RACE-PLAYER-TAYLOR_TREVOR
+  attributes:
+    jersey_number: '4'
+    statistics:
+      finish_position: 8
+      position_text: '8'
+      grid: 18
+      laps: 14
+      points: 0
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-TAYLOR_TREVOR
+    contestant: MOT-F1-SEASON_1963-ROUND_06-RACE-TEAM-LOTUS_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_06-RACE-PLAYER-SIFFERT_JO
+  attributes:
+    jersey_number: '18'
+    statistics:
+      finish_position: 9
+      position_text: '9'
+      grid: 9
+      laps: 10
+      points: 0
+      status: Differential
+  references:
+    player: MOT-F1-PLAYER-SIFFERT_JO
+    contestant: MOT-F1-SEASON_1963-ROUND_06-RACE-TEAM-LOTUS_BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_06-RACE-PLAYER-COLLOMB_BERNARD
+  attributes:
+    jersey_number: '28'
+    statistics:
+      finish_position: 10
+      position_text: '10'
+      grid: 21
+      laps: 10
+      points: 0
+      status: "+5 Laps"
+  references:
+    player: MOT-F1-PLAYER-COLLOMB_BERNARD
+    contestant: MOT-F1-SEASON_1963-ROUND_06-RACE-TEAM-LOTUS_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_06-RACE-PLAYER-DE_BEAUFORT_CAREL_GODIN
+  attributes:
+    jersey_number: '17'
+    statistics:
+      finish_position: 11
+      position_text: R
+      grid: 17
+      laps: 9
+      points: 0
+      status: Wheel
+  references:
+    player: MOT-F1-PLAYER-DE_BEAUFORT_CAREL_GODIN
+    contestant: MOT-F1-SEASON_1963-ROUND_06-RACE-TEAM-PORSCHE
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_06-RACE-PLAYER-MAGGS_TONY
+  attributes:
+    jersey_number: '6'
+    statistics:
+      finish_position: 12
+      position_text: R
+      grid: 10
+      laps: 7
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-MAGGS_TONY
+    contestant: MOT-F1-SEASON_1963-ROUND_06-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_06-RACE-PLAYER-GURNEY_DAN
+  attributes:
+    jersey_number: '10'
+    statistics:
+      finish_position: 13
+      position_text: R
+      grid: 13
+      laps: 6
+      points: 0
+      status: Gearbox
+  references:
+    player: MOT-F1-PLAYER-GURNEY_DAN
+    contestant: MOT-F1-SEASON_1963-ROUND_06-RACE-TEAM-BRABHAM
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_06-RACE-PLAYER-CABRAL_MARIO_DE_ARAUJO
+  attributes:
+    jersey_number: '22'
+    statistics:
+      finish_position: 14
+      position_text: R
+      grid: 20
+      laps: 6
+      points: 0
+      status: Gearbox
+  references:
+    player: MOT-F1-PLAYER-CABRAL_MARIO_DE_ARAUJO
+    contestant: MOT-F1-SEASON_1963-ROUND_06-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_06-RACE-PLAYER-BURGESS_IAN
+  attributes:
+    jersey_number: '24'
+    statistics:
+      finish_position: 15
+      position_text: R
+      grid: 19
+      laps: 5
+      points: 0
+      status: Steering
+  references:
+    player: MOT-F1-PLAYER-BURGESS_IAN
+    contestant: MOT-F1-SEASON_1963-ROUND_06-RACE-TEAM-SCIROCCO
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_06-RACE-PLAYER-SETTEMBER_TONY
+  attributes:
+    jersey_number: '23'
+    statistics:
+      finish_position: 16
+      position_text: R
+      grid: 22
+      laps: 5
+      points: 0
+      status: Accident
+  references:
+    player: MOT-F1-PLAYER-SETTEMBER_TONY
+    contestant: MOT-F1-SEASON_1963-ROUND_06-RACE-TEAM-SCIROCCO
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_06-RACE-PLAYER-MCLAREN_BRUCE
+  attributes:
+    jersey_number: '5'
+    statistics:
+      finish_position: 17
+      position_text: R
+      grid: 5
+      laps: 3
+      points: 0
+      status: Accident
+  references:
+    player: MOT-F1-PLAYER-MCLAREN_BRUCE
+    contestant: MOT-F1-SEASON_1963-ROUND_06-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_06-RACE-PLAYER-HILL_GRAHAM
+  attributes:
+    jersey_number: '1'
+    statistics:
+      finish_position: 18
+      position_text: R
+      grid: 4
+      laps: 2
+      points: 0
+      status: Gearbox
+  references:
+    player: MOT-F1-PLAYER-HILL_GRAHAM
+    contestant: MOT-F1-SEASON_1963-ROUND_06-RACE-TEAM-BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_06-RACE-PLAYER-AMON_CHRIS
+  attributes:
+    jersey_number: '21'
+    statistics:
+      finish_position: 19
+      position_text: R
+      grid: 14
+      laps: 1
+      points: 0
+      status: Accident
+  references:
+    player: MOT-F1-PLAYER-AMON_CHRIS
+    contestant: MOT-F1-SEASON_1963-ROUND_06-RACE-TEAM-LOLA
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_06-RACE-PLAYER-MAIRESSE_WILLY
+  attributes:
+    jersey_number: '8'
+    statistics:
+      finish_position: 20
+      position_text: R
+      grid: 7
+      laps: 1
+      points: 0
+      status: Accident
+  references:
+    player: MOT-F1-PLAYER-MAIRESSE_WILLY
+    contestant: MOT-F1-SEASON_1963-ROUND_06-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_06-RACE-PLAYER-IRELAND_INNES
+  attributes:
+    jersey_number: '14'
+    statistics:
+      finish_position: 21
+      position_text: R
+      grid: 11
+      laps: 1
+      points: 0
+      status: Accident
+  references:
+    player: MOT-F1-PLAYER-IRELAND_INNES
+    contestant: MOT-F1-SEASON_1963-ROUND_06-RACE-TEAM-LOTUS_BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_06-RACE-PLAYER-BANDINI_LORENZO
+  attributes:
+    jersey_number: '15'
+    statistics:
+      finish_position: 22
+      position_text: R
+      grid: 3
+      laps: 0
+      points: 0
+      status: Accident
+  references:
+    player: MOT-F1-PLAYER-BANDINI_LORENZO
+    contestant: MOT-F1-SEASON_1963-ROUND_06-RACE-TEAM-BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_06-RACE-PLAYER-HILL_PHIL
+  attributes:
+    jersey_number: '11'
+    statistics:
+      finish_position: 27
+      position_text: W
+      grid: 0
+      laps: 0
+      points: 0
+      status: Withdrew
+  references:
+    player: MOT-F1-PLAYER-HILL_PHIL
+    contestant: MOT-F1-SEASON_1963-ROUND_06-RACE-TEAM-ATS
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_06-RACE-PLAYER-BAGHETTI_GIANCARLO
+  attributes:
+    jersey_number: '12'
+    statistics:
+      finish_position: 28
+      position_text: W
+      grid: 0
+      laps: 0
+      points: 0
+      status: Withdrew
+  references:
+    player: MOT-F1-PLAYER-BAGHETTI_GIANCARLO
+    contestant: MOT-F1-SEASON_1963-ROUND_06-RACE-TEAM-ATS
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_06-RACE-PLAYER-GREGORY_MASTEN
+  attributes:
+    jersey_number: '19'
+    statistics:
+      finish_position: 29
+      position_text: W
+      grid: 0
+      laps: 0
+      points: 0
+      status: Withdrew
+  references:
+    player: MOT-F1-PLAYER-GREGORY_MASTEN
+    contestant: MOT-F1-SEASON_1963-ROUND_06-RACE-TEAM-LOTUS_BRM
+- type: Game
+  code: MOT-F1-SEASON_1963-ROUND_07-RACE
+  attributes:
+    name: Italian Grand Prix
+    begin_date: '1963-09-08'
+    end_date: '1963-09-08'
+    details:
+      provider: jolpica
+      round: 7
+      session: race
+  references:
+    context: MOT-LEAGUE-F1
+    season: MOT-F1-SEASON_1963
+    stadium: STADIUM-IT-25-MONZA-AUTODROMO_NAZIONALE_DI_MONZA
+  source:
+    url: https://en.wikipedia.org/wiki/1963_Italian_Grand_Prix
+    captured_on: '2026-12-14'
+- type: ContestGame
+  code: MOT-F1-SEASON_1963-ROUND_07-RACE-CHAMPIONSHIP
+  attributes:
+    metadata:
+      round: round_7
+  references:
+    contest: MOT-F1-SEASON_1963-CHAMPIONSHIP
+    game: MOT-F1-SEASON_1963-ROUND_07-RACE
+- type: Contestant
+  code: MOT-F1-SEASON_1963-ROUND_07-RACE-TEAM-ATS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-ROUND_07-RACE
+    campaign: MOT-F1-SEASON_1963-TEAM-ATS
+- type: Contestant
+  code: MOT-F1-SEASON_1963-ROUND_07-RACE-TEAM-BRABHAM
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-ROUND_07-RACE
+    campaign: MOT-F1-SEASON_1963-TEAM-BRABHAM
+- type: Contestant
+  code: MOT-F1-SEASON_1963-ROUND_07-RACE-TEAM-BRM
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-ROUND_07-RACE
+    campaign: MOT-F1-SEASON_1963-TEAM-BRM
+- type: Contestant
+  code: MOT-F1-SEASON_1963-ROUND_07-RACE-TEAM-BRP
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-ROUND_07-RACE
+    campaign: MOT-F1-SEASON_1963-TEAM-BRP
+- type: Contestant
+  code: MOT-F1-SEASON_1963-ROUND_07-RACE-TEAM-COOPER_CLIMAX
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-ROUND_07-RACE
+    campaign: MOT-F1-SEASON_1963-TEAM-COOPER_CLIMAX
+- type: Contestant
+  code: MOT-F1-SEASON_1963-ROUND_07-RACE-TEAM-FERRARI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-ROUND_07-RACE
+    campaign: MOT-F1-SEASON_1963-TEAM-FERRARI
+- type: Contestant
+  code: MOT-F1-SEASON_1963-ROUND_07-RACE-TEAM-LOLA
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-ROUND_07-RACE
+    campaign: MOT-F1-SEASON_1963-TEAM-LOLA
+- type: Contestant
+  code: MOT-F1-SEASON_1963-ROUND_07-RACE-TEAM-LOTUS_BRM
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-ROUND_07-RACE
+    campaign: MOT-F1-SEASON_1963-TEAM-LOTUS_BRM
+- type: Contestant
+  code: MOT-F1-SEASON_1963-ROUND_07-RACE-TEAM-LOTUS_CLIMAX
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-ROUND_07-RACE
+    campaign: MOT-F1-SEASON_1963-TEAM-LOTUS_CLIMAX
+- type: Contestant
+  code: MOT-F1-SEASON_1963-ROUND_07-RACE-TEAM-LOTUS_MASERATI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-ROUND_07-RACE
+    campaign: MOT-F1-SEASON_1963-TEAM-LOTUS_MASERATI
+- type: Contestant
+  code: MOT-F1-SEASON_1963-ROUND_07-RACE-TEAM-PORSCHE
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-ROUND_07-RACE
+    campaign: MOT-F1-SEASON_1963-TEAM-PORSCHE
+- type: Contestant
+  code: MOT-F1-SEASON_1963-ROUND_07-RACE-TEAM-SCIROCCO
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-ROUND_07-RACE
+    campaign: MOT-F1-SEASON_1963-TEAM-SCIROCCO
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_07-RACE-PLAYER-CLARK_JIM
+  attributes:
+    jersey_number: '8'
+    statistics:
+      finish_position: 1
+      position_text: '1'
+      grid: 3
+      laps: 86
+      points: 9
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-CLARK_JIM
+    contestant: MOT-F1-SEASON_1963-ROUND_07-RACE-TEAM-LOTUS_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_07-RACE-PLAYER-GINTHER_RICHIE
+  attributes:
+    jersey_number: '10'
+    statistics:
+      finish_position: 2
+      position_text: '2'
+      grid: 4
+      laps: 86
+      points: 6
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-GINTHER_RICHIE
+    contestant: MOT-F1-SEASON_1963-ROUND_07-RACE-TEAM-BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_07-RACE-PLAYER-MCLAREN_BRUCE
+  attributes:
+    jersey_number: '18'
+    statistics:
+      finish_position: 3
+      position_text: '3'
+      grid: 8
+      laps: 85
+      points: 4
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-MCLAREN_BRUCE
+    contestant: MOT-F1-SEASON_1963-ROUND_07-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_07-RACE-PLAYER-IRELAND_INNES
+  attributes:
+    jersey_number: '32'
+    statistics:
+      finish_position: 4
+      position_text: '4'
+      grid: 10
+      laps: 84
+      points: 3
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-IRELAND_INNES
+    contestant: MOT-F1-SEASON_1963-ROUND_07-RACE-TEAM-BRP
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_07-RACE-PLAYER-BRABHAM_JACK
+  attributes:
+    jersey_number: '22'
+    statistics:
+      finish_position: 5
+      position_text: '5'
+      grid: 7
+      laps: 84
+      points: 2
+      status: "+2 Laps"
+  references:
+    player: MOT-F1-PLAYER-BRABHAM_JACK
+    contestant: MOT-F1-SEASON_1963-ROUND_07-RACE-TEAM-BRABHAM
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_07-RACE-PLAYER-MAGGS_TONY
+  attributes:
+    jersey_number: '20'
+    statistics:
+      finish_position: 6
+      position_text: '6'
+      grid: 13
+      laps: 84
+      points: 1
+      status: "+2 Laps"
+  references:
+    player: MOT-F1-PLAYER-MAGGS_TONY
+    contestant: MOT-F1-SEASON_1963-ROUND_07-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_07-RACE-PLAYER-BONNIER_JO
+  attributes:
+    jersey_number: '58'
+    statistics:
+      finish_position: 7
+      position_text: '7'
+      grid: 11
+      laps: 84
+      points: 0
+      status: "+2 Laps"
+  references:
+    player: MOT-F1-PLAYER-BONNIER_JO
+    contestant: MOT-F1-SEASON_1963-ROUND_07-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_07-RACE-PLAYER-HALL_JIM
+  attributes:
+    jersey_number: '30'
+    statistics:
+      finish_position: 8
+      position_text: '8'
+      grid: 17
+      laps: 84
+      points: 0
+      status: "+2 Laps"
+  references:
+    player: MOT-F1-PLAYER-HALL_JIM
+    contestant: MOT-F1-SEASON_1963-ROUND_07-RACE-TEAM-LOTUS_BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_07-RACE-PLAYER-TRINTIGNANT_MAURICE
+  attributes:
+    jersey_number: '66'
+    statistics:
+      finish_position: 9
+      position_text: '9'
+      grid: 20
+      laps: 83
+      points: 0
+      status: "+3 Laps"
+  references:
+    player: MOT-F1-PLAYER-TRINTIGNANT_MAURICE
+    contestant: MOT-F1-SEASON_1963-ROUND_07-RACE-TEAM-BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_07-RACE-PLAYER-HAILWOOD_MIKE
+  attributes:
+    jersey_number: '40'
+    statistics:
+      finish_position: 10
+      position_text: '10'
+      grid: 18
+      laps: 82
+      points: 0
+      status: "+4 Laps"
+  references:
+    player: MOT-F1-PLAYER-HAILWOOD_MIKE
+    contestant: MOT-F1-SEASON_1963-ROUND_07-RACE-TEAM-LOLA
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_07-RACE-PLAYER-HILL_PHIL
+  attributes:
+    jersey_number: '16'
+    statistics:
+      finish_position: 11
+      position_text: '11'
+      grid: 14
+      laps: 79
+      points: 0
+      status: "+7 Laps"
+  references:
+    player: MOT-F1-PLAYER-HILL_PHIL
+    contestant: MOT-F1-SEASON_1963-ROUND_07-RACE-TEAM-ATS
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_07-RACE-PLAYER-ANDERSON_BOB
+  attributes:
+    jersey_number: '48'
+    statistics:
+      finish_position: 12
+      position_text: '12'
+      grid: 19
+      laps: 79
+      points: 0
+      status: "+7 Laps"
+  references:
+    player: MOT-F1-PLAYER-ANDERSON_BOB
+    contestant: MOT-F1-SEASON_1963-ROUND_07-RACE-TEAM-LOLA
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_07-RACE-PLAYER-SPENCE_MIKE
+  attributes:
+    jersey_number: '6'
+    statistics:
+      finish_position: 13
+      position_text: '13'
+      grid: 9
+      laps: 73
+      points: 0
+      status: Oil pressure
+  references:
+    player: MOT-F1-PLAYER-SPENCE_MIKE
+    contestant: MOT-F1-SEASON_1963-ROUND_07-RACE-TEAM-LOTUS_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_07-RACE-PLAYER-GURNEY_DAN
+  attributes:
+    jersey_number: '24'
+    statistics:
+      finish_position: 14
+      position_text: '14'
+      grid: 5
+      laps: 64
+      points: 0
+      status: Fuel system
+  references:
+    player: MOT-F1-PLAYER-GURNEY_DAN
+    contestant: MOT-F1-SEASON_1963-ROUND_07-RACE-TEAM-BRABHAM
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_07-RACE-PLAYER-BAGHETTI_GIANCARLO
+  attributes:
+    jersey_number: '14'
+    statistics:
+      finish_position: 15
+      position_text: '15'
+      grid: 25
+      laps: 63
+      points: 0
+      status: "+23 Laps"
+  references:
+    player: MOT-F1-PLAYER-BAGHETTI_GIANCARLO
+    contestant: MOT-F1-SEASON_1963-ROUND_07-RACE-TEAM-ATS
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_07-RACE-PLAYER-HILL_GRAHAM
+  attributes:
+    jersey_number: '12'
+    statistics:
+      finish_position: 16
+      position_text: '16'
+      grid: 2
+      laps: 59
+      points: 0
+      status: Clutch
+  references:
+    player: MOT-F1-PLAYER-HILL_GRAHAM
+    contestant: MOT-F1-SEASON_1963-ROUND_07-RACE-TEAM-BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_07-RACE-PLAYER-SIFFERT_JO
+  attributes:
+    jersey_number: '54'
+    statistics:
+      finish_position: 17
+      position_text: R
+      grid: 16
+      laps: 40
+      points: 0
+      status: Oil pressure
+  references:
+    player: MOT-F1-PLAYER-SIFFERT_JO
+    contestant: MOT-F1-SEASON_1963-ROUND_07-RACE-TEAM-LOTUS_BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_07-RACE-PLAYER-BANDINI_LORENZO
+  attributes:
+    jersey_number: '2'
+    statistics:
+      finish_position: 18
+      position_text: R
+      grid: 6
+      laps: 37
+      points: 0
+      status: Gearbox
+  references:
+    player: MOT-F1-PLAYER-BANDINI_LORENZO
+    contestant: MOT-F1-SEASON_1963-ROUND_07-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_07-RACE-PLAYER-GREGORY_MASTEN
+  attributes:
+    jersey_number: '42'
+    statistics:
+      finish_position: 19
+      position_text: R
+      grid: 12
+      laps: 26
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-GREGORY_MASTEN
+    contestant: MOT-F1-SEASON_1963-ROUND_07-RACE-TEAM-LOTUS_BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_07-RACE-PLAYER-SURTEES_JOHN
+  attributes:
+    jersey_number: '4'
+    statistics:
+      finish_position: 20
+      position_text: R
+      grid: 1
+      laps: 16
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-SURTEES_JOHN
+    contestant: MOT-F1-SEASON_1963-ROUND_07-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_07-RACE-PLAYER-AMON_CHRIS
+  attributes:
+    jersey_number: '38'
+    statistics:
+      finish_position: 21
+      position_text: W
+      grid: 0
+      laps: 0
+      points: 0
+      status: Withdrew
+  references:
+    player: MOT-F1-PLAYER-AMON_CHRIS
+    contestant: MOT-F1-SEASON_1963-ROUND_07-RACE-TEAM-LOLA
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_07-RACE-PLAYER-MITTER_GERHARD
+  attributes:
+    jersey_number: '26'
+    statistics:
+      finish_position: 29
+      position_text: W
+      grid: 0
+      laps: 0
+      points: 0
+      status: Withdrew
+  references:
+    player: MOT-F1-PLAYER-MITTER_GERHARD
+    contestant: MOT-F1-SEASON_1963-ROUND_07-RACE-TEAM-PORSCHE
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_07-RACE-PLAYER-BURGESS_IAN
+  attributes:
+    jersey_number: '36'
+    statistics:
+      finish_position: 30
+      position_text: W
+      grid: 0
+      laps: 0
+      points: 0
+      status: Withdrew
+  references:
+    player: MOT-F1-PLAYER-BURGESS_IAN
+    contestant: MOT-F1-SEASON_1963-ROUND_07-RACE-TEAM-SCIROCCO
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_07-RACE-PLAYER-SEIFFERT_GUNTHER
+  attributes:
+    jersey_number: '52'
+    statistics:
+      finish_position: 31
+      position_text: W
+      grid: 0
+      laps: 0
+      points: 0
+      status: Withdrew
+  references:
+    player: MOT-F1-PLAYER-SEIFFERT_GUNTHER
+    contestant: MOT-F1-SEASON_1963-ROUND_07-RACE-TEAM-LOTUS_BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_07-RACE-PLAYER-ABATE_CARLO
+  attributes:
+    jersey_number: '56'
+    statistics:
+      finish_position: 32
+      position_text: W
+      grid: 0
+      laps: 0
+      points: 0
+      status: Withdrew
+  references:
+    player: MOT-F1-PLAYER-ABATE_CARLO
+    contestant: MOT-F1-SEASON_1963-ROUND_07-RACE-TEAM-PORSCHE
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_07-RACE-PLAYER-STARRABBA_GAETANO
+  attributes:
+    jersey_number: '60'
+    statistics:
+      finish_position: 33
+      position_text: W
+      grid: 0
+      laps: 0
+      points: 0
+      status: Withdrew
+  references:
+    player: MOT-F1-PLAYER-STARRABBA_GAETANO
+    contestant: MOT-F1-SEASON_1963-ROUND_07-RACE-TEAM-LOTUS_MASERATI
+- type: Game
+  code: MOT-F1-SEASON_1963-ROUND_08-RACE
+  attributes:
+    name: United States Grand Prix
+    begin_date: '1963-10-06'
+    end_date: '1963-10-06'
+    details:
+      provider: jolpica
+      round: 8
+      session: race
+  references:
+    context: MOT-LEAGUE-F1
+    season: MOT-F1-SEASON_1963
+    stadium: STADIUM-US-NY-DIX-WATKINS_GLEN
+  source:
+    url: https://en.wikipedia.org/wiki/1963_United_States_Grand_Prix
+    captured_on: '2026-12-14'
+- type: ContestGame
+  code: MOT-F1-SEASON_1963-ROUND_08-RACE-CHAMPIONSHIP
+  attributes:
+    metadata:
+      round: round_8
+  references:
+    contest: MOT-F1-SEASON_1963-CHAMPIONSHIP
+    game: MOT-F1-SEASON_1963-ROUND_08-RACE
+- type: Contestant
+  code: MOT-F1-SEASON_1963-ROUND_08-RACE-TEAM-ATS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-ROUND_08-RACE
+    campaign: MOT-F1-SEASON_1963-TEAM-ATS
+- type: Contestant
+  code: MOT-F1-SEASON_1963-ROUND_08-RACE-TEAM-BRABHAM
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-ROUND_08-RACE
+    campaign: MOT-F1-SEASON_1963-TEAM-BRABHAM
+- type: Contestant
+  code: MOT-F1-SEASON_1963-ROUND_08-RACE-TEAM-BRM
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-ROUND_08-RACE
+    campaign: MOT-F1-SEASON_1963-TEAM-BRM
+- type: Contestant
+  code: MOT-F1-SEASON_1963-ROUND_08-RACE-TEAM-COOPER_CLIMAX
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-ROUND_08-RACE
+    campaign: MOT-F1-SEASON_1963-TEAM-COOPER_CLIMAX
+- type: Contestant
+  code: MOT-F1-SEASON_1963-ROUND_08-RACE-TEAM-FERRARI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-ROUND_08-RACE
+    campaign: MOT-F1-SEASON_1963-TEAM-FERRARI
+- type: Contestant
+  code: MOT-F1-SEASON_1963-ROUND_08-RACE-TEAM-LOLA
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-ROUND_08-RACE
+    campaign: MOT-F1-SEASON_1963-TEAM-LOLA
+- type: Contestant
+  code: MOT-F1-SEASON_1963-ROUND_08-RACE-TEAM-LOTUS_BRM
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-ROUND_08-RACE
+    campaign: MOT-F1-SEASON_1963-TEAM-LOTUS_BRM
+- type: Contestant
+  code: MOT-F1-SEASON_1963-ROUND_08-RACE-TEAM-LOTUS_CLIMAX
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-ROUND_08-RACE
+    campaign: MOT-F1-SEASON_1963-TEAM-LOTUS_CLIMAX
+- type: Contestant
+  code: MOT-F1-SEASON_1963-ROUND_08-RACE-TEAM-PORSCHE
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-ROUND_08-RACE
+    campaign: MOT-F1-SEASON_1963-TEAM-PORSCHE
+- type: Contestant
+  code: MOT-F1-SEASON_1963-ROUND_08-RACE-TEAM-STEBRO
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-ROUND_08-RACE
+    campaign: MOT-F1-SEASON_1963-TEAM-STEBRO
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_08-RACE-PLAYER-HILL_GRAHAM
+  attributes:
+    jersey_number: '1'
+    statistics:
+      finish_position: 1
+      position_text: '1'
+      grid: 1
+      laps: 110
+      points: 9
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-HILL_GRAHAM
+    contestant: MOT-F1-SEASON_1963-ROUND_08-RACE-TEAM-BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_08-RACE-PLAYER-GINTHER_RICHIE
+  attributes:
+    jersey_number: '2'
+    statistics:
+      finish_position: 2
+      position_text: '2'
+      grid: 4
+      laps: 110
+      points: 6
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-GINTHER_RICHIE
+    contestant: MOT-F1-SEASON_1963-ROUND_08-RACE-TEAM-BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_08-RACE-PLAYER-CLARK_JIM
+  attributes:
+    jersey_number: '8'
+    statistics:
+      finish_position: 3
+      position_text: '3'
+      grid: 2
+      laps: 109
+      points: 4
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-CLARK_JIM
+    contestant: MOT-F1-SEASON_1963-ROUND_08-RACE-TEAM-LOTUS_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_08-RACE-PLAYER-BRABHAM_JACK
+  attributes:
+    jersey_number: '5'
+    statistics:
+      finish_position: 4
+      position_text: '4'
+      grid: 5
+      laps: 108
+      points: 3
+      status: "+2 Laps"
+  references:
+    player: MOT-F1-PLAYER-BRABHAM_JACK
+    contestant: MOT-F1-SEASON_1963-ROUND_08-RACE-TEAM-BRABHAM
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_08-RACE-PLAYER-BANDINI_LORENZO
+  attributes:
+    jersey_number: '24'
+    statistics:
+      finish_position: 5
+      position_text: '5'
+      grid: 9
+      laps: 106
+      points: 2
+      status: "+4 Laps"
+  references:
+    player: MOT-F1-PLAYER-BANDINI_LORENZO
+    contestant: MOT-F1-SEASON_1963-ROUND_08-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_08-RACE-PLAYER-DE_BEAUFORT_CAREL_GODIN
+  attributes:
+    jersey_number: '12'
+    statistics:
+      finish_position: 6
+      position_text: '6'
+      grid: 19
+      laps: 99
+      points: 1
+      status: "+11 Laps"
+  references:
+    player: MOT-F1-PLAYER-DE_BEAUFORT_CAREL_GODIN
+    contestant: MOT-F1-SEASON_1963-ROUND_08-RACE-TEAM-PORSCHE
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_08-RACE-PLAYER-BROEKER_PETER
+  attributes:
+    jersey_number: '21'
+    statistics:
+      finish_position: 7
+      position_text: '7'
+      grid: 21
+      laps: 88
+      points: 0
+      status: "+22 Laps"
+  references:
+    player: MOT-F1-PLAYER-BROEKER_PETER
+    contestant: MOT-F1-SEASON_1963-ROUND_08-RACE-TEAM-STEBRO
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_08-RACE-PLAYER-BONNIER_JO
+  attributes:
+    jersey_number: '11'
+    statistics:
+      finish_position: 8
+      position_text: '8'
+      grid: 12
+      laps: 85
+      points: 0
+      status: "+25 Laps"
+  references:
+    player: MOT-F1-PLAYER-BONNIER_JO
+    contestant: MOT-F1-SEASON_1963-ROUND_08-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_08-RACE-PLAYER-SURTEES_JOHN
+  attributes:
+    jersey_number: '23'
+    statistics:
+      finish_position: 9
+      position_text: '9'
+      grid: 3
+      laps: 82
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-SURTEES_JOHN
+    contestant: MOT-F1-SEASON_1963-ROUND_08-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_08-RACE-PLAYER-HALL_JIM
+  attributes:
+    jersey_number: '16'
+    statistics:
+      finish_position: 10
+      position_text: '10'
+      grid: 16
+      laps: 76
+      points: 0
+      status: Gearbox
+  references:
+    player: MOT-F1-PLAYER-HALL_JIM
+    contestant: MOT-F1-SEASON_1963-ROUND_08-RACE-TEAM-LOTUS_BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_08-RACE-PLAYER-MCLAREN_BRUCE
+  attributes:
+    jersey_number: '3'
+    statistics:
+      finish_position: 11
+      position_text: '11'
+      grid: 11
+      laps: 74
+      points: 0
+      status: Fuel pump
+  references:
+    player: MOT-F1-PLAYER-MCLAREN_BRUCE
+    contestant: MOT-F1-SEASON_1963-ROUND_08-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_08-RACE-PLAYER-SIFFERT_JO
+  attributes:
+    jersey_number: '14'
+    statistics:
+      finish_position: 12
+      position_text: R
+      grid: 14
+      laps: 56
+      points: 0
+      status: Gearbox
+  references:
+    player: MOT-F1-PLAYER-SIFFERT_JO
+    contestant: MOT-F1-SEASON_1963-ROUND_08-RACE-TEAM-LOTUS_BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_08-RACE-PLAYER-MAGGS_TONY
+  attributes:
+    jersey_number: '4'
+    statistics:
+      finish_position: 13
+      position_text: R
+      grid: 10
+      laps: 44
+      points: 0
+      status: Ignition
+  references:
+    player: MOT-F1-PLAYER-MAGGS_TONY
+    contestant: MOT-F1-SEASON_1963-ROUND_08-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_08-RACE-PLAYER-WARD_RODGER
+  attributes:
+    jersey_number: '18'
+    statistics:
+      finish_position: 14
+      position_text: R
+      grid: 17
+      laps: 44
+      points: 0
+      status: Gearbox
+  references:
+    player: MOT-F1-PLAYER-WARD_RODGER
+    contestant: MOT-F1-SEASON_1963-ROUND_08-RACE-TEAM-LOTUS_BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_08-RACE-PLAYER-GURNEY_DAN
+  attributes:
+    jersey_number: '6'
+    statistics:
+      finish_position: 15
+      position_text: R
+      grid: 6
+      laps: 42
+      points: 0
+      status: Chassis
+  references:
+    player: MOT-F1-PLAYER-GURNEY_DAN
+    contestant: MOT-F1-SEASON_1963-ROUND_08-RACE-TEAM-BRABHAM
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_08-RACE-PLAYER-RODRIGUEZ_PEDRO
+  attributes:
+    jersey_number: '10'
+    statistics:
+      finish_position: 16
+      position_text: R
+      grid: 13
+      laps: 36
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-RODRIGUEZ_PEDRO
+    contestant: MOT-F1-SEASON_1963-ROUND_08-RACE-TEAM-LOTUS_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_08-RACE-PLAYER-TAYLOR_TREVOR
+  attributes:
+    jersey_number: '9'
+    statistics:
+      finish_position: 17
+      position_text: R
+      grid: 7
+      laps: 24
+      points: 0
+      status: Electrical
+  references:
+    player: MOT-F1-PLAYER-TAYLOR_TREVOR
+    contestant: MOT-F1-SEASON_1963-ROUND_08-RACE-TEAM-LOTUS_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_08-RACE-PLAYER-GREGORY_MASTEN
+  attributes:
+    jersey_number: '17'
+    statistics:
+      finish_position: 18
+      position_text: R
+      grid: 8
+      laps: 14
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-GREGORY_MASTEN
+    contestant: MOT-F1-SEASON_1963-ROUND_08-RACE-TEAM-LOLA
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_08-RACE-PLAYER-SHARP_HAP
+  attributes:
+    jersey_number: '22'
+    statistics:
+      finish_position: 19
+      position_text: R
+      grid: 18
+      laps: 6
+      points: 0
+      status: Retired
+  references:
+    player: MOT-F1-PLAYER-SHARP_HAP
+    contestant: MOT-F1-SEASON_1963-ROUND_08-RACE-TEAM-LOTUS_BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_08-RACE-PLAYER-HILL_PHIL
+  attributes:
+    jersey_number: '25'
+    statistics:
+      finish_position: 20
+      position_text: R
+      grid: 15
+      laps: 4
+      points: 0
+      status: Oil pump
+  references:
+    player: MOT-F1-PLAYER-HILL_PHIL
+    contestant: MOT-F1-SEASON_1963-ROUND_08-RACE-TEAM-ATS
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_08-RACE-PLAYER-BAGHETTI_GIANCARLO
+  attributes:
+    jersey_number: '26'
+    statistics:
+      finish_position: 21
+      position_text: R
+      grid: 20
+      laps: 0
+      points: 0
+      status: Oil pump
+  references:
+    player: MOT-F1-PLAYER-BAGHETTI_GIANCARLO
+    contestant: MOT-F1-SEASON_1963-ROUND_08-RACE-TEAM-ATS
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_08-RACE-PLAYER-HANSGEN_WALT
+  attributes:
+    jersey_number: '7'
+    statistics:
+      finish_position: 22
+      position_text: W
+      grid: 0
+      laps: 0
+      points: 0
+      status: Withdrew
+  references:
+    player: MOT-F1-PLAYER-HANSGEN_WALT
+    contestant: MOT-F1-SEASON_1963-ROUND_08-RACE-TEAM-LOTUS_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_08-RACE-PLAYER-IRELAND_INNES
+  attributes:
+    jersey_number: '15'
+    statistics:
+      finish_position: 23
+      position_text: W
+      grid: 0
+      laps: 0
+      points: 0
+      status: Withdrew
+  references:
+    player: MOT-F1-PLAYER-IRELAND_INNES
+    contestant: MOT-F1-SEASON_1963-ROUND_08-RACE-TEAM-LOTUS_BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_08-RACE-PLAYER-DE_VOS_ERNIE
+  attributes:
+    jersey_number: '19'
+    statistics:
+      finish_position: 24
+      position_text: W
+      grid: 0
+      laps: 0
+      points: 0
+      status: Withdrew
+  references:
+    player: MOT-F1-PLAYER-DE_VOS_ERNIE
+    contestant: MOT-F1-SEASON_1963-ROUND_08-RACE-TEAM-STEBRO
+- type: Game
+  code: MOT-F1-SEASON_1963-ROUND_09-RACE
+  attributes:
+    name: Mexican Grand Prix
+    begin_date: '1963-10-27'
+    end_date: '1963-10-27'
+    details:
+      provider: jolpica
+      round: 9
+      session: race
+  references:
+    context: MOT-LEAGUE-F1
+    season: MOT-F1-SEASON_1963
+    stadium: STADIUM-MX-CMX-MEXICO_CITY-AUTODROMO_HERMANOS_RODRIGUEZ
+  source:
+    url: https://en.wikipedia.org/wiki/1963_Mexican_Grand_Prix
+    captured_on: '2026-12-14'
+- type: ContestGame
+  code: MOT-F1-SEASON_1963-ROUND_09-RACE-CHAMPIONSHIP
+  attributes:
+    metadata:
+      round: round_9
+  references:
+    contest: MOT-F1-SEASON_1963-CHAMPIONSHIP
+    game: MOT-F1-SEASON_1963-ROUND_09-RACE
+- type: Contestant
+  code: MOT-F1-SEASON_1963-ROUND_09-RACE-TEAM-ATS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-ROUND_09-RACE
+    campaign: MOT-F1-SEASON_1963-TEAM-ATS
+- type: Contestant
+  code: MOT-F1-SEASON_1963-ROUND_09-RACE-TEAM-BRABHAM
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-ROUND_09-RACE
+    campaign: MOT-F1-SEASON_1963-TEAM-BRABHAM
+- type: Contestant
+  code: MOT-F1-SEASON_1963-ROUND_09-RACE-TEAM-BRM
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-ROUND_09-RACE
+    campaign: MOT-F1-SEASON_1963-TEAM-BRM
+- type: Contestant
+  code: MOT-F1-SEASON_1963-ROUND_09-RACE-TEAM-COOPER_CLIMAX
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-ROUND_09-RACE
+    campaign: MOT-F1-SEASON_1963-TEAM-COOPER_CLIMAX
+- type: Contestant
+  code: MOT-F1-SEASON_1963-ROUND_09-RACE-TEAM-FERRARI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-ROUND_09-RACE
+    campaign: MOT-F1-SEASON_1963-TEAM-FERRARI
+- type: Contestant
+  code: MOT-F1-SEASON_1963-ROUND_09-RACE-TEAM-LOLA
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-ROUND_09-RACE
+    campaign: MOT-F1-SEASON_1963-TEAM-LOLA
+- type: Contestant
+  code: MOT-F1-SEASON_1963-ROUND_09-RACE-TEAM-LOTUS_BRM
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-ROUND_09-RACE
+    campaign: MOT-F1-SEASON_1963-TEAM-LOTUS_BRM
+- type: Contestant
+  code: MOT-F1-SEASON_1963-ROUND_09-RACE-TEAM-LOTUS_CLIMAX
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-ROUND_09-RACE
+    campaign: MOT-F1-SEASON_1963-TEAM-LOTUS_CLIMAX
+- type: Contestant
+  code: MOT-F1-SEASON_1963-ROUND_09-RACE-TEAM-PORSCHE
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-ROUND_09-RACE
+    campaign: MOT-F1-SEASON_1963-TEAM-PORSCHE
+- type: Contestant
+  code: MOT-F1-SEASON_1963-ROUND_09-RACE-TEAM-TEAM_LOTUS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-ROUND_09-RACE
+    campaign: MOT-F1-SEASON_1963-TEAM-TEAM_LOTUS
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_09-RACE-PLAYER-CLARK_JIM
+  attributes:
+    jersey_number: '8'
+    statistics:
+      finish_position: 1
+      position_text: '1'
+      grid: 1
+      laps: 65
+      points: 9
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-CLARK_JIM
+    contestant: MOT-F1-SEASON_1963-ROUND_09-RACE-TEAM-LOTUS_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_09-RACE-PLAYER-BRABHAM_JACK
+  attributes:
+    jersey_number: '5'
+    statistics:
+      finish_position: 2
+      position_text: '2'
+      grid: 10
+      laps: 65
+      points: 6
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-BRABHAM_JACK
+    contestant: MOT-F1-SEASON_1963-ROUND_09-RACE-TEAM-BRABHAM
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_09-RACE-PLAYER-GINTHER_RICHIE
+  attributes:
+    jersey_number: '2'
+    statistics:
+      finish_position: 3
+      position_text: '3'
+      grid: 5
+      laps: 65
+      points: 4
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-GINTHER_RICHIE
+    contestant: MOT-F1-SEASON_1963-ROUND_09-RACE-TEAM-BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_09-RACE-PLAYER-HILL_GRAHAM
+  attributes:
+    jersey_number: '1'
+    statistics:
+      finish_position: 4
+      position_text: '4'
+      grid: 3
+      laps: 64
+      points: 3
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-HILL_GRAHAM
+    contestant: MOT-F1-SEASON_1963-ROUND_09-RACE-TEAM-BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_09-RACE-PLAYER-BONNIER_JO
+  attributes:
+    jersey_number: '11'
+    statistics:
+      finish_position: 5
+      position_text: '5'
+      grid: 8
+      laps: 62
+      points: 2
+      status: "+3 Laps"
+  references:
+    player: MOT-F1-PLAYER-BONNIER_JO
+    contestant: MOT-F1-SEASON_1963-ROUND_09-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_09-RACE-PLAYER-GURNEY_DAN
+  attributes:
+    jersey_number: '6'
+    statistics:
+      finish_position: 6
+      position_text: '6'
+      grid: 4
+      laps: 62
+      points: 1
+      status: "+3 Laps"
+  references:
+    player: MOT-F1-PLAYER-GURNEY_DAN
+    contestant: MOT-F1-SEASON_1963-ROUND_09-RACE-TEAM-BRABHAM
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_09-RACE-PLAYER-SHARP_HAP
+  attributes:
+    jersey_number: '22'
+    statistics:
+      finish_position: 7
+      position_text: '7'
+      grid: 16
+      laps: 61
+      points: 0
+      status: "+4 Laps"
+  references:
+    player: MOT-F1-PLAYER-SHARP_HAP
+    contestant: MOT-F1-SEASON_1963-ROUND_09-RACE-TEAM-LOTUS_BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_09-RACE-PLAYER-HALL_JIM
+  attributes:
+    jersey_number: '16'
+    statistics:
+      finish_position: 8
+      position_text: '8'
+      grid: 15
+      laps: 61
+      points: 0
+      status: "+4 Laps"
+  references:
+    player: MOT-F1-PLAYER-HALL_JIM
+    contestant: MOT-F1-SEASON_1963-ROUND_09-RACE-TEAM-LOTUS_BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_09-RACE-PLAYER-SIFFERT_JO
+  attributes:
+    jersey_number: '14'
+    statistics:
+      finish_position: 9
+      position_text: '9'
+      grid: 9
+      laps: 59
+      points: 0
+      status: "+6 Laps"
+  references:
+    player: MOT-F1-PLAYER-SIFFERT_JO
+    contestant: MOT-F1-SEASON_1963-ROUND_09-RACE-TEAM-LOTUS_BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_09-RACE-PLAYER-DE_BEAUFORT_CAREL_GODIN
+  attributes:
+    jersey_number: '12'
+    statistics:
+      finish_position: 10
+      position_text: '10'
+      grid: 18
+      laps: 58
+      points: 0
+      status: "+7 Laps"
+  references:
+    player: MOT-F1-PLAYER-DE_BEAUFORT_CAREL_GODIN
+    contestant: MOT-F1-SEASON_1963-ROUND_09-RACE-TEAM-PORSCHE
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_09-RACE-PLAYER-SOLANA_MOISES
+  attributes:
+    jersey_number: '13'
+    statistics:
+      finish_position: 11
+      position_text: '11'
+      grid: 11
+      laps: 57
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-SOLANA_MOISES
+    contestant: MOT-F1-SEASON_1963-ROUND_09-RACE-TEAM-BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_09-RACE-PLAYER-HILL_PHIL
+  attributes:
+    jersey_number: '25'
+    statistics:
+      finish_position: 12
+      position_text: R
+      grid: 17
+      laps: 46
+      points: 0
+      status: Suspension
+  references:
+    player: MOT-F1-PLAYER-HILL_PHIL
+    contestant: MOT-F1-SEASON_1963-ROUND_09-RACE-TEAM-ATS
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_09-RACE-PLAYER-BANDINI_LORENZO
+  attributes:
+    jersey_number: '24'
+    statistics:
+      finish_position: 13
+      position_text: R
+      grid: 7
+      laps: 36
+      points: 0
+      status: Ignition
+  references:
+    player: MOT-F1-PLAYER-BANDINI_LORENZO
+    contestant: MOT-F1-SEASON_1963-ROUND_09-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_09-RACE-PLAYER-MCLAREN_BRUCE
+  attributes:
+    jersey_number: '3'
+    statistics:
+      finish_position: 14
+      position_text: R
+      grid: 6
+      laps: 30
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-MCLAREN_BRUCE
+    contestant: MOT-F1-SEASON_1963-ROUND_09-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_09-RACE-PLAYER-RODRIGUEZ_PEDRO
+  attributes:
+    jersey_number: '10'
+    statistics:
+      finish_position: 15
+      position_text: R
+      grid: 20
+      laps: 26
+      points: 0
+      status: Suspension
+  references:
+    player: MOT-F1-PLAYER-RODRIGUEZ_PEDRO
+    contestant: MOT-F1-SEASON_1963-ROUND_09-RACE-TEAM-LOTUS_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_09-RACE-PLAYER-GREGORY_MASTEN
+  attributes:
+    jersey_number: '17'
+    statistics:
+      finish_position: 16
+      position_text: R
+      grid: 14
+      laps: 23
+      points: 0
+      status: Suspension
+  references:
+    player: MOT-F1-PLAYER-GREGORY_MASTEN
+    contestant: MOT-F1-SEASON_1963-ROUND_09-RACE-TEAM-LOLA
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_09-RACE-PLAYER-SURTEES_JOHN
+  attributes:
+    jersey_number: '23'
+    statistics:
+      finish_position: 17
+      position_text: D
+      grid: 2
+      laps: 19
+      points: 0
+      status: Disqualified
+  references:
+    player: MOT-F1-PLAYER-SURTEES_JOHN
+    contestant: MOT-F1-SEASON_1963-ROUND_09-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_09-RACE-PLAYER-TAYLOR_TREVOR
+  attributes:
+    jersey_number: '9'
+    statistics:
+      finish_position: 18
+      position_text: R
+      grid: 12
+      laps: 19
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-TAYLOR_TREVOR
+    contestant: MOT-F1-SEASON_1963-ROUND_09-RACE-TEAM-LOTUS_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_09-RACE-PLAYER-BAGHETTI_GIANCARLO
+  attributes:
+    jersey_number: '26'
+    statistics:
+      finish_position: 19
+      position_text: R
+      grid: 21
+      laps: 12
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-BAGHETTI_GIANCARLO
+    contestant: MOT-F1-SEASON_1963-ROUND_09-RACE-TEAM-ATS
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_09-RACE-PLAYER-AMON_CHRIS
+  attributes:
+    jersey_number: '18'
+    statistics:
+      finish_position: 20
+      position_text: R
+      grid: 19
+      laps: 9
+      points: 0
+      status: Gearbox
+  references:
+    player: MOT-F1-PLAYER-AMON_CHRIS
+    contestant: MOT-F1-SEASON_1963-ROUND_09-RACE-TEAM-LOTUS_BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_09-RACE-PLAYER-MAGGS_TONY
+  attributes:
+    jersey_number: '4'
+    statistics:
+      finish_position: 21
+      position_text: R
+      grid: 13
+      laps: 7
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-MAGGS_TONY
+    contestant: MOT-F1-SEASON_1963-ROUND_09-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_09-RACE-PLAYER-DOCHNAL_FRANK
+  attributes:
+    jersey_number: '20'
+    statistics:
+      finish_position: 22
+      position_text: W
+      grid: 0
+      laps: 0
+      points: 0
+      status: Withdrew
+  references:
+    player: MOT-F1-PLAYER-DOCHNAL_FRANK
+    contestant: MOT-F1-SEASON_1963-ROUND_09-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_09-RACE-PLAYER-HANSGEN_WALT
+  attributes:
+    jersey_number: '7'
+    statistics:
+      finish_position: 23
+      position_text: W
+      grid: 0
+      laps: 0
+      points: 0
+      status: Withdrew
+  references:
+    player: MOT-F1-PLAYER-HANSGEN_WALT
+    contestant: MOT-F1-SEASON_1963-ROUND_09-RACE-TEAM-TEAM_LOTUS
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_09-RACE-PLAYER-IRELAND_INNES
+  attributes:
+    jersey_number: '15'
+    statistics:
+      finish_position: 24
+      position_text: W
+      grid: 0
+      laps: 0
+      points: 0
+      status: Withdrew
+  references:
+    player: MOT-F1-PLAYER-IRELAND_INNES
+    contestant: MOT-F1-SEASON_1963-ROUND_09-RACE-TEAM-LOTUS_BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_09-RACE-PLAYER-MONARCH_THOMAS
+  attributes:
+    jersey_number: '19'
+    statistics:
+      finish_position: 25
+      position_text: W
+      grid: 0
+      laps: 0
+      points: 0
+      status: Withdrew
+  references:
+    player: MOT-F1-PLAYER-MONARCH_THOMAS
+    contestant: MOT-F1-SEASON_1963-ROUND_09-RACE-TEAM-LOTUS_CLIMAX
+- type: Game
+  code: MOT-F1-SEASON_1963-ROUND_10-RACE
+  attributes:
+    name: South African Grand Prix
+    begin_date: '1963-12-28'
+    end_date: '1963-12-28'
+    details:
+      provider: jolpica
+      round: 10
+      session: race
+  references:
+    context: MOT-LEAGUE-F1
+    season: MOT-F1-SEASON_1963
+    stadium: STADIUM-ZA-EC-EAST_LONDON-PRINCE_GEORGE_CIRCUIT
+  source:
+    url: https://en.wikipedia.org/wiki/1963_South_African_Grand_Prix
+    captured_on: '2026-12-14'
+- type: ContestGame
+  code: MOT-F1-SEASON_1963-ROUND_10-RACE-CHAMPIONSHIP
+  attributes:
+    metadata:
+      round: round_10
+  references:
+    contest: MOT-F1-SEASON_1963-CHAMPIONSHIP
+    game: MOT-F1-SEASON_1963-ROUND_10-RACE
+- type: Contestant
+  code: MOT-F1-SEASON_1963-ROUND_10-RACE-TEAM-ALFA_SPECIAL
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-ROUND_10-RACE
+    campaign: MOT-F1-SEASON_1963-TEAM-ALFA_SPECIAL
+- type: Contestant
+  code: MOT-F1-SEASON_1963-ROUND_10-RACE-TEAM-BRABHAM
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-ROUND_10-RACE
+    campaign: MOT-F1-SEASON_1963-TEAM-BRABHAM
+- type: Contestant
+  code: MOT-F1-SEASON_1963-ROUND_10-RACE-TEAM-BRM
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-ROUND_10-RACE
+    campaign: MOT-F1-SEASON_1963-TEAM-BRM
+- type: Contestant
+  code: MOT-F1-SEASON_1963-ROUND_10-RACE-TEAM-COOPER_CLIMAX
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-ROUND_10-RACE
+    campaign: MOT-F1-SEASON_1963-TEAM-COOPER_CLIMAX
+- type: Contestant
+  code: MOT-F1-SEASON_1963-ROUND_10-RACE-TEAM-COOPER_MASERATI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-ROUND_10-RACE
+    campaign: MOT-F1-SEASON_1963-TEAM-COOPER_MASERATI
+- type: Contestant
+  code: MOT-F1-SEASON_1963-ROUND_10-RACE-TEAM-FERRARI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-ROUND_10-RACE
+    campaign: MOT-F1-SEASON_1963-TEAM-FERRARI
+- type: Contestant
+  code: MOT-F1-SEASON_1963-ROUND_10-RACE-TEAM-LDS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-ROUND_10-RACE
+    campaign: MOT-F1-SEASON_1963-TEAM-LDS
+- type: Contestant
+  code: MOT-F1-SEASON_1963-ROUND_10-RACE-TEAM-LOLA
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-ROUND_10-RACE
+    campaign: MOT-F1-SEASON_1963-TEAM-LOLA
+- type: Contestant
+  code: MOT-F1-SEASON_1963-ROUND_10-RACE-TEAM-LOTUS_BRM
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-ROUND_10-RACE
+    campaign: MOT-F1-SEASON_1963-TEAM-LOTUS_BRM
+- type: Contestant
+  code: MOT-F1-SEASON_1963-ROUND_10-RACE-TEAM-LOTUS_CLIMAX
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-ROUND_10-RACE
+    campaign: MOT-F1-SEASON_1963-TEAM-LOTUS_CLIMAX
+- type: Contestant
+  code: MOT-F1-SEASON_1963-ROUND_10-RACE-TEAM-LOTUS_FORD
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-ROUND_10-RACE
+    campaign: MOT-F1-SEASON_1963-TEAM-LOTUS_FORD
+- type: Contestant
+  code: MOT-F1-SEASON_1963-ROUND_10-RACE-TEAM-PORSCHE
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1963-ROUND_10-RACE
+    campaign: MOT-F1-SEASON_1963-TEAM-PORSCHE
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_10-RACE-PLAYER-CLARK_JIM
+  attributes:
+    jersey_number: '1'
+    statistics:
+      finish_position: 1
+      position_text: '1'
+      grid: 1
+      laps: 85
+      points: 9
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-CLARK_JIM
+    contestant: MOT-F1-SEASON_1963-ROUND_10-RACE-TEAM-LOTUS_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_10-RACE-PLAYER-GURNEY_DAN
+  attributes:
+    jersey_number: '9'
+    statistics:
+      finish_position: 2
+      position_text: '2'
+      grid: 3
+      laps: 85
+      points: 6
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-GURNEY_DAN
+    contestant: MOT-F1-SEASON_1963-ROUND_10-RACE-TEAM-BRABHAM
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_10-RACE-PLAYER-HILL_GRAHAM
+  attributes:
+    jersey_number: '5'
+    statistics:
+      finish_position: 3
+      position_text: '3'
+      grid: 6
+      laps: 84
+      points: 4
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-HILL_GRAHAM
+    contestant: MOT-F1-SEASON_1963-ROUND_10-RACE-TEAM-BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_10-RACE-PLAYER-MCLAREN_BRUCE
+  attributes:
+    jersey_number: '10'
+    statistics:
+      finish_position: 4
+      position_text: '4'
+      grid: 9
+      laps: 84
+      points: 3
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-MCLAREN_BRUCE
+    contestant: MOT-F1-SEASON_1963-ROUND_10-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_10-RACE-PLAYER-BANDINI_LORENZO
+  attributes:
+    jersey_number: '4'
+    statistics:
+      finish_position: 5
+      position_text: '5'
+      grid: 5
+      laps: 84
+      points: 2
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-BANDINI_LORENZO
+    contestant: MOT-F1-SEASON_1963-ROUND_10-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_10-RACE-PLAYER-BONNIER_JO
+  attributes:
+    jersey_number: '12'
+    statistics:
+      finish_position: 6
+      position_text: '6'
+      grid: 11
+      laps: 83
+      points: 1
+      status: "+2 Laps"
+  references:
+    player: MOT-F1-PLAYER-BONNIER_JO
+    contestant: MOT-F1-SEASON_1963-ROUND_10-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_10-RACE-PLAYER-MAGGS_TONY
+  attributes:
+    jersey_number: '11'
+    statistics:
+      finish_position: 7
+      position_text: '7'
+      grid: 10
+      laps: 82
+      points: 0
+      status: "+3 Laps"
+  references:
+    player: MOT-F1-PLAYER-MAGGS_TONY
+    contestant: MOT-F1-SEASON_1963-ROUND_10-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_10-RACE-PLAYER-TAYLOR_TREVOR
+  attributes:
+    jersey_number: '2'
+    statistics:
+      finish_position: 8
+      position_text: '8'
+      grid: 8
+      laps: 81
+      points: 0
+      status: "+4 Laps"
+  references:
+    player: MOT-F1-PLAYER-TAYLOR_TREVOR
+    contestant: MOT-F1-SEASON_1963-ROUND_10-RACE-TEAM-LOTUS_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_10-RACE-PLAYER-LOVE_JOHN
+  attributes:
+    jersey_number: '19'
+    statistics:
+      finish_position: 9
+      position_text: '9'
+      grid: 13
+      laps: 80
+      points: 0
+      status: "+5 Laps"
+  references:
+    player: MOT-F1-PLAYER-LOVE_JOHN
+    contestant: MOT-F1-SEASON_1963-ROUND_10-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_10-RACE-PLAYER-DE_BEAUFORT_CAREL_GODIN
+  attributes:
+    jersey_number: '14'
+    statistics:
+      finish_position: 10
+      position_text: '10'
+      grid: 20
+      laps: 79
+      points: 0
+      status: "+6 Laps"
+  references:
+    player: MOT-F1-PLAYER-DE_BEAUFORT_CAREL_GODIN
+    contestant: MOT-F1-SEASON_1963-ROUND_10-RACE-TEAM-PORSCHE
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_10-RACE-PLAYER-SERRURIER_DOUG
+  attributes:
+    jersey_number: '16'
+    statistics:
+      finish_position: 11
+      position_text: '11'
+      grid: 18
+      laps: 78
+      points: 0
+      status: "+7 Laps"
+  references:
+    player: MOT-F1-PLAYER-SERRURIER_DOUG
+    contestant: MOT-F1-SEASON_1963-ROUND_10-RACE-TEAM-LDS
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_10-RACE-PLAYER-BLOKDYK_TREVOR
+  attributes:
+    jersey_number: '23'
+    statistics:
+      finish_position: 12
+      position_text: '12'
+      grid: 19
+      laps: 77
+      points: 0
+      status: "+8 Laps"
+  references:
+    player: MOT-F1-PLAYER-BLOKDYK_TREVOR
+    contestant: MOT-F1-SEASON_1963-ROUND_10-RACE-TEAM-COOPER_MASERATI
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_10-RACE-PLAYER-BRABHAM_JACK
+  attributes:
+    jersey_number: '8'
+    statistics:
+      finish_position: 13
+      position_text: '13'
+      grid: 2
+      laps: 70
+      points: 0
+      status: Accident
+  references:
+    player: MOT-F1-PLAYER-BRABHAM_JACK
+    contestant: MOT-F1-SEASON_1963-ROUND_10-RACE-TEAM-BRABHAM
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_10-RACE-PLAYER-NIEMANN_BRAUSCH
+  attributes:
+    jersey_number: '21'
+    statistics:
+      finish_position: 14
+      position_text: '14'
+      grid: 15
+      laps: 66
+      points: 0
+      status: "+19 Laps"
+  references:
+    player: MOT-F1-PLAYER-NIEMANN_BRAUSCH
+    contestant: MOT-F1-SEASON_1963-ROUND_10-RACE-TEAM-LOTUS_FORD
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_10-RACE-PLAYER-DE_KLERK_PETER
+  attributes:
+    jersey_number: '18'
+    statistics:
+      finish_position: 15
+      position_text: R
+      grid: 16
+      laps: 53
+      points: 0
+      status: Gearbox
+  references:
+    player: MOT-F1-PLAYER-DE_KLERK_PETER
+    contestant: MOT-F1-SEASON_1963-ROUND_10-RACE-TEAM-ALFA_SPECIAL
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_10-RACE-PLAYER-PROPHET_DAVID
+  attributes:
+    jersey_number: '22'
+    statistics:
+      finish_position: 16
+      position_text: R
+      grid: 14
+      laps: 49
+      points: 0
+      status: Oil pressure
+  references:
+    player: MOT-F1-PLAYER-PROPHET_DAVID
+    contestant: MOT-F1-SEASON_1963-ROUND_10-RACE-TEAM-BRABHAM
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_10-RACE-PLAYER-SURTEES_JOHN
+  attributes:
+    jersey_number: '3'
+    statistics:
+      finish_position: 17
+      position_text: R
+      grid: 4
+      laps: 43
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-SURTEES_JOHN
+    contestant: MOT-F1-SEASON_1963-ROUND_10-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_10-RACE-PLAYER-GINTHER_RICHIE
+  attributes:
+    jersey_number: '6'
+    statistics:
+      finish_position: 18
+      position_text: R
+      grid: 7
+      laps: 43
+      points: 0
+      status: Halfshaft
+  references:
+    player: MOT-F1-PLAYER-GINTHER_RICHIE
+    contestant: MOT-F1-SEASON_1963-ROUND_10-RACE-TEAM-BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_10-RACE-PLAYER-PIETERSE_ERNIE
+  attributes:
+    jersey_number: '7'
+    statistics:
+      finish_position: 19
+      position_text: R
+      grid: 12
+      laps: 3
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-PIETERSE_ERNIE
+    contestant: MOT-F1-SEASON_1963-ROUND_10-RACE-TEAM-LOTUS_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_10-RACE-PLAYER-TINGLE_SAM
+  attributes:
+    jersey_number: '20'
+    statistics:
+      finish_position: 20
+      position_text: R
+      grid: 17
+      laps: 2
+      points: 0
+      status: Halfshaft
+  references:
+    player: MOT-F1-PLAYER-TINGLE_SAM
+    contestant: MOT-F1-SEASON_1963-ROUND_10-RACE-TEAM-LDS
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_10-RACE-PLAYER-DRIVER_PADDY
+  attributes:
+    jersey_number: '15'
+    statistics:
+      finish_position: 21
+      position_text: W
+      grid: 0
+      laps: 0
+      points: 0
+      status: Accident
+  references:
+    player: MOT-F1-PLAYER-DRIVER_PADDY
+    contestant: MOT-F1-SEASON_1963-ROUND_10-RACE-TEAM-LOTUS_BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_10-RACE-PLAYER-LEDERLE_NEVILLE
+  attributes:
+    jersey_number: '17'
+    statistics:
+      finish_position: 22
+      position_text: W
+      grid: 0
+      laps: 0
+      points: 0
+      status: Withdrew
+  references:
+    player: MOT-F1-PLAYER-LEDERLE_NEVILLE
+    contestant: MOT-F1-SEASON_1963-ROUND_10-RACE-TEAM-LOTUS_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1963-ROUND_10-RACE-PLAYER-HAILWOOD_MIKE
+  attributes:
+    jersey_number: None
+    statistics:
+      finish_position: 23
+      position_text: W
+      grid: 0
+      laps: 0
+      points: 0
+      status: Withdrew
+  references:
+    player: MOT-F1-PLAYER-HAILWOOD_MIKE
+    contestant: MOT-F1-SEASON_1963-ROUND_10-RACE-TEAM-LOLA
+- type: TitleAward
+  code: MOT-F1-SEASON_1963-CHAMPIONSHIP-DRIVERS_TITLE
+  attributes:
+    key: f1_drivers_championship
+    name: World Drivers' Championship
+    details:
+      points: 54
+      wins: 7
+  references:
+    contest: MOT-F1-SEASON_1963-CHAMPIONSHIP
+    player: MOT-F1-PLAYER-CLARK_JIM
+  source:
+    url: https://api.jolpi.ca/ergast/f1/1963/driverstandings.json
+    captured_on: '2026-12-14'
+- type: TitleAward
+  code: MOT-F1-SEASON_1963-CHAMPIONSHIP-CONSTRUCTORS_TITLE
+  attributes:
+    key: f1_constructors_championship
+    name: International Cup for F1 Constructors
+    details:
+      points: 54
+      wins: 7
+  references:
+    contest: MOT-F1-SEASON_1963-CHAMPIONSHIP
+    winner: MOT-F1-SEASON_1963-CHAMPIONSHIP-TEAM-LOTUS_CLIMAX
+  source:
+    url: https://api.jolpi.ca/ergast/f1/1963/constructorstandings.json
+    captured_on: '2026-12-14'

@@ -1,0 +1,320 @@
+{
+  "reviewed_on": "2026-12-14",
+  "rule": "Grounds are mapped by ESPN venue ID. Fifteen were already in the catalog from MLS, NFL, MLB and other batches; new ones are marked. Cities are where the ground is; ESPN's city field was checked and agrees except where a note says otherwise.",
+  "places": {
+    "states": [
+      {
+        "code": "STATE-US-KY",
+        "name": "Kentucky",
+        "abbreviation": "KY",
+        "country": "COUNTRY-US",
+        "source": "https://pe.usps.com/text/pub28/pub28apb.htm"
+      },
+      {
+        "code": "STATE-US-RI",
+        "name": "Rhode Island",
+        "abbreviation": "RI",
+        "country": "COUNTRY-US",
+        "source": "https://pe.usps.com/text/pub28/pub28apb.htm"
+      }
+    ],
+    "cities": [
+      {
+        "code": "CITY-US-CO-CENTENNIAL",
+        "name": "Centennial",
+        "state": "STATE-US-CO"
+      },
+      {
+        "code": "CITY-US-IL-EVANSTON",
+        "name": "Evanston",
+        "state": "STATE-US-IL"
+      },
+      {
+        "code": "CITY-US-KY-LOUISVILLE",
+        "name": "Louisville",
+        "state": "STATE-US-KY"
+      },
+      {
+        "code": "CITY-US-NC-CARY",
+        "name": "Cary",
+        "state": "STATE-US-NC"
+      },
+      {
+        "code": "CITY-US-RI-PAWTUCKET",
+        "name": "Pawtucket",
+        "state": "STATE-US-RI"
+      },
+      {
+        "code": "CITY-US-WA-SPOKANE",
+        "name": "Spokane",
+        "state": "STATE-US-WA"
+      }
+    ]
+  },
+  "venues": [
+    {
+      "stadium": "STADIUM-US-MA-FOXBOROUGH-GILLETTE_STADIUM",
+      "name": "Gillette Stadium",
+      "city": "CITY-US-MA-FOXBOROUGH",
+      "espn_ids": [
+        "10660"
+      ],
+      "espn_names": [
+        "Gillette Stadium (Foxborough, Massachusetts)"
+      ]
+    },
+    {
+      "stadium": "STADIUM-US-RI-PAWTUCKET-CENTREVILLE_BANK_STADIUM",
+      "name": "Centreville Bank Stadium",
+      "city": "CITY-US-RI-PAWTUCKET",
+      "espn_ids": [
+        "10224"
+      ],
+      "espn_names": [
+        "Centreville Bank Stadium (Pawtucket, Rhode Island)"
+      ],
+      "new": true
+    },
+    {
+      "stadium": "STADIUM-US-CO-DENVER-EMPOWER_FIELD_AT_MILE_HIGH",
+      "name": "Empower Field at Mile High",
+      "city": "CITY-US-CO-DENVER",
+      "espn_ids": [
+        "1419"
+      ],
+      "espn_names": [
+        "Empower Field at Mile High (Denver, Colorado)"
+      ]
+    },
+    {
+      "stadium": "STADIUM-US-CO-COMMERCE_CITY-DICK_S_SPORTING_GOODS_PARK",
+      "name": "Dick's Sporting Goods Park",
+      "city": "CITY-US-CO-COMMERCE_CITY",
+      "espn_ids": [
+        "2731"
+      ],
+      "espn_names": [
+        "Dick's Sporting Goods Park (Commerce City, Colorado)"
+      ]
+    },
+    {
+      "stadium": "STADIUM-US-CO-CENTENNIAL-CENTENNIAL_STADIUM",
+      "name": "Centennial Stadium",
+      "city": "CITY-US-CO-CENTENNIAL",
+      "espn_ids": [
+        "11017"
+      ],
+      "espn_names": [
+        "Centennial Stadium (Centennial)"
+      ],
+      "new": true,
+      "note": "ESPN gives the city without a state; Denver Summit FC's temporary ground is in Centennial, Colorado, in the Denver area."
+    },
+    {
+      "stadium": "STADIUM-US-IL-EVANSTON-MARTIN_STADIUM",
+      "name": "Northwestern Medicine Field at Martin Stadium",
+      "city": "CITY-US-IL-EVANSTON",
+      "espn_ids": [
+        "10469"
+      ],
+      "espn_names": [
+        "Northwestern Medicine Field at Martin Stadium (Evanston)"
+      ],
+      "new": true,
+      "note": "ESPN gives the city without a state; the ground is Northwestern University's, in Evanston, Illinois."
+    },
+    {
+      "stadium": "STADIUM-US-OR-PORTLAND-PROVIDENCE_PARK",
+      "name": "Providence Park",
+      "city": "CITY-US-OR-PORTLAND",
+      "espn_ids": [
+        "4383"
+      ],
+      "espn_names": [
+        "Providence Park (Portland, Oregon)"
+      ]
+    },
+    {
+      "stadium": "STADIUM-US-WA-SPOKANE-ONE_SPOKANE_STADIUM",
+      "name": "ONE Spokane Stadium",
+      "city": "CITY-US-WA-SPOKANE",
+      "espn_ids": [
+        "9837"
+      ],
+      "espn_names": [
+        "ONE Spokane Stadium (Spokane, Washington)"
+      ],
+      "new": true
+    },
+    {
+      "stadium": "STADIUM-US-WA-SEATTLE-LUMEN_FIELD",
+      "name": "Lumen Field",
+      "city": "CITY-US-WA-SEATTLE",
+      "espn_ids": [
+        "4485"
+      ],
+      "espn_names": [
+        "Lumen Field (Seattle, Washington)"
+      ]
+    },
+    {
+      "stadium": "STADIUM-US-NJ-HARRISON-SPORTS_ILLUSTRATED_STADIUM",
+      "name": "Sports Illustrated Stadium",
+      "city": "CITY-US-NJ-HARRISON",
+      "espn_ids": [
+        "9606"
+      ],
+      "espn_names": [
+        "Sports Illustrated Stadium (Harrison, New Jersey)"
+      ]
+    },
+    {
+      "stadium": "STADIUM-US-NY-NEW_YORK-CITI_FIELD",
+      "name": "Citi Field",
+      "city": "CITY-US-NY-NEW_YORK",
+      "espn_ids": [
+        "5146"
+      ],
+      "espn_names": [
+        "Citi Field (New York, New York)"
+      ]
+    },
+    {
+      "stadium": "STADIUM-US-NY-NEW_YORK-ICAHN_STADIUM",
+      "name": "Icahn Stadium",
+      "city": "CITY-US-NY-NEW_YORK",
+      "espn_ids": [
+        "10442"
+      ],
+      "espn_names": [
+        "Icahn Stadium (New York City, New York)"
+      ],
+      "new": true,
+      "note": "On Randalls Island, in New York City."
+    },
+    {
+      "stadium": "STADIUM-US-DC-WASHINGTON-AUDI_FIELD",
+      "name": "Audi Field",
+      "city": "CITY-US-DC-WASHINGTON",
+      "espn_ids": [
+        "7604"
+      ],
+      "espn_names": [
+        "Audi Field (Washington, District of Columbia)"
+      ]
+    },
+    {
+      "stadium": "STADIUM-US-NC-CARY-WAKEMED_SOCCER_PARK",
+      "name": "WakeMed Soccer Park",
+      "city": "CITY-US-NC-CARY",
+      "espn_ids": [
+        "6541"
+      ],
+      "espn_names": [
+        "WakeMed Soccer Park (Cary, North Carolina)"
+      ],
+      "new": true
+    },
+    {
+      "stadium": "STADIUM-US-TX-HOUSTON-SHELL_ENERGY_STADIUM",
+      "name": "Shell Energy Stadium",
+      "city": "CITY-US-TX-HOUSTON",
+      "espn_ids": [
+        "4791"
+      ],
+      "espn_names": [
+        "Shell Energy Stadium (Houston, Texas)"
+      ]
+    },
+    {
+      "stadium": "STADIUM-US-FL-ORLANDO-INTER_CO_STADIUM",
+      "name": "Inter&Co Stadium",
+      "city": "CITY-US-FL-ORLANDO",
+      "espn_ids": [
+        "6971"
+      ],
+      "espn_names": [
+        "Inter&Co Stadium (Orlando, Florida)"
+      ]
+    },
+    {
+      "stadium": "STADIUM-US-UT-SANDY-AMERICA_FIRST_FIELD",
+      "name": "America First Field",
+      "city": "CITY-US-UT-SANDY",
+      "espn_ids": [
+        "3714"
+      ],
+      "espn_names": [
+        "America First Field (Sandy, Utah)"
+      ]
+    },
+    {
+      "stadium": "STADIUM-US-KY-LOUISVILLE-LYNN_FAMILY_STADIUM",
+      "name": "Lynn Family Stadium",
+      "city": "CITY-US-KY-LOUISVILLE",
+      "espn_ids": [
+        "8390"
+      ],
+      "espn_names": [
+        "Lynn Family Stadium (Louisville, Kentucky)"
+      ],
+      "new": true
+    },
+    {
+      "stadium": "STADIUM-US-MO-KANSAS_CITY-CPKC_STADIUM",
+      "name": "CPKC Stadium",
+      "city": "CITY-US-MO-KANSAS_CITY",
+      "espn_ids": [
+        "9895"
+      ],
+      "espn_names": [
+        "CPKC Stadium (Kansas City, Missouri)"
+      ],
+      "new": true
+    },
+    {
+      "stadium": "STADIUM-US-CA-LOS_ANGELES-BMO_STADIUM",
+      "name": "BMO Stadium",
+      "city": "CITY-US-CA-LOS_ANGELES",
+      "espn_ids": [
+        "7605"
+      ],
+      "espn_names": [
+        "BMO Stadium (Los Angeles, California)"
+      ]
+    },
+    {
+      "stadium": "STADIUM-US-CA-CARSON-DIGNITY_HEALTH_SPORTS_PARK",
+      "name": "Dignity Health Sports Park",
+      "city": "CITY-US-CA-CARSON",
+      "espn_ids": [
+        "1423"
+      ],
+      "espn_names": [
+        "Dignity Health Sports Park (Carson, California)"
+      ]
+    },
+    {
+      "stadium": "STADIUM-US-CA-SAN_DIEGO-SNAPDRAGON_STADIUM",
+      "name": "Snapdragon Stadium",
+      "city": "CITY-US-CA-SAN_DIEGO",
+      "espn_ids": [
+        "9195"
+      ],
+      "espn_names": [
+        "Snapdragon Stadium (San Diego, California)"
+      ]
+    },
+    {
+      "stadium": "STADIUM-US-CA-SAN_JOSE-PAYPAL_PARK",
+      "name": "PayPal Park",
+      "city": "CITY-US-CA-SAN_JOSE",
+      "espn_ids": [
+        "6072"
+      ],
+      "espn_names": [
+        "PayPal Park (San Jose, California)"
+      ]
+    }
+  ]
+}

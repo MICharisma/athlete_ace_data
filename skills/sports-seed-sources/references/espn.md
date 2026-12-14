@@ -44,11 +44,21 @@ For historical NBA participation use Basketball Reference instead.
 
 ## Domestic soccer leagues
 
-- Sports paths `soccer/esp.1`, `ger.1`, `ita.1`, `fra.1`; `season` is the starting year. Standings for a season give its clubs and final table.
+- Sports paths `soccer/esp.1`, `ger.1`, `ita.1`, `fra.1`, `usa.nwsl`; `season` is the starting year (the calendar year for the NWSL). Standings for a season give its clubs and final table.
 - A club's `/teams/{id}/schedule?season={YEAR}` lists only that league's matches. A completed season's appearance union comes from `/summary?event={id}`: each side's `rosters[].roster` marks `starter` and `subbedIn`; unused substitutes have neither.
 - `/teams/{id}/roster?season={YEAR}` is a snapshot listing, not the players who appeared, but its `general` statistics carry league-wide season `appearances` and `subIns` (a player who moved between clubs carries his combined total). Use them as a check, not a source.
+- NWSL: a team schedule mixes regular-season and playoff events; each event's `seasonType.id` is `1` for the regular season (`2` quarterfinals, `3` semifinals; the final's `season.slug` is `playoffs---championship`). Its roster `general` totals differ from LaLiga's: they leave out the last regular-season matchday and count only the listing club's matches. Between seasons, `/standings?season={next}` has no table; `/teams` lists the current clubs.
 - ESPN keeps two venue IDs for most grounds, sometimes under old and new names, and its venue city is often wrong (Mestalla in "Manises"). Map grounds by venue ID and review localities.
 - Worked example: `sources/soccer_leagues/README.md`.
+
+## FIFA World Cup
+
+- `soccer/fifa.world`. Scoreboard date ranges return 400; use a single day (`dates=20260611`) or a whole year (`dates=1954`, capped at 100 events). The year form reaches back to 1930, and the event whose `season.slug` is `final` is the final (1950 has none: its last stage is `final-stage`).
+- A World Cup match summary's `rosters` list the whole registered squad for each side (26 in 2026), so their union is the tournament squad. The team roster listing (`/teams/{id}/roster?season=2026`) can name a player replaced before the first match instead; trust the match sheets.
+- The roster listing carries names and birthdates. The core athlete endpoint takes seconds a request, so use it only for players no listing has.
+- ESPN keeps West Germany (`Germany FR`, team 6655) apart from Germany (481), and abbreviates it `GFR` where FIFA writes `FRG`.
+- Confederation membership: the team lists of `fifa.worldq.{uefa,conmebol,concacaf,caf,afc,ofc}`. Hosts that skipped qualifying appear in `concacaf.nations.league` and similar confederation competitions.
+- Team and athlete IDs are shared with club data, so a club player's `SOC-ESPN-PLAYER` alias binds their national-team appearances.
 
 ## College basketball
 

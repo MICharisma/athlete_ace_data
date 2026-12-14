@@ -265,6 +265,26 @@
         },
         "text": {
           "type": "string"
+        },
+        "wire_label": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "wire_payload_digest": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
         }
       },
       "references": [
@@ -272,7 +292,8 @@
         "figure_practice_relationship",
         "observer",
         "staff_tenure",
-        "topic"
+        "topic",
+        "wire_ace"
       ]
     },
     "Business": {
@@ -2098,6 +2119,7 @@
       "references": [
         "league",
         "primary_logo",
+        "represented_country",
         "stadium"
       ]
     },

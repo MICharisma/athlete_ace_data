@@ -1,0 +1,3380 @@
+---
+format: micharisma-seeds/v1
+namespace: MIC
+catalog: ALA
+source:
+  url: https://api.jolpi.ca/ergast/f1/1959.json
+  captured_on: '2026-12-14'
+  note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1959 season,
+    with every published race and sprint result and the latest standings as of the
+    capture date. The driver table includes drivers who entered but never started;
+    only drivers with results are race entrants. Races after the capture date have
+    no results.
+records:
+- type: Contest
+  code: MOT-F1-SEASON_1959-CHAMPIONSHIP
+  attributes:
+    name: 1959 FIA Formula One World Championship
+    kind: championship
+    begin_date: '1959-05-10'
+    end_date: '1959-12-12'
+  references:
+    context: MOT-LEAGUE-F1
+    season: MOT-F1-SEASON_1959
+  source:
+    url: https://api.jolpi.ca/ergast/f1/1959.json
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1959 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Contestant
+  code: MOT-F1-SEASON_1959-CHAMPIONSHIP-TEAM-ASTON_MARTIN_1959
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1959-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1959-TEAM-ASTON_MARTIN_1959
+- type: Contestant
+  code: MOT-F1-SEASON_1959-CHAMPIONSHIP-TEAM-BRM
+  attributes:
+    placing: 3
+  references:
+    contest: MOT-F1-SEASON_1959-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1959-TEAM-BRM
+- type: Contestant
+  code: MOT-F1-SEASON_1959-CHAMPIONSHIP-TEAM-CONNAUGHT
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1959-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1959-TEAM-CONNAUGHT
+- type: Contestant
+  code: MOT-F1-SEASON_1959-CHAMPIONSHIP-TEAM-COOPER_BORGWARD
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1959-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1959-TEAM-COOPER_BORGWARD
+- type: Contestant
+  code: MOT-F1-SEASON_1959-CHAMPIONSHIP-TEAM-COOPER_CLIMAX
+  attributes:
+    placing: 1
+  references:
+    contest: MOT-F1-SEASON_1959-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1959-TEAM-COOPER_CLIMAX
+- type: Contestant
+  code: MOT-F1-SEASON_1959-CHAMPIONSHIP-TEAM-COOPER_MASERATI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1959-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1959-TEAM-COOPER_MASERATI
+- type: Contestant
+  code: MOT-F1-SEASON_1959-CHAMPIONSHIP-TEAM-COOPER_OSCA
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1959-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1959-TEAM-COOPER_OSCA
+- type: Contestant
+  code: MOT-F1-SEASON_1959-CHAMPIONSHIP-TEAM-DUNN
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1959-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1959-TEAM-DUNN
+- type: Contestant
+  code: MOT-F1-SEASON_1959-CHAMPIONSHIP-TEAM-ELDER
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1959-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1959-TEAM-ELDER
+- type: Contestant
+  code: MOT-F1-SEASON_1959-CHAMPIONSHIP-TEAM-EPPERLY
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1959-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1959-TEAM-EPPERLY
+- type: Contestant
+  code: MOT-F1-SEASON_1959-CHAMPIONSHIP-TEAM-FERRARI
+  attributes:
+    placing: 2
+  references:
+    contest: MOT-F1-SEASON_1959-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1959-TEAM-FERRARI
+- type: Contestant
+  code: MOT-F1-SEASON_1959-CHAMPIONSHIP-TEAM-FRY
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1959-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1959-TEAM-FRY
+- type: Contestant
+  code: MOT-F1-SEASON_1959-CHAMPIONSHIP-TEAM-JBW
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1959-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1959-TEAM-JBW
+- type: Contestant
+  code: MOT-F1-SEASON_1959-CHAMPIONSHIP-TEAM-KURTIS_KRAFT
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1959-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1959-TEAM-KURTIS_KRAFT
+- type: Contestant
+  code: MOT-F1-SEASON_1959-CHAMPIONSHIP-TEAM-KUZMA
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1959-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1959-TEAM-KUZMA
+- type: Contestant
+  code: MOT-F1-SEASON_1959-CHAMPIONSHIP-TEAM-LESOVSKY
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1959-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1959-TEAM-LESOVSKY
+- type: Contestant
+  code: MOT-F1-SEASON_1959-CHAMPIONSHIP-TEAM-MASERATI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1959-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1959-TEAM-MASERATI
+- type: Contestant
+  code: MOT-F1-SEASON_1959-CHAMPIONSHIP-TEAM-MOORE
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1959-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1959-TEAM-MOORE
+- type: Contestant
+  code: MOT-F1-SEASON_1959-CHAMPIONSHIP-TEAM-PHILLIPS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1959-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1959-TEAM-PHILLIPS
+- type: Contestant
+  code: MOT-F1-SEASON_1959-CHAMPIONSHIP-TEAM-PORSCHE
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1959-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1959-TEAM-PORSCHE
+- type: Contestant
+  code: MOT-F1-SEASON_1959-CHAMPIONSHIP-TEAM-SUTTON
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1959-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1959-TEAM-SUTTON
+- type: Contestant
+  code: MOT-F1-SEASON_1959-CHAMPIONSHIP-TEAM-TEAM_LOTUS
+  attributes:
+    placing: 4
+  references:
+    contest: MOT-F1-SEASON_1959-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1959-TEAM-TEAM_LOTUS
+- type: Contestant
+  code: MOT-F1-SEASON_1959-CHAMPIONSHIP-TEAM-TEC_MEC
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1959-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1959-TEAM-TEC_MEC
+- type: Contestant
+  code: MOT-F1-SEASON_1959-CHAMPIONSHIP-TEAM-VANWALL
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1959-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1959-TEAM-VANWALL
+- type: Contestant
+  code: MOT-F1-SEASON_1959-CHAMPIONSHIP-TEAM-VHRISTENSEN
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1959-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1959-TEAM-VHRISTENSEN
+- type: Contestant
+  code: MOT-F1-SEASON_1959-CHAMPIONSHIP-TEAM-WATSON
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1959-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1959-TEAM-WATSON
+- type: Game
+  code: MOT-F1-SEASON_1959-ROUND_01-RACE
+  attributes:
+    name: Monaco Grand Prix
+    begin_date: '1959-05-10'
+    end_date: '1959-05-10'
+    details:
+      provider: jolpica
+      round: 1
+      session: race
+  references:
+    context: MOT-LEAGUE-F1
+    season: MOT-F1-SEASON_1959
+    stadium: STADIUM-MC-MC-MONTE_CARLO-CIRCUIT_DE_MONACO
+  source:
+    url: https://en.wikipedia.org/wiki/1959_Monaco_Grand_Prix
+    captured_on: '2026-12-14'
+- type: ContestGame
+  code: MOT-F1-SEASON_1959-ROUND_01-RACE-CHAMPIONSHIP
+  attributes:
+    metadata:
+      round: round_1
+  references:
+    contest: MOT-F1-SEASON_1959-CHAMPIONSHIP
+    game: MOT-F1-SEASON_1959-ROUND_01-RACE
+- type: Contestant
+  code: MOT-F1-SEASON_1959-ROUND_01-RACE-TEAM-BRM
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1959-ROUND_01-RACE
+    campaign: MOT-F1-SEASON_1959-TEAM-BRM
+- type: Contestant
+  code: MOT-F1-SEASON_1959-ROUND_01-RACE-TEAM-COOPER_CLIMAX
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1959-ROUND_01-RACE
+    campaign: MOT-F1-SEASON_1959-TEAM-COOPER_CLIMAX
+- type: Contestant
+  code: MOT-F1-SEASON_1959-ROUND_01-RACE-TEAM-COOPER_MASERATI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1959-ROUND_01-RACE
+    campaign: MOT-F1-SEASON_1959-TEAM-COOPER_MASERATI
+- type: Contestant
+  code: MOT-F1-SEASON_1959-ROUND_01-RACE-TEAM-FERRARI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1959-ROUND_01-RACE
+    campaign: MOT-F1-SEASON_1959-TEAM-FERRARI
+- type: Contestant
+  code: MOT-F1-SEASON_1959-ROUND_01-RACE-TEAM-PORSCHE
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1959-ROUND_01-RACE
+    campaign: MOT-F1-SEASON_1959-TEAM-PORSCHE
+- type: Contestant
+  code: MOT-F1-SEASON_1959-ROUND_01-RACE-TEAM-TEAM_LOTUS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1959-ROUND_01-RACE
+    campaign: MOT-F1-SEASON_1959-TEAM-TEAM_LOTUS
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_01-RACE-PLAYER-BRABHAM_JACK
+  attributes:
+    jersey_number: '24'
+    statistics:
+      finish_position: 1
+      position_text: '1'
+      grid: 3
+      laps: 100
+      points: 9
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-BRABHAM_JACK
+    contestant: MOT-F1-SEASON_1959-ROUND_01-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_01-RACE-PLAYER-BROOKS_TONY
+  attributes:
+    jersey_number: '50'
+    statistics:
+      finish_position: 2
+      position_text: '2'
+      grid: 4
+      laps: 100
+      points: 6
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-BROOKS_TONY
+    contestant: MOT-F1-SEASON_1959-ROUND_01-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_01-RACE-PLAYER-TRINTIGNANT_MAURICE
+  attributes:
+    jersey_number: '32'
+    statistics:
+      finish_position: 3
+      position_text: '3'
+      grid: 6
+      laps: 98
+      points: 4
+      status: "+2 Laps"
+  references:
+    player: MOT-F1-PLAYER-TRINTIGNANT_MAURICE
+    contestant: MOT-F1-SEASON_1959-ROUND_01-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_01-RACE-PLAYER-HILL_PHIL
+  attributes:
+    jersey_number: '48'
+    statistics:
+      finish_position: 4
+      position_text: '4'
+      grid: 5
+      laps: 97
+      points: 3
+      status: "+3 Laps"
+  references:
+    player: MOT-F1-PLAYER-HILL_PHIL
+    contestant: MOT-F1-SEASON_1959-ROUND_01-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_01-RACE-PLAYER-MCLAREN_BRUCE
+  attributes:
+    jersey_number: '22'
+    statistics:
+      finish_position: 5
+      position_text: '5'
+      grid: 13
+      laps: 96
+      points: 2
+      status: "+4 Laps"
+  references:
+    player: MOT-F1-PLAYER-MCLAREN_BRUCE
+    contestant: MOT-F1-SEASON_1959-ROUND_01-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_01-RACE-PLAYER-SALVADORI_ROY
+  attributes:
+    jersey_number: '38'
+    statistics:
+      finish_position: 6
+      position_text: '6'
+      grid: 8
+      laps: 83
+      points: 0
+      status: "+17 Laps"
+  references:
+    player: MOT-F1-PLAYER-SALVADORI_ROY
+    contestant: MOT-F1-SEASON_1959-ROUND_01-RACE-TEAM-COOPER_MASERATI
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_01-RACE-PLAYER-MOSS_STIRLING
+  attributes:
+    jersey_number: '30'
+    statistics:
+      finish_position: 7
+      position_text: R
+      grid: 1
+      laps: 81
+      points: 0
+      status: Transmission
+  references:
+    player: MOT-F1-PLAYER-MOSS_STIRLING
+    contestant: MOT-F1-SEASON_1959-ROUND_01-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_01-RACE-PLAYER-FLOCKHART_RON
+  attributes:
+    jersey_number: '20'
+    statistics:
+      finish_position: 8
+      position_text: R
+      grid: 10
+      laps: 64
+      points: 0
+      status: Spun off
+  references:
+    player: MOT-F1-PLAYER-FLOCKHART_RON
+    contestant: MOT-F1-SEASON_1959-ROUND_01-RACE-TEAM-BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_01-RACE-PLAYER-SCHELL_HARRY
+  attributes:
+    jersey_number: '16'
+    statistics:
+      finish_position: 9
+      position_text: R
+      grid: 9
+      laps: 48
+      points: 0
+      status: Accident
+  references:
+    player: MOT-F1-PLAYER-SCHELL_HARRY
+    contestant: MOT-F1-SEASON_1959-ROUND_01-RACE-TEAM-BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_01-RACE-PLAYER-BONNIER_JO
+  attributes:
+    jersey_number: '18'
+    statistics:
+      finish_position: 10
+      position_text: R
+      grid: 7
+      laps: 44
+      points: 0
+      status: Brakes
+  references:
+    player: MOT-F1-PLAYER-BONNIER_JO
+    contestant: MOT-F1-SEASON_1959-ROUND_01-RACE-TEAM-BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_01-RACE-PLAYER-BEHRA_JEAN
+  attributes:
+    jersey_number: '46'
+    statistics:
+      finish_position: 11
+      position_text: R
+      grid: 2
+      laps: 24
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-BEHRA_JEAN
+    contestant: MOT-F1-SEASON_1959-ROUND_01-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_01-RACE-PLAYER-HILL_GRAHAM
+  attributes:
+    jersey_number: '40'
+    statistics:
+      finish_position: 12
+      position_text: R
+      grid: 14
+      laps: 21
+      points: 0
+      status: Heat shield fire
+  references:
+    player: MOT-F1-PLAYER-HILL_GRAHAM
+    contestant: MOT-F1-SEASON_1959-ROUND_01-RACE-TEAM-TEAM_LOTUS
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_01-RACE-PLAYER-GREGORY_MASTEN
+  attributes:
+    jersey_number: '26'
+    statistics:
+      finish_position: 13
+      position_text: R
+      grid: 11
+      laps: 6
+      points: 0
+      status: Gearbox
+  references:
+    player: MOT-F1-PLAYER-GREGORY_MASTEN
+    contestant: MOT-F1-SEASON_1959-ROUND_01-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_01-RACE-PLAYER-VON_TRIPS_WOLFGANG
+  attributes:
+    jersey_number: '6'
+    statistics:
+      finish_position: 14
+      position_text: R
+      grid: 12
+      laps: 1
+      points: 0
+      status: Collision
+  references:
+    player: MOT-F1-PLAYER-VON_TRIPS_WOLFGANG
+    contestant: MOT-F1-SEASON_1959-ROUND_01-RACE-TEAM-PORSCHE
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_01-RACE-PLAYER-ALLISON_CLIFF
+  attributes:
+    jersey_number: '52'
+    statistics:
+      finish_position: 15
+      position_text: R
+      grid: 15
+      laps: 1
+      points: 0
+      status: Collision
+  references:
+    player: MOT-F1-PLAYER-ALLISON_CLIFF
+    contestant: MOT-F1-SEASON_1959-ROUND_01-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_01-RACE-PLAYER-HALFORD_BRUCE
+  attributes:
+    jersey_number: '44'
+    statistics:
+      finish_position: 16
+      position_text: R
+      grid: 16
+      laps: 1
+      points: 0
+      status: Collision
+  references:
+    player: MOT-F1-PLAYER-HALFORD_BRUCE
+    contestant: MOT-F1-SEASON_1959-ROUND_01-RACE-TEAM-TEAM_LOTUS
+- type: Game
+  code: MOT-F1-SEASON_1959-ROUND_02-RACE
+  attributes:
+    name: Indianapolis 500
+    begin_date: '1959-05-30'
+    end_date: '1959-05-30'
+    details:
+      provider: jolpica
+      round: 2
+      session: race
+  references:
+    context: MOT-LEAGUE-F1
+    season: MOT-F1-SEASON_1959
+    stadium: STADIUM-US-IN-INDIANAPOLIS-INDIANAPOLIS_MOTOR_SPEEDWAY
+  source:
+    url: https://en.wikipedia.org/wiki/1959_Indianapolis_500
+    captured_on: '2026-12-14'
+- type: ContestGame
+  code: MOT-F1-SEASON_1959-ROUND_02-RACE-CHAMPIONSHIP
+  attributes:
+    metadata:
+      round: round_2
+  references:
+    contest: MOT-F1-SEASON_1959-CHAMPIONSHIP
+    game: MOT-F1-SEASON_1959-ROUND_02-RACE
+- type: Contestant
+  code: MOT-F1-SEASON_1959-ROUND_02-RACE-TEAM-DUNN
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1959-ROUND_02-RACE
+    campaign: MOT-F1-SEASON_1959-TEAM-DUNN
+- type: Contestant
+  code: MOT-F1-SEASON_1959-ROUND_02-RACE-TEAM-ELDER
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1959-ROUND_02-RACE
+    campaign: MOT-F1-SEASON_1959-TEAM-ELDER
+- type: Contestant
+  code: MOT-F1-SEASON_1959-ROUND_02-RACE-TEAM-EPPERLY
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1959-ROUND_02-RACE
+    campaign: MOT-F1-SEASON_1959-TEAM-EPPERLY
+- type: Contestant
+  code: MOT-F1-SEASON_1959-ROUND_02-RACE-TEAM-KURTIS_KRAFT
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1959-ROUND_02-RACE
+    campaign: MOT-F1-SEASON_1959-TEAM-KURTIS_KRAFT
+- type: Contestant
+  code: MOT-F1-SEASON_1959-ROUND_02-RACE-TEAM-KUZMA
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1959-ROUND_02-RACE
+    campaign: MOT-F1-SEASON_1959-TEAM-KUZMA
+- type: Contestant
+  code: MOT-F1-SEASON_1959-ROUND_02-RACE-TEAM-LESOVSKY
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1959-ROUND_02-RACE
+    campaign: MOT-F1-SEASON_1959-TEAM-LESOVSKY
+- type: Contestant
+  code: MOT-F1-SEASON_1959-ROUND_02-RACE-TEAM-MOORE
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1959-ROUND_02-RACE
+    campaign: MOT-F1-SEASON_1959-TEAM-MOORE
+- type: Contestant
+  code: MOT-F1-SEASON_1959-ROUND_02-RACE-TEAM-PHILLIPS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1959-ROUND_02-RACE
+    campaign: MOT-F1-SEASON_1959-TEAM-PHILLIPS
+- type: Contestant
+  code: MOT-F1-SEASON_1959-ROUND_02-RACE-TEAM-SUTTON
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1959-ROUND_02-RACE
+    campaign: MOT-F1-SEASON_1959-TEAM-SUTTON
+- type: Contestant
+  code: MOT-F1-SEASON_1959-ROUND_02-RACE-TEAM-VHRISTENSEN
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1959-ROUND_02-RACE
+    campaign: MOT-F1-SEASON_1959-TEAM-VHRISTENSEN
+- type: Contestant
+  code: MOT-F1-SEASON_1959-ROUND_02-RACE-TEAM-WATSON
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1959-ROUND_02-RACE
+    campaign: MOT-F1-SEASON_1959-TEAM-WATSON
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_02-RACE-PLAYER-WARD_RODGER
+  attributes:
+    jersey_number: '5'
+    statistics:
+      finish_position: 1
+      position_text: '1'
+      grid: 6
+      laps: 200
+      points: 8
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-WARD_RODGER
+    contestant: MOT-F1-SEASON_1959-ROUND_02-RACE-TEAM-WATSON
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_02-RACE-PLAYER-RATHMANN_JIM
+  attributes:
+    jersey_number: '16'
+    statistics:
+      finish_position: 2
+      position_text: '2'
+      grid: 3
+      laps: 200
+      points: 6
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-RATHMANN_JIM
+    contestant: MOT-F1-SEASON_1959-ROUND_02-RACE-TEAM-WATSON
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_02-RACE-PLAYER-THOMSON_JOHNNY
+  attributes:
+    jersey_number: '3'
+    statistics:
+      finish_position: 3
+      position_text: '3'
+      grid: 1
+      laps: 200
+      points: 5
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-THOMSON_JOHNNY
+    contestant: MOT-F1-SEASON_1959-ROUND_02-RACE-TEAM-LESOVSKY
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_02-RACE-PLAYER-BETTENHAUSEN_TONY
+  attributes:
+    jersey_number: '1'
+    statistics:
+      finish_position: 4
+      position_text: '4'
+      grid: 15
+      laps: 200
+      points: 3
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-BETTENHAUSEN_TONY
+    contestant: MOT-F1-SEASON_1959-ROUND_02-RACE-TEAM-EPPERLY
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_02-RACE-PLAYER-GOLDSMITH_PAUL
+  attributes:
+    jersey_number: '99'
+    statistics:
+      finish_position: 5
+      position_text: '5'
+      grid: 16
+      laps: 200
+      points: 2
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-GOLDSMITH_PAUL
+    contestant: MOT-F1-SEASON_1959-ROUND_02-RACE-TEAM-EPPERLY
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_02-RACE-PLAYER-BOYD_JOHNNY
+  attributes:
+    jersey_number: '33'
+    statistics:
+      finish_position: 6
+      position_text: '6'
+      grid: 11
+      laps: 200
+      points: 0
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-BOYD_JOHNNY
+    contestant: MOT-F1-SEASON_1959-ROUND_02-RACE-TEAM-EPPERLY
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_02-RACE-PLAYER-CARTER_DUANE
+  attributes:
+    jersey_number: '37'
+    statistics:
+      finish_position: 7
+      position_text: '7'
+      grid: 12
+      laps: 200
+      points: 0
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-CARTER_DUANE
+    contestant: MOT-F1-SEASON_1959-ROUND_02-RACE-TEAM-KURTIS_KRAFT
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_02-RACE-PLAYER-JOHNSON_EDDIE
+  attributes:
+    jersey_number: '19'
+    statistics:
+      finish_position: 8
+      position_text: '8'
+      grid: 8
+      laps: 200
+      points: 0
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-JOHNSON_EDDIE
+    contestant: MOT-F1-SEASON_1959-ROUND_02-RACE-TEAM-KURTIS_KRAFT
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_02-RACE-PLAYER-RUSSO_PAUL
+  attributes:
+    jersey_number: '45'
+    statistics:
+      finish_position: 9
+      position_text: '9'
+      grid: 27
+      laps: 200
+      points: 0
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-RUSSO_PAUL
+    contestant: MOT-F1-SEASON_1959-ROUND_02-RACE-TEAM-KURTIS_KRAFT
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_02-RACE-PLAYER-FOYT_ANTHONY
+  attributes:
+    jersey_number: '10'
+    statistics:
+      finish_position: 10
+      position_text: '10'
+      grid: 17
+      laps: 200
+      points: 0
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-FOYT_ANTHONY
+    contestant: MOT-F1-SEASON_1959-ROUND_02-RACE-TEAM-KUZMA
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_02-RACE-PLAYER-HARTLEY_GENE
+  attributes:
+    jersey_number: '88'
+    statistics:
+      finish_position: 11
+      position_text: '11'
+      grid: 9
+      laps: 200
+      points: 0
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-HARTLEY_GENE
+    contestant: MOT-F1-SEASON_1959-ROUND_02-RACE-TEAM-KUZMA
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_02-RACE-PLAYER-VEITH_BOB
+  attributes:
+    jersey_number: '74'
+    statistics:
+      finish_position: 12
+      position_text: '12'
+      grid: 7
+      laps: 200
+      points: 0
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-VEITH_BOB
+    contestant: MOT-F1-SEASON_1959-ROUND_02-RACE-TEAM-MOORE
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_02-RACE-PLAYER-HERMAN_AL
+  attributes:
+    jersey_number: '89'
+    statistics:
+      finish_position: 13
+      position_text: '13'
+      grid: 23
+      laps: 200
+      points: 0
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-HERMAN_AL
+    contestant: MOT-F1-SEASON_1959-ROUND_02-RACE-TEAM-DUNN
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_02-RACE-PLAYER-DAYWALT_JIMMY
+  attributes:
+    jersey_number: '66'
+    statistics:
+      finish_position: 14
+      position_text: '14'
+      grid: 13
+      laps: 200
+      points: 0
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-DAYWALT_JIMMY
+    contestant: MOT-F1-SEASON_1959-ROUND_02-RACE-TEAM-KURTIS_KRAFT
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_02-RACE-PLAYER-ARNOLD_CHUCK
+  attributes:
+    jersey_number: '71'
+    statistics:
+      finish_position: 15
+      position_text: '15'
+      grid: 21
+      laps: 200
+      points: 0
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-ARNOLD_CHUCK
+    contestant: MOT-F1-SEASON_1959-ROUND_02-RACE-TEAM-KURTIS_KRAFT
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_02-RACE-PLAYER-MCWITHEY_JIM
+  attributes:
+    jersey_number: '58'
+    statistics:
+      finish_position: 16
+      position_text: '16'
+      grid: 33
+      laps: 200
+      points: 0
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-MCWITHEY_JIM
+    contestant: MOT-F1-SEASON_1959-ROUND_02-RACE-TEAM-KURTIS_KRAFT
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_02-RACE-PLAYER-SACHS_EDDIE
+  attributes:
+    jersey_number: '44'
+    statistics:
+      finish_position: 17
+      position_text: R
+      grid: 2
+      laps: 182
+      points: 0
+      status: Spun off
+  references:
+    player: MOT-F1-PLAYER-SACHS_EDDIE
+    contestant: MOT-F1-SEASON_1959-ROUND_02-RACE-TEAM-KUZMA
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_02-RACE-PLAYER-KELLER_AL
+  attributes:
+    jersey_number: '57'
+    statistics:
+      finish_position: 18
+      position_text: R
+      grid: 28
+      laps: 163
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-KELLER_AL
+    contestant: MOT-F1-SEASON_1959-ROUND_02-RACE-TEAM-KUZMA
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_02-RACE-PLAYER-FLAHERTY_PAT
+  attributes:
+    jersey_number: '64'
+    statistics:
+      finish_position: 19
+      position_text: R
+      grid: 18
+      laps: 162
+      points: 0
+      status: Accident
+  references:
+    player: MOT-F1-PLAYER-FLAHERTY_PAT
+    contestant: MOT-F1-SEASON_1959-ROUND_02-RACE-TEAM-WATSON
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_02-RACE-PLAYER-RATHMANN_DICK
+  attributes:
+    jersey_number: '73'
+    statistics:
+      finish_position: 20
+      position_text: R
+      grid: 4
+      laps: 150
+      points: 0
+      status: Heat shield fire
+  references:
+    player: MOT-F1-PLAYER-RATHMANN_DICK
+    contestant: MOT-F1-SEASON_1959-ROUND_02-RACE-TEAM-WATSON
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_02-RACE-PLAYER-CHEESBOURG_BILL
+  attributes:
+    jersey_number: '53'
+    statistics:
+      finish_position: 21
+      position_text: R
+      grid: 30
+      laps: 147
+      points: 0
+      status: Magneto
+  references:
+    player: MOT-F1-PLAYER-CHEESBOURG_BILL
+    contestant: MOT-F1-SEASON_1959-ROUND_02-RACE-TEAM-KUZMA
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_02-RACE-PLAYER-FREELAND_DON
+  attributes:
+    jersey_number: '15'
+    statistics:
+      finish_position: 22
+      position_text: R
+      grid: 25
+      laps: 136
+      points: 0
+      status: Magneto
+  references:
+    player: MOT-F1-PLAYER-FREELAND_DON
+    contestant: MOT-F1-SEASON_1959-ROUND_02-RACE-TEAM-KURTIS_KRAFT
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_02-RACE-PLAYER-CRAWFORD_RAY
+  attributes:
+    jersey_number: '49'
+    statistics:
+      finish_position: 23
+      position_text: R
+      grid: 32
+      laps: 115
+      points: 0
+      status: Accident
+  references:
+    player: MOT-F1-PLAYER-CRAWFORD_RAY
+    contestant: MOT-F1-SEASON_1959-ROUND_02-RACE-TEAM-ELDER
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_02-RACE-PLAYER-BRANSON_DON
+  attributes:
+    jersey_number: '9'
+    statistics:
+      finish_position: 24
+      position_text: R
+      grid: 10
+      laps: 112
+      points: 0
+      status: Suspension
+  references:
+    player: MOT-F1-PLAYER-BRANSON_DON
+    contestant: MOT-F1-SEASON_1959-ROUND_02-RACE-TEAM-PHILLIPS
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_02-RACE-PLAYER-CHRISTIE_BOB
+  attributes:
+    jersey_number: '65'
+    statistics:
+      finish_position: 25
+      position_text: R
+      grid: 24
+      laps: 109
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-CHRISTIE_BOB
+    contestant: MOT-F1-SEASON_1959-ROUND_02-RACE-TEAM-KURTIS_KRAFT
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_02-RACE-PLAYER-GRIM_BOBBY
+  attributes:
+    jersey_number: '48'
+    statistics:
+      finish_position: 26
+      position_text: R
+      grid: 5
+      laps: 85
+      points: 0
+      status: Magneto
+  references:
+    player: MOT-F1-PLAYER-GRIM_BOBBY
+    contestant: MOT-F1-SEASON_1959-ROUND_02-RACE-TEAM-KURTIS_KRAFT
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_02-RACE-PLAYER-TURNER_JACK
+  attributes:
+    jersey_number: '24'
+    statistics:
+      finish_position: 27
+      position_text: R
+      grid: 14
+      laps: 47
+      points: 0
+      status: Fuel leak
+  references:
+    player: MOT-F1-PLAYER-TURNER_JACK
+    contestant: MOT-F1-SEASON_1959-ROUND_02-RACE-TEAM-VHRISTENSEN
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_02-RACE-PLAYER-WEYANT_CHUCK
+  attributes:
+    jersey_number: '47'
+    statistics:
+      finish_position: 28
+      position_text: R
+      grid: 29
+      laps: 45
+      points: 0
+      status: Accident
+  references:
+    player: MOT-F1-PLAYER-WEYANT_CHUCK
+    contestant: MOT-F1-SEASON_1959-ROUND_02-RACE-TEAM-KURTIS_KRAFT
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_02-RACE-PLAYER-LARSON_JUD
+  attributes:
+    jersey_number: '7'
+    statistics:
+      finish_position: 29
+      position_text: R
+      grid: 19
+      laps: 45
+      points: 0
+      status: Accident
+  references:
+    player: MOT-F1-PLAYER-LARSON_JUD
+    contestant: MOT-F1-SEASON_1959-ROUND_02-RACE-TEAM-KURTIS_KRAFT
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_02-RACE-PLAYER-MAGILL_MIKE
+  attributes:
+    jersey_number: '77'
+    statistics:
+      finish_position: 30
+      position_text: R
+      grid: 31
+      laps: 45
+      points: 0
+      status: Accident
+  references:
+    player: MOT-F1-PLAYER-MAGILL_MIKE
+    contestant: MOT-F1-SEASON_1959-ROUND_02-RACE-TEAM-SUTTON
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_02-RACE-PLAYER-AMICK_RED
+  attributes:
+    jersey_number: '87'
+    statistics:
+      finish_position: 31
+      position_text: R
+      grid: 26
+      laps: 45
+      points: 0
+      status: Accident
+  references:
+    player: MOT-F1-PLAYER-AMICK_RED
+    contestant: MOT-F1-SEASON_1959-ROUND_02-RACE-TEAM-KURTIS_KRAFT
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_02-RACE-PLAYER-SUTTON_LEN
+  attributes:
+    jersey_number: '8'
+    statistics:
+      finish_position: 32
+      position_text: R
+      grid: 22
+      laps: 34
+      points: 0
+      status: Accident
+  references:
+    player: MOT-F1-PLAYER-SUTTON_LEN
+    contestant: MOT-F1-SEASON_1959-ROUND_02-RACE-TEAM-LESOVSKY
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_02-RACE-PLAYER-BRYAN_JIMMY
+  attributes:
+    jersey_number: '6'
+    statistics:
+      finish_position: 33
+      position_text: R
+      grid: 20
+      laps: 1
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-BRYAN_JIMMY
+    contestant: MOT-F1-SEASON_1959-ROUND_02-RACE-TEAM-EPPERLY
+- type: Game
+  code: MOT-F1-SEASON_1959-ROUND_03-RACE
+  attributes:
+    name: Dutch Grand Prix
+    begin_date: '1959-05-31'
+    end_date: '1959-05-31'
+    details:
+      provider: jolpica
+      round: 3
+      session: race
+  references:
+    context: MOT-LEAGUE-F1
+    season: MOT-F1-SEASON_1959
+    stadium: STADIUM-NL-NH-ZANDVOORT-CIRCUIT_PARK_ZANDVOORT
+  source:
+    url: https://en.wikipedia.org/wiki/1959_Dutch_Grand_Prix
+    captured_on: '2026-12-14'
+- type: ContestGame
+  code: MOT-F1-SEASON_1959-ROUND_03-RACE-CHAMPIONSHIP
+  attributes:
+    metadata:
+      round: round_3
+  references:
+    contest: MOT-F1-SEASON_1959-CHAMPIONSHIP
+    game: MOT-F1-SEASON_1959-ROUND_03-RACE
+- type: Contestant
+  code: MOT-F1-SEASON_1959-ROUND_03-RACE-TEAM-ASTON_MARTIN_1959
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1959-ROUND_03-RACE
+    campaign: MOT-F1-SEASON_1959-TEAM-ASTON_MARTIN_1959
+- type: Contestant
+  code: MOT-F1-SEASON_1959-ROUND_03-RACE-TEAM-BRM
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1959-ROUND_03-RACE
+    campaign: MOT-F1-SEASON_1959-TEAM-BRM
+- type: Contestant
+  code: MOT-F1-SEASON_1959-ROUND_03-RACE-TEAM-COOPER_CLIMAX
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1959-ROUND_03-RACE
+    campaign: MOT-F1-SEASON_1959-TEAM-COOPER_CLIMAX
+- type: Contestant
+  code: MOT-F1-SEASON_1959-ROUND_03-RACE-TEAM-FERRARI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1959-ROUND_03-RACE
+    campaign: MOT-F1-SEASON_1959-TEAM-FERRARI
+- type: Contestant
+  code: MOT-F1-SEASON_1959-ROUND_03-RACE-TEAM-PORSCHE
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1959-ROUND_03-RACE
+    campaign: MOT-F1-SEASON_1959-TEAM-PORSCHE
+- type: Contestant
+  code: MOT-F1-SEASON_1959-ROUND_03-RACE-TEAM-TEAM_LOTUS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1959-ROUND_03-RACE
+    campaign: MOT-F1-SEASON_1959-TEAM-TEAM_LOTUS
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_03-RACE-PLAYER-BONNIER_JO
+  attributes:
+    jersey_number: '7'
+    statistics:
+      finish_position: 1
+      position_text: '1'
+      grid: 1
+      laps: 75
+      points: 8
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-BONNIER_JO
+    contestant: MOT-F1-SEASON_1959-ROUND_03-RACE-TEAM-BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_03-RACE-PLAYER-BRABHAM_JACK
+  attributes:
+    jersey_number: '8'
+    statistics:
+      finish_position: 2
+      position_text: '2'
+      grid: 2
+      laps: 75
+      points: 6
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-BRABHAM_JACK
+    contestant: MOT-F1-SEASON_1959-ROUND_03-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_03-RACE-PLAYER-GREGORY_MASTEN
+  attributes:
+    jersey_number: '9'
+    statistics:
+      finish_position: 3
+      position_text: '3'
+      grid: 7
+      laps: 75
+      points: 4
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-GREGORY_MASTEN
+    contestant: MOT-F1-SEASON_1959-ROUND_03-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_03-RACE-PLAYER-IRELAND_INNES
+  attributes:
+    jersey_number: '12'
+    statistics:
+      finish_position: 4
+      position_text: '4'
+      grid: 9
+      laps: 74
+      points: 3
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-IRELAND_INNES
+    contestant: MOT-F1-SEASON_1959-ROUND_03-RACE-TEAM-TEAM_LOTUS
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_03-RACE-PLAYER-BEHRA_JEAN
+  attributes:
+    jersey_number: '1'
+    statistics:
+      finish_position: 5
+      position_text: '5'
+      grid: 4
+      laps: 74
+      points: 2
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-BEHRA_JEAN
+    contestant: MOT-F1-SEASON_1959-ROUND_03-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_03-RACE-PLAYER-HILL_PHIL
+  attributes:
+    jersey_number: '3'
+    statistics:
+      finish_position: 6
+      position_text: '6'
+      grid: 12
+      laps: 73
+      points: 0
+      status: "+2 Laps"
+  references:
+    player: MOT-F1-PLAYER-HILL_PHIL
+    contestant: MOT-F1-SEASON_1959-ROUND_03-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_03-RACE-PLAYER-HILL_GRAHAM
+  attributes:
+    jersey_number: '14'
+    statistics:
+      finish_position: 7
+      position_text: '7'
+      grid: 5
+      laps: 73
+      points: 0
+      status: "+2 Laps"
+  references:
+    player: MOT-F1-PLAYER-HILL_GRAHAM
+    contestant: MOT-F1-SEASON_1959-ROUND_03-RACE-TEAM-TEAM_LOTUS
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_03-RACE-PLAYER-TRINTIGNANT_MAURICE
+  attributes:
+    jersey_number: '10'
+    statistics:
+      finish_position: 8
+      position_text: '8'
+      grid: 11
+      laps: 73
+      points: 0
+      status: "+2 Laps"
+  references:
+    player: MOT-F1-PLAYER-TRINTIGNANT_MAURICE
+    contestant: MOT-F1-SEASON_1959-ROUND_03-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_03-RACE-PLAYER-ALLISON_CLIFF
+  attributes:
+    jersey_number: '16'
+    statistics:
+      finish_position: 9
+      position_text: '9'
+      grid: 15
+      laps: 71
+      points: 0
+      status: "+4 Laps"
+  references:
+    player: MOT-F1-PLAYER-ALLISON_CLIFF
+    contestant: MOT-F1-SEASON_1959-ROUND_03-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_03-RACE-PLAYER-DE_BEAUFORT_CAREL_GODIN
+  attributes:
+    jersey_number: '15'
+    statistics:
+      finish_position: 10
+      position_text: '10'
+      grid: 14
+      laps: 68
+      points: 0
+      status: "+7 Laps"
+  references:
+    player: MOT-F1-PLAYER-DE_BEAUFORT_CAREL_GODIN
+    contestant: MOT-F1-SEASON_1959-ROUND_03-RACE-TEAM-PORSCHE
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_03-RACE-PLAYER-MOSS_STIRLING
+  attributes:
+    jersey_number: '11'
+    statistics:
+      finish_position: 11
+      position_text: R
+      grid: 3
+      laps: 62
+      points: 1
+      status: Gearbox
+  references:
+    player: MOT-F1-PLAYER-MOSS_STIRLING
+    contestant: MOT-F1-SEASON_1959-ROUND_03-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_03-RACE-PLAYER-SCHELL_HARRY
+  attributes:
+    jersey_number: '6'
+    statistics:
+      finish_position: 12
+      position_text: R
+      grid: 6
+      laps: 46
+      points: 0
+      status: Gearbox
+  references:
+    player: MOT-F1-PLAYER-SCHELL_HARRY
+    contestant: MOT-F1-SEASON_1959-ROUND_03-RACE-TEAM-BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_03-RACE-PLAYER-BROOKS_TONY
+  attributes:
+    jersey_number: '2'
+    statistics:
+      finish_position: 13
+      position_text: R
+      grid: 8
+      laps: 42
+      points: 0
+      status: Oil leak
+  references:
+    player: MOT-F1-PLAYER-BROOKS_TONY
+    contestant: MOT-F1-SEASON_1959-ROUND_03-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_03-RACE-PLAYER-SHELBY_CARROLL
+  attributes:
+    jersey_number: '5'
+    statistics:
+      finish_position: 14
+      position_text: R
+      grid: 10
+      laps: 25
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-SHELBY_CARROLL
+    contestant: MOT-F1-SEASON_1959-ROUND_03-RACE-TEAM-ASTON_MARTIN_1959
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_03-RACE-PLAYER-SALVADORI_ROY
+  attributes:
+    jersey_number: '4'
+    statistics:
+      finish_position: 15
+      position_text: R
+      grid: 13
+      laps: 3
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-SALVADORI_ROY
+    contestant: MOT-F1-SEASON_1959-ROUND_03-RACE-TEAM-ASTON_MARTIN_1959
+- type: Game
+  code: MOT-F1-SEASON_1959-ROUND_04-RACE
+  attributes:
+    name: French Grand Prix
+    begin_date: '1959-07-05'
+    end_date: '1959-07-05'
+    details:
+      provider: jolpica
+      round: 4
+      session: race
+  references:
+    context: MOT-LEAGUE-F1
+    season: MOT-F1-SEASON_1959
+    stadium: STADIUM-FR-GES-REIMS-REIMS_GUEUX
+  source:
+    url: https://en.wikipedia.org/wiki/1959_French_Grand_Prix
+    captured_on: '2026-12-14'
+- type: ContestGame
+  code: MOT-F1-SEASON_1959-ROUND_04-RACE-CHAMPIONSHIP
+  attributes:
+    metadata:
+      round: round_4
+  references:
+    contest: MOT-F1-SEASON_1959-CHAMPIONSHIP
+    game: MOT-F1-SEASON_1959-ROUND_04-RACE
+- type: Contestant
+  code: MOT-F1-SEASON_1959-ROUND_04-RACE-TEAM-BRM
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1959-ROUND_04-RACE
+    campaign: MOT-F1-SEASON_1959-TEAM-BRM
+- type: Contestant
+  code: MOT-F1-SEASON_1959-ROUND_04-RACE-TEAM-COOPER_CLIMAX
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1959-ROUND_04-RACE
+    campaign: MOT-F1-SEASON_1959-TEAM-COOPER_CLIMAX
+- type: Contestant
+  code: MOT-F1-SEASON_1959-ROUND_04-RACE-TEAM-COOPER_MASERATI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1959-ROUND_04-RACE
+    campaign: MOT-F1-SEASON_1959-TEAM-COOPER_MASERATI
+- type: Contestant
+  code: MOT-F1-SEASON_1959-ROUND_04-RACE-TEAM-FERRARI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1959-ROUND_04-RACE
+    campaign: MOT-F1-SEASON_1959-TEAM-FERRARI
+- type: Contestant
+  code: MOT-F1-SEASON_1959-ROUND_04-RACE-TEAM-MASERATI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1959-ROUND_04-RACE
+    campaign: MOT-F1-SEASON_1959-TEAM-MASERATI
+- type: Contestant
+  code: MOT-F1-SEASON_1959-ROUND_04-RACE-TEAM-TEAM_LOTUS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1959-ROUND_04-RACE
+    campaign: MOT-F1-SEASON_1959-TEAM-TEAM_LOTUS
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_04-RACE-PLAYER-BROOKS_TONY
+  attributes:
+    jersey_number: '24'
+    statistics:
+      finish_position: 1
+      position_text: '1'
+      grid: 1
+      laps: 50
+      points: 8
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-BROOKS_TONY
+    contestant: MOT-F1-SEASON_1959-ROUND_04-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_04-RACE-PLAYER-HILL_PHIL
+  attributes:
+    jersey_number: '26'
+    statistics:
+      finish_position: 2
+      position_text: '2'
+      grid: 3
+      laps: 50
+      points: 6
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-HILL_PHIL
+    contestant: MOT-F1-SEASON_1959-ROUND_04-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_04-RACE-PLAYER-BRABHAM_JACK
+  attributes:
+    jersey_number: '8'
+    statistics:
+      finish_position: 3
+      position_text: '3'
+      grid: 2
+      laps: 50
+      points: 4
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-BRABHAM_JACK
+    contestant: MOT-F1-SEASON_1959-ROUND_04-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_04-RACE-PLAYER-GENDEBIEN_OLIVIER
+  attributes:
+    jersey_number: '22'
+    statistics:
+      finish_position: 4
+      position_text: '4'
+      grid: 11
+      laps: 50
+      points: 3
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-GENDEBIEN_OLIVIER
+    contestant: MOT-F1-SEASON_1959-ROUND_04-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_04-RACE-PLAYER-MCLAREN_BRUCE
+  attributes:
+    jersey_number: '12'
+    statistics:
+      finish_position: 5
+      position_text: '5'
+      grid: 10
+      laps: 50
+      points: 2
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-MCLAREN_BRUCE
+    contestant: MOT-F1-SEASON_1959-ROUND_04-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_04-RACE-PLAYER-FLOCKHART_RON
+  attributes:
+    jersey_number: '44'
+    statistics:
+      finish_position: 6
+      position_text: '6'
+      grid: 13
+      laps: 50
+      points: 0
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-FLOCKHART_RON
+    contestant: MOT-F1-SEASON_1959-ROUND_04-RACE-TEAM-BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_04-RACE-PLAYER-SCHELL_HARRY
+  attributes:
+    jersey_number: '6'
+    statistics:
+      finish_position: 7
+      position_text: '7'
+      grid: 9
+      laps: 47
+      points: 0
+      status: "+3 Laps"
+  references:
+    player: MOT-F1-PLAYER-SCHELL_HARRY
+    contestant: MOT-F1-SEASON_1959-ROUND_04-RACE-TEAM-BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_04-RACE-PLAYER-SCARLATTI_GIORGIO
+  attributes:
+    jersey_number: '40'
+    statistics:
+      finish_position: 8
+      position_text: '8'
+      grid: 21
+      laps: 41
+      points: 0
+      status: "+9 Laps"
+  references:
+    player: MOT-F1-PLAYER-SCARLATTI_GIORGIO
+    contestant: MOT-F1-SEASON_1959-ROUND_04-RACE-TEAM-MASERATI
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_04-RACE-PLAYER-DE_BEAUFORT_CAREL_GODIN
+  attributes:
+    jersey_number: '42'
+    statistics:
+      finish_position: 9
+      position_text: '9'
+      grid: 20
+      laps: 40
+      points: 0
+      status: "+10 Laps"
+  references:
+    player: MOT-F1-PLAYER-DE_BEAUFORT_CAREL_GODIN
+    contestant: MOT-F1-SEASON_1959-ROUND_04-RACE-TEAM-MASERATI
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_04-RACE-PLAYER-D_OREY_FRITZ
+  attributes:
+    jersey_number: '38'
+    statistics:
+      finish_position: 10
+      position_text: '10'
+      grid: 18
+      laps: 40
+      points: 0
+      status: "+10 Laps"
+  references:
+    player: MOT-F1-PLAYER-D_OREY_FRITZ
+    contestant: MOT-F1-SEASON_1959-ROUND_04-RACE-TEAM-MASERATI
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_04-RACE-PLAYER-TRINTIGNANT_MAURICE
+  attributes:
+    jersey_number: '14'
+    statistics:
+      finish_position: 11
+      position_text: '11'
+      grid: 8
+      laps: 36
+      points: 0
+      status: "+14 Laps"
+  references:
+    player: MOT-F1-PLAYER-TRINTIGNANT_MAURICE
+    contestant: MOT-F1-SEASON_1959-ROUND_04-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_04-RACE-PLAYER-MOSS_STIRLING
+  attributes:
+    jersey_number: '2'
+    statistics:
+      finish_position: 12
+      position_text: D
+      grid: 4
+      laps: 42
+      points: 1
+      status: Disqualified
+  references:
+    player: MOT-F1-PLAYER-MOSS_STIRLING
+    contestant: MOT-F1-SEASON_1959-ROUND_04-RACE-TEAM-BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_04-RACE-PLAYER-BEHRA_JEAN
+  attributes:
+    jersey_number: '30'
+    statistics:
+      finish_position: 13
+      position_text: R
+      grid: 5
+      laps: 31
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-BEHRA_JEAN
+    contestant: MOT-F1-SEASON_1959-ROUND_04-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_04-RACE-PLAYER-SALVADORI_ROY
+  attributes:
+    jersey_number: '16'
+    statistics:
+      finish_position: 14
+      position_text: R
+      grid: 16
+      laps: 20
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-SALVADORI_ROY
+    contestant: MOT-F1-SEASON_1959-ROUND_04-RACE-TEAM-COOPER_MASERATI
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_04-RACE-PLAYER-GURNEY_DAN
+  attributes:
+    jersey_number: '28'
+    statistics:
+      finish_position: 15
+      position_text: R
+      grid: 12
+      laps: 19
+      points: 0
+      status: Radiator
+  references:
+    player: MOT-F1-PLAYER-GURNEY_DAN
+    contestant: MOT-F1-SEASON_1959-ROUND_04-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_04-RACE-PLAYER-IRELAND_INNES
+  attributes:
+    jersey_number: '34'
+    statistics:
+      finish_position: 16
+      position_text: R
+      grid: 15
+      laps: 14
+      points: 0
+      status: Wheel
+  references:
+    player: MOT-F1-PLAYER-IRELAND_INNES
+    contestant: MOT-F1-SEASON_1959-ROUND_04-RACE-TEAM-TEAM_LOTUS
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_04-RACE-PLAYER-BURGESS_IAN
+  attributes:
+    jersey_number: '18'
+    statistics:
+      finish_position: 17
+      position_text: R
+      grid: 19
+      laps: 13
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-BURGESS_IAN
+    contestant: MOT-F1-SEASON_1959-ROUND_04-RACE-TEAM-COOPER_MASERATI
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_04-RACE-PLAYER-GREGORY_MASTEN
+  attributes:
+    jersey_number: '10'
+    statistics:
+      finish_position: 18
+      position_text: R
+      grid: 7
+      laps: 8
+      points: 0
+      status: Physical
+  references:
+    player: MOT-F1-PLAYER-GREGORY_MASTEN
+    contestant: MOT-F1-SEASON_1959-ROUND_04-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_04-RACE-PLAYER-HILL_GRAHAM
+  attributes:
+    jersey_number: '32'
+    statistics:
+      finish_position: 19
+      position_text: R
+      grid: 14
+      laps: 7
+      points: 0
+      status: Radiator
+  references:
+    player: MOT-F1-PLAYER-HILL_GRAHAM
+    contestant: MOT-F1-SEASON_1959-ROUND_04-RACE-TEAM-TEAM_LOTUS
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_04-RACE-PLAYER-DAVIS_COLIN
+  attributes:
+    jersey_number: '20'
+    statistics:
+      finish_position: 20
+      position_text: R
+      grid: 17
+      laps: 7
+      points: 0
+      status: Oil leak
+  references:
+    player: MOT-F1-PLAYER-DAVIS_COLIN
+    contestant: MOT-F1-SEASON_1959-ROUND_04-RACE-TEAM-COOPER_MASERATI
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_04-RACE-PLAYER-BONNIER_JO
+  attributes:
+    jersey_number: '4'
+    statistics:
+      finish_position: 21
+      position_text: R
+      grid: 6
+      laps: 6
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-BONNIER_JO
+    contestant: MOT-F1-SEASON_1959-ROUND_04-RACE-TEAM-BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_04-RACE-PLAYER-FONTES_AZDRUBAL
+  attributes:
+    jersey_number: '36'
+    statistics:
+      finish_position: 22
+      position_text: W
+      grid: 0
+      laps: 0
+      points: 0
+      status: Withdrew
+  references:
+    player: MOT-F1-PLAYER-FONTES_AZDRUBAL
+    contestant: MOT-F1-SEASON_1959-ROUND_04-RACE-TEAM-MASERATI
+- type: Game
+  code: MOT-F1-SEASON_1959-ROUND_05-RACE
+  attributes:
+    name: British Grand Prix
+    begin_date: '1959-07-18'
+    end_date: '1959-07-18'
+    details:
+      provider: jolpica
+      round: 5
+      session: race
+  references:
+    context: MOT-LEAGUE-F1
+    season: MOT-F1-SEASON_1959
+    stadium: STADIUM-GB-ENG-LIVERPOOL-AINTREE
+  source:
+    url: https://en.wikipedia.org/wiki/1959_British_Grand_Prix
+    captured_on: '2026-12-14'
+- type: ContestGame
+  code: MOT-F1-SEASON_1959-ROUND_05-RACE-CHAMPIONSHIP
+  attributes:
+    metadata:
+      round: round_5
+  references:
+    contest: MOT-F1-SEASON_1959-CHAMPIONSHIP
+    game: MOT-F1-SEASON_1959-ROUND_05-RACE
+- type: Contestant
+  code: MOT-F1-SEASON_1959-ROUND_05-RACE-TEAM-ASTON_MARTIN_1959
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1959-ROUND_05-RACE
+    campaign: MOT-F1-SEASON_1959-TEAM-ASTON_MARTIN_1959
+- type: Contestant
+  code: MOT-F1-SEASON_1959-ROUND_05-RACE-TEAM-BRM
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1959-ROUND_05-RACE
+    campaign: MOT-F1-SEASON_1959-TEAM-BRM
+- type: Contestant
+  code: MOT-F1-SEASON_1959-ROUND_05-RACE-TEAM-COOPER_BORGWARD
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1959-ROUND_05-RACE
+    campaign: MOT-F1-SEASON_1959-TEAM-COOPER_BORGWARD
+- type: Contestant
+  code: MOT-F1-SEASON_1959-ROUND_05-RACE-TEAM-COOPER_CLIMAX
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1959-ROUND_05-RACE
+    campaign: MOT-F1-SEASON_1959-TEAM-COOPER_CLIMAX
+- type: Contestant
+  code: MOT-F1-SEASON_1959-ROUND_05-RACE-TEAM-COOPER_MASERATI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1959-ROUND_05-RACE
+    campaign: MOT-F1-SEASON_1959-TEAM-COOPER_MASERATI
+- type: Contestant
+  code: MOT-F1-SEASON_1959-ROUND_05-RACE-TEAM-JBW
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1959-ROUND_05-RACE
+    campaign: MOT-F1-SEASON_1959-TEAM-JBW
+- type: Contestant
+  code: MOT-F1-SEASON_1959-ROUND_05-RACE-TEAM-MASERATI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1959-ROUND_05-RACE
+    campaign: MOT-F1-SEASON_1959-TEAM-MASERATI
+- type: Contestant
+  code: MOT-F1-SEASON_1959-ROUND_05-RACE-TEAM-TEAM_LOTUS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1959-ROUND_05-RACE
+    campaign: MOT-F1-SEASON_1959-TEAM-TEAM_LOTUS
+- type: Contestant
+  code: MOT-F1-SEASON_1959-ROUND_05-RACE-TEAM-VANWALL
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1959-ROUND_05-RACE
+    campaign: MOT-F1-SEASON_1959-TEAM-VANWALL
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_05-RACE-PLAYER-BRABHAM_JACK
+  attributes:
+    jersey_number: '12'
+    statistics:
+      finish_position: 1
+      position_text: '1'
+      grid: 1
+      laps: 75
+      points: 8
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-BRABHAM_JACK
+    contestant: MOT-F1-SEASON_1959-ROUND_05-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_05-RACE-PLAYER-MOSS_STIRLING
+  attributes:
+    jersey_number: '6'
+    statistics:
+      finish_position: 2
+      position_text: '2'
+      grid: 7
+      laps: 75
+      points: 6.5
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-MOSS_STIRLING
+    contestant: MOT-F1-SEASON_1959-ROUND_05-RACE-TEAM-BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_05-RACE-PLAYER-MCLAREN_BRUCE
+  attributes:
+    jersey_number: '16'
+    statistics:
+      finish_position: 3
+      position_text: '3'
+      grid: 8
+      laps: 75
+      points: 4.5
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-MCLAREN_BRUCE
+    contestant: MOT-F1-SEASON_1959-ROUND_05-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_05-RACE-PLAYER-SCHELL_HARRY
+  attributes:
+    jersey_number: '8'
+    statistics:
+      finish_position: 4
+      position_text: '4'
+      grid: 3
+      laps: 74
+      points: 3
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-SCHELL_HARRY
+    contestant: MOT-F1-SEASON_1959-ROUND_05-RACE-TEAM-BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_05-RACE-PLAYER-TRINTIGNANT_MAURICE
+  attributes:
+    jersey_number: '18'
+    statistics:
+      finish_position: 5
+      position_text: '5'
+      grid: 4
+      laps: 74
+      points: 2
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-TRINTIGNANT_MAURICE
+    contestant: MOT-F1-SEASON_1959-ROUND_05-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_05-RACE-PLAYER-SALVADORI_ROY
+  attributes:
+    jersey_number: '2'
+    statistics:
+      finish_position: 6
+      position_text: '6'
+      grid: 2
+      laps: 74
+      points: 0
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-SALVADORI_ROY
+    contestant: MOT-F1-SEASON_1959-ROUND_05-RACE-TEAM-ASTON_MARTIN_1959
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_05-RACE-PLAYER-GREGORY_MASTEN
+  attributes:
+    jersey_number: '14'
+    statistics:
+      finish_position: 7
+      position_text: '7'
+      grid: 5
+      laps: 73
+      points: 0
+      status: "+2 Laps"
+  references:
+    player: MOT-F1-PLAYER-GREGORY_MASTEN
+    contestant: MOT-F1-SEASON_1959-ROUND_05-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_05-RACE-PLAYER-STACEY_ALAN
+  attributes:
+    jersey_number: '30'
+    statistics:
+      finish_position: 8
+      position_text: '8'
+      grid: 12
+      laps: 71
+      points: 0
+      status: "+4 Laps"
+  references:
+    player: MOT-F1-PLAYER-STACEY_ALAN
+    contestant: MOT-F1-SEASON_1959-ROUND_05-RACE-TEAM-TEAM_LOTUS
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_05-RACE-PLAYER-HILL_GRAHAM
+  attributes:
+    jersey_number: '28'
+    statistics:
+      finish_position: 9
+      position_text: '9'
+      grid: 9
+      laps: 70
+      points: 0
+      status: "+5 Laps"
+  references:
+    player: MOT-F1-PLAYER-HILL_GRAHAM
+    contestant: MOT-F1-SEASON_1959-ROUND_05-RACE-TEAM-TEAM_LOTUS
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_05-RACE-PLAYER-BRISTOW_CHRIS
+  attributes:
+    jersey_number: '48'
+    statistics:
+      finish_position: 10
+      position_text: '10'
+      grid: 16
+      laps: 70
+      points: 0
+      status: "+5 Laps"
+  references:
+    player: MOT-F1-PLAYER-BRISTOW_CHRIS
+    contestant: MOT-F1-SEASON_1959-ROUND_05-RACE-TEAM-COOPER_BORGWARD
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_05-RACE-PLAYER-TAYLOR_HENRY
+  attributes:
+    jersey_number: '58'
+    statistics:
+      finish_position: 11
+      position_text: '11'
+      grid: 21
+      laps: 69
+      points: 0
+      status: "+6 Laps"
+  references:
+    player: MOT-F1-PLAYER-TAYLOR_HENRY
+    contestant: MOT-F1-SEASON_1959-ROUND_05-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_05-RACE-PLAYER-ASHDOWN_PETER
+  attributes:
+    jersey_number: '52'
+    statistics:
+      finish_position: 12
+      position_text: '12'
+      grid: 23
+      laps: 69
+      points: 0
+      status: "+6 Laps"
+  references:
+    player: MOT-F1-PLAYER-ASHDOWN_PETER
+    contestant: MOT-F1-SEASON_1959-ROUND_05-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_05-RACE-PLAYER-BUEB_IVOR
+  attributes:
+    jersey_number: '46'
+    statistics:
+      finish_position: 13
+      position_text: '13'
+      grid: 18
+      laps: 69
+      points: 0
+      status: "+6 Laps"
+  references:
+    player: MOT-F1-PLAYER-BUEB_IVOR
+    contestant: MOT-F1-SEASON_1959-ROUND_05-RACE-TEAM-COOPER_BORGWARD
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_05-RACE-PLAYER-SHELBY_CARROLL
+  attributes:
+    jersey_number: '4'
+    statistics:
+      finish_position: 14
+      position_text: R
+      grid: 6
+      laps: 69
+      points: 0
+      status: Ignition
+  references:
+    player: MOT-F1-PLAYER-SHELBY_CARROLL
+    contestant: MOT-F1-SEASON_1959-ROUND_05-RACE-TEAM-ASTON_MARTIN_1959
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_05-RACE-PLAYER-D_OREY_FRITZ
+  attributes:
+    jersey_number: '40'
+    statistics:
+      finish_position: 15
+      position_text: R
+      grid: 20
+      laps: 57
+      points: 0
+      status: Accident
+  references:
+    player: MOT-F1-PLAYER-D_OREY_FRITZ
+    contestant: MOT-F1-SEASON_1959-ROUND_05-RACE-TEAM-MASERATI
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_05-RACE-PLAYER-FLOCKHART_RON
+  attributes:
+    jersey_number: '42'
+    statistics:
+      finish_position: 16
+      position_text: R
+      grid: 11
+      laps: 53
+      points: 0
+      status: Spun off
+  references:
+    player: MOT-F1-PLAYER-FLOCKHART_RON
+    contestant: MOT-F1-SEASON_1959-ROUND_05-RACE-TEAM-BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_05-RACE-PLAYER-FAIRMAN_JACK
+  attributes:
+    jersey_number: '38'
+    statistics:
+      finish_position: 17
+      position_text: R
+      grid: 15
+      laps: 39
+      points: 0
+      status: Gearbox
+  references:
+    player: MOT-F1-PLAYER-FAIRMAN_JACK
+    contestant: MOT-F1-SEASON_1959-ROUND_05-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_05-RACE-PLAYER-BONNIER_JO
+  attributes:
+    jersey_number: '10'
+    statistics:
+      finish_position: 18
+      position_text: R
+      grid: 10
+      laps: 37
+      points: 0
+      status: Brakes
+  references:
+    player: MOT-F1-PLAYER-BONNIER_JO
+    contestant: MOT-F1-SEASON_1959-ROUND_05-RACE-TEAM-BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_05-RACE-PLAYER-BURGESS_IAN
+  attributes:
+    jersey_number: '22'
+    statistics:
+      finish_position: 19
+      position_text: R
+      grid: 13
+      laps: 31
+      points: 0
+      status: Transmission
+  references:
+    player: MOT-F1-PLAYER-BURGESS_IAN
+    contestant: MOT-F1-SEASON_1959-ROUND_05-RACE-TEAM-COOPER_MASERATI
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_05-RACE-PLAYER-HERRMANN_HANS
+  attributes:
+    jersey_number: '24'
+    statistics:
+      finish_position: 20
+      position_text: R
+      grid: 19
+      laps: 21
+      points: 0
+      status: Gearbox
+  references:
+    player: MOT-F1-PLAYER-HERRMANN_HANS
+    contestant: MOT-F1-SEASON_1959-ROUND_05-RACE-TEAM-COOPER_MASERATI
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_05-RACE-PLAYER-PIPER_DAVID
+  attributes:
+    jersey_number: '64'
+    statistics:
+      finish_position: 21
+      position_text: R
+      grid: 22
+      laps: 19
+      points: 0
+      status: Overheating
+  references:
+    player: MOT-F1-PLAYER-PIPER_DAVID
+    contestant: MOT-F1-SEASON_1959-ROUND_05-RACE-TEAM-TEAM_LOTUS
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_05-RACE-PLAYER-NAYLOR_BRIAN
+  attributes:
+    jersey_number: '36'
+    statistics:
+      finish_position: 22
+      position_text: R
+      grid: 14
+      laps: 18
+      points: 0
+      status: Transmission
+  references:
+    player: MOT-F1-PLAYER-NAYLOR_BRIAN
+    contestant: MOT-F1-SEASON_1959-ROUND_05-RACE-TEAM-JBW
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_05-RACE-PLAYER-TAYLOR_MIKE
+  attributes:
+    jersey_number: '50'
+    statistics:
+      finish_position: 23
+      position_text: R
+      grid: 24
+      laps: 17
+      points: 0
+      status: Transmission
+  references:
+    player: MOT-F1-PLAYER-TAYLOR_MIKE
+    contestant: MOT-F1-SEASON_1959-ROUND_05-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_05-RACE-PLAYER-BROOKS_TONY
+  attributes:
+    jersey_number: '20'
+    statistics:
+      finish_position: 24
+      position_text: R
+      grid: 17
+      laps: 13
+      points: 0
+      status: Ignition
+  references:
+    player: MOT-F1-PLAYER-BROOKS_TONY
+    contestant: MOT-F1-SEASON_1959-ROUND_05-RACE-TEAM-VANWALL
+- type: Game
+  code: MOT-F1-SEASON_1959-ROUND_06-RACE
+  attributes:
+    name: German Grand Prix
+    begin_date: '1959-08-02'
+    end_date: '1959-08-02'
+    details:
+      provider: jolpica
+      round: 6
+      session: race
+  references:
+    context: MOT-LEAGUE-F1
+    season: MOT-F1-SEASON_1959
+    stadium: STADIUM-DE-BE-BERLIN-AVUS
+  source:
+    url: https://en.wikipedia.org/wiki/1959_German_Grand_Prix
+    captured_on: '2026-12-14'
+- type: ContestGame
+  code: MOT-F1-SEASON_1959-ROUND_06-RACE-CHAMPIONSHIP
+  attributes:
+    metadata:
+      round: round_6
+  references:
+    contest: MOT-F1-SEASON_1959-CHAMPIONSHIP
+    game: MOT-F1-SEASON_1959-ROUND_06-RACE
+- type: Contestant
+  code: MOT-F1-SEASON_1959-ROUND_06-RACE-TEAM-BRM
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1959-ROUND_06-RACE
+    campaign: MOT-F1-SEASON_1959-TEAM-BRM
+- type: Contestant
+  code: MOT-F1-SEASON_1959-ROUND_06-RACE-TEAM-COOPER_CLIMAX
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1959-ROUND_06-RACE
+    campaign: MOT-F1-SEASON_1959-TEAM-COOPER_CLIMAX
+- type: Contestant
+  code: MOT-F1-SEASON_1959-ROUND_06-RACE-TEAM-COOPER_MASERATI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1959-ROUND_06-RACE
+    campaign: MOT-F1-SEASON_1959-TEAM-COOPER_MASERATI
+- type: Contestant
+  code: MOT-F1-SEASON_1959-ROUND_06-RACE-TEAM-FERRARI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1959-ROUND_06-RACE
+    campaign: MOT-F1-SEASON_1959-TEAM-FERRARI
+- type: Contestant
+  code: MOT-F1-SEASON_1959-ROUND_06-RACE-TEAM-TEAM_LOTUS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1959-ROUND_06-RACE
+    campaign: MOT-F1-SEASON_1959-TEAM-TEAM_LOTUS
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_06-RACE-PLAYER-BROOKS_TONY
+  attributes:
+    jersey_number: '4'
+    statistics:
+      finish_position: 1
+      position_text: '1'
+      grid: 1
+      laps: 60
+      points: 9
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-BROOKS_TONY
+    contestant: MOT-F1-SEASON_1959-ROUND_06-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_06-RACE-PLAYER-GURNEY_DAN
+  attributes:
+    jersey_number: '6'
+    statistics:
+      finish_position: 2
+      position_text: '2'
+      grid: 3
+      laps: 60
+      points: 6
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-GURNEY_DAN
+    contestant: MOT-F1-SEASON_1959-ROUND_06-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_06-RACE-PLAYER-HILL_PHIL
+  attributes:
+    jersey_number: '5'
+    statistics:
+      finish_position: 3
+      position_text: '3'
+      grid: 6
+      laps: 60
+      points: 4
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-HILL_PHIL
+    contestant: MOT-F1-SEASON_1959-ROUND_06-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_06-RACE-PLAYER-TRINTIGNANT_MAURICE
+  attributes:
+    jersey_number: '8'
+    statistics:
+      finish_position: 4
+      position_text: '4'
+      grid: 12
+      laps: 59
+      points: 3
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-TRINTIGNANT_MAURICE
+    contestant: MOT-F1-SEASON_1959-ROUND_06-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_06-RACE-PLAYER-BONNIER_JO
+  attributes:
+    jersey_number: '9'
+    statistics:
+      finish_position: 5
+      position_text: '5'
+      grid: 7
+      laps: 58
+      points: 2
+      status: "+2 Laps"
+  references:
+    player: MOT-F1-PLAYER-BONNIER_JO
+    contestant: MOT-F1-SEASON_1959-ROUND_06-RACE-TEAM-BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_06-RACE-PLAYER-BURGESS_IAN
+  attributes:
+    jersey_number: '18'
+    statistics:
+      finish_position: 6
+      position_text: '6'
+      grid: 15
+      laps: 56
+      points: 0
+      status: "+4 Laps"
+  references:
+    player: MOT-F1-PLAYER-BURGESS_IAN
+    contestant: MOT-F1-SEASON_1959-ROUND_06-RACE-TEAM-COOPER_MASERATI
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_06-RACE-PLAYER-SCHELL_HARRY
+  attributes:
+    jersey_number: '10'
+    statistics:
+      finish_position: 7
+      position_text: '7'
+      grid: 8
+      laps: 49
+      points: 0
+      status: "+11 Laps"
+  references:
+    player: MOT-F1-PLAYER-SCHELL_HARRY
+    contestant: MOT-F1-SEASON_1959-ROUND_06-RACE-TEAM-BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_06-RACE-PLAYER-MCLAREN_BRUCE
+  attributes:
+    jersey_number: '2'
+    statistics:
+      finish_position: 8
+      position_text: R
+      grid: 9
+      laps: 36
+      points: 0
+      status: Transmission
+  references:
+    player: MOT-F1-PLAYER-MCLAREN_BRUCE
+    contestant: MOT-F1-SEASON_1959-ROUND_06-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_06-RACE-PLAYER-HERRMANN_HANS
+  attributes:
+    jersey_number: '11'
+    statistics:
+      finish_position: 9
+      position_text: R
+      grid: 11
+      laps: 36
+      points: 0
+      status: Accident
+  references:
+    player: MOT-F1-PLAYER-HERRMANN_HANS
+    contestant: MOT-F1-SEASON_1959-ROUND_06-RACE-TEAM-BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_06-RACE-PLAYER-GREGORY_MASTEN
+  attributes:
+    jersey_number: '3'
+    statistics:
+      finish_position: 10
+      position_text: R
+      grid: 5
+      laps: 23
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-GREGORY_MASTEN
+    contestant: MOT-F1-SEASON_1959-ROUND_06-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_06-RACE-PLAYER-BRABHAM_JACK
+  attributes:
+    jersey_number: '1'
+    statistics:
+      finish_position: 11
+      position_text: R
+      grid: 4
+      laps: 15
+      points: 0
+      status: Transmission
+  references:
+    player: MOT-F1-PLAYER-BRABHAM_JACK
+    contestant: MOT-F1-SEASON_1959-ROUND_06-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_06-RACE-PLAYER-HILL_GRAHAM
+  attributes:
+    jersey_number: '16'
+    statistics:
+      finish_position: 12
+      position_text: R
+      grid: 10
+      laps: 10
+      points: 0
+      status: Gearbox
+  references:
+    player: MOT-F1-PLAYER-HILL_GRAHAM
+    contestant: MOT-F1-SEASON_1959-ROUND_06-RACE-TEAM-TEAM_LOTUS
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_06-RACE-PLAYER-IRELAND_INNES
+  attributes:
+    jersey_number: '15'
+    statistics:
+      finish_position: 13
+      position_text: R
+      grid: 13
+      laps: 7
+      points: 0
+      status: Differential
+  references:
+    player: MOT-F1-PLAYER-IRELAND_INNES
+    contestant: MOT-F1-SEASON_1959-ROUND_06-RACE-TEAM-TEAM_LOTUS
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_06-RACE-PLAYER-ALLISON_CLIFF
+  attributes:
+    jersey_number: '17'
+    statistics:
+      finish_position: 14
+      position_text: R
+      grid: 14
+      laps: 2
+      points: 0
+      status: Clutch
+  references:
+    player: MOT-F1-PLAYER-ALLISON_CLIFF
+    contestant: MOT-F1-SEASON_1959-ROUND_06-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_06-RACE-PLAYER-MOSS_STIRLING
+  attributes:
+    jersey_number: '7'
+    statistics:
+      finish_position: 15
+      position_text: R
+      grid: 2
+      laps: 1
+      points: 0
+      status: Transmission
+  references:
+    player: MOT-F1-PLAYER-MOSS_STIRLING
+    contestant: MOT-F1-SEASON_1959-ROUND_06-RACE-TEAM-COOPER_CLIMAX
+- type: Game
+  code: MOT-F1-SEASON_1959-ROUND_07-RACE
+  attributes:
+    name: Portuguese Grand Prix
+    begin_date: '1959-08-23'
+    end_date: '1959-08-23'
+    details:
+      provider: jolpica
+      round: 7
+      session: race
+  references:
+    context: MOT-LEAGUE-F1
+    season: MOT-F1-SEASON_1959
+    stadium: STADIUM-PT-11-LISBON-MONSANTO_PARK_CIRCUIT
+  source:
+    url: https://en.wikipedia.org/wiki/1959_Portuguese_Grand_Prix
+    captured_on: '2026-12-14'
+- type: ContestGame
+  code: MOT-F1-SEASON_1959-ROUND_07-RACE-CHAMPIONSHIP
+  attributes:
+    metadata:
+      round: round_7
+  references:
+    contest: MOT-F1-SEASON_1959-CHAMPIONSHIP
+    game: MOT-F1-SEASON_1959-ROUND_07-RACE
+- type: Contestant
+  code: MOT-F1-SEASON_1959-ROUND_07-RACE-TEAM-ASTON_MARTIN_1959
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1959-ROUND_07-RACE
+    campaign: MOT-F1-SEASON_1959-TEAM-ASTON_MARTIN_1959
+- type: Contestant
+  code: MOT-F1-SEASON_1959-ROUND_07-RACE-TEAM-BRM
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1959-ROUND_07-RACE
+    campaign: MOT-F1-SEASON_1959-TEAM-BRM
+- type: Contestant
+  code: MOT-F1-SEASON_1959-ROUND_07-RACE-TEAM-COOPER_CLIMAX
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1959-ROUND_07-RACE
+    campaign: MOT-F1-SEASON_1959-TEAM-COOPER_CLIMAX
+- type: Contestant
+  code: MOT-F1-SEASON_1959-ROUND_07-RACE-TEAM-COOPER_MASERATI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1959-ROUND_07-RACE
+    campaign: MOT-F1-SEASON_1959-TEAM-COOPER_MASERATI
+- type: Contestant
+  code: MOT-F1-SEASON_1959-ROUND_07-RACE-TEAM-FERRARI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1959-ROUND_07-RACE
+    campaign: MOT-F1-SEASON_1959-TEAM-FERRARI
+- type: Contestant
+  code: MOT-F1-SEASON_1959-ROUND_07-RACE-TEAM-TEAM_LOTUS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1959-ROUND_07-RACE
+    campaign: MOT-F1-SEASON_1959-TEAM-TEAM_LOTUS
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_07-RACE-PLAYER-MOSS_STIRLING
+  attributes:
+    jersey_number: '4'
+    statistics:
+      finish_position: 1
+      position_text: '1'
+      grid: 1
+      laps: 62
+      points: 9
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-MOSS_STIRLING
+    contestant: MOT-F1-SEASON_1959-ROUND_07-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_07-RACE-PLAYER-GREGORY_MASTEN
+  attributes:
+    jersey_number: '2'
+    statistics:
+      finish_position: 2
+      position_text: '2'
+      grid: 3
+      laps: 61
+      points: 6
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-GREGORY_MASTEN
+    contestant: MOT-F1-SEASON_1959-ROUND_07-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_07-RACE-PLAYER-GURNEY_DAN
+  attributes:
+    jersey_number: '16'
+    statistics:
+      finish_position: 3
+      position_text: '3'
+      grid: 6
+      laps: 61
+      points: 4
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-GURNEY_DAN
+    contestant: MOT-F1-SEASON_1959-ROUND_07-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_07-RACE-PLAYER-TRINTIGNANT_MAURICE
+  attributes:
+    jersey_number: '5'
+    statistics:
+      finish_position: 4
+      position_text: '4'
+      grid: 4
+      laps: 60
+      points: 3
+      status: "+2 Laps"
+  references:
+    player: MOT-F1-PLAYER-TRINTIGNANT_MAURICE
+    contestant: MOT-F1-SEASON_1959-ROUND_07-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_07-RACE-PLAYER-SCHELL_HARRY
+  attributes:
+    jersey_number: '6'
+    statistics:
+      finish_position: 5
+      position_text: '5'
+      grid: 9
+      laps: 59
+      points: 2
+      status: "+3 Laps"
+  references:
+    player: MOT-F1-PLAYER-SCHELL_HARRY
+    contestant: MOT-F1-SEASON_1959-ROUND_07-RACE-TEAM-BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_07-RACE-PLAYER-SALVADORI_ROY
+  attributes:
+    jersey_number: '10'
+    statistics:
+      finish_position: 6
+      position_text: '6'
+      grid: 12
+      laps: 59
+      points: 0
+      status: "+3 Laps"
+  references:
+    player: MOT-F1-PLAYER-SALVADORI_ROY
+    contestant: MOT-F1-SEASON_1959-ROUND_07-RACE-TEAM-ASTON_MARTIN_1959
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_07-RACE-PLAYER-FLOCKHART_RON
+  attributes:
+    jersey_number: '8'
+    statistics:
+      finish_position: 7
+      position_text: '7'
+      grid: 11
+      laps: 59
+      points: 0
+      status: "+3 Laps"
+  references:
+    player: MOT-F1-PLAYER-FLOCKHART_RON
+    contestant: MOT-F1-SEASON_1959-ROUND_07-RACE-TEAM-BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_07-RACE-PLAYER-SHELBY_CARROLL
+  attributes:
+    jersey_number: '9'
+    statistics:
+      finish_position: 8
+      position_text: '8'
+      grid: 13
+      laps: 58
+      points: 0
+      status: "+4 Laps"
+  references:
+    player: MOT-F1-PLAYER-SHELBY_CARROLL
+    contestant: MOT-F1-SEASON_1959-ROUND_07-RACE-TEAM-ASTON_MARTIN_1959
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_07-RACE-PLAYER-BROOKS_TONY
+  attributes:
+    jersey_number: '14'
+    statistics:
+      finish_position: 9
+      position_text: '9'
+      grid: 10
+      laps: 57
+      points: 0
+      status: "+5 Laps"
+  references:
+    player: MOT-F1-PLAYER-BROOKS_TONY
+    contestant: MOT-F1-SEASON_1959-ROUND_07-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_07-RACE-PLAYER-CABRAL_MARIO_DE_ARAUJO
+  attributes:
+    jersey_number: '18'
+    statistics:
+      finish_position: 10
+      position_text: '10'
+      grid: 14
+      laps: 56
+      points: 0
+      status: "+6 Laps"
+  references:
+    player: MOT-F1-PLAYER-CABRAL_MARIO_DE_ARAUJO
+    contestant: MOT-F1-SEASON_1959-ROUND_07-RACE-TEAM-COOPER_MASERATI
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_07-RACE-PLAYER-MCLAREN_BRUCE
+  attributes:
+    jersey_number: '3'
+    statistics:
+      finish_position: 11
+      position_text: R
+      grid: 8
+      laps: 38
+      points: 0
+      status: Transmission
+  references:
+    player: MOT-F1-PLAYER-MCLAREN_BRUCE
+    contestant: MOT-F1-SEASON_1959-ROUND_07-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_07-RACE-PLAYER-BRABHAM_JACK
+  attributes:
+    jersey_number: '1'
+    statistics:
+      finish_position: 12
+      position_text: R
+      grid: 2
+      laps: 23
+      points: 0
+      status: Transmission
+  references:
+    player: MOT-F1-PLAYER-BRABHAM_JACK
+    contestant: MOT-F1-SEASON_1959-ROUND_07-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_07-RACE-PLAYER-BONNIER_JO
+  attributes:
+    jersey_number: '7'
+    statistics:
+      finish_position: 13
+      position_text: R
+      grid: 5
+      laps: 10
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-BONNIER_JO
+    contestant: MOT-F1-SEASON_1959-ROUND_07-RACE-TEAM-BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_07-RACE-PLAYER-HILL_PHIL
+  attributes:
+    jersey_number: '15'
+    statistics:
+      finish_position: 14
+      position_text: R
+      grid: 7
+      laps: 5
+      points: 0
+      status: Accident
+  references:
+    player: MOT-F1-PLAYER-HILL_PHIL
+    contestant: MOT-F1-SEASON_1959-ROUND_07-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_07-RACE-PLAYER-HILL_GRAHAM
+  attributes:
+    jersey_number: '11'
+    statistics:
+      finish_position: 15
+      position_text: R
+      grid: 15
+      laps: 5
+      points: 0
+      status: Accident
+  references:
+    player: MOT-F1-PLAYER-HILL_GRAHAM
+    contestant: MOT-F1-SEASON_1959-ROUND_07-RACE-TEAM-TEAM_LOTUS
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_07-RACE-PLAYER-IRELAND_INNES
+  attributes:
+    jersey_number: '12'
+    statistics:
+      finish_position: 16
+      position_text: R
+      grid: 16
+      laps: 3
+      points: 0
+      status: Gearbox
+  references:
+    player: MOT-F1-PLAYER-IRELAND_INNES
+    contestant: MOT-F1-SEASON_1959-ROUND_07-RACE-TEAM-TEAM_LOTUS
+- type: Game
+  code: MOT-F1-SEASON_1959-ROUND_08-RACE
+  attributes:
+    name: Italian Grand Prix
+    begin_date: '1959-09-13'
+    end_date: '1959-09-13'
+    details:
+      provider: jolpica
+      round: 8
+      session: race
+  references:
+    context: MOT-LEAGUE-F1
+    season: MOT-F1-SEASON_1959
+    stadium: STADIUM-IT-25-MONZA-AUTODROMO_NAZIONALE_DI_MONZA
+  source:
+    url: https://en.wikipedia.org/wiki/1959_Italian_Grand_Prix
+    captured_on: '2026-12-14'
+- type: ContestGame
+  code: MOT-F1-SEASON_1959-ROUND_08-RACE-CHAMPIONSHIP
+  attributes:
+    metadata:
+      round: round_8
+  references:
+    contest: MOT-F1-SEASON_1959-CHAMPIONSHIP
+    game: MOT-F1-SEASON_1959-ROUND_08-RACE
+- type: Contestant
+  code: MOT-F1-SEASON_1959-ROUND_08-RACE-TEAM-ASTON_MARTIN_1959
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1959-ROUND_08-RACE
+    campaign: MOT-F1-SEASON_1959-TEAM-ASTON_MARTIN_1959
+- type: Contestant
+  code: MOT-F1-SEASON_1959-ROUND_08-RACE-TEAM-BRM
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1959-ROUND_08-RACE
+    campaign: MOT-F1-SEASON_1959-TEAM-BRM
+- type: Contestant
+  code: MOT-F1-SEASON_1959-ROUND_08-RACE-TEAM-COOPER_CLIMAX
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1959-ROUND_08-RACE
+    campaign: MOT-F1-SEASON_1959-TEAM-COOPER_CLIMAX
+- type: Contestant
+  code: MOT-F1-SEASON_1959-ROUND_08-RACE-TEAM-COOPER_MASERATI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1959-ROUND_08-RACE
+    campaign: MOT-F1-SEASON_1959-TEAM-COOPER_MASERATI
+- type: Contestant
+  code: MOT-F1-SEASON_1959-ROUND_08-RACE-TEAM-FERRARI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1959-ROUND_08-RACE
+    campaign: MOT-F1-SEASON_1959-TEAM-FERRARI
+- type: Contestant
+  code: MOT-F1-SEASON_1959-ROUND_08-RACE-TEAM-MASERATI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1959-ROUND_08-RACE
+    campaign: MOT-F1-SEASON_1959-TEAM-MASERATI
+- type: Contestant
+  code: MOT-F1-SEASON_1959-ROUND_08-RACE-TEAM-TEAM_LOTUS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1959-ROUND_08-RACE
+    campaign: MOT-F1-SEASON_1959-TEAM-TEAM_LOTUS
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_08-RACE-PLAYER-MOSS_STIRLING
+  attributes:
+    jersey_number: '14'
+    statistics:
+      finish_position: 1
+      position_text: '1'
+      grid: 1
+      laps: 72
+      points: 8
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-MOSS_STIRLING
+    contestant: MOT-F1-SEASON_1959-ROUND_08-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_08-RACE-PLAYER-HILL_PHIL
+  attributes:
+    jersey_number: '32'
+    statistics:
+      finish_position: 2
+      position_text: '2'
+      grid: 5
+      laps: 72
+      points: 7
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-HILL_PHIL
+    contestant: MOT-F1-SEASON_1959-ROUND_08-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_08-RACE-PLAYER-BRABHAM_JACK
+  attributes:
+    jersey_number: '12'
+    statistics:
+      finish_position: 3
+      position_text: '3'
+      grid: 3
+      laps: 72
+      points: 4
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-BRABHAM_JACK
+    contestant: MOT-F1-SEASON_1959-ROUND_08-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_08-RACE-PLAYER-GURNEY_DAN
+  attributes:
+    jersey_number: '36'
+    statistics:
+      finish_position: 4
+      position_text: '4'
+      grid: 4
+      laps: 72
+      points: 3
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-GURNEY_DAN
+    contestant: MOT-F1-SEASON_1959-ROUND_08-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_08-RACE-PLAYER-ALLISON_CLIFF
+  attributes:
+    jersey_number: '34'
+    statistics:
+      finish_position: 5
+      position_text: '5'
+      grid: 8
+      laps: 71
+      points: 2
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-ALLISON_CLIFF
+    contestant: MOT-F1-SEASON_1959-ROUND_08-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_08-RACE-PLAYER-GENDEBIEN_OLIVIER
+  attributes:
+    jersey_number: '38'
+    statistics:
+      finish_position: 6
+      position_text: '6'
+      grid: 6
+      laps: 71
+      points: 0
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-GENDEBIEN_OLIVIER
+    contestant: MOT-F1-SEASON_1959-ROUND_08-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_08-RACE-PLAYER-SCHELL_HARRY
+  attributes:
+    jersey_number: '2'
+    statistics:
+      finish_position: 7
+      position_text: '7'
+      grid: 7
+      laps: 70
+      points: 0
+      status: "+2 Laps"
+  references:
+    player: MOT-F1-PLAYER-SCHELL_HARRY
+    contestant: MOT-F1-SEASON_1959-ROUND_08-RACE-TEAM-BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_08-RACE-PLAYER-BONNIER_JO
+  attributes:
+    jersey_number: '6'
+    statistics:
+      finish_position: 8
+      position_text: '8'
+      grid: 11
+      laps: 70
+      points: 0
+      status: "+2 Laps"
+  references:
+    player: MOT-F1-PLAYER-BONNIER_JO
+    contestant: MOT-F1-SEASON_1959-ROUND_08-RACE-TEAM-BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_08-RACE-PLAYER-TRINTIGNANT_MAURICE
+  attributes:
+    jersey_number: '16'
+    statistics:
+      finish_position: 9
+      position_text: '9'
+      grid: 13
+      laps: 70
+      points: 0
+      status: "+2 Laps"
+  references:
+    player: MOT-F1-PLAYER-TRINTIGNANT_MAURICE
+    contestant: MOT-F1-SEASON_1959-ROUND_08-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_08-RACE-PLAYER-SHELBY_CARROLL
+  attributes:
+    jersey_number: '26'
+    statistics:
+      finish_position: 10
+      position_text: '10'
+      grid: 19
+      laps: 70
+      points: 0
+      status: "+2 Laps"
+  references:
+    player: MOT-F1-PLAYER-SHELBY_CARROLL
+    contestant: MOT-F1-SEASON_1959-ROUND_08-RACE-TEAM-ASTON_MARTIN_1959
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_08-RACE-PLAYER-DAVIS_COLIN
+  attributes:
+    jersey_number: '40'
+    statistics:
+      finish_position: 11
+      position_text: '11'
+      grid: 18
+      laps: 68
+      points: 0
+      status: "+4 Laps"
+  references:
+    player: MOT-F1-PLAYER-DAVIS_COLIN
+    contestant: MOT-F1-SEASON_1959-ROUND_08-RACE-TEAM-COOPER_MASERATI
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_08-RACE-PLAYER-SCARLATTI_GIORGIO
+  attributes:
+    jersey_number: '10'
+    statistics:
+      finish_position: 12
+      position_text: '12'
+      grid: 12
+      laps: 68
+      points: 0
+      status: "+4 Laps"
+  references:
+    player: MOT-F1-PLAYER-SCARLATTI_GIORGIO
+    contestant: MOT-F1-SEASON_1959-ROUND_08-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_08-RACE-PLAYER-FLOCKHART_RON
+  attributes:
+    jersey_number: '4'
+    statistics:
+      finish_position: 13
+      position_text: '13'
+      grid: 15
+      laps: 67
+      points: 0
+      status: "+5 Laps"
+  references:
+    player: MOT-F1-PLAYER-FLOCKHART_RON
+    contestant: MOT-F1-SEASON_1959-ROUND_08-RACE-TEAM-BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_08-RACE-PLAYER-BURGESS_IAN
+  attributes:
+    jersey_number: '42'
+    statistics:
+      finish_position: 14
+      position_text: '14'
+      grid: 16
+      laps: 67
+      points: 0
+      status: "+5 Laps"
+  references:
+    player: MOT-F1-PLAYER-BURGESS_IAN
+    contestant: MOT-F1-SEASON_1959-ROUND_08-RACE-TEAM-COOPER_MASERATI
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_08-RACE-PLAYER-CABIANCA_GIULIO
+  attributes:
+    jersey_number: '28'
+    statistics:
+      finish_position: 15
+      position_text: '15'
+      grid: 21
+      laps: 64
+      points: 0
+      status: "+8 Laps"
+  references:
+    player: MOT-F1-PLAYER-CABIANCA_GIULIO
+    contestant: MOT-F1-SEASON_1959-ROUND_08-RACE-TEAM-MASERATI
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_08-RACE-PLAYER-SALVADORI_ROY
+  attributes:
+    jersey_number: '24'
+    statistics:
+      finish_position: 16
+      position_text: R
+      grid: 17
+      laps: 44
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-SALVADORI_ROY
+    contestant: MOT-F1-SEASON_1959-ROUND_08-RACE-TEAM-ASTON_MARTIN_1959
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_08-RACE-PLAYER-MCLAREN_BRUCE
+  attributes:
+    jersey_number: '8'
+    statistics:
+      finish_position: 17
+      position_text: R
+      grid: 9
+      laps: 22
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-MCLAREN_BRUCE
+    contestant: MOT-F1-SEASON_1959-ROUND_08-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_08-RACE-PLAYER-FAIRMAN_JACK
+  attributes:
+    jersey_number: '22'
+    statistics:
+      finish_position: 18
+      position_text: R
+      grid: 12
+      laps: 18
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-FAIRMAN_JACK
+    contestant: MOT-F1-SEASON_1959-ROUND_08-RACE-TEAM-COOPER_MASERATI
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_08-RACE-PLAYER-IRELAND_INNES
+  attributes:
+    jersey_number: '20'
+    statistics:
+      finish_position: 19
+      position_text: R
+      grid: 14
+      laps: 14
+      points: 0
+      status: Brakes
+  references:
+    player: MOT-F1-PLAYER-IRELAND_INNES
+    contestant: MOT-F1-SEASON_1959-ROUND_08-RACE-TEAM-TEAM_LOTUS
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_08-RACE-PLAYER-HILL_GRAHAM
+  attributes:
+    jersey_number: '18'
+    statistics:
+      finish_position: 20
+      position_text: R
+      grid: 10
+      laps: 1
+      points: 0
+      status: Clutch
+  references:
+    player: MOT-F1-PLAYER-HILL_GRAHAM
+    contestant: MOT-F1-SEASON_1959-ROUND_08-RACE-TEAM-TEAM_LOTUS
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_08-RACE-PLAYER-BROOKS_TONY
+  attributes:
+    jersey_number: '30'
+    statistics:
+      finish_position: 21
+      position_text: R
+      grid: 2
+      laps: 0
+      points: 0
+      status: Clutch
+  references:
+    player: MOT-F1-PLAYER-BROOKS_TONY
+    contestant: MOT-F1-SEASON_1959-ROUND_08-RACE-TEAM-FERRARI
+- type: Game
+  code: MOT-F1-SEASON_1959-ROUND_09-RACE
+  attributes:
+    name: United States Grand Prix
+    begin_date: '1959-12-12'
+    end_date: '1959-12-12'
+    details:
+      provider: jolpica
+      round: 9
+      session: race
+  references:
+    context: MOT-LEAGUE-F1
+    season: MOT-F1-SEASON_1959
+    stadium: STADIUM-US-FL-SEBRING-SEBRING_INTERNATIONAL_RACEWAY
+  source:
+    url: https://en.wikipedia.org/wiki/1959_United_States_Grand_Prix
+    captured_on: '2026-12-14'
+- type: ContestGame
+  code: MOT-F1-SEASON_1959-ROUND_09-RACE-CHAMPIONSHIP
+  attributes:
+    metadata:
+      round: round_9
+  references:
+    contest: MOT-F1-SEASON_1959-CHAMPIONSHIP
+    game: MOT-F1-SEASON_1959-ROUND_09-RACE
+- type: Contestant
+  code: MOT-F1-SEASON_1959-ROUND_09-RACE-TEAM-CONNAUGHT
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1959-ROUND_09-RACE
+    campaign: MOT-F1-SEASON_1959-TEAM-CONNAUGHT
+- type: Contestant
+  code: MOT-F1-SEASON_1959-ROUND_09-RACE-TEAM-COOPER_BORGWARD
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1959-ROUND_09-RACE
+    campaign: MOT-F1-SEASON_1959-TEAM-COOPER_BORGWARD
+- type: Contestant
+  code: MOT-F1-SEASON_1959-ROUND_09-RACE-TEAM-COOPER_CLIMAX
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1959-ROUND_09-RACE
+    campaign: MOT-F1-SEASON_1959-TEAM-COOPER_CLIMAX
+- type: Contestant
+  code: MOT-F1-SEASON_1959-ROUND_09-RACE-TEAM-COOPER_MASERATI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1959-ROUND_09-RACE
+    campaign: MOT-F1-SEASON_1959-TEAM-COOPER_MASERATI
+- type: Contestant
+  code: MOT-F1-SEASON_1959-ROUND_09-RACE-TEAM-COOPER_OSCA
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1959-ROUND_09-RACE
+    campaign: MOT-F1-SEASON_1959-TEAM-COOPER_OSCA
+- type: Contestant
+  code: MOT-F1-SEASON_1959-ROUND_09-RACE-TEAM-FERRARI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1959-ROUND_09-RACE
+    campaign: MOT-F1-SEASON_1959-TEAM-FERRARI
+- type: Contestant
+  code: MOT-F1-SEASON_1959-ROUND_09-RACE-TEAM-KURTIS_KRAFT
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1959-ROUND_09-RACE
+    campaign: MOT-F1-SEASON_1959-TEAM-KURTIS_KRAFT
+- type: Contestant
+  code: MOT-F1-SEASON_1959-ROUND_09-RACE-TEAM-MASERATI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1959-ROUND_09-RACE
+    campaign: MOT-F1-SEASON_1959-TEAM-MASERATI
+- type: Contestant
+  code: MOT-F1-SEASON_1959-ROUND_09-RACE-TEAM-PORSCHE
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1959-ROUND_09-RACE
+    campaign: MOT-F1-SEASON_1959-TEAM-PORSCHE
+- type: Contestant
+  code: MOT-F1-SEASON_1959-ROUND_09-RACE-TEAM-TEAM_LOTUS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1959-ROUND_09-RACE
+    campaign: MOT-F1-SEASON_1959-TEAM-TEAM_LOTUS
+- type: Contestant
+  code: MOT-F1-SEASON_1959-ROUND_09-RACE-TEAM-TEC_MEC
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1959-ROUND_09-RACE
+    campaign: MOT-F1-SEASON_1959-TEAM-TEC_MEC
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_09-RACE-PLAYER-MCLAREN_BRUCE
+  attributes:
+    jersey_number: '9'
+    statistics:
+      finish_position: 1
+      position_text: '1'
+      grid: 10
+      laps: 42
+      points: 8
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-MCLAREN_BRUCE
+    contestant: MOT-F1-SEASON_1959-ROUND_09-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_09-RACE-PLAYER-TRINTIGNANT_MAURICE
+  attributes:
+    jersey_number: '6'
+    statistics:
+      finish_position: 2
+      position_text: '2'
+      grid: 5
+      laps: 42
+      points: 7
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-TRINTIGNANT_MAURICE
+    contestant: MOT-F1-SEASON_1959-ROUND_09-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_09-RACE-PLAYER-BROOKS_TONY
+  attributes:
+    jersey_number: '2'
+    statistics:
+      finish_position: 3
+      position_text: '3'
+      grid: 4
+      laps: 42
+      points: 4
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-BROOKS_TONY
+    contestant: MOT-F1-SEASON_1959-ROUND_09-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_09-RACE-PLAYER-BRABHAM_JACK
+  attributes:
+    jersey_number: '8'
+    statistics:
+      finish_position: 4
+      position_text: '4'
+      grid: 2
+      laps: 42
+      points: 3
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-BRABHAM_JACK
+    contestant: MOT-F1-SEASON_1959-ROUND_09-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_09-RACE-PLAYER-IRELAND_INNES
+  attributes:
+    jersey_number: '10'
+    statistics:
+      finish_position: 5
+      position_text: '5'
+      grid: 9
+      laps: 39
+      points: 2
+      status: "+3 Laps"
+  references:
+    player: MOT-F1-PLAYER-IRELAND_INNES
+    contestant: MOT-F1-SEASON_1959-ROUND_09-RACE-TEAM-TEAM_LOTUS
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_09-RACE-PLAYER-VON_TRIPS_WOLFGANG
+  attributes:
+    jersey_number: '4'
+    statistics:
+      finish_position: 6
+      position_text: '6'
+      grid: 6
+      laps: 38
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-VON_TRIPS_WOLFGANG
+    contestant: MOT-F1-SEASON_1959-ROUND_09-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_09-RACE-PLAYER-BLANCHARD_HARRY
+  attributes:
+    jersey_number: '17'
+    statistics:
+      finish_position: 7
+      position_text: '7'
+      grid: 16
+      laps: 38
+      points: 0
+      status: "+4 Laps"
+  references:
+    player: MOT-F1-PLAYER-BLANCHARD_HARRY
+    contestant: MOT-F1-SEASON_1959-ROUND_09-RACE-TEAM-PORSCHE
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_09-RACE-PLAYER-ALLISON_CLIFF
+  attributes:
+    jersey_number: '3'
+    statistics:
+      finish_position: 8
+      position_text: R
+      grid: 11
+      laps: 23
+      points: 0
+      status: Transmission
+  references:
+    player: MOT-F1-PLAYER-ALLISON_CLIFF
+    contestant: MOT-F1-SEASON_1959-ROUND_09-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_09-RACE-PLAYER-SALVADORI_ROY
+  attributes:
+    jersey_number: '12'
+    statistics:
+      finish_position: 9
+      position_text: R
+      grid: 11
+      laps: 23
+      points: 0
+      status: Transmission
+  references:
+    player: MOT-F1-PLAYER-SALVADORI_ROY
+    contestant: MOT-F1-SEASON_1959-ROUND_09-RACE-TEAM-COOPER_MASERATI
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_09-RACE-PLAYER-WARD_RODGER
+  attributes:
+    jersey_number: '1'
+    statistics:
+      finish_position: 10
+      position_text: R
+      grid: 19
+      laps: 20
+      points: 0
+      status: Clutch
+  references:
+    player: MOT-F1-PLAYER-WARD_RODGER
+    contestant: MOT-F1-SEASON_1959-ROUND_09-RACE-TEAM-KURTIS_KRAFT
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_09-RACE-PLAYER-DE_TOMASO_ALESSANDRO
+  attributes:
+    jersey_number: '14'
+    statistics:
+      finish_position: 11
+      position_text: R
+      grid: 14
+      laps: 13
+      points: 0
+      status: Brakes
+  references:
+    player: MOT-F1-PLAYER-DE_TOMASO_ALESSANDRO
+    contestant: MOT-F1-SEASON_1959-ROUND_09-RACE-TEAM-COOPER_OSCA
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_09-RACE-PLAYER-HILL_PHIL
+  attributes:
+    jersey_number: '5'
+    statistics:
+      finish_position: 12
+      position_text: R
+      grid: 8
+      laps: 8
+      points: 0
+      status: Clutch
+  references:
+    player: MOT-F1-PLAYER-HILL_PHIL
+    contestant: MOT-F1-SEASON_1959-ROUND_09-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_09-RACE-PLAYER-D_OREY_FRITZ
+  attributes:
+    jersey_number: '15'
+    statistics:
+      finish_position: 13
+      position_text: R
+      grid: 17
+      laps: 6
+      points: 0
+      status: Oil leak
+  references:
+    player: MOT-F1-PLAYER-D_OREY_FRITZ
+    contestant: MOT-F1-SEASON_1959-ROUND_09-RACE-TEAM-TEC_MEC
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_09-RACE-PLAYER-MOSS_STIRLING
+  attributes:
+    jersey_number: '7'
+    statistics:
+      finish_position: 14
+      position_text: R
+      grid: 1
+      laps: 5
+      points: 0
+      status: Transmission
+  references:
+    player: MOT-F1-PLAYER-MOSS_STIRLING
+    contestant: MOT-F1-SEASON_1959-ROUND_09-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_09-RACE-PLAYER-SCHELL_HARRY
+  attributes:
+    jersey_number: '19'
+    statistics:
+      finish_position: 15
+      position_text: R
+      grid: 3
+      laps: 5
+      points: 0
+      status: Clutch
+  references:
+    player: MOT-F1-PLAYER-SCHELL_HARRY
+    contestant: MOT-F1-SEASON_1959-ROUND_09-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_09-RACE-PLAYER-CONSTANTINE_GEORGE
+  attributes:
+    jersey_number: '16'
+    statistics:
+      finish_position: 16
+      position_text: R
+      grid: 15
+      laps: 5
+      points: 0
+      status: Overheating
+  references:
+    player: MOT-F1-PLAYER-CONSTANTINE_GEORGE
+    contestant: MOT-F1-SEASON_1959-ROUND_09-RACE-TEAM-COOPER_BORGWARD
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_09-RACE-PLAYER-STACEY_ALAN
+  attributes:
+    jersey_number: '11'
+    statistics:
+      finish_position: 17
+      position_text: R
+      grid: 12
+      laps: 2
+      points: 0
+      status: Clutch
+  references:
+    player: MOT-F1-PLAYER-STACEY_ALAN
+    contestant: MOT-F1-SEASON_1959-ROUND_09-RACE-TEAM-TEAM_LOTUS
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_09-RACE-PLAYER-SAID_BOB
+  attributes:
+    jersey_number: '18'
+    statistics:
+      finish_position: 18
+      position_text: R
+      grid: 13
+      laps: 0
+      points: 0
+      status: Accident
+  references:
+    player: MOT-F1-PLAYER-SAID_BOB
+    contestant: MOT-F1-SEASON_1959-ROUND_09-RACE-TEAM-CONNAUGHT
+- type: Appearance
+  code: MOT-F1-SEASON_1959-ROUND_09-RACE-PLAYER-CADE_PHIL
+  attributes:
+    jersey_number: '22'
+    statistics:
+      finish_position: 19
+      position_text: W
+      grid: 0
+      laps: 0
+      points: 0
+      status: Withdrew
+  references:
+    player: MOT-F1-PLAYER-CADE_PHIL
+    contestant: MOT-F1-SEASON_1959-ROUND_09-RACE-TEAM-MASERATI
+- type: TitleAward
+  code: MOT-F1-SEASON_1959-CHAMPIONSHIP-DRIVERS_TITLE
+  attributes:
+    key: f1_drivers_championship
+    name: World Drivers' Championship
+    details:
+      points: 31
+      wins: 2
+  references:
+    contest: MOT-F1-SEASON_1959-CHAMPIONSHIP
+    player: MOT-F1-PLAYER-BRABHAM_JACK
+  source:
+    url: https://api.jolpi.ca/ergast/f1/1959/driverstandings.json
+    captured_on: '2026-12-14'
+- type: TitleAward
+  code: MOT-F1-SEASON_1959-CHAMPIONSHIP-CONSTRUCTORS_TITLE
+  attributes:
+    key: f1_constructors_championship
+    name: International Cup for F1 Constructors
+    details:
+      points: 40
+      wins: 5
+  references:
+    contest: MOT-F1-SEASON_1959-CHAMPIONSHIP
+    winner: MOT-F1-SEASON_1959-CHAMPIONSHIP-TEAM-COOPER_CLIMAX
+  source:
+    url: https://api.jolpi.ca/ergast/f1/1959/constructorstandings.json
+    captured_on: '2026-12-14'

@@ -1,0 +1,41 @@
+---
+format: micharisma-seeds/v1
+namespace: MIC
+catalog: ALA
+records:
+- type: Player
+  code: MOT-F1-PLAYER-YAMAMOTO_SAKON
+  aliases:
+  - MOT-JOLPICA-DRIVER_YAMAMOTO
+  attributes:
+    first_name: Sakon
+    last_name: Yamamoto
+    birthdate: '1982-07-09'
+  references:
+    sport: SPORT-MOT
+  source:
+    url: https://api.jolpi.ca/ergast/f1/2006.json
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 2006 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Player
+  code: MOT-F1-PLAYER-YOONG_ALEX
+  aliases:
+  - MOT-JOLPICA-DRIVER_YOONG
+  attributes:
+    first_name: Alex
+    last_name: Yoong
+    birthdate: '1976-07-20'
+  references:
+    sport: SPORT-MOT
+  source:
+    url: https://api.jolpi.ca/ergast/f1/2001.json
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 2001 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.

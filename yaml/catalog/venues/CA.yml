@@ -67,6 +67,21 @@ records:
     url: https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/teams/23/schedule?season=2027&seasontype=2
     captured_on: '2026-10-27'
 - type: Stadium
+  code: STADIUM-CA-ON-CLARINGTON-MOSPORT_INTERNATIONAL_RACEWAY
+  attributes:
+    name: Mosport International Raceway
+    url: https://en.wikipedia.org/wiki/Canadian_Tire_Motorsport_Park
+  references:
+    city: CITY-CA-ON-CLARINGTON
+  source:
+    url: https://api.jolpi.ca/ergast/f1/circuits/mosport.json
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1967 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Stadium
   code: STADIUM-CA-ON-OTTAWA-CANADIAN_TIRE_CENTRE
   attributes:
     name: Canadian Tire Centre
@@ -144,3 +159,18 @@ records:
   source:
     url: https://site.api.espn.com/apis/site/v2/sports/soccer/usa.1/teams/17362/schedule?season=2026
     captured_on: '2026-10-27'
+- type: Stadium
+  code: STADIUM-CA-QC-MONT_TREMBLANT-CIRCUIT_MONT_TREMBLANT
+  attributes:
+    name: Circuit Mont-Tremblant
+    url: https://en.wikipedia.org/wiki/Circuit_Mont-Tremblant
+  references:
+    city: CITY-CA-QC-MONT_TREMBLANT
+  source:
+    url: https://api.jolpi.ca/ergast/f1/circuits/tremblant.json
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1968 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.

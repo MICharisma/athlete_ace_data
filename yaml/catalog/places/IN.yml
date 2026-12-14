@@ -1,0 +1,44 @@
+---
+format: micharisma-seeds/v1
+namespace: MIC
+catalog: ALA
+records:
+- type: City
+  code: CITY-IN-UP-GREATER_NOIDA
+  attributes:
+    name: Greater Noida
+  references:
+    state: STATE-IN-UP
+  source:
+    url: https://en.wikipedia.org/wiki/Buddh_International_Circuit
+    captured_on: '2026-12-14'
+    note: Jolpica gives the locality as Uttar Pradesh; revision 1388704202.
+- type: Country
+  code: COUNTRY-IN
+  attributes:
+    name: India
+    abbreviation: IN
+  references: {}
+  source:
+    url: https://www.iso.org/obp/ui/#iso:code:3166:IN
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 2011 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: State
+  code: STATE-IN-UP
+  attributes:
+    name: Uttar Pradesh
+    abbreviation: UP
+  references:
+    country: COUNTRY-IN
+  source:
+    url: https://www.iso.org/obp/ui/#iso:code:3166:IN
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 2011 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.

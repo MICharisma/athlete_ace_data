@@ -1,0 +1,61 @@
+---
+format: micharisma-seeds/v1
+namespace: MIC
+catalog: ALA
+records:
+- type: Player
+  code: SOC-WORLD_CUP-PLAYER-ULMASALIYEV_AVAZBEK
+  aliases:
+  - SOC-ESPN-PLAYER_286596
+  attributes:
+    first_name: Avazbek
+    last_name: Ulmasaliyev
+    birthdate: '2000-03-27'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/2570/roster?season=2026
+    note: ESPN's FIFA World Cup data with reviewed identities in sources/world_cup.
+    captured_on: '2026-12-14'
+- type: Player
+  code: SOC-WORLD_CUP-PLAYER-UROZOV_JAKHONGIR
+  aliases:
+  - SOC-ESPN-PLAYER_362329
+  attributes:
+    first_name: Jakhongir
+    last_name: Urozov
+    birthdate: '2004-01-18'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/2570/roster?season=2026
+    note: ESPN's FIFA World Cup data with reviewed identities in sources/world_cup.
+    captured_on: '2026-12-14'
+- type: Player
+  code: SOC-WORLD_CUP-PLAYER-URUNOV_OSTON
+  aliases:
+  - SOC-ESPN-PLAYER_288949
+  attributes:
+    first_name: Oston
+    last_name: Urunov
+    birthdate: '2000-12-19'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/2570/roster?season=2026
+    note: ESPN's FIFA World Cup data with reviewed identities in sources/world_cup.
+    captured_on: '2026-12-14'
+- type: Player
+  code: SOC-WORLD_CUP-PLAYER-UZUN_CAN
+  aliases:
+  - SOC-ESPN-PLAYER_355369
+  attributes:
+    first_name: Can
+    last_name: Uzun
+    birthdate: '2005-11-11'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/465/roster?season=2026
+    note: ESPN's FIFA World Cup data with reviewed identities in sources/world_cup.
+    captured_on: '2026-12-14'

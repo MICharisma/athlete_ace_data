@@ -1,0 +1,61 @@
+---
+format: micharisma-seeds/v1
+namespace: MIC
+catalog: ALA
+records:
+- type: Player
+  code: SOC-WORLD_CUP-PLAYER-QUANSAH_JARELL
+  aliases:
+  - SOC-ESPN-PLAYER_298524
+  attributes:
+    first_name: Jarell
+    last_name: Quansah
+    birthdate: '2003-01-29'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/448/roster?season=2026
+    note: ESPN's FIFA World Cup data with reviewed identities in sources/world_cup.
+    captured_on: '2026-12-14'
+- type: Player
+  code: SOC-WORLD_CUP-PLAYER-QUINONES_JULIAN
+  aliases:
+  - SOC-ESPN-PLAYER_233075
+  attributes:
+    first_name: Julián
+    last_name: Quiñones
+    birthdate: '1997-03-24'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/203/roster?season=2026
+    note: ESPN's FIFA World Cup data with reviewed identities in sources/world_cup.
+    captured_on: '2026-12-14'
+- type: Player
+  code: SOC-WORLD_CUP-PLAYER-QUINTERO_ALBERTO
+  aliases:
+  - SOC-ESPN-PLAYER_102167
+  attributes:
+    first_name: Alberto
+    last_name: Quintero
+    birthdate: '1987-12-18'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/2659/roster?season=2026
+    note: ESPN's FIFA World Cup data with reviewed identities in sources/world_cup.
+    captured_on: '2026-12-14'
+- type: Player
+  code: SOC-WORLD_CUP-PLAYER-QUINTERO_JUAN_FERNANDO
+  aliases:
+  - SOC-ESPN-PLAYER_177780
+  attributes:
+    first_name: Juan Fernando
+    last_name: Quintero
+    birthdate: '1993-01-18'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/208/roster?season=2026
+    note: ESPN's FIFA World Cup data with reviewed identities in sources/world_cup.
+    captured_on: '2026-12-14'

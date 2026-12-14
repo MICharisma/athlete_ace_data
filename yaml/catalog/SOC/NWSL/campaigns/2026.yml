@@ -1,0 +1,437 @@
+---
+format: micharisma-seeds/v1
+namespace: MIC
+catalog: ALA
+records:
+- type: Campaign
+  code: SOC-NWSL-SEASON_2026-TEAM-BAY
+  attributes:
+    display_name: Bay FC
+    abbreviation: BAY
+    details:
+      rank: 14
+      played: 30
+      wins: 7
+      draws: 6
+      losses: 17
+      goals_for: 30
+      goals_against: 47
+      points: 27
+  references:
+    team: SOC-CLUB-ESPN_22187
+    season: SOC-NWSL-SEASON_2026
+    stadium: STADIUM-US-CA-SAN_JOSE-PAYPAL_PARK
+    city: CITY-US-CA-SAN_JOSE
+  source:
+    url: https://site.api.espn.com/apis/v2/sports/soccer/usa.nwsl/standings?season=2026
+    captured_on: '2026-12-14'
+    note: Every player who started or came on as a substitute in at least one 2026
+      regular-season match for the club, from ESPN's lineups for all 240 matches.
+      Players who moved clubs during the season are listed by each club they played
+      for. Unused substitutes and players who never got into a match are absent; playoff
+      matches are not counted.
+- type: Campaign
+  code: SOC-NWSL-SEASON_2026-TEAM-BOS
+  attributes:
+    display_name: Boston Legacy FC
+    abbreviation: BOS
+    details:
+      rank: 13
+      played: 30
+      wins: 9
+      draws: 6
+      losses: 15
+      goals_for: 41
+      goals_against: 53
+      points: 33
+  references:
+    team: SOC-CLUB-ESPN_131562
+    season: SOC-NWSL-SEASON_2026
+    stadium: STADIUM-US-MA-FOXBOROUGH-GILLETTE_STADIUM
+    city: CITY-US-MA-FOXBOROUGH
+  source:
+    url: https://site.api.espn.com/apis/v2/sports/soccer/usa.nwsl/standings?season=2026
+    captured_on: '2026-12-14'
+    note: Every player who started or came on as a substitute in at least one 2026
+      regular-season match for the club, from ESPN's lineups for all 240 matches.
+      Players who moved clubs during the season are listed by each club they played
+      for. Unused substitutes and players who never got into a match are absent; playoff
+      matches are not counted.
+- type: Campaign
+  code: SOC-NWSL-SEASON_2026-TEAM-CHI
+  attributes:
+    display_name: Chicago Stars FC
+    abbreviation: CHI
+    details:
+      rank: 16
+      played: 30
+      wins: 5
+      draws: 2
+      losses: 23
+      goals_for: 17
+      goals_against: 71
+      points: 17
+  references:
+    team: SOC-CLUB-ESPN_15360
+    season: SOC-NWSL-SEASON_2026
+    stadium: STADIUM-US-IL-EVANSTON-MARTIN_STADIUM
+    city: CITY-US-IL-EVANSTON
+  source:
+    url: https://site.api.espn.com/apis/v2/sports/soccer/usa.nwsl/standings?season=2026
+    captured_on: '2026-12-14'
+    note: Every player who started or came on as a substitute in at least one 2026
+      regular-season match for the club, from ESPN's lineups for all 240 matches.
+      Players who moved clubs during the season are listed by each club they played
+      for. Unused substitutes and players who never got into a match are absent; playoff
+      matches are not counted.
+- type: Campaign
+  code: SOC-NWSL-SEASON_2026-TEAM-DEN
+  attributes:
+    display_name: Denver Summit FC
+    abbreviation: DEN
+    details:
+      rank: 10
+      played: 30
+      wins: 11
+      draws: 8
+      losses: 11
+      goals_for: 53
+      goals_against: 42
+      points: 41
+  references:
+    team: SOC-CLUB-ESPN_131563
+    season: SOC-NWSL-SEASON_2026
+    stadium: STADIUM-US-CO-CENTENNIAL-CENTENNIAL_STADIUM
+    city: CITY-US-CO-CENTENNIAL
+  source:
+    url: https://site.api.espn.com/apis/v2/sports/soccer/usa.nwsl/standings?season=2026
+    captured_on: '2026-12-14'
+    note: Every player who started or came on as a substitute in at least one 2026
+      regular-season match for the club, from ESPN's lineups for all 240 matches.
+      Players who moved clubs during the season are listed by each club they played
+      for. Unused substitutes and players who never got into a match are absent; playoff
+      matches are not counted.
+- type: Campaign
+  code: SOC-NWSL-SEASON_2026-TEAM-GFC
+  attributes:
+    display_name: Gotham FC
+    abbreviation: GFC
+    details:
+      rank: 1
+      played: 30
+      wins: 18
+      draws: 7
+      losses: 5
+      goals_for: 39
+      goals_against: 23
+      points: 61
+  references:
+    team: SOC-CLUB-ESPN_15364
+    season: SOC-NWSL-SEASON_2026
+    stadium: STADIUM-US-NJ-HARRISON-SPORTS_ILLUSTRATED_STADIUM
+    city: CITY-US-NJ-HARRISON
+  source:
+    url: https://site.api.espn.com/apis/v2/sports/soccer/usa.nwsl/standings?season=2026
+    captured_on: '2026-12-14'
+    note: Every player who started or came on as a substitute in at least one 2026
+      regular-season match for the club, from ESPN's lineups for all 240 matches.
+      Players who moved clubs during the season are listed by each club they played
+      for. Unused substitutes and players who never got into a match are absent; playoff
+      matches are not counted.
+- type: Campaign
+  code: SOC-NWSL-SEASON_2026-TEAM-HOU
+  attributes:
+    display_name: Houston Dash
+    abbreviation: HOU
+    details:
+      rank: 12
+      played: 30
+      wins: 9
+      draws: 6
+      losses: 15
+      goals_for: 38
+      goals_against: 44
+      points: 33
+  references:
+    team: SOC-CLUB-ESPN_17346
+    season: SOC-NWSL-SEASON_2026
+    stadium: STADIUM-US-TX-HOUSTON-SHELL_ENERGY_STADIUM
+    city: CITY-US-TX-HOUSTON
+  source:
+    url: https://site.api.espn.com/apis/v2/sports/soccer/usa.nwsl/standings?season=2026
+    captured_on: '2026-12-14'
+    note: Every player who started or came on as a substitute in at least one 2026
+      regular-season match for the club, from ESPN's lineups for all 240 matches.
+      Players who moved clubs during the season are listed by each club they played
+      for. Unused substitutes and players who never got into a match are absent; playoff
+      matches are not counted.
+- type: Campaign
+  code: SOC-NWSL-SEASON_2026-TEAM-KC
+  attributes:
+    display_name: Kansas City Current
+    abbreviation: KC
+    details:
+      rank: 4
+      played: 30
+      wins: 16
+      draws: 5
+      losses: 9
+      goals_for: 54
+      goals_against: 39
+      points: 53
+  references:
+    team: SOC-CLUB-ESPN_20907
+    season: SOC-NWSL-SEASON_2026
+    stadium: STADIUM-US-MO-KANSAS_CITY-CPKC_STADIUM
+    city: CITY-US-MO-KANSAS_CITY
+  source:
+    url: https://site.api.espn.com/apis/v2/sports/soccer/usa.nwsl/standings?season=2026
+    captured_on: '2026-12-14'
+    note: Every player who started or came on as a substitute in at least one 2026
+      regular-season match for the club, from ESPN's lineups for all 240 matches.
+      Players who moved clubs during the season are listed by each club they played
+      for. Unused substitutes and players who never got into a match are absent; playoff
+      matches are not counted.
+- type: Campaign
+  code: SOC-NWSL-SEASON_2026-TEAM-LA
+  attributes:
+    display_name: Angel City FC
+    abbreviation: LA
+    details:
+      rank: 5
+      played: 30
+      wins: 15
+      draws: 7
+      losses: 8
+      goals_for: 54
+      goals_against: 32
+      points: 52
+  references:
+    team: SOC-CLUB-ESPN_21422
+    season: SOC-NWSL-SEASON_2026
+    stadium: STADIUM-US-CA-LOS_ANGELES-BMO_STADIUM
+    city: CITY-US-CA-LOS_ANGELES
+  source:
+    url: https://site.api.espn.com/apis/v2/sports/soccer/usa.nwsl/standings?season=2026
+    captured_on: '2026-12-14'
+    note: Every player who started or came on as a substitute in at least one 2026
+      regular-season match for the club, from ESPN's lineups for all 240 matches.
+      Players who moved clubs during the season are listed by each club they played
+      for. Unused substitutes and players who never got into a match are absent; playoff
+      matches are not counted.
+- type: Campaign
+  code: SOC-NWSL-SEASON_2026-TEAM-LOU
+  attributes:
+    display_name: Racing Louisville FC
+    abbreviation: LOU
+    details:
+      rank: 15
+      played: 30
+      wins: 7
+      draws: 3
+      losses: 20
+      goals_for: 38
+      goals_against: 62
+      points: 24
+  references:
+    team: SOC-CLUB-ESPN_20905
+    season: SOC-NWSL-SEASON_2026
+    stadium: STADIUM-US-KY-LOUISVILLE-LYNN_FAMILY_STADIUM
+    city: CITY-US-KY-LOUISVILLE
+  source:
+    url: https://site.api.espn.com/apis/v2/sports/soccer/usa.nwsl/standings?season=2026
+    captured_on: '2026-12-14'
+    note: Every player who started or came on as a substitute in at least one 2026
+      regular-season match for the club, from ESPN's lineups for all 240 matches.
+      Players who moved clubs during the season are listed by each club they played
+      for. Unused substitutes and players who never got into a match are absent; playoff
+      matches are not counted.
+- type: Campaign
+  code: SOC-NWSL-SEASON_2026-TEAM-NC
+  attributes:
+    display_name: North Carolina Courage
+    abbreviation: NC
+    details:
+      rank: 9
+      played: 30
+      wins: 14
+      draws: 3
+      losses: 13
+      goals_for: 52
+      goals_against: 42
+      points: 45
+  references:
+    team: SOC-CLUB-ESPN_15366
+    season: SOC-NWSL-SEASON_2026
+    stadium: STADIUM-US-NC-CARY-WAKEMED_SOCCER_PARK
+    city: CITY-US-NC-CARY
+  source:
+    url: https://site.api.espn.com/apis/v2/sports/soccer/usa.nwsl/standings?season=2026
+    captured_on: '2026-12-14'
+    note: Every player who started or came on as a substitute in at least one 2026
+      regular-season match for the club, from ESPN's lineups for all 240 matches.
+      Players who moved clubs during the season are listed by each club they played
+      for. Unused substitutes and players who never got into a match are absent; playoff
+      matches are not counted.
+- type: Campaign
+  code: SOC-NWSL-SEASON_2026-TEAM-ORL
+  attributes:
+    display_name: Orlando Pride
+    abbreviation: ORL
+    details:
+      rank: 11
+      played: 30
+      wins: 11
+      draws: 3
+      losses: 16
+      goals_for: 39
+      goals_against: 47
+      points: 36
+  references:
+    team: SOC-CLUB-ESPN_18206
+    season: SOC-NWSL-SEASON_2026
+    stadium: STADIUM-US-FL-ORLANDO-INTER_CO_STADIUM
+    city: CITY-US-FL-ORLANDO
+  source:
+    url: https://site.api.espn.com/apis/v2/sports/soccer/usa.nwsl/standings?season=2026
+    captured_on: '2026-12-14'
+    note: Every player who started or came on as a substitute in at least one 2026
+      regular-season match for the club, from ESPN's lineups for all 240 matches.
+      Players who moved clubs during the season are listed by each club they played
+      for. Unused substitutes and players who never got into a match are absent; playoff
+      matches are not counted.
+- type: Campaign
+  code: SOC-NWSL-SEASON_2026-TEAM-POR
+  attributes:
+    display_name: Portland Thorns FC
+    abbreviation: POR
+    details:
+      rank: 6
+      played: 30
+      wins: 14
+      draws: 8
+      losses: 8
+      goals_for: 50
+      goals_against: 41
+      points: 50
+  references:
+    team: SOC-CLUB-ESPN_15362
+    season: SOC-NWSL-SEASON_2026
+    stadium: STADIUM-US-OR-PORTLAND-PROVIDENCE_PARK
+    city: CITY-US-OR-PORTLAND
+  source:
+    url: https://site.api.espn.com/apis/v2/sports/soccer/usa.nwsl/standings?season=2026
+    captured_on: '2026-12-14'
+    note: Every player who started or came on as a substitute in at least one 2026
+      regular-season match for the club, from ESPN's lineups for all 240 matches.
+      Players who moved clubs during the season are listed by each club they played
+      for. Unused substitutes and players who never got into a match are absent; playoff
+      matches are not counted.
+- type: Campaign
+  code: SOC-NWSL-SEASON_2026-TEAM-SD
+  attributes:
+    display_name: San Diego Wave FC
+    abbreviation: SD
+    details:
+      rank: 2
+      played: 30
+      wins: 18
+      draws: 4
+      losses: 8
+      goals_for: 45
+      goals_against: 31
+      points: 58
+  references:
+    team: SOC-CLUB-ESPN_21423
+    season: SOC-NWSL-SEASON_2026
+    stadium: STADIUM-US-CA-SAN_DIEGO-SNAPDRAGON_STADIUM
+    city: CITY-US-CA-SAN_DIEGO
+  source:
+    url: https://site.api.espn.com/apis/v2/sports/soccer/usa.nwsl/standings?season=2026
+    captured_on: '2026-12-14'
+    note: Every player who started or came on as a substitute in at least one 2026
+      regular-season match for the club, from ESPN's lineups for all 240 matches.
+      Players who moved clubs during the season are listed by each club they played
+      for. Unused substitutes and players who never got into a match are absent; playoff
+      matches are not counted.
+- type: Campaign
+  code: SOC-NWSL-SEASON_2026-TEAM-SEA
+  attributes:
+    display_name: Seattle Reign FC
+    abbreviation: SEA
+    details:
+      rank: 8
+      played: 30
+      wins: 14
+      draws: 5
+      losses: 11
+      goals_for: 37
+      goals_against: 33
+      points: 47
+  references:
+    team: SOC-CLUB-ESPN_15363
+    season: SOC-NWSL-SEASON_2026
+    stadium: STADIUM-US-WA-SEATTLE-LUMEN_FIELD
+    city: CITY-US-WA-SEATTLE
+  source:
+    url: https://site.api.espn.com/apis/v2/sports/soccer/usa.nwsl/standings?season=2026
+    captured_on: '2026-12-14'
+    note: Every player who started or came on as a substitute in at least one 2026
+      regular-season match for the club, from ESPN's lineups for all 240 matches.
+      Players who moved clubs during the season are listed by each club they played
+      for. Unused substitutes and players who never got into a match are absent; playoff
+      matches are not counted.
+- type: Campaign
+  code: SOC-NWSL-SEASON_2026-TEAM-UTA
+  attributes:
+    display_name: Utah Royals
+    abbreviation: UTA
+    details:
+      rank: 7
+      played: 30
+      wins: 14
+      draws: 5
+      losses: 11
+      goals_for: 44
+      goals_against: 39
+      points: 47
+  references:
+    team: SOC-CLUB-ESPN_19141
+    season: SOC-NWSL-SEASON_2026
+    stadium: STADIUM-US-UT-SANDY-AMERICA_FIRST_FIELD
+    city: CITY-US-UT-SANDY
+  source:
+    url: https://site.api.espn.com/apis/v2/sports/soccer/usa.nwsl/standings?season=2026
+    captured_on: '2026-12-14'
+    note: Every player who started or came on as a substitute in at least one 2026
+      regular-season match for the club, from ESPN's lineups for all 240 matches.
+      Players who moved clubs during the season are listed by each club they played
+      for. Unused substitutes and players who never got into a match are absent; playoff
+      matches are not counted.
+- type: Campaign
+  code: SOC-NWSL-SEASON_2026-TEAM-WAS
+  attributes:
+    display_name: Washington Spirit
+    abbreviation: WAS
+    details:
+      rank: 3
+      played: 30
+      wins: 17
+      draws: 4
+      losses: 9
+      goals_for: 43
+      goals_against: 28
+      points: 55
+  references:
+    team: SOC-CLUB-ESPN_15365
+    season: SOC-NWSL-SEASON_2026
+    stadium: STADIUM-US-DC-WASHINGTON-AUDI_FIELD
+    city: CITY-US-DC-WASHINGTON
+  source:
+    url: https://site.api.espn.com/apis/v2/sports/soccer/usa.nwsl/standings?season=2026
+    captured_on: '2026-12-14'
+    note: Every player who started or came on as a substitute in at least one 2026
+      regular-season match for the club, from ESPN's lineups for all 240 matches.
+      Players who moved clubs during the season are listed by each club they played
+      for. Unused substitutes and players who never got into a match are absent; playoff
+      matches are not counted.

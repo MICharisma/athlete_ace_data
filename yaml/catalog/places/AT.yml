@@ -16,6 +16,16 @@ records:
       with every published race and sprint result as of the capture date. The driver
       table includes practice and reserve drivers; only drivers with race or sprint
       results are race entrants. Races after the capture date have no results.
+- type: City
+  code: CITY-AT-6-ZELTWEG
+  attributes:
+    name: Zeltweg
+  references:
+    state: STATE-AT-6
+  source:
+    url: https://en.wikipedia.org/wiki/Zeltweg_Air_Base
+    captured_on: '2026-12-14'
+    note: Jolpica gives the locality as Styria; revision 1363089033.
 - type: Country
   code: COUNTRY-AT
   attributes:

@@ -4,6 +4,51 @@ namespace: MIC
 catalog: ALA
 records:
 - type: Stadium
+  code: STADIUM-FR-ARA-CLERMONT_FERRAND-CHARADE_CIRCUIT
+  attributes:
+    name: Charade Circuit
+    url: https://en.wikipedia.org/wiki/Circuit_de_Charade
+  references:
+    city: CITY-FR-ARA-CLERMONT_FERRAND
+  source:
+    url: https://api.jolpi.ca/ergast/f1/circuits/charade.json
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1965 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Stadium
+  code: STADIUM-FR-BFC-DIJON-DIJON_PRENOIS
+  attributes:
+    name: Dijon-Prenois
+    url: https://en.wikipedia.org/wiki/Dijon-Prenois
+  references:
+    city: CITY-FR-BFC-DIJON
+  source:
+    url: https://api.jolpi.ca/ergast/f1/circuits/dijon.json
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1974 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Stadium
+  code: STADIUM-FR-BFC-MAGNY_COURS-CIRCUIT_DE_NEVERS_MAGNY_COURS
+  attributes:
+    name: Circuit de Nevers Magny-Cours
+    url: https://en.wikipedia.org/wiki/Circuit_de_Nevers_Magny-Cours
+  references:
+    city: CITY-FR-BFC-MAGNY_COURS
+  source:
+    url: https://api.jolpi.ca/ergast/f1/circuits/magny_cours.json
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1991 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Stadium
   code: STADIUM-FR-GES-REIMS-REIMS_GUEUX
   attributes:
     name: Reims-Gueux
@@ -14,6 +59,51 @@ records:
     url: https://api.jolpi.ca/ergast/f1/circuits/reims.json
     captured_on: '2026-12-13'
     note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1958 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Stadium
+  code: STADIUM-FR-NOR-ROUEN-ROUEN_LES_ESSARTS
+  attributes:
+    name: Rouen-Les-Essarts
+    url: https://en.wikipedia.org/wiki/Rouen-Les-Essarts
+  references:
+    city: CITY-FR-NOR-ROUEN
+  source:
+    url: https://api.jolpi.ca/ergast/f1/circuits/essarts.json
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1952 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Stadium
+  code: STADIUM-FR-PAC-LE_CASTELLET-CIRCUIT_PAUL_RICARD
+  attributes:
+    name: Circuit Paul Ricard
+    url: https://en.wikipedia.org/wiki/Circuit_Paul_Ricard
+  references:
+    city: CITY-FR-PAC-LE_CASTELLET
+  source:
+    url: https://api.jolpi.ca/ergast/f1/circuits/ricard.json
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1971 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Stadium
+  code: STADIUM-FR-PDL-LE_MANS-LE_MANS
+  attributes:
+    name: Le Mans
+    url: https://en.wikipedia.org/wiki/Circuit_de_la_Sarthe#Bugatti_Circuit
+  references:
+    city: CITY-FR-PDL-LE_MANS
+  source:
+    url: https://api.jolpi.ca/ergast/f1/circuits/lemans.json
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1967 season,
       with every published race and sprint result and the latest standings as of the
       capture date. The driver table includes drivers who entered but never started;
       only drivers with results are race entrants. Races after the capture date have

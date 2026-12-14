@@ -1,0 +1,20 @@
+---
+format: micharisma-seeds/v1
+namespace: MIC
+catalog: ALA
+records:
+- type: Stadium
+  code: STADIUM-IN-UP-GREATER_NOIDA-BUDDH_INTERNATIONAL_CIRCUIT
+  attributes:
+    name: Buddh International Circuit
+    url: https://en.wikipedia.org/wiki/Buddh_International_Circuit
+  references:
+    city: CITY-IN-UP-GREATER_NOIDA
+  source:
+    url: https://api.jolpi.ca/ergast/f1/circuits/buddh.json
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 2011 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.

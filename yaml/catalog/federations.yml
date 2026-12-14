@@ -18,6 +18,17 @@ records:
       table includes practice and reserve drivers; only drivers with race or sprint
       results are race entrants. Races after the capture date have no results.
 - type: Federation
+  code: FEDERATION-FIFA
+  attributes:
+    name: Fédération Internationale de Football Association
+    abbreviation: FIFA
+    url: https://inside.fifa.com/
+  references: {}
+  source:
+    url: https://inside.fifa.com/
+    note: ESPN's FIFA World Cup data with reviewed identities in sources/world_cup.
+    captured_on: '2026-12-14'
+- type: Federation
   code: FEDERATION-UEFA
   attributes:
     name: Union of European Football Associations

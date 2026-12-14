@@ -40,6 +40,21 @@ records:
     url: https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/28/schedule?season=2027&seasontype=2
     captured_on: '2026-10-27'
 - type: Stadium
+  code: STADIUM-US-AZ-PHOENIX-PHOENIX_STREET_CIRCUIT
+  attributes:
+    name: Phoenix street circuit
+    url: https://en.wikipedia.org/wiki/Phoenix_street_circuit
+  references:
+    city: CITY-US-AZ-PHOENIX
+  source:
+    url: https://api.jolpi.ca/ergast/f1/circuits/phoenix.json
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1989 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Stadium
   code: STADIUM-US-AZ-TEMPE-MULLETT_ARENA
   attributes:
     name: Mullett Arena
@@ -94,6 +109,21 @@ records:
     url: https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/21/schedule?season=2026&seasontype=2
     captured_on: '2026-10-27'
 - type: Stadium
+  code: STADIUM-US-CA-LONG_BEACH-LONG_BEACH
+  attributes:
+    name: Long Beach
+    url: https://en.wikipedia.org/wiki/Long_Beach,_California
+  references:
+    city: CITY-US-CA-LONG_BEACH
+  source:
+    url: https://api.jolpi.ca/ergast/f1/circuits/long_beach.json
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1976 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Stadium
   code: STADIUM-US-CA-LOS_ANGELES-BMO_STADIUM
   attributes:
     name: BMO Stadium
@@ -129,6 +159,21 @@ records:
   source:
     url: https://statsapi.mlb.com/api/v1/teams?sportId=1&season=2026&hydrate=venue(location,fieldInfo)
     captured_on: '2026-10-27'
+- type: Stadium
+  code: STADIUM-US-CA-MORENO_VALLEY-RIVERSIDE_INTERNATIONAL_RACEWAY
+  attributes:
+    name: Riverside International Raceway
+    url: https://en.wikipedia.org/wiki/Riverside_International_Raceway
+  references:
+    city: CITY-US-CA-MORENO_VALLEY
+  source:
+    url: https://api.jolpi.ca/ergast/f1/circuits/riverside.json
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1960 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
 - type: Stadium
   code: STADIUM-US-CA-OAKLAND-OAKLAND_COLISEUM
   attributes:
@@ -258,6 +303,17 @@ records:
     url: https://www.sutterhealthpark.com/
     captured_on: '2026-10-27'
     note: MLB gives Sacramento as a postal locality; the venue identifies West Sacramento.
+- type: Stadium
+  code: STADIUM-US-CO-CENTENNIAL-CENTENNIAL_STADIUM
+  attributes:
+    name: Centennial Stadium
+  references:
+    city: CITY-US-CO-CENTENNIAL
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/usa.nwsl
+    captured_on: '2026-12-14'
+    note: Ground locality reviewed in sources/soccer_leagues/nwsl/venues.json; ESPN's
+      city fields are kept in the capture.
 - type: Stadium
   code: STADIUM-US-CO-COMMERCE_CITY-DICK_S_SPORTING_GOODS_PARK
   attributes:
@@ -438,6 +494,21 @@ records:
     url: https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/27/schedule?season=2027&seasontype=2
     captured_on: '2026-10-27'
 - type: Stadium
+  code: STADIUM-US-FL-SEBRING-SEBRING_INTERNATIONAL_RACEWAY
+  attributes:
+    name: Sebring International Raceway
+    url: https://en.wikipedia.org/wiki/Sebring_International_Raceway
+  references:
+    city: CITY-US-FL-SEBRING
+  source:
+    url: https://api.jolpi.ca/ergast/f1/circuits/sebring.json
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1959 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Stadium
   code: STADIUM-US-FL-ST_PETERSBURG-TROPICANA_FIELD
   attributes:
     name: Tropicana Field
@@ -584,6 +655,17 @@ records:
     url: https://statsapi.mlb.com/api/v1/teams?sportId=1&season=2026&hydrate=venue(location,fieldInfo)
     captured_on: '2026-10-27'
 - type: Stadium
+  code: STADIUM-US-IL-EVANSTON-MARTIN_STADIUM
+  attributes:
+    name: Northwestern Medicine Field at Martin Stadium
+  references:
+    city: CITY-US-IL-EVANSTON
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/usa.nwsl
+    captured_on: '2026-12-14'
+    note: Ground locality reviewed in sources/soccer_leagues/nwsl/venues.json; ESPN's
+      city fields are kept in the capture.
+- type: Stadium
   code: STADIUM-US-IN-INDIANAPOLIS-GAINBRIDGE_FIELDHOUSE
   attributes:
     name: Gainbridge Fieldhouse
@@ -625,6 +707,17 @@ records:
   source:
     url: https://site.api.espn.com/apis/site/v2/sports/soccer/usa.1/teams/193/schedule?season=2026
     captured_on: '2026-10-27'
+- type: Stadium
+  code: STADIUM-US-KY-LOUISVILLE-LYNN_FAMILY_STADIUM
+  attributes:
+    name: Lynn Family Stadium
+  references:
+    city: CITY-US-KY-LOUISVILLE
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/usa.nwsl
+    captured_on: '2026-12-14'
+    note: Ground locality reviewed in sources/soccer_leagues/nwsl/venues.json; ESPN's
+      city fields are kept in the capture.
 - type: Stadium
   code: STADIUM-US-LA-NEW_ORLEANS-CAESARS_SUPERDOME
   attributes:
@@ -716,6 +809,21 @@ records:
     url: https://statsapi.mlb.com/api/v1/teams?sportId=1&season=2026&hydrate=venue(location,fieldInfo)
     captured_on: '2026-10-27'
 - type: Stadium
+  code: STADIUM-US-MI-DETROIT-DETROIT_STREET_CIRCUIT
+  attributes:
+    name: Detroit Street Circuit
+    url: https://en.wikipedia.org/wiki/Detroit_street_circuit
+  references:
+    city: CITY-US-MI-DETROIT
+  source:
+    url: https://api.jolpi.ca/ergast/f1/circuits/detroit.json
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1982 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Stadium
   code: STADIUM-US-MI-DETROIT-FORD_FIELD
   attributes:
     name: Ford Field
@@ -806,6 +914,17 @@ records:
     url: https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/17/schedule?season=2026&seasontype=2
     captured_on: '2026-10-27'
 - type: Stadium
+  code: STADIUM-US-MO-KANSAS_CITY-CPKC_STADIUM
+  attributes:
+    name: CPKC Stadium
+  references:
+    city: CITY-US-MO-KANSAS_CITY
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/usa.nwsl
+    captured_on: '2026-12-14'
+    note: Ground locality reviewed in sources/soccer_leagues/nwsl/venues.json; ESPN's
+      city fields are kept in the capture.
+- type: Stadium
   code: STADIUM-US-MO-KANSAS_CITY-KAUFFMAN_STADIUM
   attributes:
     name: Kauffman Stadium
@@ -850,6 +969,17 @@ records:
   source:
     url: https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/14/schedule?season=2015&seasontype=2
     captured_on: '2026-12-11'
+- type: Stadium
+  code: STADIUM-US-NC-CARY-WAKEMED_SOCCER_PARK
+  attributes:
+    name: WakeMed Soccer Park
+  references:
+    city: CITY-US-NC-CARY
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/usa.nwsl
+    captured_on: '2026-12-14'
+    note: Ground locality reviewed in sources/soccer_leagues/nwsl/venues.json; ESPN's
+      city fields are kept in the capture.
 - type: Stadium
   code: STADIUM-US-NC-CHARLOTTE-BANK_OF_AMERICA_STADIUM
   attributes:
@@ -914,6 +1044,21 @@ records:
     url: https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/18/schedule?season=2026&seasontype=2
     captured_on: '2026-10-27'
 - type: Stadium
+  code: STADIUM-US-NV-LAS_VEGAS-LAS_VEGAS_STREET_CIRCUIT
+  attributes:
+    name: Las Vegas Street Circuit
+    url: https://en.wikipedia.org/wiki/Las_Vegas_Strip_Circuit
+  references:
+    city: CITY-US-NV-LAS_VEGAS
+  source:
+    url: https://api.jolpi.ca/ergast/f1/circuits/las_vegas.json
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1981 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Stadium
   code: STADIUM-US-NV-LAS_VEGAS-LAS_VEGAS_STRIP_STREET_CIRCUIT
   attributes:
     name: Las Vegas Strip Street Circuit
@@ -965,6 +1110,21 @@ records:
     url: https://statsapi.mlb.com/api/v1/schedule?sportId=1&season=2020&gameType=R&hydrate=venue(location)
     captured_on: '2026-12-11'
 - type: Stadium
+  code: STADIUM-US-NY-DIX-WATKINS_GLEN
+  attributes:
+    name: Watkins Glen
+    url: https://en.wikipedia.org/wiki/Watkins_Glen_International
+  references:
+    city: CITY-US-NY-DIX
+  source:
+    url: https://api.jolpi.ca/ergast/f1/circuits/watkins_glen.json
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1961 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Stadium
   code: STADIUM-US-NY-ELMONT-UBS_ARENA
   attributes:
     name: UBS Arena
@@ -991,6 +1151,17 @@ records:
   source:
     url: https://statsapi.mlb.com/api/v1/teams?sportId=1&season=2026&hydrate=venue(location,fieldInfo)
     captured_on: '2026-10-27'
+- type: Stadium
+  code: STADIUM-US-NY-NEW_YORK-ICAHN_STADIUM
+  attributes:
+    name: Icahn Stadium
+  references:
+    city: CITY-US-NY-NEW_YORK
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/usa.nwsl
+    captured_on: '2026-12-14'
+    note: Ground locality reviewed in sources/soccer_leagues/nwsl/venues.json; ESPN's
+      city fields are kept in the capture.
 - type: Stadium
   code: STADIUM-US-NY-NEW_YORK-MADISON_SQUARE_GARDEN
   attributes:
@@ -1203,6 +1374,17 @@ records:
     url: https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/teams/20/schedule?season=2027&seasontype=2
     captured_on: '2026-10-27'
 - type: Stadium
+  code: STADIUM-US-RI-PAWTUCKET-CENTREVILLE_BANK_STADIUM
+  attributes:
+    name: Centreville Bank Stadium
+  references:
+    city: CITY-US-RI-PAWTUCKET
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/usa.nwsl
+    captured_on: '2026-12-14'
+    note: Ground locality reviewed in sources/soccer_leagues/nwsl/venues.json; ESPN's
+      city fields are kept in the capture.
+- type: Stadium
   code: STADIUM-US-TN-MEMPHIS-FEDEXFORUM
   attributes:
     name: FedExForum
@@ -1319,6 +1501,21 @@ records:
     url: https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/11/schedule?season=2027&seasontype=2
     captured_on: '2026-10-27'
 - type: Stadium
+  code: STADIUM-US-TX-DALLAS-FAIR_PARK
+  attributes:
+    name: Fair Park
+    url: https://en.wikipedia.org/wiki/Fair_Park
+  references:
+    city: CITY-US-TX-DALLAS
+  source:
+    url: https://api.jolpi.ca/ergast/f1/circuits/dallas.json
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1984 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Stadium
   code: STADIUM-US-TX-FRISCO-TOYOTA_STADIUM
   attributes:
     name: Toyota Stadium
@@ -1428,6 +1625,17 @@ records:
   source:
     url: https://statsapi.mlb.com/api/v1/teams?sportId=1&season=2026&hydrate=venue(location,fieldInfo)
     captured_on: '2026-10-27'
+- type: Stadium
+  code: STADIUM-US-WA-SPOKANE-ONE_SPOKANE_STADIUM
+  attributes:
+    name: ONE Spokane Stadium
+  references:
+    city: CITY-US-WA-SPOKANE
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/usa.nwsl
+    captured_on: '2026-12-14'
+    note: Ground locality reviewed in sources/soccer_leagues/nwsl/venues.json; ESPN's
+      city fields are kept in the capture.
 - type: Stadium
   code: STADIUM-US-WI-GREEN_BAY-LAMBEAU_FIELD
   attributes:

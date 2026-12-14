@@ -4,6 +4,34 @@ namespace: MIC
 catalog: ALA
 records:
 - type: City
+  code: CITY-DE-BE-BERLIN
+  attributes:
+    name: Berlin
+  references:
+    state: STATE-DE-BE
+  source:
+    url: https://api.jolpi.ca/ergast/f1/circuits/avus.json
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1959 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: City
+  code: CITY-DE-BW-HOCKENHEIM
+  attributes:
+    name: Hockenheim
+  references:
+    state: STATE-DE-BW
+  source:
+    url: https://api.jolpi.ca/ergast/f1/circuits/hockenheimring.json
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1970 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: City
   code: CITY-DE-NW-DUSSELDORF
   attributes:
     name: Düsseldorf
@@ -38,6 +66,36 @@ records:
     note: Places for NHL 2026-27 venues outside the home-venue capture. Localities
       come from NHL landing records; subdivisions from ISO 3166-2.
     url: https://www.iso.org/obp/ui/#iso:code:3166:DE
+- type: State
+  code: STATE-DE-BE
+  attributes:
+    name: Berlin
+    abbreviation: BE
+  references:
+    country: COUNTRY-DE
+  source:
+    url: https://www.iso.org/obp/ui/#iso:code:3166:DE
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1959 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: State
+  code: STATE-DE-BW
+  attributes:
+    name: Baden-Württemberg
+    abbreviation: BW
+  references:
+    country: COUNTRY-DE
+  source:
+    url: https://www.iso.org/obp/ui/#iso:code:3166:DE
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1970 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
 - type: State
   code: STATE-DE-NW
   attributes:

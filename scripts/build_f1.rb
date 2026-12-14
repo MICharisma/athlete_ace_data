@@ -5,7 +5,7 @@ require_relative "lib/seed_catalog"
 
 # Builds Formula One manifests offline from sources/f1, one batch per captured season:
 #   registry.json           Jolpica-F1 all-time drivers and constructors (codes, name collisions)
-#   circuits.json           reviewed circuit countries, ISO 3166-2 subdivisions and city bindings
+#   circuits.json           reviewed circuit countries, ISO 3166-2 subdivisions, city bindings and sourced city corrections
 #   constructor_teams.json  reviewed constructor renames that continue one Team
 #   {season}/season.json    Jolpica-F1 season capture
 # Motorsport is one sport with each series as a League; F1 is the first. Every
@@ -100,7 +100,7 @@ class F1Builder
   end
 
   def check? = @check
-  attr_reader :circuits, :known, :registry
+  attr_reader :circuits, :known, :registry, :constructor_teams
 
   # One season's batch: yaml/f1/{season}/ and sources/f1/{season}/.
   class SeasonBuild
@@ -121,6 +121,7 @@ class F1Builder
     def_delegators :@builder, :record, :token, :player, :player_suffix, :team_code, :team_record, :circuits, :known
 
     def team(constructor_id) = team_code(constructor_id, @year)
+    def split_entries = @builder.constructor_teams.fetch("split_seasons", {})
     def campaign(constructor_id) = "#{@season}-TEAM-#{team(constructor_id).delete_prefix('MOT-F1-TEAM-')}"
     def game_code(round, session) = "#{@season}-ROUND_#{format('%02d', round)}-#{session.upcase}"
     def session_date(race, session) = session == "sprint" ? race.fetch("sprint").fetch("date") : race.fetch("date")
@@ -174,6 +175,10 @@ class F1Builder
         if city
           raise "Reviewed city #{city} is not in the catalog" unless known[city] == "City"
           raise "#{city} is not in #{state}" unless city.start_with?("CITY-#{country}-#{review.fetch('subdivision')}-")
+        elsif (correction = review["city"]) # Jolpica's locality is a region or the wrong place; the review names the municipality.
+          city = "CITY-#{country}-#{review.fetch('subdivision')}-#{token(correction.fetch('name'))}"
+          add_new(records, record("City", city, { "name" => correction.fetch("name") }, { "state" => state },
+            source: { "url" => correction.fetch("source"), "note" => "Jolpica gives the locality as #{circuit.fetch('locality')}; revision #{correction.fetch('revision')}." }))
         else
           city = "CITY-#{country}-#{review.fetch('subdivision')}-#{token(circuit.fetch('locality'))}"
           add_new(records, record("City", city, { "name" => circuit.fetch("locality") }, { "state" => state }, source: circuit_source))
@@ -190,13 +195,21 @@ class F1Builder
       drivers = @capture.fetch("drivers").to_h { [ it.fetch("driver_id"), it ] }
       entrants = @results.map { it.fetch("driver_id") }.uniq.sort
       records = []
-      constructors = @capture.fetch("constructors")
-      shared = constructors.group_by { team(it.fetch("constructor_id")) }.select { |_, list| list.size > 1 }
-      raise "#{@year}: one Team for several constructors: #{shared.transform_values { |list| list.map { it.fetch('constructor_id') } }}" if shared.any?
-      constructors.each do |constructor|
-        id = constructor.fetch("constructor_id")
-        records << team_record(team(id))
-        records << record("Campaign", campaign(id), { "display_name" => constructor.fetch("name") }, { "team" => team(id), "season" => @season }, source: @source)
+      # A Team has one Campaign a season. A team renamed mid-season under a new
+      # constructor ID needs a reviewed split entry; its Campaign lists both entries.
+      placings = (@capture.dig("constructor_standings", "rows") if @capture.fetch("complete")).to_a.to_h { [ it.fetch("constructor_id"), it.fetch("position") ] }
+      @capture.fetch("constructors").group_by { team(it.fetch("constructor_id")) }.each do |team_code, list|
+        records << team_record(team_code)
+        attributes = { "display_name" => list.first.fetch("name") }
+        if list.size > 1
+          split = split_entries.dig(@year, team_code) or raise "#{@year}: one Team for several constructors: #{team_code} #{list.map { it.fetch('constructor_id') }}"
+          attributes = { "display_name" => split.fetch("display_name"), "details" => { "championship_entries" => list.map do |constructor|
+            id = constructor.fetch("constructor_id")
+            rounds = @results.select { it.fetch("constructor_id") == id }.map { it.fetch("round") }.uniq.sort
+            { "constructor" => constructor.fetch("name"), "jolpica_id" => id, "rounds" => "#{rounds.first}-#{rounds.last}", "placing" => placings[id] }.compact
+          end, "note" => split.fetch("note") } }
+        end
+        records << record("Campaign", campaign(list.first.fetch("constructor_id")), attributes, { "team" => team_code, "season" => @season }, source: @source)
       end
       entrants.each do |driver_id|
         driver = drivers.fetch(driver_id)
@@ -253,9 +266,10 @@ class F1Builder
       records << record("Contest", @championship, { "name" => "#{@year} FIA Formula One World Championship", "kind" => "championship",
         "begin_date" => calendar.first.fetch("date"), "end_date" => calendar.last.fetch("date") }, { "context" => LEAGUE, "season" => @season }, source: @source)
       placings = (@capture.dig("constructor_standings", "rows") if @capture.fetch("complete")).to_a.to_h { [ it.fetch("constructor_id"), it.fetch("position") ] }
-      @capture.fetch("constructors").each do |constructor|
-        id = constructor.fetch("constructor_id")
-        attributes = placings[id] ? { "placing" => placings[id] } : {}
+      @capture.fetch("constructors").group_by { team(it.fetch("constructor_id")) }.each_value do |list|
+        id = list.first.fetch("constructor_id")
+        # A split team's entries were classified separately; their placings are in the Campaign's details.
+        attributes = list.one? && placings[id] ? { "placing" => placings[id] } : {}
         records << record("Contestant", "#{@championship}-TEAM-#{team(id).delete_prefix('MOT-F1-TEAM-')}", attributes, { "contest" => @championship, "campaign" => campaign(id) })
       end
       results = @results.group_by { [ it.fetch("round"), it.fetch("session") ] }

@@ -1,0 +1,63 @@
+---
+format: micharisma-seeds/v1
+namespace: MIC
+catalog: ALA
+records:
+- type: Player
+  code: SOC-NWSL-PLAYER-YAMAMOTO_YUZUKI
+  aliases:
+  - SOC-ESPN-PLAYER_344279
+  attributes:
+    first_name: Yuzuki
+    last_name: Yamamoto
+    birthdate: '2002-09-01'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://sports.core.api.espn.com/v2/sports/soccer/leagues/usa.nwsl/athletes/344279
+    captured_on: '2026-12-14'
+    note: Every player who started or came on as a substitute in at least one 2026
+      regular-season match for the club, from ESPN's lineups for all 240 matches.
+      Players who moved clubs during the season are listed by each club they played
+      for. Unused substitutes and players who never got into a match are absent; playoff
+      matches are not counted.
+- type: Player
+  code: SOC-NWSL-PLAYER-YATES_SUMMER
+  aliases:
+  - SOC-ESPN-PLAYER_277937
+  attributes:
+    first_name: Summer
+    last_name: Yates
+    birthdate: '2000-06-17'
+    photo_urls:
+    - https://a.espncdn.com/i/headshots/soccer/players/full/277937.png
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://sports.core.api.espn.com/v2/sports/soccer/leagues/usa.nwsl/athletes/277937
+    captured_on: '2026-12-14'
+    note: Every player who started or came on as a substitute in at least one 2026
+      regular-season match for the club, from ESPN's lineups for all 240 matches.
+      Players who moved clubs during the season are listed by each club they played
+      for. Unused substitutes and players who never got into a match are absent; playoff
+      matches are not counted.
+- type: Player
+  code: SOC-NWSL-PLAYER-YOUNCE_IVY
+  aliases:
+  - SOC-ESPN-PLAYER_376540
+  attributes:
+    first_name: Ivy
+    last_name: Younce
+    birthdate: '2003-05-07'
+    photo_urls:
+    - https://a.espncdn.com/i/headshots/soccer/players/full/376540.png
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://sports.core.api.espn.com/v2/sports/soccer/leagues/usa.nwsl/athletes/376540
+    captured_on: '2026-12-14'
+    note: Every player who started or came on as a substitute in at least one 2026
+      regular-season match for the club, from ESPN's lineups for all 240 matches.
+      Players who moved clubs during the season are listed by each club they played
+      for. Unused substitutes and players who never got into a match are absent; playoff
+      matches are not counted.

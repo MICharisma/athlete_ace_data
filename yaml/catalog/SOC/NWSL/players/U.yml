@@ -1,0 +1,25 @@
+---
+format: micharisma-seeds/v1
+namespace: MIC
+catalog: ALA
+records:
+- type: Player
+  code: SOC-NWSL-PLAYER-ULLMARK_LINDA
+  aliases:
+  - SOC-ESPN-PLAYER_391215
+  attributes:
+    first_name: Linda
+    last_name: Ullmark
+    birthdate: '2006-04-21'
+    photo_urls:
+    - https://a.espncdn.com/i/headshots/soccer/players/full/391215.png
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://sports.core.api.espn.com/v2/sports/soccer/leagues/usa.nwsl/athletes/391215
+    captured_on: '2026-12-14'
+    note: Every player who started or came on as a substitute in at least one 2026
+      regular-season match for the club, from ESPN's lineups for all 240 matches.
+      Players who moved clubs during the season are listed by each club they played
+      for. Unused substitutes and players who never got into a match are absent; playoff
+      matches are not counted.

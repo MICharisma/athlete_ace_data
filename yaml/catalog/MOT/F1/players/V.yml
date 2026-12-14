@@ -4,6 +4,150 @@ namespace: MIC
 catalog: ALA
 records:
 - type: Player
+  code: MOT-F1-PLAYER-VACCARELLA_NINO
+  aliases:
+  - MOT-JOLPICA-DRIVER_VACCARELLA
+  attributes:
+    first_name: Nino
+    last_name: Vaccarella
+    birthdate: '1933-03-04'
+  references:
+    sport: SPORT-MOT
+  source:
+    url: https://api.jolpi.ca/ergast/f1/1961.json
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1961 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Player
+  code: MOT-F1-PLAYER-VANDOORNE_STOFFEL
+  aliases:
+  - MOT-JOLPICA-DRIVER_VANDOORNE
+  attributes:
+    first_name: Stoffel
+    last_name: Vandoorne
+    birthdate: '1992-03-26'
+  references:
+    sport: SPORT-MOT
+  source:
+    url: https://api.jolpi.ca/ergast/f1/2016.json
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 2016 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Player
+  code: MOT-F1-PLAYER-VAN_DER_GARDE_GIEDO
+  aliases:
+  - MOT-JOLPICA-DRIVER_GARDE
+  attributes:
+    first_name: Giedo
+    last_name: van der Garde
+    birthdate: '1985-04-25'
+  references:
+    sport: SPORT-MOT
+  source:
+    url: https://api.jolpi.ca/ergast/f1/2013.json
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 2013 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Player
+  code: MOT-F1-PLAYER-VAN_DER_LOF_DRIES
+  aliases:
+  - MOT-JOLPICA-DRIVER_LOF
+  attributes:
+    first_name: Dries
+    last_name: van der Lof
+    birthdate: '1919-08-23'
+  references:
+    sport: SPORT-MOT
+  source:
+    url: https://api.jolpi.ca/ergast/f1/1952.json
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1952 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Player
+  code: MOT-F1-PLAYER-VAN_DER_VYVER_SYD
+  aliases:
+  - MOT-JOLPICA-DRIVER_VYVER
+  attributes:
+    first_name: Syd
+    last_name: van der Vyver
+    birthdate: '1920-06-01'
+  references:
+    sport: SPORT-MOT
+  source:
+    url: https://api.jolpi.ca/ergast/f1/1962.json
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1962 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Player
+  code: MOT-F1-PLAYER-VAN_DE_POELE_ERIC
+  aliases:
+  - MOT-JOLPICA-DRIVER_POELE
+  attributes:
+    first_name: Eric
+    last_name: van de Poele
+    birthdate: '1961-09-30'
+  references:
+    sport: SPORT-MOT
+  source:
+    url: https://api.jolpi.ca/ergast/f1/1991.json
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1991 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Player
+  code: MOT-F1-PLAYER-VAN_LENNEP_GIJS
+  aliases:
+  - MOT-JOLPICA-DRIVER_LENNEP
+  attributes:
+    first_name: Gijs
+    last_name: van Lennep
+    birthdate: '1942-03-16'
+  references:
+    sport: SPORT-MOT
+  source:
+    url: https://api.jolpi.ca/ergast/f1/1971.json
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1971 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Player
+  code: MOT-F1-PLAYER-VAN_ROOYEN_BASIL
+  aliases:
+  - MOT-JOLPICA-DRIVER_ROOYEN
+  attributes:
+    first_name: Basil
+    last_name: van Rooyen
+    birthdate: '1939-04-19'
+  references:
+    sport: SPORT-MOT
+  source:
+    url: https://api.jolpi.ca/ergast/f1/1968.json
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1968 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Player
   code: MOT-F1-PLAYER-VEITH_BOB
   aliases:
   - MOT-JOLPICA-DRIVER_VEITH
@@ -14,9 +158,45 @@ records:
   references:
     sport: SPORT-MOT
   source:
-    url: https://api.jolpi.ca/ergast/f1/1958.json
-    captured_on: '2026-12-13'
-    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1958 season,
+    url: https://api.jolpi.ca/ergast/f1/1956.json
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1956 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Player
+  code: MOT-F1-PLAYER-VERGNE_JEAN_ERIC
+  aliases:
+  - MOT-JOLPICA-DRIVER_VERGNE
+  attributes:
+    first_name: Jean-Éric
+    last_name: Vergne
+    birthdate: '1990-04-25'
+  references:
+    sport: SPORT-MOT
+  source:
+    url: https://api.jolpi.ca/ergast/f1/2012.json
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 2012 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Player
+  code: MOT-F1-PLAYER-VERSTAPPEN_JOS
+  aliases:
+  - MOT-JOLPICA-DRIVER_VERSTAPPEN
+  attributes:
+    first_name: Jos
+    last_name: Verstappen
+    birthdate: '1972-03-04'
+  references:
+    sport: SPORT-MOT
+  source:
+    url: https://api.jolpi.ca/ergast/f1/1994.json
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1994 season,
       with every published race and sprint result and the latest standings as of the
       capture date. The driver table includes drivers who entered but never started;
       only drivers with results are race entrants. Races after the capture date have
@@ -32,12 +212,157 @@ records:
   references:
     sport: SPORT-MOT
   source:
-    url: https://api.jolpi.ca/ergast/f1/2026.json
-    captured_on: '2026-11-13'
-    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 2026 season,
-      with every published race and sprint result as of the capture date. The driver
-      table includes practice and reserve drivers; only drivers with race or sprint
-      results are race entrants. Races after the capture date have no results.
+    url: https://api.jolpi.ca/ergast/f1/2015.json
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 2015 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Player
+  code: MOT-F1-PLAYER-VETTEL_SEBASTIAN
+  aliases:
+  - MOT-JOLPICA-DRIVER_VETTEL
+  attributes:
+    first_name: Sebastian
+    last_name: Vettel
+    birthdate: '1987-07-03'
+  references:
+    sport: SPORT-MOT
+  source:
+    url: https://api.jolpi.ca/ergast/f1/2007.json
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 2007 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Player
+  code: MOT-F1-PLAYER-VILLENEUVE_GILLES
+  aliases:
+  - MOT-JOLPICA-DRIVER_GILLES_VILLENEUVE
+  attributes:
+    first_name: Gilles
+    last_name: Villeneuve
+    birthdate: '1950-01-18'
+  references:
+    sport: SPORT-MOT
+  source:
+    url: https://api.jolpi.ca/ergast/f1/1977.json
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1977 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Player
+  code: MOT-F1-PLAYER-VILLENEUVE_JACQUES
+  aliases:
+  - MOT-JOLPICA-DRIVER_VILLENEUVE
+  attributes:
+    first_name: Jacques
+    last_name: Villeneuve
+    birthdate: '1971-04-09'
+  references:
+    sport: SPORT-MOT
+  source:
+    url: https://api.jolpi.ca/ergast/f1/1996.json
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1996 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Player
+  code: MOT-F1-PLAYER-VILLORESI_LUIGI
+  aliases:
+  - MOT-JOLPICA-DRIVER_VILLORESI
+  attributes:
+    first_name: Luigi
+    last_name: Villoresi
+    birthdate: '1909-05-16'
+  references:
+    sport: SPORT-MOT
+  source:
+    url: https://api.jolpi.ca/ergast/f1/1950.json
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1950 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Player
+  code: MOT-F1-PLAYER-VOLONTERIO_OTTORINO
+  aliases:
+  - MOT-JOLPICA-DRIVER_VOLONTERIO
+  attributes:
+    first_name: Ottorino
+    last_name: Volonterio
+    birthdate: '1917-12-07'
+  references:
+    sport: SPORT-MOT
+  source:
+    url: https://api.jolpi.ca/ergast/f1/1954.json
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1954 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Player
+  code: MOT-F1-PLAYER-VONLANTHEN_JO
+  aliases:
+  - MOT-JOLPICA-DRIVER_VONLANTHEN
+  attributes:
+    first_name: Jo
+    last_name: Vonlanthen
+    birthdate: '1942-05-31'
+  references:
+    sport: SPORT-MOT
+  source:
+    url: https://api.jolpi.ca/ergast/f1/1975.json
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1975 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Player
+  code: MOT-F1-PLAYER-VON_OPEL_RIKKY
+  aliases:
+  - MOT-JOLPICA-DRIVER_OPEL
+  attributes:
+    first_name: Rikky
+    last_name: von Opel
+    birthdate: '1947-10-14'
+  references:
+    sport: SPORT-MOT
+  source:
+    url: https://api.jolpi.ca/ergast/f1/1973.json
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1973 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Player
+  code: MOT-F1-PLAYER-VON_STUCK_HANS
+  aliases:
+  - MOT-JOLPICA-DRIVER_HANS_STUCK
+  attributes:
+    first_name: Hans
+    last_name: von Stuck
+    birthdate: '1900-12-27'
+  references:
+    sport: SPORT-MOT
+  source:
+    url: https://api.jolpi.ca/ergast/f1/1952.json
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1952 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
 - type: Player
   code: MOT-F1-PLAYER-VON_TRIPS_WOLFGANG
   aliases:
@@ -49,9 +374,27 @@ records:
   references:
     sport: SPORT-MOT
   source:
-    url: https://api.jolpi.ca/ergast/f1/1958.json
-    captured_on: '2026-12-13'
-    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1958 season,
+    url: https://api.jolpi.ca/ergast/f1/1956.json
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1956 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Player
+  code: MOT-F1-PLAYER-VUKOVICH_BILL
+  aliases:
+  - MOT-JOLPICA-DRIVER_VUKOVICH
+  attributes:
+    first_name: Bill
+    last_name: Vukovich
+    birthdate: '1918-12-13'
+  references:
+    sport: SPORT-MOT
+  source:
+    url: https://api.jolpi.ca/ergast/f1/1951.json
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1951 season,
       with every published race and sprint result and the latest standings as of the
       capture date. The driver table includes drivers who entered but never started;
       only drivers with results are race entrants. Races after the capture date have

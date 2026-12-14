@@ -1,0 +1,19 @@
+---
+format: micharisma-seeds/v1
+namespace: MIC
+catalog: ALA
+records:
+- type: League
+  code: SOC-LEAGUE-WORLD_CUP
+  attributes:
+    name: FIFA World Cup
+    abbreviation: World Cup
+    url: https://www.fifa.com/en/tournaments/mens/worldcup
+    year_of_origin: 1930
+  references:
+    sport: SPORT-SOC
+    jurisdiction: FEDERATION-FIFA
+  source:
+    url: https://www.fifa.com/en/tournaments/mens/worldcup
+    note: ESPN's FIFA World Cup data with reviewed identities in sources/world_cup.
+    captured_on: '2026-12-14'

@@ -1,0 +1,24 @@
+---
+format: micharisma-seeds/v1
+namespace: MIC
+catalog: ALA
+records:
+- type: Season
+  code: SOC-NWSL-SEASON_2026
+  attributes:
+    label: '2026'
+    start_date: '2026-03-13'
+    end_date: '2026-11-01'
+    playoff_start_date: '2026-11-06'
+    playoff_end_date: '2026-11-21'
+  references:
+    league: SOC-LEAGUE-NWSL
+    year: YEAR-2026
+    champion: SOC-CLUB-ESPN_20907
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/usa.nwsl
+    captured_on: '2026-12-14'
+    note: First and last league matches (local dates) in the clubs' ESPN season schedules.
+      Playoff dates are the first and last playoff matches; the champion won ESPN's
+      final (event 401934232), matching Wikipedia's https://en.wikipedia.org/wiki/NWSL_Championship
+      (revision 1387097739).

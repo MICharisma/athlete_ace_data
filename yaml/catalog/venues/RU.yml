@@ -1,0 +1,20 @@
+---
+format: micharisma-seeds/v1
+namespace: MIC
+catalog: ALA
+records:
+- type: Stadium
+  code: STADIUM-RU-KDA-SOCHI-SOCHI_AUTODROM
+  attributes:
+    name: Sochi Autodrom
+    url: https://en.wikipedia.org/wiki/Sochi_Autodrom
+  references:
+    city: CITY-RU-KDA-SOCHI
+  source:
+    url: https://api.jolpi.ca/ergast/f1/circuits/sochi.json
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 2014 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.

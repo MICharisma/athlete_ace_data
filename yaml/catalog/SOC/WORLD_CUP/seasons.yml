@@ -1,0 +1,315 @@
+---
+format: micharisma-seeds/v1
+namespace: MIC
+catalog: ALA
+records:
+- type: Season
+  code: SOC-WORLD_CUP-SEASON_1930
+  attributes:
+    label: '1930'
+  references:
+    league: SOC-LEAGUE-WORLD_CUP
+    year: YEAR-1930
+    champion: SOC-FIFA_MEN-TEAM-URU
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/scoreboard?dates=1930
+    note: 'Champion: winner of ESPN''s final (event 197182, 1930-07-30), matching
+      Wikipedia''s list of finals (revision 1378907506).'
+    captured_on: '2026-12-14'
+- type: Season
+  code: SOC-WORLD_CUP-SEASON_1934
+  attributes:
+    label: '1934'
+  references:
+    league: SOC-LEAGUE-WORLD_CUP
+    year: YEAR-1934
+    champion: SOC-FIFA_MEN-TEAM-ITA
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/scoreboard?dates=1934
+    note: 'Champion: winner of ESPN''s final (event 197554, 1934-06-10), matching
+      Wikipedia''s list of finals (revision 1378907506).'
+    captured_on: '2026-12-14'
+- type: Season
+  code: SOC-WORLD_CUP-SEASON_1938
+  attributes:
+    label: '1938'
+  references:
+    league: SOC-LEAGUE-WORLD_CUP
+    year: YEAR-1938
+    champion: SOC-FIFA_MEN-TEAM-ITA
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/scoreboard?dates=1938
+    note: 'Champion: winner of ESPN''s final (event 197524, 1938-06-19), matching
+      Wikipedia''s list of finals (revision 1378907506).'
+    captured_on: '2026-12-14'
+- type: Season
+  code: SOC-WORLD_CUP-SEASON_1950
+  attributes:
+    label: '1950'
+    comments:
+    - 'No final: Uruguay won the final round, decided by their 2–1 win over Brazil
+      on 16 July 1950.'
+  references:
+    league: SOC-LEAGUE-WORLD_CUP
+    year: YEAR-1950
+    champion: SOC-FIFA_MEN-TEAM-URU
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/scoreboard?dates=1950
+    note: Champion from Wikipedia's list of finals (revision 1378907506); ESPN lists
+      the 1950 final round without a final.
+    captured_on: '2026-12-14'
+- type: Season
+  code: SOC-WORLD_CUP-SEASON_1954
+  attributes:
+    label: '1954'
+    comments:
+    - 'Won as West Germany (ESPN: Germany FR), whose record FIFA counts as Germany''s.'
+  references:
+    league: SOC-LEAGUE-WORLD_CUP
+    year: YEAR-1954
+    champion: SOC-FIFA_MEN-TEAM-GER
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/scoreboard?dates=1954
+    note: 'Champion: winner of ESPN''s final (event 197604, 1954-07-04), matching
+      Wikipedia''s list of finals (revision 1378907506).'
+    captured_on: '2026-12-14'
+- type: Season
+  code: SOC-WORLD_CUP-SEASON_1958
+  attributes:
+    label: '1958'
+  references:
+    league: SOC-LEAGUE-WORLD_CUP
+    year: YEAR-1958
+    champion: SOC-FIFA_MEN-TEAM-BRA
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/scoreboard?dates=1958
+    note: 'Champion: winner of ESPN''s final (event 197639, 1958-06-29), matching
+      Wikipedia''s list of finals (revision 1378907506).'
+    captured_on: '2026-12-14'
+- type: Season
+  code: SOC-WORLD_CUP-SEASON_1962
+  attributes:
+    label: '1962'
+  references:
+    league: SOC-LEAGUE-WORLD_CUP
+    year: YEAR-1962
+    champion: SOC-FIFA_MEN-TEAM-BRA
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/scoreboard?dates=1962
+    note: 'Champion: winner of ESPN''s final (event 197730, 1962-06-17), matching
+      Wikipedia''s list of finals (revision 1378907506).'
+    captured_on: '2026-12-14'
+- type: Season
+  code: SOC-WORLD_CUP-SEASON_1966
+  attributes:
+    label: '1966'
+  references:
+    league: SOC-LEAGUE-WORLD_CUP
+    year: YEAR-1966
+    champion: SOC-FIFA_MEN-TEAM-ENG
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/scoreboard?dates=1966
+    note: 'Champion: winner of ESPN''s final (event 197756, 1966-07-30), matching
+      Wikipedia''s list of finals (revision 1378907506).'
+    captured_on: '2026-12-14'
+- type: Season
+  code: SOC-WORLD_CUP-SEASON_1970
+  attributes:
+    label: '1970'
+  references:
+    league: SOC-LEAGUE-WORLD_CUP
+    year: YEAR-1970
+    champion: SOC-FIFA_MEN-TEAM-BRA
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/scoreboard?dates=1970
+    note: 'Champion: winner of ESPN''s final (event 197794, 1970-06-21), matching
+      Wikipedia''s list of finals (revision 1378907506).'
+    captured_on: '2026-12-14'
+- type: Season
+  code: SOC-WORLD_CUP-SEASON_1974
+  attributes:
+    label: '1974'
+    comments:
+    - 'Won as West Germany (ESPN: Germany FR), whose record FIFA counts as Germany''s.'
+  references:
+    league: SOC-LEAGUE-WORLD_CUP
+    year: YEAR-1974
+    champion: SOC-FIFA_MEN-TEAM-GER
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/scoreboard?dates=1974
+    note: 'Champion: winner of ESPN''s final (event 197832, 1974-07-07), matching
+      Wikipedia''s list of finals (revision 1378907506).'
+    captured_on: '2026-12-14'
+- type: Season
+  code: SOC-WORLD_CUP-SEASON_1978
+  attributes:
+    label: '1978'
+  references:
+    league: SOC-LEAGUE-WORLD_CUP
+    year: YEAR-1978
+    champion: SOC-FIFA_MEN-TEAM-ARG
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/scoreboard?dates=1978
+    note: 'Champion: winner of ESPN''s final (event 197870, 1978-06-25), matching
+      Wikipedia''s list of finals (revision 1378907506).'
+    captured_on: '2026-12-14'
+- type: Season
+  code: SOC-WORLD_CUP-SEASON_1982
+  attributes:
+    label: '1982'
+  references:
+    league: SOC-LEAGUE-WORLD_CUP
+    year: YEAR-1982
+    champion: SOC-FIFA_MEN-TEAM-ITA
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/scoreboard?dates=1982
+    note: 'Champion: winner of ESPN''s final (event 197922, 1982-07-11), matching
+      Wikipedia''s list of finals (revision 1378907506).'
+    captured_on: '2026-12-14'
+- type: Season
+  code: SOC-WORLD_CUP-SEASON_1986
+  attributes:
+    label: '1986'
+  references:
+    league: SOC-LEAGUE-WORLD_CUP
+    year: YEAR-1986
+    champion: SOC-FIFA_MEN-TEAM-ARG
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/scoreboard?dates=1986
+    note: 'Champion: winner of ESPN''s final (event 197974, 1986-06-29), matching
+      Wikipedia''s list of finals (revision 1378907506).'
+    captured_on: '2026-12-14'
+- type: Season
+  code: SOC-WORLD_CUP-SEASON_1990
+  attributes:
+    label: '1990'
+    comments:
+    - 'Won as West Germany (ESPN: Germany FR), whose record FIFA counts as Germany''s.'
+  references:
+    league: SOC-LEAGUE-WORLD_CUP
+    year: YEAR-1990
+    champion: SOC-FIFA_MEN-TEAM-GER
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/scoreboard?dates=1990
+    note: 'Champion: winner of ESPN''s final (event 198023, 1990-07-08), matching
+      Wikipedia''s list of finals (revision 1378907506).'
+    captured_on: '2026-12-14'
+- type: Season
+  code: SOC-WORLD_CUP-SEASON_1994
+  attributes:
+    label: '1994'
+  references:
+    league: SOC-LEAGUE-WORLD_CUP
+    year: YEAR-1994
+    champion: SOC-FIFA_MEN-TEAM-BRA
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/scoreboard?dates=1994
+    note: 'Champion: winner of ESPN''s final (event 198077, 1994-07-17), matching
+      Wikipedia''s list of finals (revision 1378907506).'
+    captured_on: '2026-12-14'
+- type: Season
+  code: SOC-WORLD_CUP-SEASON_1998
+  attributes:
+    label: '1998'
+  references:
+    league: SOC-LEAGUE-WORLD_CUP
+    year: YEAR-1998
+    champion: SOC-FIFA_MEN-TEAM-FRA
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/scoreboard?dates=1998
+    note: 'Champion: winner of ESPN''s final (event 198155, 1998-07-12), matching
+      Wikipedia''s list of finals (revision 1378907506).'
+    captured_on: '2026-12-14'
+- type: Season
+  code: SOC-WORLD_CUP-SEASON_2002
+  attributes:
+    label: '2002'
+  references:
+    league: SOC-LEAGUE-WORLD_CUP
+    year: YEAR-2002
+    champion: SOC-FIFA_MEN-TEAM-BRA
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/scoreboard?dates=2002
+    note: 'Champion: winner of ESPN''s final (event 48871, 2002-06-30), matching Wikipedia''s
+      list of finals (revision 1378907506).'
+    captured_on: '2026-12-14'
+- type: Season
+  code: SOC-WORLD_CUP-SEASON_2006
+  attributes:
+    label: '2006'
+  references:
+    league: SOC-LEAGUE-WORLD_CUP
+    year: YEAR-2006
+    champion: SOC-FIFA_MEN-TEAM-ITA
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/scoreboard?dates=2006
+    note: 'Champion: winner of ESPN''s final (event 191983, 2006-07-09), matching
+      Wikipedia''s list of finals (revision 1378907506).'
+    captured_on: '2026-12-14'
+- type: Season
+  code: SOC-WORLD_CUP-SEASON_2010
+  attributes:
+    label: '2010'
+  references:
+    league: SOC-LEAGUE-WORLD_CUP
+    year: YEAR-2010
+    champion: SOC-FIFA_MEN-TEAM-ESP
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/scoreboard?dates=2010
+    note: 'Champion: winner of ESPN''s final (event 264123, 2010-07-11), matching
+      Wikipedia''s list of finals (revision 1378907506).'
+    captured_on: '2026-12-14'
+- type: Season
+  code: SOC-WORLD_CUP-SEASON_2014
+  attributes:
+    label: '2014'
+  references:
+    league: SOC-LEAGUE-WORLD_CUP
+    year: YEAR-2014
+    champion: SOC-FIFA_MEN-TEAM-GER
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/scoreboard?dates=2014
+    note: 'Champion: winner of ESPN''s final (event 383239, 2014-07-13), matching
+      Wikipedia''s list of finals (revision 1378907506).'
+    captured_on: '2026-12-14'
+- type: Season
+  code: SOC-WORLD_CUP-SEASON_2018
+  attributes:
+    label: '2018'
+  references:
+    league: SOC-LEAGUE-WORLD_CUP
+    year: YEAR-2018
+    champion: SOC-FIFA_MEN-TEAM-FRA
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/scoreboard?dates=2018
+    note: 'Champion: winner of ESPN''s final (event 498139, 2018-07-15), matching
+      Wikipedia''s list of finals (revision 1378907506).'
+    captured_on: '2026-12-14'
+- type: Season
+  code: SOC-WORLD_CUP-SEASON_2022
+  attributes:
+    label: '2022'
+  references:
+    league: SOC-LEAGUE-WORLD_CUP
+    year: YEAR-2022
+    champion: SOC-FIFA_MEN-TEAM-ARG
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/scoreboard?dates=2022
+    note: 'Champion: winner of ESPN''s final (event 633850, 2022-12-18), matching
+      Wikipedia''s list of finals (revision 1378907506).'
+    captured_on: '2026-12-14'
+- type: Season
+  code: SOC-WORLD_CUP-SEASON_2026
+  attributes:
+    label: '2026'
+    start_date: '2026-06-11'
+    end_date: '2026-07-19'
+  references:
+    league: SOC-LEAGUE-WORLD_CUP
+    year: YEAR-2026
+    champion: SOC-FIFA_MEN-TEAM-ESP
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/scoreboard?dates=20260719
+    note: 'Champion: winner of ESPN''s final (event 760517, 2026-07-19), matching
+      Wikipedia''s list of finals (revision 1378907506).'
+    captured_on: '2026-12-14'

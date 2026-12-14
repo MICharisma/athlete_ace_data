@@ -1,0 +1,741 @@
+---
+format: micharisma-seeds/v1
+namespace: MIC
+catalog: ALA
+records:
+- type: Team
+  code: SOC-FIFA_MEN-TEAM-ALG
+  aliases:
+  - SOC-ESPN-TEAM_624
+  attributes:
+    territory: Algeria
+    abbreviation: ALG
+  references:
+    league: SOC-LEAGUE-FIFA_MEN
+    represented_country: COUNTRY-DZ
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/624
+    note: Name and FIFA code as ESPN gives them; the represented country is reviewed
+      in sources/world_cup/teams.json.
+    captured_on: '2026-12-14'
+- type: Team
+  code: SOC-FIFA_MEN-TEAM-ARG
+  aliases:
+  - SOC-ESPN-TEAM_202
+  attributes:
+    territory: Argentina
+    abbreviation: ARG
+  references:
+    league: SOC-LEAGUE-FIFA_MEN
+    represented_country: COUNTRY-AR
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/202
+    note: Name and FIFA code as ESPN gives them; the represented country is reviewed
+      in sources/world_cup/teams.json.
+    captured_on: '2026-12-14'
+- type: Team
+  code: SOC-FIFA_MEN-TEAM-AUS
+  aliases:
+  - SOC-ESPN-TEAM_628
+  attributes:
+    territory: Australia
+    abbreviation: AUS
+  references:
+    league: SOC-LEAGUE-FIFA_MEN
+    represented_country: COUNTRY-AU
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/628
+    note: Name and FIFA code as ESPN gives them; the represented country is reviewed
+      in sources/world_cup/teams.json.
+    captured_on: '2026-12-14'
+- type: Team
+  code: SOC-FIFA_MEN-TEAM-AUT
+  aliases:
+  - SOC-ESPN-TEAM_474
+  attributes:
+    territory: Austria
+    abbreviation: AUT
+  references:
+    league: SOC-LEAGUE-FIFA_MEN
+    represented_country: COUNTRY-AT
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/474
+    note: Name and FIFA code as ESPN gives them; the represented country is reviewed
+      in sources/world_cup/teams.json.
+    captured_on: '2026-12-14'
+- type: Team
+  code: SOC-FIFA_MEN-TEAM-BEL
+  aliases:
+  - SOC-ESPN-TEAM_459
+  attributes:
+    territory: Belgium
+    abbreviation: BEL
+  references:
+    league: SOC-LEAGUE-FIFA_MEN
+    represented_country: COUNTRY-BE
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/459
+    note: Name and FIFA code as ESPN gives them; the represented country is reviewed
+      in sources/world_cup/teams.json.
+    captured_on: '2026-12-14'
+- type: Team
+  code: SOC-FIFA_MEN-TEAM-BIH
+  aliases:
+  - SOC-ESPN-TEAM_452
+  attributes:
+    territory: Bosnia-Herzegovina
+    abbreviation: BIH
+  references:
+    league: SOC-LEAGUE-FIFA_MEN
+    represented_country: COUNTRY-BA
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/452
+    note: Name and FIFA code as ESPN gives them; the represented country is reviewed
+      in sources/world_cup/teams.json.
+    captured_on: '2026-12-14'
+- type: Team
+  code: SOC-FIFA_MEN-TEAM-BRA
+  aliases:
+  - SOC-ESPN-TEAM_205
+  attributes:
+    territory: Brazil
+    abbreviation: BRA
+  references:
+    league: SOC-LEAGUE-FIFA_MEN
+    represented_country: COUNTRY-BR
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/205
+    note: Name and FIFA code as ESPN gives them; the represented country is reviewed
+      in sources/world_cup/teams.json.
+    captured_on: '2026-12-14'
+- type: Team
+  code: SOC-FIFA_MEN-TEAM-CAN
+  aliases:
+  - SOC-ESPN-TEAM_206
+  attributes:
+    territory: Canada
+    abbreviation: CAN
+  references:
+    league: SOC-LEAGUE-FIFA_MEN
+    represented_country: COUNTRY-CA
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/206
+    note: Name and FIFA code as ESPN gives them; the represented country is reviewed
+      in sources/world_cup/teams.json.
+    captured_on: '2026-12-14'
+- type: Team
+  code: SOC-FIFA_MEN-TEAM-CIV
+  aliases:
+  - SOC-ESPN-TEAM_4789
+  attributes:
+    territory: Ivory Coast
+    abbreviation: CIV
+  references:
+    league: SOC-LEAGUE-FIFA_MEN
+    represented_country: COUNTRY-CI
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/4789
+    note: Name and FIFA code as ESPN gives them; the represented country is reviewed
+      in sources/world_cup/teams.json.
+    captured_on: '2026-12-14'
+- type: Team
+  code: SOC-FIFA_MEN-TEAM-COD
+  aliases:
+  - SOC-ESPN-TEAM_2850
+  attributes:
+    territory: Congo DR
+    abbreviation: COD
+  references:
+    league: SOC-LEAGUE-FIFA_MEN
+    represented_country: COUNTRY-CD
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/2850
+    note: Name and FIFA code as ESPN gives them; the represented country is reviewed
+      in sources/world_cup/teams.json.
+    captured_on: '2026-12-14'
+- type: Team
+  code: SOC-FIFA_MEN-TEAM-COL
+  aliases:
+  - SOC-ESPN-TEAM_208
+  attributes:
+    territory: Colombia
+    abbreviation: COL
+  references:
+    league: SOC-LEAGUE-FIFA_MEN
+    represented_country: COUNTRY-CO
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/208
+    note: Name and FIFA code as ESPN gives them; the represented country is reviewed
+      in sources/world_cup/teams.json.
+    captured_on: '2026-12-14'
+- type: Team
+  code: SOC-FIFA_MEN-TEAM-CPV
+  aliases:
+  - SOC-ESPN-TEAM_2597
+  attributes:
+    territory: Cape Verde
+    abbreviation: CPV
+  references:
+    league: SOC-LEAGUE-FIFA_MEN
+    represented_country: COUNTRY-CV
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/2597
+    note: Name and FIFA code as ESPN gives them; the represented country is reviewed
+      in sources/world_cup/teams.json.
+    captured_on: '2026-12-14'
+- type: Team
+  code: SOC-FIFA_MEN-TEAM-CRO
+  aliases:
+  - SOC-ESPN-TEAM_477
+  attributes:
+    territory: Croatia
+    abbreviation: CRO
+  references:
+    league: SOC-LEAGUE-FIFA_MEN
+    represented_country: COUNTRY-HR
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/477
+    note: Name and FIFA code as ESPN gives them; the represented country is reviewed
+      in sources/world_cup/teams.json.
+    captured_on: '2026-12-14'
+- type: Team
+  code: SOC-FIFA_MEN-TEAM-CUW
+  aliases:
+  - SOC-ESPN-TEAM_11678
+  attributes:
+    territory: Curaçao
+    abbreviation: CUW
+  references:
+    league: SOC-LEAGUE-FIFA_MEN
+    represented_country: COUNTRY-CW
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/11678
+    note: Name and FIFA code as ESPN gives them; the represented country is reviewed
+      in sources/world_cup/teams.json.
+    captured_on: '2026-12-14'
+- type: Team
+  code: SOC-FIFA_MEN-TEAM-CZE
+  aliases:
+  - SOC-ESPN-TEAM_450
+  attributes:
+    territory: Czechia
+    abbreviation: CZE
+  references:
+    league: SOC-LEAGUE-FIFA_MEN
+    represented_country: COUNTRY-CZ
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/450
+    note: Name and FIFA code as ESPN gives them; the represented country is reviewed
+      in sources/world_cup/teams.json.
+    captured_on: '2026-12-14'
+- type: Team
+  code: SOC-FIFA_MEN-TEAM-ECU
+  aliases:
+  - SOC-ESPN-TEAM_209
+  attributes:
+    territory: Ecuador
+    abbreviation: ECU
+  references:
+    league: SOC-LEAGUE-FIFA_MEN
+    represented_country: COUNTRY-EC
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/209
+    note: Name and FIFA code as ESPN gives them; the represented country is reviewed
+      in sources/world_cup/teams.json.
+    captured_on: '2026-12-14'
+- type: Team
+  code: SOC-FIFA_MEN-TEAM-EGY
+  aliases:
+  - SOC-ESPN-TEAM_2620
+  attributes:
+    territory: Egypt
+    abbreviation: EGY
+  references:
+    league: SOC-LEAGUE-FIFA_MEN
+    represented_country: COUNTRY-EG
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/2620
+    note: Name and FIFA code as ESPN gives them; the represented country is reviewed
+      in sources/world_cup/teams.json.
+    captured_on: '2026-12-14'
+- type: Team
+  code: SOC-FIFA_MEN-TEAM-ENG
+  aliases:
+  - SOC-ESPN-TEAM_448
+  attributes:
+    territory: England
+    abbreviation: ENG
+  references:
+    league: SOC-LEAGUE-FIFA_MEN
+    represented_country: COUNTRY-GB
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/448
+    note: Name and FIFA code as ESPN gives them; the represented country is reviewed
+      in sources/world_cup/teams.json.
+    captured_on: '2026-12-14'
+- type: Team
+  code: SOC-FIFA_MEN-TEAM-ESP
+  aliases:
+  - SOC-ESPN-TEAM_164
+  attributes:
+    territory: Spain
+    abbreviation: ESP
+  references:
+    league: SOC-LEAGUE-FIFA_MEN
+    represented_country: COUNTRY-ES
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/164
+    note: Name and FIFA code as ESPN gives them; the represented country is reviewed
+      in sources/world_cup/teams.json.
+    captured_on: '2026-12-14'
+- type: Team
+  code: SOC-FIFA_MEN-TEAM-FRA
+  aliases:
+  - SOC-ESPN-TEAM_478
+  attributes:
+    territory: France
+    abbreviation: FRA
+  references:
+    league: SOC-LEAGUE-FIFA_MEN
+    represented_country: COUNTRY-FR
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/478
+    note: Name and FIFA code as ESPN gives them; the represented country is reviewed
+      in sources/world_cup/teams.json.
+    captured_on: '2026-12-14'
+- type: Team
+  code: SOC-FIFA_MEN-TEAM-GER
+  aliases:
+  - SOC-ESPN-TEAM_481
+  - SOC-ESPN-TEAM_6655
+  attributes:
+    territory: Germany
+    abbreviation: GER
+  references:
+    league: SOC-LEAGUE-FIFA_MEN
+    represented_country: COUNTRY-DE
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/481
+    note: Name and FIFA code as ESPN gives them; the represented country is reviewed
+      in sources/world_cup/teams.json.
+    captured_on: '2026-12-14'
+- type: Team
+  code: SOC-FIFA_MEN-TEAM-GHA
+  aliases:
+  - SOC-ESPN-TEAM_4469
+  attributes:
+    territory: Ghana
+    abbreviation: GHA
+  references:
+    league: SOC-LEAGUE-FIFA_MEN
+    represented_country: COUNTRY-GH
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/4469
+    note: Name and FIFA code as ESPN gives them; the represented country is reviewed
+      in sources/world_cup/teams.json.
+    captured_on: '2026-12-14'
+- type: Team
+  code: SOC-FIFA_MEN-TEAM-HAI
+  aliases:
+  - SOC-ESPN-TEAM_2654
+  attributes:
+    territory: Haiti
+    abbreviation: HAI
+  references:
+    league: SOC-LEAGUE-FIFA_MEN
+    represented_country: COUNTRY-HT
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/2654
+    note: Name and FIFA code as ESPN gives them; the represented country is reviewed
+      in sources/world_cup/teams.json.
+    captured_on: '2026-12-14'
+- type: Team
+  code: SOC-FIFA_MEN-TEAM-IRN
+  aliases:
+  - SOC-ESPN-TEAM_469
+  attributes:
+    territory: Iran
+    abbreviation: IRN
+  references:
+    league: SOC-LEAGUE-FIFA_MEN
+    represented_country: COUNTRY-IR
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/469
+    note: Name and FIFA code as ESPN gives them; the represented country is reviewed
+      in sources/world_cup/teams.json.
+    captured_on: '2026-12-14'
+- type: Team
+  code: SOC-FIFA_MEN-TEAM-IRQ
+  aliases:
+  - SOC-ESPN-TEAM_4375
+  attributes:
+    territory: Iraq
+    abbreviation: IRQ
+  references:
+    league: SOC-LEAGUE-FIFA_MEN
+    represented_country: COUNTRY-IQ
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/4375
+    note: Name and FIFA code as ESPN gives them; the represented country is reviewed
+      in sources/world_cup/teams.json.
+    captured_on: '2026-12-14'
+- type: Team
+  code: SOC-FIFA_MEN-TEAM-ITA
+  aliases:
+  - SOC-ESPN-TEAM_162
+  attributes:
+    territory: Italy
+    abbreviation: ITA
+  references:
+    league: SOC-LEAGUE-FIFA_MEN
+    represented_country: COUNTRY-IT
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/scoreboard?dates=1934
+    note: Name and FIFA code as ESPN gives them; the represented country is reviewed
+      in sources/world_cup/teams.json.
+    captured_on: '2026-12-14'
+- type: Team
+  code: SOC-FIFA_MEN-TEAM-JOR
+  aliases:
+  - SOC-ESPN-TEAM_2917
+  attributes:
+    territory: Jordan
+    abbreviation: JOR
+  references:
+    league: SOC-LEAGUE-FIFA_MEN
+    represented_country: COUNTRY-JO
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/2917
+    note: Name and FIFA code as ESPN gives them; the represented country is reviewed
+      in sources/world_cup/teams.json.
+    captured_on: '2026-12-14'
+- type: Team
+  code: SOC-FIFA_MEN-TEAM-JPN
+  aliases:
+  - SOC-ESPN-TEAM_627
+  attributes:
+    territory: Japan
+    abbreviation: JPN
+  references:
+    league: SOC-LEAGUE-FIFA_MEN
+    represented_country: COUNTRY-JP
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/627
+    note: Name and FIFA code as ESPN gives them; the represented country is reviewed
+      in sources/world_cup/teams.json.
+    captured_on: '2026-12-14'
+- type: Team
+  code: SOC-FIFA_MEN-TEAM-KOR
+  aliases:
+  - SOC-ESPN-TEAM_451
+  attributes:
+    territory: South Korea
+    abbreviation: KOR
+  references:
+    league: SOC-LEAGUE-FIFA_MEN
+    represented_country: COUNTRY-KR
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/451
+    note: Name and FIFA code as ESPN gives them; the represented country is reviewed
+      in sources/world_cup/teams.json.
+    captured_on: '2026-12-14'
+- type: Team
+  code: SOC-FIFA_MEN-TEAM-KSA
+  aliases:
+  - SOC-ESPN-TEAM_655
+  attributes:
+    territory: Saudi Arabia
+    abbreviation: KSA
+  references:
+    league: SOC-LEAGUE-FIFA_MEN
+    represented_country: COUNTRY-SA
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/655
+    note: Name and FIFA code as ESPN gives them; the represented country is reviewed
+      in sources/world_cup/teams.json.
+    captured_on: '2026-12-14'
+- type: Team
+  code: SOC-FIFA_MEN-TEAM-MAR
+  aliases:
+  - SOC-ESPN-TEAM_2869
+  attributes:
+    territory: Morocco
+    abbreviation: MAR
+  references:
+    league: SOC-LEAGUE-FIFA_MEN
+    represented_country: COUNTRY-MA
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/2869
+    note: Name and FIFA code as ESPN gives them; the represented country is reviewed
+      in sources/world_cup/teams.json.
+    captured_on: '2026-12-14'
+- type: Team
+  code: SOC-FIFA_MEN-TEAM-MEX
+  aliases:
+  - SOC-ESPN-TEAM_203
+  attributes:
+    territory: Mexico
+    abbreviation: MEX
+  references:
+    league: SOC-LEAGUE-FIFA_MEN
+    represented_country: COUNTRY-MX
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/203
+    note: Name and FIFA code as ESPN gives them; the represented country is reviewed
+      in sources/world_cup/teams.json.
+    captured_on: '2026-12-14'
+- type: Team
+  code: SOC-FIFA_MEN-TEAM-NED
+  aliases:
+  - SOC-ESPN-TEAM_449
+  attributes:
+    territory: Netherlands
+    abbreviation: NED
+  references:
+    league: SOC-LEAGUE-FIFA_MEN
+    represented_country: COUNTRY-NL
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/449
+    note: Name and FIFA code as ESPN gives them; the represented country is reviewed
+      in sources/world_cup/teams.json.
+    captured_on: '2026-12-14'
+- type: Team
+  code: SOC-FIFA_MEN-TEAM-NOR
+  aliases:
+  - SOC-ESPN-TEAM_464
+  attributes:
+    territory: Norway
+    abbreviation: NOR
+  references:
+    league: SOC-LEAGUE-FIFA_MEN
+    represented_country: COUNTRY-NO
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/464
+    note: Name and FIFA code as ESPN gives them; the represented country is reviewed
+      in sources/world_cup/teams.json.
+    captured_on: '2026-12-14'
+- type: Team
+  code: SOC-FIFA_MEN-TEAM-NZL
+  aliases:
+  - SOC-ESPN-TEAM_2666
+  attributes:
+    territory: New Zealand
+    abbreviation: NZL
+  references:
+    league: SOC-LEAGUE-FIFA_MEN
+    represented_country: COUNTRY-NZ
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/2666
+    note: Name and FIFA code as ESPN gives them; the represented country is reviewed
+      in sources/world_cup/teams.json.
+    captured_on: '2026-12-14'
+- type: Team
+  code: SOC-FIFA_MEN-TEAM-PAN
+  aliases:
+  - SOC-ESPN-TEAM_2659
+  attributes:
+    territory: Panama
+    abbreviation: PAN
+  references:
+    league: SOC-LEAGUE-FIFA_MEN
+    represented_country: COUNTRY-PA
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/2659
+    note: Name and FIFA code as ESPN gives them; the represented country is reviewed
+      in sources/world_cup/teams.json.
+    captured_on: '2026-12-14'
+- type: Team
+  code: SOC-FIFA_MEN-TEAM-PAR
+  aliases:
+  - SOC-ESPN-TEAM_210
+  attributes:
+    territory: Paraguay
+    abbreviation: PAR
+  references:
+    league: SOC-LEAGUE-FIFA_MEN
+    represented_country: COUNTRY-PY
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/210
+    note: Name and FIFA code as ESPN gives them; the represented country is reviewed
+      in sources/world_cup/teams.json.
+    captured_on: '2026-12-14'
+- type: Team
+  code: SOC-FIFA_MEN-TEAM-POR
+  aliases:
+  - SOC-ESPN-TEAM_482
+  attributes:
+    territory: Portugal
+    abbreviation: POR
+  references:
+    league: SOC-LEAGUE-FIFA_MEN
+    represented_country: COUNTRY-PT
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/482
+    note: Name and FIFA code as ESPN gives them; the represented country is reviewed
+      in sources/world_cup/teams.json.
+    captured_on: '2026-12-14'
+- type: Team
+  code: SOC-FIFA_MEN-TEAM-QAT
+  aliases:
+  - SOC-ESPN-TEAM_4398
+  attributes:
+    territory: Qatar
+    abbreviation: QAT
+  references:
+    league: SOC-LEAGUE-FIFA_MEN
+    represented_country: COUNTRY-QA
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/4398
+    note: Name and FIFA code as ESPN gives them; the represented country is reviewed
+      in sources/world_cup/teams.json.
+    captured_on: '2026-12-14'
+- type: Team
+  code: SOC-FIFA_MEN-TEAM-RSA
+  aliases:
+  - SOC-ESPN-TEAM_467
+  attributes:
+    territory: South Africa
+    abbreviation: RSA
+  references:
+    league: SOC-LEAGUE-FIFA_MEN
+    represented_country: COUNTRY-ZA
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/467
+    note: Name and FIFA code as ESPN gives them; the represented country is reviewed
+      in sources/world_cup/teams.json.
+    captured_on: '2026-12-14'
+- type: Team
+  code: SOC-FIFA_MEN-TEAM-SCO
+  aliases:
+  - SOC-ESPN-TEAM_580
+  attributes:
+    territory: Scotland
+    abbreviation: SCO
+  references:
+    league: SOC-LEAGUE-FIFA_MEN
+    represented_country: COUNTRY-GB
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/580
+    note: Name and FIFA code as ESPN gives them; the represented country is reviewed
+      in sources/world_cup/teams.json.
+    captured_on: '2026-12-14'
+- type: Team
+  code: SOC-FIFA_MEN-TEAM-SEN
+  aliases:
+  - SOC-ESPN-TEAM_654
+  attributes:
+    territory: Senegal
+    abbreviation: SEN
+  references:
+    league: SOC-LEAGUE-FIFA_MEN
+    represented_country: COUNTRY-SN
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/654
+    note: Name and FIFA code as ESPN gives them; the represented country is reviewed
+      in sources/world_cup/teams.json.
+    captured_on: '2026-12-14'
+- type: Team
+  code: SOC-FIFA_MEN-TEAM-SUI
+  aliases:
+  - SOC-ESPN-TEAM_475
+  attributes:
+    territory: Switzerland
+    abbreviation: SUI
+  references:
+    league: SOC-LEAGUE-FIFA_MEN
+    represented_country: COUNTRY-CH
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/475
+    note: Name and FIFA code as ESPN gives them; the represented country is reviewed
+      in sources/world_cup/teams.json.
+    captured_on: '2026-12-14'
+- type: Team
+  code: SOC-FIFA_MEN-TEAM-SWE
+  aliases:
+  - SOC-ESPN-TEAM_466
+  attributes:
+    territory: Sweden
+    abbreviation: SWE
+  references:
+    league: SOC-LEAGUE-FIFA_MEN
+    represented_country: COUNTRY-SE
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/466
+    note: Name and FIFA code as ESPN gives them; the represented country is reviewed
+      in sources/world_cup/teams.json.
+    captured_on: '2026-12-14'
+- type: Team
+  code: SOC-FIFA_MEN-TEAM-TUN
+  aliases:
+  - SOC-ESPN-TEAM_659
+  attributes:
+    territory: Tunisia
+    abbreviation: TUN
+  references:
+    league: SOC-LEAGUE-FIFA_MEN
+    represented_country: COUNTRY-TN
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/659
+    note: Name and FIFA code as ESPN gives them; the represented country is reviewed
+      in sources/world_cup/teams.json.
+    captured_on: '2026-12-14'
+- type: Team
+  code: SOC-FIFA_MEN-TEAM-TUR
+  aliases:
+  - SOC-ESPN-TEAM_465
+  attributes:
+    territory: Türkiye
+    abbreviation: TUR
+  references:
+    league: SOC-LEAGUE-FIFA_MEN
+    represented_country: COUNTRY-TR
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/465
+    note: Name and FIFA code as ESPN gives them; the represented country is reviewed
+      in sources/world_cup/teams.json.
+    captured_on: '2026-12-14'
+- type: Team
+  code: SOC-FIFA_MEN-TEAM-URU
+  aliases:
+  - SOC-ESPN-TEAM_212
+  attributes:
+    territory: Uruguay
+    abbreviation: URU
+  references:
+    league: SOC-LEAGUE-FIFA_MEN
+    represented_country: COUNTRY-UY
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/212
+    note: Name and FIFA code as ESPN gives them; the represented country is reviewed
+      in sources/world_cup/teams.json.
+    captured_on: '2026-12-14'
+- type: Team
+  code: SOC-FIFA_MEN-TEAM-USA
+  aliases:
+  - SOC-ESPN-TEAM_660
+  attributes:
+    territory: United States
+    abbreviation: USA
+  references:
+    league: SOC-LEAGUE-FIFA_MEN
+    represented_country: COUNTRY-US
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/660
+    note: Name and FIFA code as ESPN gives them; the represented country is reviewed
+      in sources/world_cup/teams.json.
+    captured_on: '2026-12-14'
+- type: Team
+  code: SOC-FIFA_MEN-TEAM-UZB
+  aliases:
+  - SOC-ESPN-TEAM_2570
+  attributes:
+    territory: Uzbekistan
+    abbreviation: UZB
+  references:
+    league: SOC-LEAGUE-FIFA_MEN
+    represented_country: COUNTRY-UZ
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/2570
+    note: Name and FIFA code as ESPN gives them; the represented country is reviewed
+      in sources/world_cup/teams.json.
+    captured_on: '2026-12-14'

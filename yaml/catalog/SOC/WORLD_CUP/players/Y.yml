@@ -1,0 +1,159 @@
+---
+format: micharisma-seeds/v1
+namespace: MIC
+catalog: ALA
+records:
+- type: Player
+  code: SOC-WORLD_CUP-PLAYER-YAHYA_AIMAN
+  aliases:
+  - SOC-ESPN-PLAYER_296602
+  attributes:
+    first_name: Aiman
+    last_name: Yahya
+    birthdate: '2001-05-14'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/655/roster?season=2026
+    note: ESPN's FIFA World Cup data with reviewed identities in sources/world_cup.
+    captured_on: '2026-12-14'
+- type: Player
+  code: SOC-WORLD_CUP-PLAYER-YAKOB_KEVIN
+  aliases:
+  - SOC-ESPN-PLAYER_274173
+  attributes:
+    first_name: Kevin
+    last_name: Yakob
+    birthdate: '2000-10-10'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/4375/roster?season=2026
+    note: ESPN's FIFA World Cup data with reviewed identities in sources/world_cup.
+    captured_on: '2026-12-14'
+- type: Player
+  code: SOC-WORLD_CUP-PLAYER-YANIS_CESAR
+  aliases:
+  - SOC-ESPN-PLAYER_303538
+  attributes:
+    first_name: César
+    last_name: Yanis
+    birthdate: '1996-01-28'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/2659/roster?season=2026
+    note: ESPN's FIFA World Cup data with reviewed identities in sources/world_cup.
+    captured_on: '2026-12-14'
+- type: Player
+  code: SOC-WORLD_CUP-PLAYER-YASSINE_GESSIME
+  aliases:
+  - SOC-ESPN-PLAYER_379012
+  attributes:
+    first_name: Gessime
+    last_name: Yassine
+    birthdate: '2005-11-22'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/2869/roster?season=2026
+    note: ESPN's FIFA World Cup data with reviewed identities in sources/world_cup.
+    captured_on: '2026-12-14'
+- type: Player
+  code: SOC-WORLD_CUP-PLAYER-YEBOAH_JOHN
+  aliases:
+  - SOC-ESPN-PLAYER_265926
+  attributes:
+    first_name: John
+    last_name: Yeboah
+    birthdate: '2000-06-23'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/209/roster?season=2026
+    note: ESPN's FIFA World Cup data with reviewed identities in sources/world_cup.
+    captured_on: '2026-12-14'
+- type: Player
+  code: SOC-WORLD_CUP-PLAYER-YENGI_TETE
+  aliases:
+  - SOC-ESPN-PLAYER_312261
+  attributes:
+    first_name: Tete
+    last_name: Yengi
+    birthdate: '2000-11-28'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/628/roster?season=2026
+    note: ESPN's FIFA World Cup data with reviewed identities in sources/world_cup.
+    captured_on: '2026-12-14'
+- type: Player
+  code: SOC-WORLD_CUP-PLAYER-YILDIZ_KENAN
+  aliases:
+  - SOC-ESPN-PLAYER_366509
+  attributes:
+    first_name: Kenan
+    last_name: Yildiz
+    birthdate: '2005-05-04'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/465/roster?season=2026
+    note: ESPN's FIFA World Cup data with reviewed identities in sources/world_cup.
+    captured_on: '2026-12-14'
+- type: Player
+  code: SOC-WORLD_CUP-PLAYER-YOUNG_WOO_SEOL
+  aliases:
+  - SOC-ESPN-PLAYER_302793
+  attributes:
+    first_name: Seol
+    last_name: Young-Woo
+    birthdate: '1998-12-05'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/451/roster?season=2026
+    note: ESPN's FIFA World Cup data with reviewed identities in sources/world_cup.
+    captured_on: '2026-12-14'
+- type: Player
+  code: SOC-WORLD_CUP-PLAYER-YOUNUS_MUNAF
+  aliases:
+  - SOC-ESPN-PLAYER_331621
+  attributes:
+    first_name: Munaf
+    last_name: Younus
+    birthdate: '1996-11-16'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/4375/roster?season=2026
+    note: ESPN's FIFA World Cup data with reviewed identities in sources/world_cup.
+    captured_on: '2026-12-14'
+- type: Player
+  code: SOC-WORLD_CUP-PLAYER-YOUSEFI_ARYA
+  aliases:
+  - SOC-ESPN-PLAYER_339178
+  attributes:
+    first_name: Arya
+    last_name: Yousefi
+    birthdate: '2002-04-22'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/469/roster?season=2026
+    note: ESPN's FIFA World Cup data with reviewed identities in sources/world_cup.
+    captured_on: '2026-12-14'
+- type: Player
+  code: SOC-WORLD_CUP-PLAYER-YUSUPOV_UTKIR
+  aliases:
+  - SOC-ESPN-PLAYER_282145
+  attributes:
+    first_name: Utkir
+    last_name: Yusupov
+    birthdate: '1991-01-04'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/2570/roster?season=2026
+    note: ESPN's FIFA World Cup data with reviewed identities in sources/world_cup.
+    captured_on: '2026-12-14'

@@ -1,0 +1,183 @@
+---
+format: micharisma-seeds/v1
+namespace: MIC
+catalog: ALA
+records:
+- type: Campaign
+  code: MOT-F1-SEASON_2006-TEAM-ALPINE
+  attributes:
+    display_name: Renault
+  references:
+    team: MOT-F1-TEAM-ALPINE
+    season: MOT-F1-SEASON_2006
+  source:
+    url: https://api.jolpi.ca/ergast/f1/2006.json
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 2006 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Campaign
+  code: MOT-F1-SEASON_2006-TEAM-ASTON_MARTIN
+  attributes:
+    display_name: MF1 / Spyker MF1
+    details:
+      championship_entries:
+      - constructor: MF1
+        jolpica_id: mf1
+        rounds: 1-14
+        placing: 10
+      - constructor: Spyker MF1
+        jolpica_id: spyker_mf1
+        rounds: 15-18
+        placing: 12
+      note: Midland's team was sold to Spyker during 2006 and raced as Spyker MF1
+        from the Italian Grand Prix (round 15). The championship classified the two
+        entries separately; the Team has one Campaign for the season.
+  references:
+    team: MOT-F1-TEAM-ASTON_MARTIN
+    season: MOT-F1-SEASON_2006
+  source:
+    url: https://api.jolpi.ca/ergast/f1/2006.json
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 2006 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Campaign
+  code: MOT-F1-SEASON_2006-TEAM-AUDI
+  attributes:
+    display_name: BMW Sauber
+  references:
+    team: MOT-F1-TEAM-AUDI
+    season: MOT-F1-SEASON_2006
+  source:
+    url: https://api.jolpi.ca/ergast/f1/2006.json
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 2006 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Campaign
+  code: MOT-F1-SEASON_2006-TEAM-FERRARI
+  attributes:
+    display_name: Ferrari
+  references:
+    team: MOT-F1-TEAM-FERRARI
+    season: MOT-F1-SEASON_2006
+  source:
+    url: https://api.jolpi.ca/ergast/f1/2006.json
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 2006 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Campaign
+  code: MOT-F1-SEASON_2006-TEAM-MCLAREN
+  attributes:
+    display_name: McLaren
+  references:
+    team: MOT-F1-TEAM-MCLAREN
+    season: MOT-F1-SEASON_2006
+  source:
+    url: https://api.jolpi.ca/ergast/f1/2006.json
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 2006 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Campaign
+  code: MOT-F1-SEASON_2006-TEAM-MERCEDES
+  attributes:
+    display_name: Honda
+  references:
+    team: MOT-F1-TEAM-MERCEDES
+    season: MOT-F1-SEASON_2006
+  source:
+    url: https://api.jolpi.ca/ergast/f1/2006.json
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 2006 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Campaign
+  code: MOT-F1-SEASON_2006-TEAM-RB
+  attributes:
+    display_name: Toro Rosso
+  references:
+    team: MOT-F1-TEAM-RB
+    season: MOT-F1-SEASON_2006
+  source:
+    url: https://api.jolpi.ca/ergast/f1/2006.json
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 2006 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Campaign
+  code: MOT-F1-SEASON_2006-TEAM-RED_BULL
+  attributes:
+    display_name: Red Bull
+  references:
+    team: MOT-F1-TEAM-RED_BULL
+    season: MOT-F1-SEASON_2006
+  source:
+    url: https://api.jolpi.ca/ergast/f1/2006.json
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 2006 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Campaign
+  code: MOT-F1-SEASON_2006-TEAM-SUPER_AGURI
+  attributes:
+    display_name: Super Aguri
+  references:
+    team: MOT-F1-TEAM-SUPER_AGURI
+    season: MOT-F1-SEASON_2006
+  source:
+    url: https://api.jolpi.ca/ergast/f1/2006.json
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 2006 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Campaign
+  code: MOT-F1-SEASON_2006-TEAM-TOYOTA
+  attributes:
+    display_name: Toyota
+  references:
+    team: MOT-F1-TEAM-TOYOTA
+    season: MOT-F1-SEASON_2006
+  source:
+    url: https://api.jolpi.ca/ergast/f1/2006.json
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 2006 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Campaign
+  code: MOT-F1-SEASON_2006-TEAM-WILLIAMS
+  attributes:
+    display_name: Williams
+  references:
+    team: MOT-F1-TEAM-WILLIAMS
+    season: MOT-F1-SEASON_2006
+  source:
+    url: https://api.jolpi.ca/ergast/f1/2006.json
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 2006 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
