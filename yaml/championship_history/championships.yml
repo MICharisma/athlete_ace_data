@@ -1479,6 +1479,65 @@ records:
     note: Championship and finalists only; no complete playoff bracket or individual
       games are asserted.
 - type: Contest
+  code: HCK-NHL-SEASON_2014_2015-CHAMPIONSHIP
+  attributes:
+    name: 2015 Stanley Cup
+    kind: championship
+    details:
+      coverage: finalists_only
+      championship_year: 2015
+      source:
+        url: https://media.nhl.com/site/asset/public/ext/2025-26/2026StanleyCupFinal.pdf#page=43
+        captured_on: '2026-12-14'
+        note: Championship and finalists only; no complete playoff bracket or individual
+          games are asserted.
+  references:
+    context: HCK-LEAGUE-NHL
+    season: HCK-NHL-SEASON_2014_2015
+    champion: HCK-NHL-TEAM-CHI
+  source:
+    url: https://media.nhl.com/site/asset/public/ext/2025-26/2026StanleyCupFinal.pdf#page=43
+    captured_on: '2026-12-14'
+    note: Championship and finalists only; no complete playoff bracket or individual
+      games are asserted.
+- type: Contestant
+  code: HCK-NHL-SEASON_2014_2015-CHAMPIONSHIP-WINNER
+  attributes:
+    placing: 1
+  references:
+    contest: HCK-NHL-SEASON_2014_2015-CHAMPIONSHIP
+    campaign: HCK-NHL-SEASON_2014_2015-TEAM-CHI
+  source:
+    url: https://media.nhl.com/site/asset/public/ext/2025-26/2026StanleyCupFinal.pdf#page=43
+    captured_on: '2026-12-14'
+    note: Championship and finalists only; no complete playoff bracket or individual
+      games are asserted.
+- type: Contestant
+  code: HCK-NHL-SEASON_2014_2015-CHAMPIONSHIP-RUNNER_UP
+  attributes:
+    placing: 2
+  references:
+    contest: HCK-NHL-SEASON_2014_2015-CHAMPIONSHIP
+    campaign: HCK-NHL-SEASON_2014_2015-TEAM-TBL
+  source:
+    url: https://media.nhl.com/site/asset/public/ext/2025-26/2026StanleyCupFinal.pdf#page=43
+    captured_on: '2026-12-14'
+    note: Championship and finalists only; no complete playoff bracket or individual
+      games are asserted.
+- type: TitleAward
+  code: HCK-NHL-SEASON_2014_2015-CHAMPIONSHIP-TITLE
+  attributes:
+    key: stanley_cup
+    name: Stanley Cup
+  references:
+    contest: HCK-NHL-SEASON_2014_2015-CHAMPIONSHIP
+    winner: HCK-NHL-SEASON_2014_2015-CHAMPIONSHIP-WINNER
+  source:
+    url: https://media.nhl.com/site/asset/public/ext/2025-26/2026StanleyCupFinal.pdf#page=43
+    captured_on: '2026-12-14'
+    note: Championship and finalists only; no complete playoff bracket or individual
+      games are asserted.
+- type: Contest
   code: HCK-NHL-SEASON_2015_2016-CHAMPIONSHIP
   attributes:
     name: 2016 Stanley Cup
@@ -2066,6 +2125,66 @@ records:
   source:
     url: https://media.nhl.com/site/asset/public/ext/2025-26/2026StanleyCupFinal.pdf#page=43
     captured_on: '2026-11-13'
+    note: Championship and finalists only; no complete playoff bracket or individual
+      games are asserted.
+- type: Contest
+  code: FTB-NFL-SEASON_2014-CHAMPIONSHIP
+  attributes:
+    name: 2015 Super Bowl
+    kind: championship
+    details:
+      coverage: finalists_only
+      championship_year: 2015
+      source:
+        url: https://www.profootballhof.com/football-history/hall-of-famers-in-the-super-bowl
+        captured_on: '2026-12-14'
+        note: Championship and finalists only; no complete playoff bracket or individual
+          games are asserted.
+  references:
+    context: FTB-LEAGUE-NFL
+    season: FTB-NFL-SEASON_2014
+    champion: FTB-NFL-TEAM-NE
+  source:
+    url: https://www.profootballhof.com/football-history/hall-of-famers-in-the-super-bowl
+    captured_on: '2026-12-14'
+    note: Championship and finalists only; no complete playoff bracket or individual
+      games are asserted.
+- type: Contestant
+  code: FTB-NFL-SEASON_2014-CHAMPIONSHIP-WINNER
+  attributes:
+    placing: 1
+  references:
+    contest: FTB-NFL-SEASON_2014-CHAMPIONSHIP
+    campaign: FTB-NFL-SEASON_2014-TEAM-NE
+  source:
+    url: https://www.profootballhof.com/football-history/hall-of-famers-in-the-super-bowl
+    captured_on: '2026-12-14'
+    note: Championship and finalists only; no complete playoff bracket or individual
+      games are asserted.
+- type: Contestant
+  code: FTB-NFL-SEASON_2014-CHAMPIONSHIP-RUNNER_UP
+  attributes:
+    placing: 2
+  references:
+    contest: FTB-NFL-SEASON_2014-CHAMPIONSHIP
+    campaign: FTB-NFL-SEASON_2014-TEAM-SEA
+  source:
+    url: https://www.profootballhof.com/football-history/hall-of-famers-in-the-super-bowl
+    captured_on: '2026-12-14'
+    note: Championship and finalists only; no complete playoff bracket or individual
+      games are asserted.
+- type: TitleAward
+  code: FTB-NFL-SEASON_2014-CHAMPIONSHIP-TITLE
+  attributes:
+    key: super_bowl
+    name: Super Bowl
+    awarded_on: '2015-02-01'
+  references:
+    contest: FTB-NFL-SEASON_2014-CHAMPIONSHIP
+    winner: FTB-NFL-SEASON_2014-CHAMPIONSHIP-WINNER
+  source:
+    url: https://www.profootballhof.com/football-history/hall-of-famers-in-the-super-bowl
+    captured_on: '2026-12-14'
     note: Championship and finalists only; no complete playoff bracket or individual
       games are asserted.
 - type: Contest
@@ -2666,6 +2785,65 @@ records:
   source:
     url: https://www.profootballhof.com/football-history/hall-of-famers-in-the-super-bowl
     captured_on: '2026-11-13'
+    note: Championship and finalists only; no complete playoff bracket or individual
+      games are asserted.
+- type: Contest
+  code: BSB-MLB-SEASON_2015-CHAMPIONSHIP
+  attributes:
+    name: 2015 World Series
+    kind: championship
+    details:
+      coverage: finalists_only
+      championship_year: 2015
+      source:
+        url: https://www.mlb.com/postseason/history/world-series
+        captured_on: '2026-12-14'
+        note: Championship and finalists only; no complete playoff bracket or individual
+          games are asserted.
+  references:
+    context: BSB-LEAGUE-MLB
+    season: BSB-MLB-SEASON_2015
+    champion: BSB-MLB-TEAM-KC
+  source:
+    url: https://www.mlb.com/postseason/history/world-series
+    captured_on: '2026-12-14'
+    note: Championship and finalists only; no complete playoff bracket or individual
+      games are asserted.
+- type: Contestant
+  code: BSB-MLB-SEASON_2015-CHAMPIONSHIP-WINNER
+  attributes:
+    placing: 1
+  references:
+    contest: BSB-MLB-SEASON_2015-CHAMPIONSHIP
+    campaign: BSB-MLB-SEASON_2015-TEAM-KC
+  source:
+    url: https://www.mlb.com/postseason/history/world-series
+    captured_on: '2026-12-14'
+    note: Championship and finalists only; no complete playoff bracket or individual
+      games are asserted.
+- type: Contestant
+  code: BSB-MLB-SEASON_2015-CHAMPIONSHIP-RUNNER_UP
+  attributes:
+    placing: 2
+  references:
+    contest: BSB-MLB-SEASON_2015-CHAMPIONSHIP
+    campaign: BSB-MLB-SEASON_2015-TEAM-NYM
+  source:
+    url: https://www.mlb.com/postseason/history/world-series
+    captured_on: '2026-12-14'
+    note: Championship and finalists only; no complete playoff bracket or individual
+      games are asserted.
+- type: TitleAward
+  code: BSB-MLB-SEASON_2015-CHAMPIONSHIP-TITLE
+  attributes:
+    key: world_series
+    name: World Series
+  references:
+    contest: BSB-MLB-SEASON_2015-CHAMPIONSHIP
+    winner: BSB-MLB-SEASON_2015-CHAMPIONSHIP-WINNER
+  source:
+    url: https://www.mlb.com/postseason/history/world-series
+    captured_on: '2026-12-14'
     note: Championship and finalists only; no complete playoff bracket or individual
       games are asserted.
 - type: Contest

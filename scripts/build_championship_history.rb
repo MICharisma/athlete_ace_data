@@ -9,7 +9,7 @@ class ChampionshipHistoryBuilder
   TITLES = { "NBA" => [ "nba_championship", "NBA championship" ], "NFL" => [ "super_bowl", "Super Bowl" ],
     "NHL" => [ "stanley_cup", "Stanley Cup" ], "MLB" => [ "world_series", "World Series" ] }.freeze
   # Championship years selected for each league; the alignment captures cover the same seasons.
-  WINDOWS = { "NBA" => 2001..2025, "NFL" => 2016..2025, "NHL" => 2016..2025, "MLB" => 2016..2025 }.freeze
+  WINDOWS = { "NBA" => 2001..2025, "NFL" => 2015..2025, "NHL" => 2015..2025, "MLB" => 2015..2025 }.freeze
   # Divisions that no longer exist, reviewed from the season listings that use them.
   RETIRED_DIVISIONS = {
     "BKT-NBA-DIVISION-MIDWEST_DIVISION" => { "name" => "Midwest Division", "conference" => "BKT-NBA-CONFERENCE-WESTERN_CONFERENCE",

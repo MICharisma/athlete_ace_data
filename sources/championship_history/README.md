@@ -1,19 +1,19 @@
 # Championship history and annual alignments
 
-This batch records the NBA championships awarded in 2001–2025 and the NFL, NHL, and MLB championships awarded in 2016–2025. It includes 55 champions, 55 runners-up, and 1,678 annual team Campaigns. NBA seasons are labeled 2000_2001 through 2024_2025 and NHL seasons 2015_2016 through 2024_2025. NFL seasons are 2015 through 2024 because the Super Bowl follows the regular season. MLB seasons are 2016 through 2025.
+This batch records the NBA championships awarded in 2001–2025 and the NFL, NHL, and MLB championships awarded in 2015–2025. It includes 58 champions, 58 runners-up, and 1,770 annual team Campaigns. NBA seasons are labeled 2000_2001 through 2024_2025 and NHL seasons 2014_2015 through 2024_2025. NFL seasons are 2014 through 2024 because the Super Bowl follows the regular season. MLB seasons are 2015 through 2025.
 
 Each championship is a Contest with two placed Contestants and a TitleAward. The entries enumerate the finalists, not the whole playoff field. No individual Games, scores, appearances, player rosters, or exact affiliation dates are generated. Only NFL awards have exact dates in this capture. Other awards retain their championship year and season without an invented day. TitleAward is the award record; this batch does not populate the older Season.champion field.
 
 ## Sources and capture meaning
 
-Championship winners and runners-up were transcribed from these primary records on November 13, 2026. The NBA titles of 2001–2015 were added from the same NBA page on November 22, 2026, and those rows carry their own `captured_on`:
+Championship winners and runners-up were transcribed from these primary records on November 13, 2026. The NBA titles of 2001–2015 were added from the same NBA page on November 22, 2026, and the NFL, NHL and MLB titles awarded in 2015 on December 14, 2026; those rows carry their own `captured_on`:
 
 - [NBA champions](https://www.nba.com/news/history-nba-champions), with original split-year season labels.
 - [NHL 2026 Stanley Cup Final media guide](https://media.nhl.com/site/asset/public/ext/2025-26/2026StanleyCupFinal.pdf#page=43), page 43, “Stanley Cup Champions and Runners-Up.”
 - [Pro Football Hall of Fame Super Bowl history](https://www.profootballhof.com/football-history/hall-of-famers-in-the-super-bowl), including the game dates.
 - [MLB World Series history](https://www.mlb.com/postseason/history/world-series).
 
-`championships.json` preserves the selected facts, source URLs, capture date, championship year, and separate season starting year. It includes one award per year in each league's window: 2001–2025 for the NBA and 2016–2025 for the others (`WINDOWS` in both scripts). A later or earlier award on a source page does not extend the selected window. The NBA page also lists the 2025–26 title; it is outside this batch's window and not yet in the catalog.
+`championships.json` preserves the selected facts, source URLs, capture date, championship year, and separate season starting year. It includes one award per year in each league's window: 2001–2025 for the NBA and 2015–2025 for the others (`WINDOWS` in both scripts). A later or earlier award on a source page does not extend the selected window. The NBA page also lists the 2025–26 title; it is outside this batch's window and not yet in the catalog.
 
 The four `*_alignments.json` captures enumerate every team in each selected season and its recorded conference and division. NBA, NFL, and ordinary NHL seasons use ESPN's season-specific standings hierarchy. Returned season years and distinct team counts are checked. Historical NFL names, Vegas and Seattle expansion, and the separate Arizona and Utah teams provide checks against accidentally receiving current standings.
 
@@ -33,7 +33,13 @@ These fifteen alignment listings come from the same ESPN endpoint, observed Nove
 - Abbreviation and name corrections from Basketball Reference's franchise pages, in `display_name_corrections.json`: CHH for the 2000–02 Hornets (ESPN reuses CHA), NOH for New Orleans (2002–05, 2007–13), NOK and the full name New Orleans/Oklahoma City Hornets for 2005–07 (ESPN shortens it, with a stray line break in 2005–06), and NJN for New Jersey (ESPN gives NJ).
 - ESPN calls the Clippers "Los Angeles Clippers" in 2000–01 and "LA Clippers" afterwards; both are kept as listed.
 
-Known gaps: no Finals MVPs or other person-level honors, no playoff brackets or Finals games, no home venues or colors on the new Campaigns, and no NFL, NHL, or MLB titles before 2016.
+Known gaps: no Finals MVPs or other person-level honors, no playoff brackets or Finals games, no home venues or colors on the new Campaigns, and no NFL, NHL, or MLB titles before 2015.
+
+### NFL 2014, NHL 2014–15 and MLB 2015
+
+The first season added before the original window, observed December 14, 2026, with the same endpoints and checks. Each listing names the same teams, names, abbreviations and classifications as the following season (the St. Louis Rams, San Diego Chargers and Oakland Raiders; the Arizona Coyotes, renamed from Phoenix in 2014), so every existing range starts a year earlier and no range or identity binding changed. The recapture added `provider_team_id` to the NFL listings, which the script now writes; no other NFL value changed. The champions come from the same three pages: Super Bowl XLIX on February 1, 2015 (New England 28, Seattle 24), the 2014–15 Stanley Cup (Chicago over Tampa Bay) and the 2015 World Series (Kansas City over the New York Mets, 4–1).
+
+Adding seasons before a window also moves dependent generators. `capture_season_dates.rb` dated the three new seasons, and `build_team_namings.rb` then started each team's first naming a season earlier. Because a naming's code names its first season, those 92 namings were recoded (`FTB-NFL-TEAM-NE-NAMING-2015` became `…-NAMING-2014`). A database seeded before this change keeps the old naming rows; rebuild it from zero.
 
 ## Inclusive year ranges
 

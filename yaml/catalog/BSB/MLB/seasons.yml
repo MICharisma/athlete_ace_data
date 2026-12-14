@@ -4,6 +4,15 @@ namespace: MIC
 catalog: ALA
 records:
 - type: Season
+  code: BSB-MLB-SEASON_2015
+  attributes:
+    label: '2015'
+    start_date: '2015-04-05'
+    end_date: '2015-10-04'
+  references:
+    league: BSB-LEAGUE-MLB
+    year: YEAR-2015
+- type: Season
   code: BSB-MLB-SEASON_2016
   attributes:
     label: '2016'

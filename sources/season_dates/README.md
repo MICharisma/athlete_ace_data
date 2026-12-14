@@ -1,6 +1,6 @@
-# Season dates, captured 22 November 2026
+# Season dates, captured 22 November 2026; NFL 2014, NHL 2014-15 and MLB 2015 added 14 December 2026
 
-`season_dates.json` records the first and last regular-season game dates for the 62 NBA, NFL, NHL and MLB seasons in the library: NBA 2000-01 to 2026-27, NFL 2015 to 2026, NHL 2015-16 to 2026-27 and MLB 2016 to 2026. `scripts/build_season_dates.rb` adds them to the Season definitions in `yaml/catalog/` as `start_date` and `end_date`. The team namings generator (`scripts/build_team_namings.rb`) dates each naming from these start dates.
+`season_dates.json` records the first and last regular-season game dates for the 65 NBA, NFL, NHL and MLB seasons in the library: NBA 2000-01 to 2026-27, NFL 2014 to 2026, NHL 2014-15 to 2026-27 and MLB 2015 to 2026. `scripts/build_season_dates.rb` adds them to the Season definitions in `yaml/catalog/` as `start_date` and `end_date`. The team namings generator (`scripts/build_team_namings.rb`) dates each naming from these start dates.
 
 ## Source and meaning
 

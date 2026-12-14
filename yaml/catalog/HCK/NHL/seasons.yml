@@ -4,6 +4,15 @@ namespace: MIC
 catalog: ALA
 records:
 - type: Season
+  code: HCK-NHL-SEASON_2014_2015
+  attributes:
+    label: '2014_2015'
+    start_date: '2014-10-08'
+    end_date: '2015-04-11'
+  references:
+    league: HCK-LEAGUE-NHL
+    year: YEAR-2014
+- type: Season
   code: HCK-NHL-SEASON_2015_2016
   attributes:
     label: '2015_2016'

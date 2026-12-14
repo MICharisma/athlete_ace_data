@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-11-22",
+  "as_of": "2026-12-14",
   "meaning": "First and last regular-season game dates. MLB: the Stats API season record's regular-season start and end dates. NBA, NFL and NHL: the first and last US Eastern ESPN scoreboard days listing a completed regular-season (season type 2) game, searched from ESPN's season-type window; the last day extends past the window while completed regular-season games appear within 21 days. A season in progress on the observation date has no last date.",
   "seasons": [
     {
@@ -2775,6 +2775,111 @@
     },
     {
       "league": "NFL",
+      "season": "FTB-NFL-SEASON_2014",
+      "label": "2014",
+      "provider": "espn",
+      "espn_year": 2014,
+      "window": {
+        "url": "https://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2014/types/2?lang=en&region=us",
+        "start": "2014-09-03T07:00Z",
+        "end": "2014-12-31T07:59Z"
+      },
+      "first_game_date": "2014-09-04",
+      "first_games": [
+        {
+          "id": "400554214",
+          "name": "GB @ SEA",
+          "date": "2014-09-05T00:30Z"
+        }
+      ],
+      "first_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20140904",
+      "last_game_date": "2014-12-28",
+      "last_games": [
+        {
+          "id": "400554404",
+          "name": "CAR @ ATL",
+          "date": "2014-12-28T21:25Z"
+        },
+        {
+          "id": "400554405",
+          "name": "CLE @ BAL",
+          "date": "2014-12-28T18:00Z"
+        },
+        {
+          "id": "400554407",
+          "name": "DAL @ WSH",
+          "date": "2014-12-28T18:00Z"
+        },
+        {
+          "id": "400554409",
+          "name": "IND @ TEN",
+          "date": "2014-12-28T18:00Z"
+        },
+        {
+          "id": "400554411",
+          "name": "DET @ GB",
+          "date": "2014-12-28T21:25Z"
+        },
+        {
+          "id": "400554412",
+          "name": "JAX @ HOU",
+          "date": "2014-12-28T18:00Z"
+        },
+        {
+          "id": "400554413",
+          "name": "SD @ KC",
+          "date": "2014-12-28T18:00Z"
+        },
+        {
+          "id": "400554435",
+          "name": "NYJ @ MIA",
+          "date": "2014-12-28T18:00Z"
+        },
+        {
+          "id": "400554437",
+          "name": "CHI @ MIN",
+          "date": "2014-12-28T18:00Z"
+        },
+        {
+          "id": "400554438",
+          "name": "BUF @ NE",
+          "date": "2014-12-28T18:00Z"
+        },
+        {
+          "id": "400554440",
+          "name": "PHI @ NYG",
+          "date": "2014-12-28T18:00Z"
+        },
+        {
+          "id": "400554441",
+          "name": "CIN @ PIT",
+          "date": "2014-12-29T01:30Z"
+        },
+        {
+          "id": "400554443",
+          "name": "NO @ TB",
+          "date": "2014-12-28T18:00Z"
+        },
+        {
+          "id": "400554445",
+          "name": "OAK @ DEN",
+          "date": "2014-12-28T21:25Z"
+        },
+        {
+          "id": "400554446",
+          "name": "ARI @ SF",
+          "date": "2014-12-28T21:25Z"
+        },
+        {
+          "id": "400554448",
+          "name": "STL @ SEA",
+          "date": "2014-12-28T21:25Z"
+        }
+      ],
+      "last_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20141228"
+    },
+    {
+      "league": "NFL",
       "season": "FTB-NFL-SEASON_2015",
       "label": "2015",
       "provider": "espn",
@@ -3901,6 +4006,121 @@
     },
     {
       "league": "NHL",
+      "season": "HCK-NHL-SEASON_2014_2015",
+      "label": "2014_2015",
+      "provider": "espn",
+      "espn_year": 2015,
+      "window": {
+        "url": "https://sports.core.api.espn.com/v2/sports/hockey/leagues/nhl/seasons/2015/types/2?lang=en&region=us",
+        "start": "2014-10-08T07:00Z",
+        "end": "2015-04-14T06:59Z"
+      },
+      "first_game_date": "2014-10-08",
+      "first_games": [
+        {
+          "id": "400563718",
+          "name": "PHI @ BOS",
+          "date": "2014-10-08T23:30Z"
+        },
+        {
+          "id": "400563878",
+          "name": "MTL @ TOR",
+          "date": "2014-10-08T23:00Z"
+        },
+        {
+          "id": "400564846",
+          "name": "VAN @ CGY",
+          "date": "2014-10-09T02:00Z"
+        },
+        {
+          "id": "400564943",
+          "name": "SJ @ LA",
+          "date": "2014-10-09T02:00Z"
+        }
+      ],
+      "first_url": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard?dates=20141008",
+      "last_game_date": "2015-04-11",
+      "last_games": [
+        {
+          "id": "400563799",
+          "name": "BOS @ TB",
+          "date": "2015-04-11T23:30Z"
+        },
+        {
+          "id": "400563877",
+          "name": "PIT @ BUF",
+          "date": "2015-04-11T23:00Z"
+        },
+        {
+          "id": "400563951",
+          "name": "MTL @ TOR",
+          "date": "2015-04-11T23:00Z"
+        },
+        {
+          "id": "400564085",
+          "name": "OTT @ PHI",
+          "date": "2015-04-11T16:30Z"
+        },
+        {
+          "id": "400564145",
+          "name": "DET @ CAR",
+          "date": "2015-04-11T23:00Z"
+        },
+        {
+          "id": "400564253",
+          "name": "NJ @ FLA",
+          "date": "2015-04-11T23:00Z"
+        },
+        {
+          "id": "400564365",
+          "name": "CBJ @ NYI",
+          "date": "2015-04-11T23:00Z"
+        },
+        {
+          "id": "400564414",
+          "name": "NYR @ WSH",
+          "date": "2015-04-11T16:30Z"
+        },
+        {
+          "id": "400564647",
+          "name": "CHI @ COL",
+          "date": "2015-04-12T01:00Z"
+        },
+        {
+          "id": "400564692",
+          "name": "MIN @ STL",
+          "date": "2015-04-11T19:00Z"
+        },
+        {
+          "id": "400564733",
+          "name": "NSH @ DAL",
+          "date": "2015-04-12T00:00Z"
+        },
+        {
+          "id": "400564825",
+          "name": "CGY @ WPG",
+          "date": "2015-04-11T19:00Z"
+        },
+        {
+          "id": "400564898",
+          "name": "EDM @ VAN",
+          "date": "2015-04-12T02:00Z"
+        },
+        {
+          "id": "400564932",
+          "name": "ANA @ ARI",
+          "date": "2015-04-12T01:00Z"
+        },
+        {
+          "id": "400564947",
+          "name": "SJ @ LA",
+          "date": "2015-04-11T19:00Z"
+        }
+      ],
+      "last_url": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard?dates=20150411"
+    },
+    {
+      "league": "NHL",
       "season": "HCK-NHL-SEASON_2015_2016",
       "label": "2015_2016",
       "provider": "espn",
@@ -4614,6 +4834,15 @@
         }
       ],
       "first_url": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard?dates=20260929"
+    },
+    {
+      "league": "MLB",
+      "season": "BSB-MLB-SEASON_2015",
+      "label": "2015",
+      "provider": "mlb",
+      "url": "https://statsapi.mlb.com/api/v1/seasons/2015?sportId=1",
+      "first_game_date": "2015-04-05",
+      "last_game_date": "2015-10-04"
     },
     {
       "league": "MLB",

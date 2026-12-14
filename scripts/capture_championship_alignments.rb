@@ -6,7 +6,7 @@ require "optparse"
 
 class ChampionshipAlignmentCapture
   ROOT = File.expand_path("..", __dir__)
-  WINDOWS = { "NBA" => 2001..2025, "NFL" => 2016..2025, "NHL" => 2016..2025, "MLB" => 2016..2025 }.freeze
+  WINDOWS = { "NBA" => 2001..2025, "NFL" => 2015..2025, "NHL" => 2015..2025, "MLB" => 2015..2025 }.freeze
   # ESPN omits season.year from these NBA listings; teams that existed only
   # in that season confirm the response is historical, not current.
   SEASON_MARKERS = { [ "NBA", 2001 ] => [ "Vancouver Grizzlies" ], [ "NBA", 2002 ] => [ "Memphis Grizzlies", "Charlotte Hornets" ] }.freeze

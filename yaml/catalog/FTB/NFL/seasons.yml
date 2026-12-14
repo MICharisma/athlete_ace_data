@@ -4,6 +4,15 @@ namespace: MIC
 catalog: ALA
 records:
 - type: Season
+  code: FTB-NFL-SEASON_2014
+  attributes:
+    label: '2014'
+    start_date: '2014-09-04'
+    end_date: '2014-12-28'
+  references:
+    league: FTB-LEAGUE-NFL
+    year: YEAR-2014
+- type: Season
   code: FTB-NFL-SEASON_2015
   attributes:
     label: '2015'
