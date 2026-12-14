@@ -3,6 +3,30 @@ format: micharisma-seeds/v1
 namespace: MIC
 catalog: ALA
 records:
+- type: City
+  code: CITY-ZA-EC-EAST_LONDON
+  attributes:
+    name: East London
+  references:
+    state: STATE-ZA-EC
+  source:
+    url: https://en.wikipedia.org/wiki/Prince_George_Circuit
+    captured_on: '2026-12-14'
+    note: Jolpica gives the locality as Eastern Cape Province; revision 1370188784.
+- type: City
+  code: CITY-ZA-GP-MIDRAND
+  attributes:
+    name: Midrand
+  references:
+    state: STATE-ZA-GP
+  source:
+    url: https://api.jolpi.ca/ergast/f1/circuits/kyalami.json
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1967 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
 - type: Country
   code: COUNTRY-ZA
   attributes:
@@ -13,3 +37,33 @@ records:
     url: https://www.iso.org/obp/ui/#iso:code:3166:ZA
     note: ESPN's FIFA World Cup data with reviewed identities in sources/world_cup.
     captured_on: '2026-12-14'
+- type: State
+  code: STATE-ZA-EC
+  attributes:
+    name: Eastern Cape
+    abbreviation: EC
+  references:
+    country: COUNTRY-ZA
+  source:
+    url: https://www.iso.org/obp/ui/#iso:code:3166:ZA
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1962 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: State
+  code: STATE-ZA-GP
+  attributes:
+    name: Gauteng
+    abbreviation: GP
+  references:
+    country: COUNTRY-ZA
+  source:
+    url: https://www.iso.org/obp/ui/#iso:code:3166:ZA
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1967 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.

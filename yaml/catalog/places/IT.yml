@@ -30,6 +30,30 @@ records:
       capture date. The driver table includes drivers who entered but never started;
       only drivers with results are race entrants. Races after the capture date have
       no results.
+- type: City
+  code: CITY-IT-52-SCARPERIA_E_SAN_PIERO
+  attributes:
+    name: Scarperia e San Piero
+  references:
+    state: STATE-IT-52
+  source:
+    url: https://en.wikipedia.org/wiki/Mugello_Circuit
+    captured_on: '2026-12-14'
+    note: Jolpica gives the locality as Mugello; revision 1385058296.
+- type: City
+  code: CITY-IT-65-PESCARA
+  attributes:
+    name: Pescara
+  references:
+    state: STATE-IT-65
+  source:
+    url: https://api.jolpi.ca/ergast/f1/circuits/pescara.json
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1957 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
 - type: Country
   code: COUNTRY-IT
   attributes:
@@ -68,6 +92,36 @@ records:
     url: https://www.iso.org/obp/ui/#iso:code:3166:IT
     captured_on: '2026-12-13'
     note: Jolpica-F1 calendar, circuits, constructors and drivers for the 2025 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: State
+  code: STATE-IT-52
+  attributes:
+    name: Tuscany
+    abbreviation: '52'
+  references:
+    country: COUNTRY-IT
+  source:
+    url: https://www.iso.org/obp/ui/#iso:code:3166:IT
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 2020 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: State
+  code: STATE-IT-65
+  attributes:
+    name: Abruzzo
+    abbreviation: '65'
+  references:
+    country: COUNTRY-IT
+  source:
+    url: https://www.iso.org/obp/ui/#iso:code:3166:IT
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1957 season,
       with every published race and sprint result and the latest standings as of the
       capture date. The driver table includes drivers who entered but never started;
       only drivers with results are race entrants. Races after the capture date have

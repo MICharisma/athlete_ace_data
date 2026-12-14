@@ -1,24 +1,280 @@
 {
-  "policy": "A constructor that is renamed or changes owner while the same team keeps racing from the same base continues one Team; each season's name is the Campaign display name (skills/seed-identity). Every other Jolpica constructor ID is its own Team, MOT-F1-TEAM-{ID}. A member with from/through applies only in those seasons, for a Jolpica ID that also names a different team in other eras; such IDs are not Team aliases. Lineages not listed here have not been reviewed yet.",
+  "policy": "A constructor that is renamed or changes owner while the same team keeps racing continues one Team; each season's name is the Campaign display name (skills/seed-identity). A team that only bought another's entry, while the seller's organization stopped, does not continue it: Tyrrell's entry passed to British American Racing for 1999, but BAR was a new team at Brackley, so Tyrrell stays its own Team. Every other Jolpica constructor ID is its own Team, MOT-F1-TEAM-{ID}, including the 1950s–70s chassis-engine pairings (cooper-climax, lotus-ford), which the constructors' championship classified separately. A member with from/through applies only in those seasons, for a Jolpica ID that also names a different team in other eras; such IDs are not Team aliases, and every era of a reused ID is reviewed here. Each lineage cites the team's article, which states it.",
   "teams": {
+    "MOT-F1-TEAM-ALFA_ROMEO_1950": {
+      "name": "Alfa Romeo",
+      "source": "https://en.wikipedia.org/wiki/Alfa_Romeo_in_Formula_One",
+      "note": "The works team of 1950–51, champions both years, which then withdrew.",
+      "members": [
+        {
+          "constructor_id": "alfa",
+          "from": 1950,
+          "through": 1951
+        }
+      ]
+    },
+    "MOT-F1-TEAM-ALFA_ROMEO_1979": {
+      "name": "Alfa Romeo",
+      "source": "https://en.wikipedia.org/wiki/Alfa_Romeo_in_Formula_One",
+      "note": "Alfa Romeo's return as a constructor, 1979–85; unrelated to the 1950–51 team and to Sauber's 2019–23 entry.",
+      "members": [
+        {
+          "constructor_id": "alfa",
+          "from": 1979,
+          "through": 1985
+        }
+      ]
+    },
+    "MOT-F1-TEAM-ALFA_SPECIAL": {
+      "name": "Alfa Special",
+      "source": "https://en.wikipedia.org/wiki/Peter_de_Klerk",
+      "note": "Peter de Klerk's own single-seater with an Alfa Romeo Giulietta engine, entered in the 1963 and 1965 South African Grands Prix; Jolpica files it under alfa.",
+      "members": [
+        {
+          "constructor_id": "alfa",
+          "from": 1963,
+          "through": 1965
+        }
+      ]
+    },
+    "MOT-F1-TEAM-ALPINE": {
+      "name": "Alpine F1 Team",
+      "source": "https://en.wikipedia.org/wiki/Alpine_F1_Team",
+      "note": "Toleman (1981–85), Benetton (1986–2001), Renault (2002–11, 2016–20), Lotus (2012–15), Alpine (2021 on); based at Enstone since 1992.",
+      "members": [
+        {
+          "constructor_id": "toleman"
+        },
+        {
+          "constructor_id": "benetton"
+        },
+        {
+          "constructor_id": "renault",
+          "from": 2002
+        },
+        {
+          "constructor_id": "lotus_f1"
+        },
+        {
+          "constructor_id": "alpine"
+        }
+      ]
+    },
+    "MOT-F1-TEAM-ARROWS": {
+      "name": "Arrows",
+      "source": "https://en.wikipedia.org/wiki/Arrows_Grand_Prix_International",
+      "note": "Known as Footwork from 1991 to 1996.",
+      "members": [
+        {
+          "constructor_id": "arrows"
+        },
+        {
+          "constructor_id": "footwork"
+        }
+      ]
+    },
+    "MOT-F1-TEAM-ASTON_MARTIN": {
+      "name": "Aston Martin",
+      "source": "https://en.wikipedia.org/wiki/Aston_Martin_in_Formula_One",
+      "note": "Silverstone: Jordan (1991–2005), Midland (2006), Spyker (2006–07), Force India (2008–18), Racing Point (2018–20), Aston Martin (2021 on).",
+      "members": [
+        {
+          "constructor_id": "jordan"
+        },
+        {
+          "constructor_id": "mf1"
+        },
+        {
+          "constructor_id": "spyker_mf1"
+        },
+        {
+          "constructor_id": "spyker"
+        },
+        {
+          "constructor_id": "force_india"
+        },
+        {
+          "constructor_id": "racing_point"
+        },
+        {
+          "constructor_id": "aston_martin",
+          "from": 2021
+        }
+      ]
+    },
+    "MOT-F1-TEAM-ASTON_MARTIN_1959": {
+      "name": "Aston Martin",
+      "source": "https://en.wikipedia.org/wiki/Aston_Martin_in_Formula_One",
+      "note": "The works team of 1959–60, unrelated to the Silverstone team.",
+      "members": [
+        {
+          "constructor_id": "aston_martin",
+          "from": 1959,
+          "through": 1960
+        }
+      ]
+    },
     "MOT-F1-TEAM-AUDI": {
       "name": "Audi",
       "source": "https://en.wikipedia.org/wiki/Sauber_Motorsport",
       "members": [
-        { "constructor_id": "sauber" },
-        { "constructor_id": "bmw_sauber" },
-        { "constructor_id": "alfa", "from": 2019, "through": 2023 },
-        { "constructor_id": "audi" }
+        {
+          "constructor_id": "sauber"
+        },
+        {
+          "constructor_id": "bmw_sauber"
+        },
+        {
+          "constructor_id": "alfa",
+          "from": 2019,
+          "through": 2023
+        },
+        {
+          "constructor_id": "audi"
+        }
+      ]
+    },
+    "MOT-F1-TEAM-CATERHAM": {
+      "name": "Caterham F1 Team",
+      "source": "https://en.wikipedia.org/wiki/Caterham_F1",
+      "note": "Tony Fernandes's team: Lotus Racing (2010), Team Lotus (2011), Caterham (2012–14). Jolpica files 2010–11 under lotus_racing, separate from team_lotus, the original Team Lotus of 1958–94.",
+      "members": [
+        {
+          "constructor_id": "lotus_racing"
+        },
+        {
+          "constructor_id": "caterham"
+        }
+      ]
+    },
+    "MOT-F1-TEAM-HONDA_1964": {
+      "name": "Honda",
+      "source": "https://en.wikipedia.org/wiki/Honda_in_Formula_One",
+      "note": "Honda's works team of 1964–68.",
+      "members": [
+        {
+          "constructor_id": "honda",
+          "from": 1964,
+          "through": 1968
+        }
+      ]
+    },
+    "MOT-F1-TEAM-MANOR": {
+      "name": "Manor Racing",
+      "source": "https://en.wikipedia.org/wiki/Manor_Racing",
+      "note": "Virgin (2010–11), Marussia (2012–15), Manor (2016).",
+      "members": [
+        {
+          "constructor_id": "virgin"
+        },
+        {
+          "constructor_id": "marussia"
+        },
+        {
+          "constructor_id": "manor"
+        }
+      ]
+    },
+    "MOT-F1-TEAM-MARCH": {
+      "name": "March",
+      "source": "https://en.wikipedia.org/wiki/Leyton_House_Racing",
+      "note": "Leyton House (1990–91) was the March team, which returned in 1987, renamed.",
+      "members": [
+        {
+          "constructor_id": "march"
+        },
+        {
+          "constructor_id": "leyton"
+        }
+      ]
+    },
+    "MOT-F1-TEAM-MERCEDES": {
+      "name": "Mercedes",
+      "source": "https://en.wikipedia.org/wiki/Mercedes-Benz_in_Formula_One",
+      "note": "Brackley: British American Racing (1999–2005), Honda (2006–08), Brawn GP (2009), Mercedes (2010 on).",
+      "members": [
+        {
+          "constructor_id": "bar"
+        },
+        {
+          "constructor_id": "honda",
+          "from": 2006,
+          "through": 2008
+        },
+        {
+          "constructor_id": "brawn"
+        },
+        {
+          "constructor_id": "mercedes",
+          "from": 2010
+        }
+      ]
+    },
+    "MOT-F1-TEAM-MERCEDES_1954": {
+      "name": "Mercedes-Benz",
+      "source": "https://en.wikipedia.org/wiki/Mercedes-Benz_in_Formula_One",
+      "note": "The works team of 1954–55, unrelated to the Brackley team.",
+      "members": [
+        {
+          "constructor_id": "mercedes",
+          "from": 1954,
+          "through": 1955
+        }
       ]
     },
     "MOT-F1-TEAM-RB": {
       "name": "RB F1 Team",
       "source": "https://en.wikipedia.org/wiki/Racing_Bulls",
       "members": [
-        { "constructor_id": "toro_rosso" },
-        { "constructor_id": "alphatauri" },
-        { "constructor_id": "rb" }
+        {
+          "constructor_id": "minardi"
+        },
+        {
+          "constructor_id": "toro_rosso"
+        },
+        {
+          "constructor_id": "alphatauri"
+        },
+        {
+          "constructor_id": "rb"
+        }
       ]
+    },
+    "MOT-F1-TEAM-RED_BULL": {
+      "name": "Red Bull",
+      "source": "https://en.wikipedia.org/wiki/Red_Bull_Racing",
+      "note": "Stewart (1997–99), Jaguar (2000–04), Red Bull (2005 on).",
+      "members": [
+        {
+          "constructor_id": "stewart"
+        },
+        {
+          "constructor_id": "jaguar"
+        },
+        {
+          "constructor_id": "red_bull"
+        }
+      ]
+    },
+    "MOT-F1-TEAM-RENAULT_1977": {
+      "name": "Renault",
+      "source": "https://en.wikipedia.org/wiki/Renault_in_Formula_One",
+      "note": "Renault's own works team of 1977–85, which withdrew; unrelated to the Enstone team Renault bought in 2000.",
+      "members": [
+        {
+          "constructor_id": "renault",
+          "from": 1977,
+          "through": 1985
+        }
+      ]
+    }
+  },
+  "split_seasons": {
+    "2006": {
+      "MOT-F1-TEAM-ASTON_MARTIN": {
+        "display_name": "MF1 / Spyker MF1",
+        "note": "Midland's team was sold to Spyker during 2006 and raced as Spyker MF1 from the Italian Grand Prix (round 15). The championship classified the two entries separately; the Team has one Campaign for the season."
+      }
     }
   }
 }

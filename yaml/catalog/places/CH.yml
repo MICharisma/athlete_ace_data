@@ -3,6 +3,20 @@ format: micharisma-seeds/v1
 namespace: MIC
 catalog: ALA
 records:
+- type: City
+  code: CITY-CH-BE-BERN
+  attributes:
+    name: Bern
+  references:
+    state: STATE-CH-BE
+  source:
+    url: https://api.jolpi.ca/ergast/f1/circuits/bremgarten.json
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1950 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
 - type: Country
   code: COUNTRY-CH
   attributes:
@@ -13,3 +27,18 @@ records:
     url: https://www.iso.org/obp/ui/#iso:code:3166:CH
     note: ESPN's FIFA World Cup data with reviewed identities in sources/world_cup.
     captured_on: '2026-12-14'
+- type: State
+  code: STATE-CH-BE
+  attributes:
+    name: Bern
+    abbreviation: BE
+  references:
+    country: COUNTRY-CH
+  source:
+    url: https://www.iso.org/obp/ui/#iso:code:3166:CH
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1950 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.

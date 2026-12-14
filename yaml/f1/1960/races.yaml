@@ -1,0 +1,3878 @@
+---
+format: micharisma-seeds/v1
+namespace: MIC
+catalog: ALA
+source:
+  url: https://api.jolpi.ca/ergast/f1/1960.json
+  captured_on: '2026-12-14'
+  note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1960 season,
+    with every published race and sprint result and the latest standings as of the
+    capture date. The driver table includes drivers who entered but never started;
+    only drivers with results are race entrants. Races after the capture date have
+    no results.
+records:
+- type: Contest
+  code: MOT-F1-SEASON_1960-CHAMPIONSHIP
+  attributes:
+    name: 1960 FIA Formula One World Championship
+    kind: championship
+    begin_date: '1960-02-07'
+    end_date: '1960-11-20'
+  references:
+    context: MOT-LEAGUE-F1
+    season: MOT-F1-SEASON_1960
+  source:
+    url: https://api.jolpi.ca/ergast/f1/1960.json
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1960 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Contestant
+  code: MOT-F1-SEASON_1960-CHAMPIONSHIP-TEAM-ASTON_MARTIN_1959
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1960-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1960-TEAM-ASTON_MARTIN_1959
+- type: Contestant
+  code: MOT-F1-SEASON_1960-CHAMPIONSHIP-TEAM-BEHRA_PORSCHE
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1960-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1960-TEAM-BEHRA_PORSCHE
+- type: Contestant
+  code: MOT-F1-SEASON_1960-CHAMPIONSHIP-TEAM-BRM
+  attributes:
+    placing: 4
+  references:
+    contest: MOT-F1-SEASON_1960-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1960-TEAM-BRM
+- type: Contestant
+  code: MOT-F1-SEASON_1960-CHAMPIONSHIP-TEAM-COOPER_CASTELLOTTI
+  attributes:
+    placing: 6
+  references:
+    contest: MOT-F1-SEASON_1960-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1960-TEAM-COOPER_CASTELLOTTI
+- type: Contestant
+  code: MOT-F1-SEASON_1960-CHAMPIONSHIP-TEAM-COOPER_CLIMAX
+  attributes:
+    placing: 1
+  references:
+    contest: MOT-F1-SEASON_1960-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1960-TEAM-COOPER_CLIMAX
+- type: Contestant
+  code: MOT-F1-SEASON_1960-CHAMPIONSHIP-TEAM-COOPER_MASERATI
+  attributes:
+    placing: 5
+  references:
+    contest: MOT-F1-SEASON_1960-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1960-TEAM-COOPER_MASERATI
+- type: Contestant
+  code: MOT-F1-SEASON_1960-CHAMPIONSHIP-TEAM-EPPERLY
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1960-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1960-TEAM-EPPERLY
+- type: Contestant
+  code: MOT-F1-SEASON_1960-CHAMPIONSHIP-TEAM-EWING
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1960-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1960-TEAM-EWING
+- type: Contestant
+  code: MOT-F1-SEASON_1960-CHAMPIONSHIP-TEAM-FERRARI
+  attributes:
+    placing: 3
+  references:
+    contest: MOT-F1-SEASON_1960-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1960-TEAM-FERRARI
+- type: Contestant
+  code: MOT-F1-SEASON_1960-CHAMPIONSHIP-TEAM-JBW
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1960-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1960-TEAM-JBW
+- type: Contestant
+  code: MOT-F1-SEASON_1960-CHAMPIONSHIP-TEAM-KURTIS_KRAFT
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1960-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1960-TEAM-KURTIS_KRAFT
+- type: Contestant
+  code: MOT-F1-SEASON_1960-CHAMPIONSHIP-TEAM-KUZMA
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1960-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1960-TEAM-KUZMA
+- type: Contestant
+  code: MOT-F1-SEASON_1960-CHAMPIONSHIP-TEAM-LESOVSKY
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1960-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1960-TEAM-LESOVSKY
+- type: Contestant
+  code: MOT-F1-SEASON_1960-CHAMPIONSHIP-TEAM-MASERATI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1960-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1960-TEAM-MASERATI
+- type: Contestant
+  code: MOT-F1-SEASON_1960-CHAMPIONSHIP-TEAM-MESKOWSKI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1960-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1960-TEAM-MESKOWSKI
+- type: Contestant
+  code: MOT-F1-SEASON_1960-CHAMPIONSHIP-TEAM-PHILLIPS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1960-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1960-TEAM-PHILLIPS
+- type: Contestant
+  code: MOT-F1-SEASON_1960-CHAMPIONSHIP-TEAM-PORSCHE
+  attributes:
+    placing: 7
+  references:
+    contest: MOT-F1-SEASON_1960-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1960-TEAM-PORSCHE
+- type: Contestant
+  code: MOT-F1-SEASON_1960-CHAMPIONSHIP-TEAM-SCARAB
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1960-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1960-TEAM-SCARAB
+- type: Contestant
+  code: MOT-F1-SEASON_1960-CHAMPIONSHIP-TEAM-TEAM_LOTUS
+  attributes:
+    placing: 2
+  references:
+    contest: MOT-F1-SEASON_1960-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1960-TEAM-TEAM_LOTUS
+- type: Contestant
+  code: MOT-F1-SEASON_1960-CHAMPIONSHIP-TEAM-TREVIS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1960-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1960-TEAM-TREVIS
+- type: Contestant
+  code: MOT-F1-SEASON_1960-CHAMPIONSHIP-TEAM-VANWALL
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1960-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1960-TEAM-VANWALL
+- type: Contestant
+  code: MOT-F1-SEASON_1960-CHAMPIONSHIP-TEAM-VHRISTENSEN
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1960-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1960-TEAM-VHRISTENSEN
+- type: Contestant
+  code: MOT-F1-SEASON_1960-CHAMPIONSHIP-TEAM-WATSON
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1960-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1960-TEAM-WATSON
+- type: Game
+  code: MOT-F1-SEASON_1960-ROUND_01-RACE
+  attributes:
+    name: Argentine Grand Prix
+    begin_date: '1960-02-07'
+    end_date: '1960-02-07'
+    details:
+      provider: jolpica
+      round: 1
+      session: race
+  references:
+    context: MOT-LEAGUE-F1
+    season: MOT-F1-SEASON_1960
+    stadium: STADIUM-AR-C-BUENOS_AIRES-AUTODROMO_JUAN_Y_OSCAR_GALVEZ
+  source:
+    url: https://en.wikipedia.org/wiki/1960_Argentine_Grand_Prix
+    captured_on: '2026-12-14'
+- type: ContestGame
+  code: MOT-F1-SEASON_1960-ROUND_01-RACE-CHAMPIONSHIP
+  attributes:
+    metadata:
+      round: round_1
+  references:
+    contest: MOT-F1-SEASON_1960-CHAMPIONSHIP
+    game: MOT-F1-SEASON_1960-ROUND_01-RACE
+- type: Contestant
+  code: MOT-F1-SEASON_1960-ROUND_01-RACE-TEAM-BEHRA_PORSCHE
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1960-ROUND_01-RACE
+    campaign: MOT-F1-SEASON_1960-TEAM-BEHRA_PORSCHE
+- type: Contestant
+  code: MOT-F1-SEASON_1960-ROUND_01-RACE-TEAM-BRM
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1960-ROUND_01-RACE
+    campaign: MOT-F1-SEASON_1960-TEAM-BRM
+- type: Contestant
+  code: MOT-F1-SEASON_1960-ROUND_01-RACE-TEAM-COOPER_CLIMAX
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1960-ROUND_01-RACE
+    campaign: MOT-F1-SEASON_1960-TEAM-COOPER_CLIMAX
+- type: Contestant
+  code: MOT-F1-SEASON_1960-ROUND_01-RACE-TEAM-COOPER_MASERATI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1960-ROUND_01-RACE
+    campaign: MOT-F1-SEASON_1960-TEAM-COOPER_MASERATI
+- type: Contestant
+  code: MOT-F1-SEASON_1960-ROUND_01-RACE-TEAM-FERRARI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1960-ROUND_01-RACE
+    campaign: MOT-F1-SEASON_1960-TEAM-FERRARI
+- type: Contestant
+  code: MOT-F1-SEASON_1960-ROUND_01-RACE-TEAM-MASERATI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1960-ROUND_01-RACE
+    campaign: MOT-F1-SEASON_1960-TEAM-MASERATI
+- type: Contestant
+  code: MOT-F1-SEASON_1960-ROUND_01-RACE-TEAM-TEAM_LOTUS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1960-ROUND_01-RACE
+    campaign: MOT-F1-SEASON_1960-TEAM-TEAM_LOTUS
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_01-RACE-PLAYER-MCLAREN_BRUCE
+  attributes:
+    jersey_number: '16'
+    statistics:
+      finish_position: 1
+      position_text: '1'
+      grid: 13
+      laps: 80
+      points: 8
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-MCLAREN_BRUCE
+    contestant: MOT-F1-SEASON_1960-ROUND_01-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_01-RACE-PLAYER-ALLISON_CLIFF
+  attributes:
+    jersey_number: '24'
+    statistics:
+      finish_position: 2
+      position_text: '2'
+      grid: 7
+      laps: 80
+      points: 6
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-ALLISON_CLIFF
+    contestant: MOT-F1-SEASON_1960-ROUND_01-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_01-RACE-PLAYER-MOSS_STIRLING
+  attributes:
+    jersey_number: '38'
+    statistics:
+      finish_position: 3
+      position_text: '3'
+      grid: 8
+      laps: 80
+      points: 0
+      status: Finished
+      additional_cars:
+      - car_number: '36'
+        finish_position: 17
+        position_text: R
+        grid: 1
+        laps: 40
+        points: 0
+        status: Suspension
+  references:
+    player: MOT-F1-PLAYER-MOSS_STIRLING
+    contestant: MOT-F1-SEASON_1960-ROUND_01-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_01-RACE-PLAYER-TRINTIGNANT_MAURICE
+  attributes:
+    jersey_number: '38'
+    statistics:
+      finish_position: 3
+      position_text: '3'
+      grid: 8
+      laps: 80
+      points: 0
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-TRINTIGNANT_MAURICE
+    contestant: MOT-F1-SEASON_1960-ROUND_01-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_01-RACE-PLAYER-MENDITEGUY_CARLOS
+  attributes:
+    jersey_number: '6'
+    statistics:
+      finish_position: 4
+      position_text: '4'
+      grid: 12
+      laps: 80
+      points: 3
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-MENDITEGUY_CARLOS
+    contestant: MOT-F1-SEASON_1960-ROUND_01-RACE-TEAM-COOPER_MASERATI
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_01-RACE-PLAYER-VON_TRIPS_WOLFGANG
+  attributes:
+    jersey_number: '30'
+    statistics:
+      finish_position: 5
+      position_text: '5'
+      grid: 5
+      laps: 79
+      points: 2
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-VON_TRIPS_WOLFGANG
+    contestant: MOT-F1-SEASON_1960-ROUND_01-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_01-RACE-PLAYER-IRELAND_INNES
+  attributes:
+    jersey_number: '20'
+    statistics:
+      finish_position: 6
+      position_text: '6'
+      grid: 2
+      laps: 79
+      points: 1
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-IRELAND_INNES
+    contestant: MOT-F1-SEASON_1960-ROUND_01-RACE-TEAM-TEAM_LOTUS
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_01-RACE-PLAYER-BONNIER_JO
+  attributes:
+    jersey_number: '40'
+    statistics:
+      finish_position: 7
+      position_text: '7'
+      grid: 4
+      laps: 79
+      points: 0
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-BONNIER_JO
+    contestant: MOT-F1-SEASON_1960-ROUND_01-RACE-TEAM-BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_01-RACE-PLAYER-HILL_PHIL
+  attributes:
+    jersey_number: '26'
+    statistics:
+      finish_position: 8
+      position_text: '8'
+      grid: 6
+      laps: 77
+      points: 0
+      status: "+3 Laps"
+  references:
+    player: MOT-F1-PLAYER-HILL_PHIL
+    contestant: MOT-F1-SEASON_1960-ROUND_01-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_01-RACE-PLAYER-LARRETA_ALBERTO_RODRIGUEZ
+  attributes:
+    jersey_number: '46'
+    statistics:
+      finish_position: 9
+      position_text: '9'
+      grid: 15
+      laps: 77
+      points: 0
+      status: "+3 Laps"
+  references:
+    player: MOT-F1-PLAYER-LARRETA_ALBERTO_RODRIGUEZ
+    contestant: MOT-F1-SEASON_1960-ROUND_01-RACE-TEAM-TEAM_LOTUS
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_01-RACE-PLAYER-GONZALEZ_JOSE_FROILAN
+  attributes:
+    jersey_number: '32'
+    statistics:
+      finish_position: 10
+      position_text: '10'
+      grid: 11
+      laps: 77
+      points: 0
+      status: "+3 Laps"
+  references:
+    player: MOT-F1-PLAYER-GONZALEZ_JOSE_FROILAN
+    contestant: MOT-F1-SEASON_1960-ROUND_01-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_01-RACE-PLAYER-BONOMI_ROBERTO
+  attributes:
+    jersey_number: '4'
+    statistics:
+      finish_position: 11
+      position_text: '11'
+      grid: 17
+      laps: 76
+      points: 0
+      status: "+4 Laps"
+  references:
+    player: MOT-F1-PLAYER-BONOMI_ROBERTO
+    contestant: MOT-F1-SEASON_1960-ROUND_01-RACE-TEAM-COOPER_MASERATI
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_01-RACE-PLAYER-GREGORY_MASTEN
+  attributes:
+    jersey_number: '2'
+    statistics:
+      finish_position: 12
+      position_text: '12'
+      grid: 16
+      laps: 76
+      points: 0
+      status: "+4 Laps"
+  references:
+    player: MOT-F1-PLAYER-GREGORY_MASTEN
+    contestant: MOT-F1-SEASON_1960-ROUND_01-RACE-TEAM-BEHRA_PORSCHE
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_01-RACE-PLAYER-MUNARON_GINO
+  attributes:
+    jersey_number: '14'
+    statistics:
+      finish_position: 13
+      position_text: '13'
+      grid: 19
+      laps: 72
+      points: 0
+      status: "+8 Laps"
+  references:
+    player: MOT-F1-PLAYER-MUNARON_GINO
+    contestant: MOT-F1-SEASON_1960-ROUND_01-RACE-TEAM-MASERATI
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_01-RACE-PLAYER-ESTEFANO_NASIF
+  attributes:
+    jersey_number: '10'
+    statistics:
+      finish_position: 14
+      position_text: '14'
+      grid: 20
+      laps: 70
+      points: 0
+      status: "+10 Laps"
+  references:
+    player: MOT-F1-PLAYER-ESTEFANO_NASIF
+    contestant: MOT-F1-SEASON_1960-ROUND_01-RACE-TEAM-MASERATI
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_01-RACE-PLAYER-SCHELL_HARRY
+  attributes:
+    jersey_number: '34'
+    statistics:
+      finish_position: 15
+      position_text: R
+      grid: 9
+      laps: 63
+      points: 0
+      status: Fuel pump
+  references:
+    player: MOT-F1-PLAYER-SCHELL_HARRY
+    contestant: MOT-F1-SEASON_1960-ROUND_01-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_01-RACE-PLAYER-BRABHAM_JACK
+  attributes:
+    jersey_number: '18'
+    statistics:
+      finish_position: 16
+      position_text: R
+      grid: 10
+      laps: 42
+      points: 0
+      status: Gearbox
+  references:
+    player: MOT-F1-PLAYER-BRABHAM_JACK
+    contestant: MOT-F1-SEASON_1960-ROUND_01-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_01-RACE-PLAYER-HILL_GRAHAM
+  attributes:
+    jersey_number: '42'
+    statistics:
+      finish_position: 18
+      position_text: R
+      grid: 3
+      laps: 37
+      points: 0
+      status: Overheating
+  references:
+    player: MOT-F1-PLAYER-HILL_GRAHAM
+    contestant: MOT-F1-SEASON_1960-ROUND_01-RACE-TEAM-BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_01-RACE-PLAYER-STACEY_ALAN
+  attributes:
+    jersey_number: '22'
+    statistics:
+      finish_position: 19
+      position_text: R
+      grid: 14
+      laps: 24
+      points: 0
+      status: Physical
+  references:
+    player: MOT-F1-PLAYER-STACEY_ALAN
+    contestant: MOT-F1-SEASON_1960-ROUND_01-RACE-TEAM-TEAM_LOTUS
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_01-RACE-PLAYER-CHIMERI_ETTORE
+  attributes:
+    jersey_number: '44'
+    statistics:
+      finish_position: 20
+      position_text: R
+      grid: 21
+      laps: 23
+      points: 0
+      status: Physical
+  references:
+    player: MOT-F1-PLAYER-CHIMERI_ETTORE
+    contestant: MOT-F1-SEASON_1960-ROUND_01-RACE-TEAM-MASERATI
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_01-RACE-PLAYER-CREUS_ANTONIO
+  attributes:
+    jersey_number: '12'
+    statistics:
+      finish_position: 21
+      position_text: R
+      grid: 22
+      laps: 16
+      points: 0
+      status: Physical
+  references:
+    player: MOT-F1-PLAYER-CREUS_ANTONIO
+    contestant: MOT-F1-SEASON_1960-ROUND_01-RACE-TEAM-MASERATI
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_01-RACE-PLAYER-SCARLATTI_GIORGIO
+  attributes:
+    jersey_number: '8'
+    statistics:
+      finish_position: 22
+      position_text: R
+      grid: 18
+      laps: 11
+      points: 0
+      status: Overheating
+  references:
+    player: MOT-F1-PLAYER-SCARLATTI_GIORGIO
+    contestant: MOT-F1-SEASON_1960-ROUND_01-RACE-TEAM-MASERATI
+- type: Game
+  code: MOT-F1-SEASON_1960-ROUND_02-RACE
+  attributes:
+    name: Monaco Grand Prix
+    begin_date: '1960-05-29'
+    end_date: '1960-05-29'
+    details:
+      provider: jolpica
+      round: 2
+      session: race
+  references:
+    context: MOT-LEAGUE-F1
+    season: MOT-F1-SEASON_1960
+    stadium: STADIUM-MC-MC-MONTE_CARLO-CIRCUIT_DE_MONACO
+  source:
+    url: https://en.wikipedia.org/wiki/1960_Monaco_Grand_Prix
+    captured_on: '2026-12-14'
+- type: ContestGame
+  code: MOT-F1-SEASON_1960-ROUND_02-RACE-CHAMPIONSHIP
+  attributes:
+    metadata:
+      round: round_2
+  references:
+    contest: MOT-F1-SEASON_1960-CHAMPIONSHIP
+    game: MOT-F1-SEASON_1960-ROUND_02-RACE
+- type: Contestant
+  code: MOT-F1-SEASON_1960-ROUND_02-RACE-TEAM-BRM
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1960-ROUND_02-RACE
+    campaign: MOT-F1-SEASON_1960-TEAM-BRM
+- type: Contestant
+  code: MOT-F1-SEASON_1960-ROUND_02-RACE-TEAM-COOPER_CLIMAX
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1960-ROUND_02-RACE
+    campaign: MOT-F1-SEASON_1960-TEAM-COOPER_CLIMAX
+- type: Contestant
+  code: MOT-F1-SEASON_1960-ROUND_02-RACE-TEAM-COOPER_MASERATI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1960-ROUND_02-RACE
+    campaign: MOT-F1-SEASON_1960-TEAM-COOPER_MASERATI
+- type: Contestant
+  code: MOT-F1-SEASON_1960-ROUND_02-RACE-TEAM-FERRARI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1960-ROUND_02-RACE
+    campaign: MOT-F1-SEASON_1960-TEAM-FERRARI
+- type: Contestant
+  code: MOT-F1-SEASON_1960-ROUND_02-RACE-TEAM-TEAM_LOTUS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1960-ROUND_02-RACE
+    campaign: MOT-F1-SEASON_1960-TEAM-TEAM_LOTUS
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_02-RACE-PLAYER-MOSS_STIRLING
+  attributes:
+    jersey_number: '28'
+    statistics:
+      finish_position: 1
+      position_text: '1'
+      grid: 1
+      laps: 100
+      points: 8
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-MOSS_STIRLING
+    contestant: MOT-F1-SEASON_1960-ROUND_02-RACE-TEAM-TEAM_LOTUS
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_02-RACE-PLAYER-MCLAREN_BRUCE
+  attributes:
+    jersey_number: '10'
+    statistics:
+      finish_position: 2
+      position_text: '2'
+      grid: 11
+      laps: 100
+      points: 6
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-MCLAREN_BRUCE
+    contestant: MOT-F1-SEASON_1960-ROUND_02-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_02-RACE-PLAYER-HILL_PHIL
+  attributes:
+    jersey_number: '36'
+    statistics:
+      finish_position: 3
+      position_text: '3'
+      grid: 10
+      laps: 100
+      points: 4
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-HILL_PHIL
+    contestant: MOT-F1-SEASON_1960-ROUND_02-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_02-RACE-PLAYER-BROOKS_TONY
+  attributes:
+    jersey_number: '18'
+    statistics:
+      finish_position: 4
+      position_text: '4'
+      grid: 3
+      laps: 99
+      points: 3
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-BROOKS_TONY
+    contestant: MOT-F1-SEASON_1960-ROUND_02-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_02-RACE-PLAYER-BONNIER_JO
+  attributes:
+    jersey_number: '2'
+    statistics:
+      finish_position: 5
+      position_text: '5'
+      grid: 5
+      laps: 83
+      points: 2
+      status: "+17 Laps"
+  references:
+    player: MOT-F1-PLAYER-BONNIER_JO
+    contestant: MOT-F1-SEASON_1960-ROUND_02-RACE-TEAM-BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_02-RACE-PLAYER-GINTHER_RICHIE
+  attributes:
+    jersey_number: '34'
+    statistics:
+      finish_position: 6
+      position_text: '6'
+      grid: 9
+      laps: 70
+      points: 1
+      status: "+30 Laps"
+  references:
+    player: MOT-F1-PLAYER-GINTHER_RICHIE
+    contestant: MOT-F1-SEASON_1960-ROUND_02-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_02-RACE-PLAYER-HILL_GRAHAM
+  attributes:
+    jersey_number: '6'
+    statistics:
+      finish_position: 7
+      position_text: '7'
+      grid: 6
+      laps: 66
+      points: 0
+      status: Spun off
+  references:
+    player: MOT-F1-PLAYER-HILL_GRAHAM
+    contestant: MOT-F1-SEASON_1960-ROUND_02-RACE-TEAM-BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_02-RACE-PLAYER-VON_TRIPS_WOLFGANG
+  attributes:
+    jersey_number: '38'
+    statistics:
+      finish_position: 8
+      position_text: '8'
+      grid: 8
+      laps: 61
+      points: 0
+      status: Clutch
+  references:
+    player: MOT-F1-PLAYER-VON_TRIPS_WOLFGANG
+    contestant: MOT-F1-SEASON_1960-ROUND_02-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_02-RACE-PLAYER-IRELAND_INNES
+  attributes:
+    jersey_number: '22'
+    statistics:
+      finish_position: 9
+      position_text: '9'
+      grid: 7
+      laps: 56
+      points: 0
+      status: "+44 Laps"
+  references:
+    player: MOT-F1-PLAYER-IRELAND_INNES
+    contestant: MOT-F1-SEASON_1960-ROUND_02-RACE-TEAM-TEAM_LOTUS
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_02-RACE-PLAYER-GURNEY_DAN
+  attributes:
+    jersey_number: '4'
+    statistics:
+      finish_position: 10
+      position_text: R
+      grid: 14
+      laps: 44
+      points: 0
+      status: Suspension
+  references:
+    player: MOT-F1-PLAYER-GURNEY_DAN
+    contestant: MOT-F1-SEASON_1960-ROUND_02-RACE-TEAM-BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_02-RACE-PLAYER-BRABHAM_JACK
+  attributes:
+    jersey_number: '8'
+    statistics:
+      finish_position: 11
+      position_text: D
+      grid: 2
+      laps: 40
+      points: 0
+      status: Disqualified
+  references:
+    player: MOT-F1-PLAYER-BRABHAM_JACK
+    contestant: MOT-F1-SEASON_1960-ROUND_02-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_02-RACE-PLAYER-SALVADORI_ROY
+  attributes:
+    jersey_number: '14'
+    statistics:
+      finish_position: 12
+      position_text: R
+      grid: 12
+      laps: 29
+      points: 0
+      status: Overheating
+  references:
+    player: MOT-F1-PLAYER-SALVADORI_ROY
+    contestant: MOT-F1-SEASON_1960-ROUND_02-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_02-RACE-PLAYER-STACEY_ALAN
+  attributes:
+    jersey_number: '24'
+    statistics:
+      finish_position: 13
+      position_text: R
+      grid: 13
+      laps: 23
+      points: 0
+      status: Chassis
+  references:
+    player: MOT-F1-PLAYER-STACEY_ALAN
+    contestant: MOT-F1-SEASON_1960-ROUND_02-RACE-TEAM-TEAM_LOTUS
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_02-RACE-PLAYER-BRISTOW_CHRIS
+  attributes:
+    jersey_number: '16'
+    statistics:
+      finish_position: 14
+      position_text: R
+      grid: 4
+      laps: 17
+      points: 0
+      status: Gearbox
+  references:
+    player: MOT-F1-PLAYER-BRISTOW_CHRIS
+    contestant: MOT-F1-SEASON_1960-ROUND_02-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_02-RACE-PLAYER-SURTEES_JOHN
+  attributes:
+    jersey_number: '26'
+    statistics:
+      finish_position: 15
+      position_text: R
+      grid: 15
+      laps: 17
+      points: 0
+      status: Transmission
+  references:
+    player: MOT-F1-PLAYER-SURTEES_JOHN
+    contestant: MOT-F1-SEASON_1960-ROUND_02-RACE-TEAM-TEAM_LOTUS
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_02-RACE-PLAYER-TRINTIGNANT_MAURICE
+  attributes:
+    jersey_number: '44'
+    statistics:
+      finish_position: 16
+      position_text: R
+      grid: 16
+      laps: 4
+      points: 0
+      status: Gearbox
+  references:
+    player: MOT-F1-PLAYER-TRINTIGNANT_MAURICE
+    contestant: MOT-F1-SEASON_1960-ROUND_02-RACE-TEAM-COOPER_MASERATI
+- type: Game
+  code: MOT-F1-SEASON_1960-ROUND_03-RACE
+  attributes:
+    name: Indianapolis 500
+    begin_date: '1960-05-30'
+    end_date: '1960-05-30'
+    details:
+      provider: jolpica
+      round: 3
+      session: race
+  references:
+    context: MOT-LEAGUE-F1
+    season: MOT-F1-SEASON_1960
+    stadium: STADIUM-US-IN-INDIANAPOLIS-INDIANAPOLIS_MOTOR_SPEEDWAY
+  source:
+    url: https://en.wikipedia.org/wiki/1960_Indianapolis_500
+    captured_on: '2026-12-14'
+- type: ContestGame
+  code: MOT-F1-SEASON_1960-ROUND_03-RACE-CHAMPIONSHIP
+  attributes:
+    metadata:
+      round: round_3
+  references:
+    contest: MOT-F1-SEASON_1960-CHAMPIONSHIP
+    game: MOT-F1-SEASON_1960-ROUND_03-RACE
+- type: Contestant
+  code: MOT-F1-SEASON_1960-ROUND_03-RACE-TEAM-EPPERLY
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1960-ROUND_03-RACE
+    campaign: MOT-F1-SEASON_1960-TEAM-EPPERLY
+- type: Contestant
+  code: MOT-F1-SEASON_1960-ROUND_03-RACE-TEAM-EWING
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1960-ROUND_03-RACE
+    campaign: MOT-F1-SEASON_1960-TEAM-EWING
+- type: Contestant
+  code: MOT-F1-SEASON_1960-ROUND_03-RACE-TEAM-KURTIS_KRAFT
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1960-ROUND_03-RACE
+    campaign: MOT-F1-SEASON_1960-TEAM-KURTIS_KRAFT
+- type: Contestant
+  code: MOT-F1-SEASON_1960-ROUND_03-RACE-TEAM-KUZMA
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1960-ROUND_03-RACE
+    campaign: MOT-F1-SEASON_1960-TEAM-KUZMA
+- type: Contestant
+  code: MOT-F1-SEASON_1960-ROUND_03-RACE-TEAM-LESOVSKY
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1960-ROUND_03-RACE
+    campaign: MOT-F1-SEASON_1960-TEAM-LESOVSKY
+- type: Contestant
+  code: MOT-F1-SEASON_1960-ROUND_03-RACE-TEAM-MESKOWSKI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1960-ROUND_03-RACE
+    campaign: MOT-F1-SEASON_1960-TEAM-MESKOWSKI
+- type: Contestant
+  code: MOT-F1-SEASON_1960-ROUND_03-RACE-TEAM-PHILLIPS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1960-ROUND_03-RACE
+    campaign: MOT-F1-SEASON_1960-TEAM-PHILLIPS
+- type: Contestant
+  code: MOT-F1-SEASON_1960-ROUND_03-RACE-TEAM-TREVIS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1960-ROUND_03-RACE
+    campaign: MOT-F1-SEASON_1960-TEAM-TREVIS
+- type: Contestant
+  code: MOT-F1-SEASON_1960-ROUND_03-RACE-TEAM-VHRISTENSEN
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1960-ROUND_03-RACE
+    campaign: MOT-F1-SEASON_1960-TEAM-VHRISTENSEN
+- type: Contestant
+  code: MOT-F1-SEASON_1960-ROUND_03-RACE-TEAM-WATSON
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1960-ROUND_03-RACE
+    campaign: MOT-F1-SEASON_1960-TEAM-WATSON
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_03-RACE-PLAYER-RATHMANN_JIM
+  attributes:
+    jersey_number: '4'
+    statistics:
+      finish_position: 1
+      position_text: '1'
+      grid: 2
+      laps: 200
+      points: 8
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-RATHMANN_JIM
+    contestant: MOT-F1-SEASON_1960-ROUND_03-RACE-TEAM-WATSON
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_03-RACE-PLAYER-WARD_RODGER
+  attributes:
+    jersey_number: '1'
+    statistics:
+      finish_position: 2
+      position_text: '2'
+      grid: 3
+      laps: 200
+      points: 6
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-WARD_RODGER
+    contestant: MOT-F1-SEASON_1960-ROUND_03-RACE-TEAM-WATSON
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_03-RACE-PLAYER-GOLDSMITH_PAUL
+  attributes:
+    jersey_number: '99'
+    statistics:
+      finish_position: 3
+      position_text: '3'
+      grid: 26
+      laps: 200
+      points: 4
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-GOLDSMITH_PAUL
+    contestant: MOT-F1-SEASON_1960-ROUND_03-RACE-TEAM-EPPERLY
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_03-RACE-PLAYER-BRANSON_DON
+  attributes:
+    jersey_number: '7'
+    statistics:
+      finish_position: 4
+      position_text: '4'
+      grid: 8
+      laps: 200
+      points: 3
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-BRANSON_DON
+    contestant: MOT-F1-SEASON_1960-ROUND_03-RACE-TEAM-PHILLIPS
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_03-RACE-PLAYER-THOMSON_JOHNNY
+  attributes:
+    jersey_number: '3'
+    statistics:
+      finish_position: 5
+      position_text: '5'
+      grid: 17
+      laps: 200
+      points: 2
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-THOMSON_JOHNNY
+    contestant: MOT-F1-SEASON_1960-ROUND_03-RACE-TEAM-LESOVSKY
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_03-RACE-PLAYER-JOHNSON_EDDIE
+  attributes:
+    jersey_number: '22'
+    statistics:
+      finish_position: 6
+      position_text: '6'
+      grid: 7
+      laps: 200
+      points: 1
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-JOHNSON_EDDIE
+    contestant: MOT-F1-SEASON_1960-ROUND_03-RACE-TEAM-TREVIS
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_03-RACE-PLAYER-RUBY_LLOYD
+  attributes:
+    jersey_number: '98'
+    statistics:
+      finish_position: 7
+      position_text: '7'
+      grid: 12
+      laps: 200
+      points: 0
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-RUBY_LLOYD
+    contestant: MOT-F1-SEASON_1960-ROUND_03-RACE-TEAM-WATSON
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_03-RACE-PLAYER-VEITH_BOB
+  attributes:
+    jersey_number: '44'
+    statistics:
+      finish_position: 8
+      position_text: '8'
+      grid: 25
+      laps: 200
+      points: 0
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-VEITH_BOB
+    contestant: MOT-F1-SEASON_1960-ROUND_03-RACE-TEAM-MESKOWSKI
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_03-RACE-PLAYER-TINGELSTAD_BUD
+  attributes:
+    jersey_number: '18'
+    statistics:
+      finish_position: 9
+      position_text: '9'
+      grid: 28
+      laps: 200
+      points: 0
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-TINGELSTAD_BUD
+    contestant: MOT-F1-SEASON_1960-ROUND_03-RACE-TEAM-TREVIS
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_03-RACE-PLAYER-CHRISTIE_BOB
+  attributes:
+    jersey_number: '38'
+    statistics:
+      finish_position: 10
+      position_text: '10'
+      grid: 14
+      laps: 200
+      points: 0
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-CHRISTIE_BOB
+    contestant: MOT-F1-SEASON_1960-ROUND_03-RACE-TEAM-KURTIS_KRAFT
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_03-RACE-PLAYER-AMICK_RED
+  attributes:
+    jersey_number: '27'
+    statistics:
+      finish_position: 11
+      position_text: '11'
+      grid: 22
+      laps: 200
+      points: 0
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-AMICK_RED
+    contestant: MOT-F1-SEASON_1960-ROUND_03-RACE-TEAM-EPPERLY
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_03-RACE-PLAYER-CARTER_DUANE
+  attributes:
+    jersey_number: '17'
+    statistics:
+      finish_position: 12
+      position_text: '12'
+      grid: 27
+      laps: 200
+      points: 0
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-CARTER_DUANE
+    contestant: MOT-F1-SEASON_1960-ROUND_03-RACE-TEAM-KUZMA
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_03-RACE-PLAYER-HOMEIER_BILL
+  attributes:
+    jersey_number: '39'
+    statistics:
+      finish_position: 13
+      position_text: '13'
+      grid: 31
+      laps: 200
+      points: 0
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-HOMEIER_BILL
+    contestant: MOT-F1-SEASON_1960-ROUND_03-RACE-TEAM-KUZMA
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_03-RACE-PLAYER-HARTLEY_GENE
+  attributes:
+    jersey_number: '48'
+    statistics:
+      finish_position: 14
+      position_text: '14'
+      grid: 24
+      laps: 196
+      points: 0
+      status: "+4 Laps"
+  references:
+    player: MOT-F1-PLAYER-HARTLEY_GENE
+    contestant: MOT-F1-SEASON_1960-ROUND_03-RACE-TEAM-KURTIS_KRAFT
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_03-RACE-PLAYER-STEVENSON_CHUCK
+  attributes:
+    jersey_number: '65'
+    statistics:
+      finish_position: 15
+      position_text: '15'
+      grid: 9
+      laps: 196
+      points: 0
+      status: "+4 Laps"
+  references:
+    player: MOT-F1-PLAYER-STEVENSON_CHUCK
+    contestant: MOT-F1-SEASON_1960-ROUND_03-RACE-TEAM-WATSON
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_03-RACE-PLAYER-GRIM_BOBBY
+  attributes:
+    jersey_number: '14'
+    statistics:
+      finish_position: 16
+      position_text: '16'
+      grid: 21
+      laps: 194
+      points: 0
+      status: "+6 Laps"
+  references:
+    player: MOT-F1-PLAYER-GRIM_BOBBY
+    contestant: MOT-F1-SEASON_1960-ROUND_03-RACE-TEAM-MESKOWSKI
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_03-RACE-PLAYER-TEMPLEMAN_SHORTY
+  attributes:
+    jersey_number: '26'
+    statistics:
+      finish_position: 17
+      position_text: '17'
+      grid: 19
+      laps: 191
+      points: 0
+      status: Clutch
+  references:
+    player: MOT-F1-PLAYER-TEMPLEMAN_SHORTY
+    contestant: MOT-F1-SEASON_1960-ROUND_03-RACE-TEAM-KURTIS_KRAFT
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_03-RACE-PLAYER-HURTUBISE_JIM
+  attributes:
+    jersey_number: '56'
+    statistics:
+      finish_position: 18
+      position_text: '18'
+      grid: 23
+      laps: 185
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-HURTUBISE_JIM
+    contestant: MOT-F1-SEASON_1960-ROUND_03-RACE-TEAM-VHRISTENSEN
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_03-RACE-PLAYER-BRYAN_JIMMY
+  attributes:
+    jersey_number: '10'
+    statistics:
+      finish_position: 19
+      position_text: '19'
+      grid: 10
+      laps: 152
+      points: 0
+      status: Fuel system
+  references:
+    player: MOT-F1-PLAYER-BRYAN_JIMMY
+    contestant: MOT-F1-SEASON_1960-ROUND_03-RACE-TEAM-EPPERLY
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_03-RACE-PLAYER-RUTTMAN_TROY
+  attributes:
+    jersey_number: '28'
+    statistics:
+      finish_position: 20
+      position_text: '20'
+      grid: 6
+      laps: 134
+      points: 0
+      status: Axle
+  references:
+    player: MOT-F1-PLAYER-RUTTMAN_TROY
+    contestant: MOT-F1-SEASON_1960-ROUND_03-RACE-TEAM-WATSON
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_03-RACE-PLAYER-SACHS_EDDIE
+  attributes:
+    jersey_number: '6'
+    statistics:
+      finish_position: 21
+      position_text: '21'
+      grid: 1
+      laps: 132
+      points: 0
+      status: Magneto
+  references:
+    player: MOT-F1-PLAYER-SACHS_EDDIE
+    contestant: MOT-F1-SEASON_1960-ROUND_03-RACE-TEAM-EWING
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_03-RACE-PLAYER-FREELAND_DON
+  attributes:
+    jersey_number: '73'
+    statistics:
+      finish_position: 22
+      position_text: '22'
+      grid: 11
+      laps: 129
+      points: 0
+      status: Magneto
+  references:
+    player: MOT-F1-PLAYER-FREELAND_DON
+    contestant: MOT-F1-SEASON_1960-ROUND_03-RACE-TEAM-KURTIS_KRAFT
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_03-RACE-PLAYER-BETTENHAUSEN_TONY
+  attributes:
+    jersey_number: '2'
+    statistics:
+      finish_position: 23
+      position_text: '23'
+      grid: 18
+      laps: 125
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-BETTENHAUSEN_TONY
+    contestant: MOT-F1-SEASON_1960-ROUND_03-RACE-TEAM-WATSON
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_03-RACE-PLAYER-WEILER_WAYNE
+  attributes:
+    jersey_number: '32'
+    statistics:
+      finish_position: 24
+      position_text: '24'
+      grid: 15
+      laps: 103
+      points: 0
+      status: Accident
+  references:
+    player: MOT-F1-PLAYER-WEILER_WAYNE
+    contestant: MOT-F1-SEASON_1960-ROUND_03-RACE-TEAM-EPPERLY
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_03-RACE-PLAYER-FOYT_ANTHONY
+  attributes:
+    jersey_number: '5'
+    statistics:
+      finish_position: 25
+      position_text: '25'
+      grid: 16
+      laps: 90
+      points: 0
+      status: Clutch
+  references:
+    player: MOT-F1-PLAYER-FOYT_ANTHONY
+    contestant: MOT-F1-SEASON_1960-ROUND_03-RACE-TEAM-KURTIS_KRAFT
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_03-RACE-PLAYER-RUSSO_EDDIE
+  attributes:
+    jersey_number: '46'
+    statistics:
+      finish_position: 26
+      position_text: '26'
+      grid: 29
+      laps: 90
+      points: 0
+      status: Accident
+  references:
+    player: MOT-F1-PLAYER-RUSSO_EDDIE
+    contestant: MOT-F1-SEASON_1960-ROUND_03-RACE-TEAM-KURTIS_KRAFT
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_03-RACE-PLAYER-BOYD_JOHNNY
+  attributes:
+    jersey_number: '8'
+    statistics:
+      finish_position: 27
+      position_text: '27'
+      grid: 13
+      laps: 77
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-BOYD_JOHNNY
+    contestant: MOT-F1-SEASON_1960-ROUND_03-RACE-TEAM-EPPERLY
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_03-RACE-PLAYER-FORCE_GENE
+  attributes:
+    jersey_number: '37'
+    statistics:
+      finish_position: 28
+      position_text: '28'
+      grid: 20
+      laps: 74
+      points: 0
+      status: Brakes
+  references:
+    player: MOT-F1-PLAYER-FORCE_GENE
+    contestant: MOT-F1-SEASON_1960-ROUND_03-RACE-TEAM-KURTIS_KRAFT
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_03-RACE-PLAYER-MCWITHEY_JIM
+  attributes:
+    jersey_number: '16'
+    statistics:
+      finish_position: 29
+      position_text: '29'
+      grid: 32
+      laps: 60
+      points: 0
+      status: Brakes
+  references:
+    player: MOT-F1-PLAYER-MCWITHEY_JIM
+    contestant: MOT-F1-SEASON_1960-ROUND_03-RACE-TEAM-EPPERLY
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_03-RACE-PLAYER-SUTTON_LEN
+  attributes:
+    jersey_number: '9'
+    statistics:
+      finish_position: 30
+      position_text: '30'
+      grid: 5
+      laps: 47
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-SUTTON_LEN
+    contestant: MOT-F1-SEASON_1960-ROUND_03-RACE-TEAM-WATSON
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_03-RACE-PLAYER-RATHMANN_DICK
+  attributes:
+    jersey_number: '97'
+    statistics:
+      finish_position: 31
+      position_text: '31'
+      grid: 4
+      laps: 42
+      points: 0
+      status: Brakes
+  references:
+    player: MOT-F1-PLAYER-RATHMANN_DICK
+    contestant: MOT-F1-SEASON_1960-ROUND_03-RACE-TEAM-WATSON
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_03-RACE-PLAYER-HERMAN_AL
+  attributes:
+    jersey_number: '76'
+    statistics:
+      finish_position: 32
+      position_text: '32'
+      grid: 30
+      laps: 34
+      points: 0
+      status: Clutch
+  references:
+    player: MOT-F1-PLAYER-HERMAN_AL
+    contestant: MOT-F1-SEASON_1960-ROUND_03-RACE-TEAM-EWING
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_03-RACE-PLAYER-WILSON_DEMPSEY
+  attributes:
+    jersey_number: '23'
+    statistics:
+      finish_position: 33
+      position_text: '33'
+      grid: 33
+      laps: 11
+      points: 0
+      status: Magneto
+  references:
+    player: MOT-F1-PLAYER-WILSON_DEMPSEY
+    contestant: MOT-F1-SEASON_1960-ROUND_03-RACE-TEAM-KURTIS_KRAFT
+- type: Game
+  code: MOT-F1-SEASON_1960-ROUND_04-RACE
+  attributes:
+    name: Dutch Grand Prix
+    begin_date: '1960-06-06'
+    end_date: '1960-06-06'
+    details:
+      provider: jolpica
+      round: 4
+      session: race
+  references:
+    context: MOT-LEAGUE-F1
+    season: MOT-F1-SEASON_1960
+    stadium: STADIUM-NL-NH-ZANDVOORT-CIRCUIT_PARK_ZANDVOORT
+  source:
+    url: https://en.wikipedia.org/wiki/1960_Dutch_Grand_Prix
+    captured_on: '2026-12-14'
+- type: ContestGame
+  code: MOT-F1-SEASON_1960-ROUND_04-RACE-CHAMPIONSHIP
+  attributes:
+    metadata:
+      round: round_4
+  references:
+    contest: MOT-F1-SEASON_1960-CHAMPIONSHIP
+    game: MOT-F1-SEASON_1960-ROUND_04-RACE
+- type: Contestant
+  code: MOT-F1-SEASON_1960-ROUND_04-RACE-TEAM-ASTON_MARTIN_1959
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1960-ROUND_04-RACE
+    campaign: MOT-F1-SEASON_1960-TEAM-ASTON_MARTIN_1959
+- type: Contestant
+  code: MOT-F1-SEASON_1960-ROUND_04-RACE-TEAM-BRM
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1960-ROUND_04-RACE
+    campaign: MOT-F1-SEASON_1960-TEAM-BRM
+- type: Contestant
+  code: MOT-F1-SEASON_1960-ROUND_04-RACE-TEAM-COOPER_CLIMAX
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1960-ROUND_04-RACE
+    campaign: MOT-F1-SEASON_1960-TEAM-COOPER_CLIMAX
+- type: Contestant
+  code: MOT-F1-SEASON_1960-ROUND_04-RACE-TEAM-COOPER_MASERATI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1960-ROUND_04-RACE
+    campaign: MOT-F1-SEASON_1960-TEAM-COOPER_MASERATI
+- type: Contestant
+  code: MOT-F1-SEASON_1960-ROUND_04-RACE-TEAM-FERRARI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1960-ROUND_04-RACE
+    campaign: MOT-F1-SEASON_1960-TEAM-FERRARI
+- type: Contestant
+  code: MOT-F1-SEASON_1960-ROUND_04-RACE-TEAM-SCARAB
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1960-ROUND_04-RACE
+    campaign: MOT-F1-SEASON_1960-TEAM-SCARAB
+- type: Contestant
+  code: MOT-F1-SEASON_1960-ROUND_04-RACE-TEAM-TEAM_LOTUS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1960-ROUND_04-RACE
+    campaign: MOT-F1-SEASON_1960-TEAM-TEAM_LOTUS
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_04-RACE-PLAYER-BRABHAM_JACK
+  attributes:
+    jersey_number: '11'
+    statistics:
+      finish_position: 1
+      position_text: '1'
+      grid: 2
+      laps: 75
+      points: 8
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-BRABHAM_JACK
+    contestant: MOT-F1-SEASON_1960-ROUND_04-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_04-RACE-PLAYER-IRELAND_INNES
+  attributes:
+    jersey_number: '4'
+    statistics:
+      finish_position: 2
+      position_text: '2'
+      grid: 3
+      laps: 75
+      points: 6
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-IRELAND_INNES
+    contestant: MOT-F1-SEASON_1960-ROUND_04-RACE-TEAM-TEAM_LOTUS
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_04-RACE-PLAYER-HILL_GRAHAM
+  attributes:
+    jersey_number: '16'
+    statistics:
+      finish_position: 3
+      position_text: '3'
+      grid: 5
+      laps: 75
+      points: 4
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-HILL_GRAHAM
+    contestant: MOT-F1-SEASON_1960-ROUND_04-RACE-TEAM-BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_04-RACE-PLAYER-MOSS_STIRLING
+  attributes:
+    jersey_number: '7'
+    statistics:
+      finish_position: 4
+      position_text: '4'
+      grid: 1
+      laps: 75
+      points: 3
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-MOSS_STIRLING
+    contestant: MOT-F1-SEASON_1960-ROUND_04-RACE-TEAM-TEAM_LOTUS
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_04-RACE-PLAYER-VON_TRIPS_WOLFGANG
+  attributes:
+    jersey_number: '2'
+    statistics:
+      finish_position: 5
+      position_text: '5'
+      grid: 15
+      laps: 74
+      points: 2
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-VON_TRIPS_WOLFGANG
+    contestant: MOT-F1-SEASON_1960-ROUND_04-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_04-RACE-PLAYER-GINTHER_RICHIE
+  attributes:
+    jersey_number: '3'
+    statistics:
+      finish_position: 6
+      position_text: '6'
+      grid: 12
+      laps: 74
+      points: 1
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-GINTHER_RICHIE
+    contestant: MOT-F1-SEASON_1960-ROUND_04-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_04-RACE-PLAYER-TAYLOR_HENRY
+  attributes:
+    jersey_number: '10'
+    statistics:
+      finish_position: 7
+      position_text: '7'
+      grid: 14
+      laps: 78
+      points: 0
+      status: "+5 Laps"
+  references:
+    player: MOT-F1-PLAYER-TAYLOR_HENRY
+    contestant: MOT-F1-SEASON_1960-ROUND_04-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_04-RACE-PLAYER-DE_BEAUFORT_CAREL_GODIN
+  attributes:
+    jersey_number: '20'
+    statistics:
+      finish_position: 8
+      position_text: '8'
+      grid: 18
+      laps: 69
+      points: 0
+      status: "+6 Laps"
+  references:
+    player: MOT-F1-PLAYER-DE_BEAUFORT_CAREL_GODIN
+    contestant: MOT-F1-SEASON_1960-ROUND_04-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_04-RACE-PLAYER-STACEY_ALAN
+  attributes:
+    jersey_number: '5'
+    statistics:
+      finish_position: 9
+      position_text: R
+      grid: 8
+      laps: 57
+      points: 0
+      status: Transmission
+  references:
+    player: MOT-F1-PLAYER-STACEY_ALAN
+    contestant: MOT-F1-SEASON_1960-ROUND_04-RACE-TEAM-TEAM_LOTUS
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_04-RACE-PLAYER-BONNIER_JO
+  attributes:
+    jersey_number: '14'
+    statistics:
+      finish_position: 10
+      position_text: R
+      grid: 4
+      laps: 54
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-BONNIER_JO
+    contestant: MOT-F1-SEASON_1960-ROUND_04-RACE-TEAM-BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_04-RACE-PLAYER-HILL_PHIL
+  attributes:
+    jersey_number: '1'
+    statistics:
+      finish_position: 11
+      position_text: R
+      grid: 13
+      laps: 54
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-HILL_PHIL
+    contestant: MOT-F1-SEASON_1960-ROUND_04-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_04-RACE-PLAYER-CLARK_JIM
+  attributes:
+    jersey_number: '6'
+    statistics:
+      finish_position: 12
+      position_text: R
+      grid: 11
+      laps: 42
+      points: 0
+      status: Transmission
+  references:
+    player: MOT-F1-PLAYER-CLARK_JIM
+    contestant: MOT-F1-SEASON_1960-ROUND_04-RACE-TEAM-TEAM_LOTUS
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_04-RACE-PLAYER-TRINTIGNANT_MAURICE
+  attributes:
+    jersey_number: '18'
+    statistics:
+      finish_position: 13
+      position_text: R
+      grid: 17
+      laps: 39
+      points: 0
+      status: Gearbox
+  references:
+    player: MOT-F1-PLAYER-TRINTIGNANT_MAURICE
+    contestant: MOT-F1-SEASON_1960-ROUND_04-RACE-TEAM-COOPER_MASERATI
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_04-RACE-PLAYER-GURNEY_DAN
+  attributes:
+    jersey_number: '15'
+    statistics:
+      finish_position: 14
+      position_text: R
+      grid: 6
+      laps: 11
+      points: 0
+      status: Accident
+  references:
+    player: MOT-F1-PLAYER-GURNEY_DAN
+    contestant: MOT-F1-SEASON_1960-ROUND_04-RACE-TEAM-BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_04-RACE-PLAYER-BRISTOW_CHRIS
+  attributes:
+    jersey_number: '8'
+    statistics:
+      finish_position: 15
+      position_text: R
+      grid: 7
+      laps: 9
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-BRISTOW_CHRIS
+    contestant: MOT-F1-SEASON_1960-ROUND_04-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_04-RACE-PLAYER-MCLAREN_BRUCE
+  attributes:
+    jersey_number: '12'
+    statistics:
+      finish_position: 16
+      position_text: R
+      grid: 9
+      laps: 8
+      points: 0
+      status: Transmission
+  references:
+    player: MOT-F1-PLAYER-MCLAREN_BRUCE
+    contestant: MOT-F1-SEASON_1960-ROUND_04-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_04-RACE-PLAYER-BROOKS_TONY
+  attributes:
+    jersey_number: '9'
+    statistics:
+      finish_position: 17
+      position_text: R
+      grid: 10
+      laps: 4
+      points: 0
+      status: Gearbox
+  references:
+    player: MOT-F1-PLAYER-BROOKS_TONY
+    contestant: MOT-F1-SEASON_1960-ROUND_04-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_04-RACE-PLAYER-SALVADORI_ROY
+  attributes:
+    jersey_number: '17'
+    statistics:
+      finish_position: 18
+      position_text: W
+      grid: 0
+      laps: 0
+      points: 0
+      status: Withdrew
+  references:
+    player: MOT-F1-PLAYER-SALVADORI_ROY
+    contestant: MOT-F1-SEASON_1960-ROUND_04-RACE-TEAM-ASTON_MARTIN_1959
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_04-RACE-PLAYER-GREGORY_MASTEN
+  attributes:
+    jersey_number: '19'
+    statistics:
+      finish_position: 19
+      position_text: W
+      grid: 0
+      laps: 0
+      points: 0
+      status: Withdrew
+  references:
+    player: MOT-F1-PLAYER-GREGORY_MASTEN
+    contestant: MOT-F1-SEASON_1960-ROUND_04-RACE-TEAM-COOPER_MASERATI
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_04-RACE-PLAYER-REVENTLOW_LANCE
+  attributes:
+    jersey_number: '21'
+    statistics:
+      finish_position: 20
+      position_text: W
+      grid: 0
+      laps: 0
+      points: 0
+      status: Withdrew
+  references:
+    player: MOT-F1-PLAYER-REVENTLOW_LANCE
+    contestant: MOT-F1-SEASON_1960-ROUND_04-RACE-TEAM-SCARAB
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_04-RACE-PLAYER-DAIGH_CHUCK
+  attributes:
+    jersey_number: '22'
+    statistics:
+      finish_position: 21
+      position_text: W
+      grid: 0
+      laps: 0
+      points: 0
+      status: Withdrew
+  references:
+    player: MOT-F1-PLAYER-DAIGH_CHUCK
+    contestant: MOT-F1-SEASON_1960-ROUND_04-RACE-TEAM-SCARAB
+- type: Game
+  code: MOT-F1-SEASON_1960-ROUND_05-RACE
+  attributes:
+    name: Belgian Grand Prix
+    begin_date: '1960-06-19'
+    end_date: '1960-06-19'
+    details:
+      provider: jolpica
+      round: 5
+      session: race
+  references:
+    context: MOT-LEAGUE-F1
+    season: MOT-F1-SEASON_1960
+    stadium: STADIUM-BE-WAL-SPA-CIRCUIT_DE_SPA_FRANCORCHAMPS
+  source:
+    url: https://en.wikipedia.org/wiki/1960_Belgian_Grand_Prix
+    captured_on: '2026-12-14'
+- type: ContestGame
+  code: MOT-F1-SEASON_1960-ROUND_05-RACE-CHAMPIONSHIP
+  attributes:
+    metadata:
+      round: round_5
+  references:
+    contest: MOT-F1-SEASON_1960-CHAMPIONSHIP
+    game: MOT-F1-SEASON_1960-ROUND_05-RACE
+- type: Contestant
+  code: MOT-F1-SEASON_1960-ROUND_05-RACE-TEAM-BRM
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1960-ROUND_05-RACE
+    campaign: MOT-F1-SEASON_1960-TEAM-BRM
+- type: Contestant
+  code: MOT-F1-SEASON_1960-ROUND_05-RACE-TEAM-COOPER_CLIMAX
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1960-ROUND_05-RACE
+    campaign: MOT-F1-SEASON_1960-TEAM-COOPER_CLIMAX
+- type: Contestant
+  code: MOT-F1-SEASON_1960-ROUND_05-RACE-TEAM-FERRARI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1960-ROUND_05-RACE
+    campaign: MOT-F1-SEASON_1960-TEAM-FERRARI
+- type: Contestant
+  code: MOT-F1-SEASON_1960-ROUND_05-RACE-TEAM-SCARAB
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1960-ROUND_05-RACE
+    campaign: MOT-F1-SEASON_1960-TEAM-SCARAB
+- type: Contestant
+  code: MOT-F1-SEASON_1960-ROUND_05-RACE-TEAM-TEAM_LOTUS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1960-ROUND_05-RACE
+    campaign: MOT-F1-SEASON_1960-TEAM-TEAM_LOTUS
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_05-RACE-PLAYER-BRABHAM_JACK
+  attributes:
+    jersey_number: '2'
+    statistics:
+      finish_position: 1
+      position_text: '1'
+      grid: 1
+      laps: 36
+      points: 8
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-BRABHAM_JACK
+    contestant: MOT-F1-SEASON_1960-ROUND_05-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_05-RACE-PLAYER-MCLAREN_BRUCE
+  attributes:
+    jersey_number: '4'
+    statistics:
+      finish_position: 2
+      position_text: '2'
+      grid: 14
+      laps: 36
+      points: 6
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-MCLAREN_BRUCE
+    contestant: MOT-F1-SEASON_1960-ROUND_05-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_05-RACE-PLAYER-GENDEBIEN_OLIVIER
+  attributes:
+    jersey_number: '34'
+    statistics:
+      finish_position: 3
+      position_text: '3'
+      grid: 5
+      laps: 35
+      points: 4
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-GENDEBIEN_OLIVIER
+    contestant: MOT-F1-SEASON_1960-ROUND_05-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_05-RACE-PLAYER-HILL_PHIL
+  attributes:
+    jersey_number: '24'
+    statistics:
+      finish_position: 4
+      position_text: '4'
+      grid: 4
+      laps: 35
+      points: 3
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-HILL_PHIL
+    contestant: MOT-F1-SEASON_1960-ROUND_05-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_05-RACE-PLAYER-CLARK_JIM
+  attributes:
+    jersey_number: '18'
+    statistics:
+      finish_position: 5
+      position_text: '5'
+      grid: 10
+      laps: 34
+      points: 2
+      status: "+2 Laps"
+  references:
+    player: MOT-F1-PLAYER-CLARK_JIM
+    contestant: MOT-F1-SEASON_1960-ROUND_05-RACE-TEAM-TEAM_LOTUS
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_05-RACE-PLAYER-BIANCHI_LUCIEN
+  attributes:
+    jersey_number: '32'
+    statistics:
+      finish_position: 6
+      position_text: '6'
+      grid: 15
+      laps: 28
+      points: 1
+      status: "+8 Laps"
+  references:
+    player: MOT-F1-PLAYER-BIANCHI_LUCIEN
+    contestant: MOT-F1-SEASON_1960-ROUND_05-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_05-RACE-PLAYER-HILL_GRAHAM
+  attributes:
+    jersey_number: '10'
+    statistics:
+      finish_position: 7
+      position_text: R
+      grid: 6
+      laps: 35
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-HILL_GRAHAM
+    contestant: MOT-F1-SEASON_1960-ROUND_05-RACE-TEAM-BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_05-RACE-PLAYER-STACEY_ALAN
+  attributes:
+    jersey_number: '16'
+    statistics:
+      finish_position: 8
+      position_text: R
+      grid: 17
+      laps: 24
+      points: 0
+      status: Accident
+  references:
+    player: MOT-F1-PLAYER-STACEY_ALAN
+    contestant: MOT-F1-SEASON_1960-ROUND_05-RACE-TEAM-TEAM_LOTUS
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_05-RACE-PLAYER-MAIRESSE_WILLY
+  attributes:
+    jersey_number: '22'
+    statistics:
+      finish_position: 9
+      position_text: R
+      grid: 13
+      laps: 23
+      points: 0
+      status: Transmission
+  references:
+    player: MOT-F1-PLAYER-MAIRESSE_WILLY
+    contestant: MOT-F1-SEASON_1960-ROUND_05-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_05-RACE-PLAYER-VON_TRIPS_WOLFGANG
+  attributes:
+    jersey_number: '26'
+    statistics:
+      finish_position: 10
+      position_text: R
+      grid: 11
+      laps: 22
+      points: 0
+      status: Transmission
+  references:
+    player: MOT-F1-PLAYER-VON_TRIPS_WOLFGANG
+    contestant: MOT-F1-SEASON_1960-ROUND_05-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_05-RACE-PLAYER-BRISTOW_CHRIS
+  attributes:
+    jersey_number: '36'
+    statistics:
+      finish_position: 11
+      position_text: R
+      grid: 9
+      laps: 19
+      points: 0
+      status: Accident
+  references:
+    player: MOT-F1-PLAYER-BRISTOW_CHRIS
+    contestant: MOT-F1-SEASON_1960-ROUND_05-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_05-RACE-PLAYER-DAIGH_CHUCK
+  attributes:
+    jersey_number: '30'
+    statistics:
+      finish_position: 12
+      position_text: R
+      grid: 18
+      laps: 16
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-DAIGH_CHUCK
+    contestant: MOT-F1-SEASON_1960-ROUND_05-RACE-TEAM-SCARAB
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_05-RACE-PLAYER-BONNIER_JO
+  attributes:
+    jersey_number: '6'
+    statistics:
+      finish_position: 13
+      position_text: R
+      grid: 7
+      laps: 14
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-BONNIER_JO
+    contestant: MOT-F1-SEASON_1960-ROUND_05-RACE-TEAM-BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_05-RACE-PLAYER-IRELAND_INNES
+  attributes:
+    jersey_number: '14'
+    statistics:
+      finish_position: 14
+      position_text: R
+      grid: 8
+      laps: 13
+      points: 0
+      status: Accident
+  references:
+    player: MOT-F1-PLAYER-IRELAND_INNES
+    contestant: MOT-F1-SEASON_1960-ROUND_05-RACE-TEAM-TEAM_LOTUS
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_05-RACE-PLAYER-GURNEY_DAN
+  attributes:
+    jersey_number: '8'
+    statistics:
+      finish_position: 15
+      position_text: R
+      grid: 12
+      laps: 4
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-GURNEY_DAN
+    contestant: MOT-F1-SEASON_1960-ROUND_05-RACE-TEAM-BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_05-RACE-PLAYER-BROOKS_TONY
+  attributes:
+    jersey_number: '38'
+    statistics:
+      finish_position: 16
+      position_text: R
+      grid: 2
+      laps: 2
+      points: 0
+      status: Gearbox
+  references:
+    player: MOT-F1-PLAYER-BROOKS_TONY
+    contestant: MOT-F1-SEASON_1960-ROUND_05-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_05-RACE-PLAYER-REVENTLOW_LANCE
+  attributes:
+    jersey_number: '28'
+    statistics:
+      finish_position: 17
+      position_text: R
+      grid: 16
+      laps: 1
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-REVENTLOW_LANCE
+    contestant: MOT-F1-SEASON_1960-ROUND_05-RACE-TEAM-SCARAB
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_05-RACE-PLAYER-MOSS_STIRLING
+  attributes:
+    jersey_number: '12'
+    statistics:
+      finish_position: 18
+      position_text: W
+      grid: 3
+      laps: 0
+      points: 0
+      status: Accident
+  references:
+    player: MOT-F1-PLAYER-MOSS_STIRLING
+    contestant: MOT-F1-SEASON_1960-ROUND_05-RACE-TEAM-TEAM_LOTUS
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_05-RACE-PLAYER-TAYLOR_MIKE
+  attributes:
+    jersey_number: '20'
+    statistics:
+      finish_position: 19
+      position_text: W
+      grid: 19
+      laps: 0
+      points: 0
+      status: Accident
+  references:
+    player: MOT-F1-PLAYER-TAYLOR_MIKE
+    contestant: MOT-F1-SEASON_1960-ROUND_05-RACE-TEAM-TEAM_LOTUS
+- type: Game
+  code: MOT-F1-SEASON_1960-ROUND_06-RACE
+  attributes:
+    name: French Grand Prix
+    begin_date: '1960-07-03'
+    end_date: '1960-07-03'
+    details:
+      provider: jolpica
+      round: 6
+      session: race
+  references:
+    context: MOT-LEAGUE-F1
+    season: MOT-F1-SEASON_1960
+    stadium: STADIUM-FR-GES-REIMS-REIMS_GUEUX
+  source:
+    url: https://en.wikipedia.org/wiki/1960_French_Grand_Prix
+    captured_on: '2026-12-14'
+- type: ContestGame
+  code: MOT-F1-SEASON_1960-ROUND_06-RACE-CHAMPIONSHIP
+  attributes:
+    metadata:
+      round: round_6
+  references:
+    contest: MOT-F1-SEASON_1960-CHAMPIONSHIP
+    game: MOT-F1-SEASON_1960-ROUND_06-RACE
+- type: Contestant
+  code: MOT-F1-SEASON_1960-ROUND_06-RACE-TEAM-BRM
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1960-ROUND_06-RACE
+    campaign: MOT-F1-SEASON_1960-TEAM-BRM
+- type: Contestant
+  code: MOT-F1-SEASON_1960-ROUND_06-RACE-TEAM-COOPER_CASTELLOTTI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1960-ROUND_06-RACE
+    campaign: MOT-F1-SEASON_1960-TEAM-COOPER_CASTELLOTTI
+- type: Contestant
+  code: MOT-F1-SEASON_1960-ROUND_06-RACE-TEAM-COOPER_CLIMAX
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1960-ROUND_06-RACE
+    campaign: MOT-F1-SEASON_1960-TEAM-COOPER_CLIMAX
+- type: Contestant
+  code: MOT-F1-SEASON_1960-ROUND_06-RACE-TEAM-COOPER_MASERATI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1960-ROUND_06-RACE
+    campaign: MOT-F1-SEASON_1960-TEAM-COOPER_MASERATI
+- type: Contestant
+  code: MOT-F1-SEASON_1960-ROUND_06-RACE-TEAM-FERRARI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1960-ROUND_06-RACE
+    campaign: MOT-F1-SEASON_1960-TEAM-FERRARI
+- type: Contestant
+  code: MOT-F1-SEASON_1960-ROUND_06-RACE-TEAM-SCARAB
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1960-ROUND_06-RACE
+    campaign: MOT-F1-SEASON_1960-TEAM-SCARAB
+- type: Contestant
+  code: MOT-F1-SEASON_1960-ROUND_06-RACE-TEAM-TEAM_LOTUS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1960-ROUND_06-RACE
+    campaign: MOT-F1-SEASON_1960-TEAM-TEAM_LOTUS
+- type: Contestant
+  code: MOT-F1-SEASON_1960-ROUND_06-RACE-TEAM-VANWALL
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1960-ROUND_06-RACE
+    campaign: MOT-F1-SEASON_1960-TEAM-VANWALL
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_06-RACE-PLAYER-BRABHAM_JACK
+  attributes:
+    jersey_number: '16'
+    statistics:
+      finish_position: 1
+      position_text: '1'
+      grid: 1
+      laps: 50
+      points: 8
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-BRABHAM_JACK
+    contestant: MOT-F1-SEASON_1960-ROUND_06-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_06-RACE-PLAYER-GENDEBIEN_OLIVIER
+  attributes:
+    jersey_number: '44'
+    statistics:
+      finish_position: 2
+      position_text: '2'
+      grid: 9
+      laps: 50
+      points: 6
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-GENDEBIEN_OLIVIER
+    contestant: MOT-F1-SEASON_1960-ROUND_06-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_06-RACE-PLAYER-MCLAREN_BRUCE
+  attributes:
+    jersey_number: '18'
+    statistics:
+      finish_position: 3
+      position_text: '3'
+      grid: 7
+      laps: 50
+      points: 4
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-MCLAREN_BRUCE
+    contestant: MOT-F1-SEASON_1960-ROUND_06-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_06-RACE-PLAYER-TAYLOR_HENRY
+  attributes:
+    jersey_number: '46'
+    statistics:
+      finish_position: 4
+      position_text: '4'
+      grid: 12
+      laps: 49
+      points: 3
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-TAYLOR_HENRY
+    contestant: MOT-F1-SEASON_1960-ROUND_06-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_06-RACE-PLAYER-CLARK_JIM
+  attributes:
+    jersey_number: '24'
+    statistics:
+      finish_position: 5
+      position_text: '5'
+      grid: 10
+      laps: 49
+      points: 2
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-CLARK_JIM
+    contestant: MOT-F1-SEASON_1960-ROUND_06-RACE-TEAM-TEAM_LOTUS
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_06-RACE-PLAYER-FLOCKHART_RON
+  attributes:
+    jersey_number: '22'
+    statistics:
+      finish_position: 6
+      position_text: '6'
+      grid: 14
+      laps: 49
+      points: 1
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-FLOCKHART_RON
+    contestant: MOT-F1-SEASON_1960-ROUND_06-RACE-TEAM-TEAM_LOTUS
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_06-RACE-PLAYER-IRELAND_INNES
+  attributes:
+    jersey_number: '20'
+    statistics:
+      finish_position: 7
+      position_text: '7'
+      grid: 4
+      laps: 43
+      points: 0
+      status: "+7 Laps"
+  references:
+    player: MOT-F1-PLAYER-IRELAND_INNES
+    contestant: MOT-F1-SEASON_1960-ROUND_06-RACE-TEAM-TEAM_LOTUS
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_06-RACE-PLAYER-HALFORD_BRUCE
+  attributes:
+    jersey_number: '48'
+    statistics:
+      finish_position: 8
+      position_text: '8'
+      grid: 15
+      laps: 40
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-HALFORD_BRUCE
+    contestant: MOT-F1-SEASON_1960-ROUND_06-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_06-RACE-PLAYER-GREGORY_MASTEN
+  attributes:
+    jersey_number: '40'
+    statistics:
+      finish_position: 9
+      position_text: '9'
+      grid: 17
+      laps: 37
+      points: 0
+      status: "+13 Laps"
+  references:
+    player: MOT-F1-PLAYER-GREGORY_MASTEN
+    contestant: MOT-F1-SEASON_1960-ROUND_06-RACE-TEAM-COOPER_MASERATI
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_06-RACE-PLAYER-BURGESS_IAN
+  attributes:
+    jersey_number: '42'
+    statistics:
+      finish_position: 10
+      position_text: '10'
+      grid: 22
+      laps: 36
+      points: 0
+      status: "+14 Laps"
+  references:
+    player: MOT-F1-PLAYER-BURGESS_IAN
+    contestant: MOT-F1-SEASON_1960-ROUND_06-RACE-TEAM-COOPER_MASERATI
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_06-RACE-PLAYER-VON_TRIPS_WOLFGANG
+  attributes:
+    jersey_number: '4'
+    statistics:
+      finish_position: 11
+      position_text: '11'
+      grid: 5
+      laps: 30
+      points: 0
+      status: Transmission
+  references:
+    player: MOT-F1-PLAYER-VON_TRIPS_WOLFGANG
+    contestant: MOT-F1-SEASON_1960-ROUND_06-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_06-RACE-PLAYER-HILL_PHIL
+  attributes:
+    jersey_number: '2'
+    statistics:
+      finish_position: 12
+      position_text: '12'
+      grid: 2
+      laps: 29
+      points: 0
+      status: Transmission
+  references:
+    player: MOT-F1-PLAYER-HILL_PHIL
+    contestant: MOT-F1-SEASON_1960-ROUND_06-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_06-RACE-PLAYER-BONNIER_JO
+  attributes:
+    jersey_number: '8'
+    statistics:
+      finish_position: 13
+      position_text: R
+      grid: 8
+      laps: 22
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-BONNIER_JO
+    contestant: MOT-F1-SEASON_1960-ROUND_06-RACE-TEAM-BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_06-RACE-PLAYER-BIANCHI_LUCIEN
+  attributes:
+    jersey_number: '36'
+    statistics:
+      finish_position: 14
+      position_text: R
+      grid: 15
+      laps: 18
+      points: 0
+      status: Transmission
+  references:
+    player: MOT-F1-PLAYER-BIANCHI_LUCIEN
+    contestant: MOT-F1-SEASON_1960-ROUND_06-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_06-RACE-PLAYER-GURNEY_DAN
+  attributes:
+    jersey_number: '10'
+    statistics:
+      finish_position: 15
+      position_text: R
+      grid: 6
+      laps: 17
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-GURNEY_DAN
+    contestant: MOT-F1-SEASON_1960-ROUND_06-RACE-TEAM-BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_06-RACE-PLAYER-MUNARON_GINO
+  attributes:
+    jersey_number: '30'
+    statistics:
+      finish_position: 16
+      position_text: R
+      grid: 19
+      laps: 16
+      points: 0
+      status: Transmission
+  references:
+    player: MOT-F1-PLAYER-MUNARON_GINO
+    contestant: MOT-F1-SEASON_1960-ROUND_06-RACE-TEAM-COOPER_CASTELLOTTI
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_06-RACE-PLAYER-MAIRESSE_WILLY
+  attributes:
+    jersey_number: '6'
+    statistics:
+      finish_position: 17
+      position_text: R
+      grid: 11
+      laps: 14
+      points: 0
+      status: Transmission
+  references:
+    player: MOT-F1-PLAYER-MAIRESSE_WILLY
+    contestant: MOT-F1-SEASON_1960-ROUND_06-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_06-RACE-PLAYER-BROOKS_TONY
+  attributes:
+    jersey_number: '14'
+    statistics:
+      finish_position: 18
+      position_text: R
+      grid: 13
+      laps: 7
+      points: 0
+      status: Vibrations
+  references:
+    player: MOT-F1-PLAYER-BROOKS_TONY
+    contestant: MOT-F1-SEASON_1960-ROUND_06-RACE-TEAM-VANWALL
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_06-RACE-PLAYER-HILL_GRAHAM
+  attributes:
+    jersey_number: '12'
+    statistics:
+      finish_position: 19
+      position_text: R
+      grid: 3
+      laps: 0
+      points: 0
+      status: Accident
+  references:
+    player: MOT-F1-PLAYER-HILL_GRAHAM
+    contestant: MOT-F1-SEASON_1960-ROUND_06-RACE-TEAM-BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_06-RACE-PLAYER-TRINTIGNANT_MAURICE
+  attributes:
+    jersey_number: '38'
+    statistics:
+      finish_position: 20
+      position_text: R
+      grid: 18
+      laps: 0
+      points: 0
+      status: Accident
+  references:
+    player: MOT-F1-PLAYER-TRINTIGNANT_MAURICE
+    contestant: MOT-F1-SEASON_1960-ROUND_06-RACE-TEAM-COOPER_MASERATI
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_06-RACE-PLAYER-GINTHER_RICHIE
+  attributes:
+    jersey_number: '28'
+    statistics:
+      finish_position: 21
+      position_text: W
+      grid: 20
+      laps: 0
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-GINTHER_RICHIE
+    contestant: MOT-F1-SEASON_1960-ROUND_06-RACE-TEAM-SCARAB
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_06-RACE-PLAYER-PIPER_DAVID
+  attributes:
+    jersey_number: '34'
+    statistics:
+      finish_position: 22
+      position_text: W
+      grid: 21
+      laps: 0
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-PIPER_DAVID
+    contestant: MOT-F1-SEASON_1960-ROUND_06-RACE-TEAM-TEAM_LOTUS
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_06-RACE-PLAYER-DAIGH_CHUCK
+  attributes:
+    jersey_number: '26'
+    statistics:
+      finish_position: 23
+      position_text: W
+      grid: 23
+      laps: 0
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-DAIGH_CHUCK
+    contestant: MOT-F1-SEASON_1960-ROUND_06-RACE-TEAM-SCARAB
+- type: Game
+  code: MOT-F1-SEASON_1960-ROUND_07-RACE
+  attributes:
+    name: British Grand Prix
+    begin_date: '1960-07-16'
+    end_date: '1960-07-16'
+    details:
+      provider: jolpica
+      round: 7
+      session: race
+  references:
+    context: MOT-LEAGUE-F1
+    season: MOT-F1-SEASON_1960
+    stadium: STADIUM-GB-ENG-SILVERSTONE-SILVERSTONE_CIRCUIT
+  source:
+    url: https://en.wikipedia.org/wiki/1960_British_Grand_Prix
+    captured_on: '2026-12-14'
+- type: ContestGame
+  code: MOT-F1-SEASON_1960-ROUND_07-RACE-CHAMPIONSHIP
+  attributes:
+    metadata:
+      round: round_7
+  references:
+    contest: MOT-F1-SEASON_1960-CHAMPIONSHIP
+    game: MOT-F1-SEASON_1960-ROUND_07-RACE
+- type: Contestant
+  code: MOT-F1-SEASON_1960-ROUND_07-RACE-TEAM-ASTON_MARTIN_1959
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1960-ROUND_07-RACE
+    campaign: MOT-F1-SEASON_1960-TEAM-ASTON_MARTIN_1959
+- type: Contestant
+  code: MOT-F1-SEASON_1960-ROUND_07-RACE-TEAM-BRM
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1960-ROUND_07-RACE
+    campaign: MOT-F1-SEASON_1960-TEAM-BRM
+- type: Contestant
+  code: MOT-F1-SEASON_1960-ROUND_07-RACE-TEAM-COOPER_CASTELLOTTI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1960-ROUND_07-RACE
+    campaign: MOT-F1-SEASON_1960-TEAM-COOPER_CASTELLOTTI
+- type: Contestant
+  code: MOT-F1-SEASON_1960-ROUND_07-RACE-TEAM-COOPER_CLIMAX
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1960-ROUND_07-RACE
+    campaign: MOT-F1-SEASON_1960-TEAM-COOPER_CLIMAX
+- type: Contestant
+  code: MOT-F1-SEASON_1960-ROUND_07-RACE-TEAM-COOPER_MASERATI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1960-ROUND_07-RACE
+    campaign: MOT-F1-SEASON_1960-TEAM-COOPER_MASERATI
+- type: Contestant
+  code: MOT-F1-SEASON_1960-ROUND_07-RACE-TEAM-FERRARI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1960-ROUND_07-RACE
+    campaign: MOT-F1-SEASON_1960-TEAM-FERRARI
+- type: Contestant
+  code: MOT-F1-SEASON_1960-ROUND_07-RACE-TEAM-JBW
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1960-ROUND_07-RACE
+    campaign: MOT-F1-SEASON_1960-TEAM-JBW
+- type: Contestant
+  code: MOT-F1-SEASON_1960-ROUND_07-RACE-TEAM-TEAM_LOTUS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1960-ROUND_07-RACE
+    campaign: MOT-F1-SEASON_1960-TEAM-TEAM_LOTUS
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_07-RACE-PLAYER-BRABHAM_JACK
+  attributes:
+    jersey_number: '1'
+    statistics:
+      finish_position: 1
+      position_text: '1'
+      grid: 1
+      laps: 77
+      points: 8
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-BRABHAM_JACK
+    contestant: MOT-F1-SEASON_1960-ROUND_07-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_07-RACE-PLAYER-SURTEES_JOHN
+  attributes:
+    jersey_number: '9'
+    statistics:
+      finish_position: 2
+      position_text: '2'
+      grid: 11
+      laps: 77
+      points: 6
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-SURTEES_JOHN
+    contestant: MOT-F1-SEASON_1960-ROUND_07-RACE-TEAM-TEAM_LOTUS
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_07-RACE-PLAYER-IRELAND_INNES
+  attributes:
+    jersey_number: '7'
+    statistics:
+      finish_position: 3
+      position_text: '3'
+      grid: 5
+      laps: 77
+      points: 4
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-IRELAND_INNES
+    contestant: MOT-F1-SEASON_1960-ROUND_07-RACE-TEAM-TEAM_LOTUS
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_07-RACE-PLAYER-MCLAREN_BRUCE
+  attributes:
+    jersey_number: '2'
+    statistics:
+      finish_position: 4
+      position_text: '4'
+      grid: 3
+      laps: 76
+      points: 3
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-MCLAREN_BRUCE
+    contestant: MOT-F1-SEASON_1960-ROUND_07-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_07-RACE-PLAYER-BROOKS_TONY
+  attributes:
+    jersey_number: '12'
+    statistics:
+      finish_position: 5
+      position_text: '5'
+      grid: 9
+      laps: 76
+      points: 2
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-BROOKS_TONY
+    contestant: MOT-F1-SEASON_1960-ROUND_07-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_07-RACE-PLAYER-VON_TRIPS_WOLFGANG
+  attributes:
+    jersey_number: '11'
+    statistics:
+      finish_position: 6
+      position_text: '6'
+      grid: 7
+      laps: 75
+      points: 1
+      status: "+2 Laps"
+  references:
+    player: MOT-F1-PLAYER-VON_TRIPS_WOLFGANG
+    contestant: MOT-F1-SEASON_1960-ROUND_07-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_07-RACE-PLAYER-HILL_PHIL
+  attributes:
+    jersey_number: '10'
+    statistics:
+      finish_position: 7
+      position_text: '7'
+      grid: 10
+      laps: 75
+      points: 0
+      status: "+2 Laps"
+  references:
+    player: MOT-F1-PLAYER-HILL_PHIL
+    contestant: MOT-F1-SEASON_1960-ROUND_07-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_07-RACE-PLAYER-TAYLOR_HENRY
+  attributes:
+    jersey_number: '15'
+    statistics:
+      finish_position: 8
+      position_text: '8'
+      grid: 16
+      laps: 74
+      points: 0
+      status: "+3 Laps"
+  references:
+    player: MOT-F1-PLAYER-TAYLOR_HENRY
+    contestant: MOT-F1-SEASON_1960-ROUND_07-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_07-RACE-PLAYER-GENDEBIEN_OLIVIER
+  attributes:
+    jersey_number: '14'
+    statistics:
+      finish_position: 9
+      position_text: '9'
+      grid: 12
+      laps: 74
+      points: 0
+      status: "+3 Laps"
+  references:
+    player: MOT-F1-PLAYER-GENDEBIEN_OLIVIER
+    contestant: MOT-F1-SEASON_1960-ROUND_07-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_07-RACE-PLAYER-GURNEY_DAN
+  attributes:
+    jersey_number: '5'
+    statistics:
+      finish_position: 10
+      position_text: '10'
+      grid: 6
+      laps: 74
+      points: 0
+      status: "+3 Laps"
+  references:
+    player: MOT-F1-PLAYER-GURNEY_DAN
+    contestant: MOT-F1-SEASON_1960-ROUND_07-RACE-TEAM-BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_07-RACE-PLAYER-TRINTIGNANT_MAURICE
+  attributes:
+    jersey_number: '19'
+    statistics:
+      finish_position: 11
+      position_text: '11'
+      grid: 21
+      laps: 72
+      points: 0
+      status: "+5 Laps"
+  references:
+    player: MOT-F1-PLAYER-TRINTIGNANT_MAURICE
+    contestant: MOT-F1-SEASON_1960-ROUND_07-RACE-TEAM-ASTON_MARTIN_1959
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_07-RACE-PLAYER-PIPER_DAVID
+  attributes:
+    jersey_number: '26'
+    statistics:
+      finish_position: 12
+      position_text: '12'
+      grid: 24
+      laps: 72
+      points: 0
+      status: "+5 Laps"
+  references:
+    player: MOT-F1-PLAYER-PIPER_DAVID
+    contestant: MOT-F1-SEASON_1960-ROUND_07-RACE-TEAM-TEAM_LOTUS
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_07-RACE-PLAYER-NAYLOR_BRIAN
+  attributes:
+    jersey_number: '25'
+    statistics:
+      finish_position: 13
+      position_text: '13'
+      grid: 18
+      laps: 72
+      points: 0
+      status: "+5 Laps"
+  references:
+    player: MOT-F1-PLAYER-NAYLOR_BRIAN
+    contestant: MOT-F1-SEASON_1960-ROUND_07-RACE-TEAM-JBW
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_07-RACE-PLAYER-GREGORY_MASTEN
+  attributes:
+    jersey_number: '16'
+    statistics:
+      finish_position: 14
+      position_text: '14'
+      grid: 14
+      laps: 71
+      points: 0
+      status: "+6 Laps"
+  references:
+    player: MOT-F1-PLAYER-GREGORY_MASTEN
+    contestant: MOT-F1-SEASON_1960-ROUND_07-RACE-TEAM-COOPER_MASERATI
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_07-RACE-PLAYER-MUNARON_GINO
+  attributes:
+    jersey_number: '21'
+    statistics:
+      finish_position: 15
+      position_text: '15'
+      grid: 25
+      laps: 70
+      points: 0
+      status: "+7 Laps"
+  references:
+    player: MOT-F1-PLAYER-MUNARON_GINO
+    contestant: MOT-F1-SEASON_1960-ROUND_07-RACE-TEAM-COOPER_CASTELLOTTI
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_07-RACE-PLAYER-CLARK_JIM
+  attributes:
+    jersey_number: '8'
+    statistics:
+      finish_position: 16
+      position_text: '16'
+      grid: 8
+      laps: 70
+      points: 0
+      status: "+7 Laps"
+  references:
+    player: MOT-F1-PLAYER-CLARK_JIM
+    contestant: MOT-F1-SEASON_1960-ROUND_07-RACE-TEAM-TEAM_LOTUS
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_07-RACE-PLAYER-HILL_GRAHAM
+  attributes:
+    jersey_number: '4'
+    statistics:
+      finish_position: 17
+      position_text: R
+      grid: 2
+      laps: 71
+      points: 0
+      status: Spun off
+  references:
+    player: MOT-F1-PLAYER-HILL_GRAHAM
+    contestant: MOT-F1-SEASON_1960-ROUND_07-RACE-TEAM-BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_07-RACE-PLAYER-BIANCHI_LUCIEN
+  attributes:
+    jersey_number: '24'
+    statistics:
+      finish_position: 18
+      position_text: R
+      grid: 17
+      laps: 62
+      points: 0
+      status: Electrical
+  references:
+    player: MOT-F1-PLAYER-BIANCHI_LUCIEN
+    contestant: MOT-F1-SEASON_1960-ROUND_07-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_07-RACE-PLAYER-BONNIER_JO
+  attributes:
+    jersey_number: '6'
+    statistics:
+      finish_position: 19
+      position_text: R
+      grid: 4
+      laps: 59
+      points: 0
+      status: Suspension
+  references:
+    player: MOT-F1-PLAYER-BONNIER_JO
+    contestant: MOT-F1-SEASON_1960-ROUND_07-RACE-TEAM-BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_07-RACE-PLAYER-DAIGH_CHUCK
+  attributes:
+    jersey_number: '3'
+    statistics:
+      finish_position: 20
+      position_text: R
+      grid: 19
+      laps: 58
+      points: 0
+      status: Overheating
+  references:
+    player: MOT-F1-PLAYER-DAIGH_CHUCK
+    contestant: MOT-F1-SEASON_1960-ROUND_07-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_07-RACE-PLAYER-BURGESS_IAN
+  attributes:
+    jersey_number: '17'
+    statistics:
+      finish_position: 21
+      position_text: R
+      grid: 20
+      laps: 58
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-BURGESS_IAN
+    contestant: MOT-F1-SEASON_1960-ROUND_07-RACE-TEAM-COOPER_MASERATI
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_07-RACE-PLAYER-SALVADORI_ROY
+  attributes:
+    jersey_number: '18'
+    statistics:
+      finish_position: 22
+      position_text: R
+      grid: 13
+      laps: 46
+      points: 0
+      status: Steering
+  references:
+    player: MOT-F1-PLAYER-SALVADORI_ROY
+    contestant: MOT-F1-SEASON_1960-ROUND_07-RACE-TEAM-ASTON_MARTIN_1959
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_07-RACE-PLAYER-FAIRMAN_JACK
+  attributes:
+    jersey_number: '23'
+    statistics:
+      finish_position: 23
+      position_text: R
+      grid: 15
+      laps: 46
+      points: 0
+      status: Fuel pump
+  references:
+    player: MOT-F1-PLAYER-FAIRMAN_JACK
+    contestant: MOT-F1-SEASON_1960-ROUND_07-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_07-RACE-PLAYER-GREENE_KEITH
+  attributes:
+    jersey_number: '22'
+    statistics:
+      finish_position: 24
+      position_text: R
+      grid: 22
+      laps: 12
+      points: 0
+      status: Overheating
+  references:
+    player: MOT-F1-PLAYER-GREENE_KEITH
+    contestant: MOT-F1-SEASON_1960-ROUND_07-RACE-TEAM-COOPER_MASERATI
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_07-RACE-PLAYER-REVENTLOW_LANCE
+  attributes:
+    jersey_number: '3'
+    statistics:
+      finish_position: 25
+      position_text: W
+      grid: 0
+      laps: 0
+      points: 0
+      status: Withdrew
+  references:
+    player: MOT-F1-PLAYER-REVENTLOW_LANCE
+    contestant: MOT-F1-SEASON_1960-ROUND_07-RACE-TEAM-COOPER_CLIMAX
+- type: Game
+  code: MOT-F1-SEASON_1960-ROUND_08-RACE
+  attributes:
+    name: Portuguese Grand Prix
+    begin_date: '1960-08-14'
+    end_date: '1960-08-14'
+    details:
+      provider: jolpica
+      round: 8
+      session: race
+  references:
+    context: MOT-LEAGUE-F1
+    season: MOT-F1-SEASON_1960
+    stadium: STADIUM-PT-13-OPORTO-CIRCUITO_DA_BOAVISTA
+  source:
+    url: https://en.wikipedia.org/wiki/1960_Portuguese_Grand_Prix
+    captured_on: '2026-12-14'
+- type: ContestGame
+  code: MOT-F1-SEASON_1960-ROUND_08-RACE-CHAMPIONSHIP
+  attributes:
+    metadata:
+      round: round_8
+  references:
+    contest: MOT-F1-SEASON_1960-CHAMPIONSHIP
+    game: MOT-F1-SEASON_1960-ROUND_08-RACE
+- type: Contestant
+  code: MOT-F1-SEASON_1960-ROUND_08-RACE-TEAM-BRM
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1960-ROUND_08-RACE
+    campaign: MOT-F1-SEASON_1960-TEAM-BRM
+- type: Contestant
+  code: MOT-F1-SEASON_1960-ROUND_08-RACE-TEAM-COOPER_CLIMAX
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1960-ROUND_08-RACE
+    campaign: MOT-F1-SEASON_1960-TEAM-COOPER_CLIMAX
+- type: Contestant
+  code: MOT-F1-SEASON_1960-ROUND_08-RACE-TEAM-COOPER_MASERATI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1960-ROUND_08-RACE
+    campaign: MOT-F1-SEASON_1960-TEAM-COOPER_MASERATI
+- type: Contestant
+  code: MOT-F1-SEASON_1960-ROUND_08-RACE-TEAM-FERRARI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1960-ROUND_08-RACE
+    campaign: MOT-F1-SEASON_1960-TEAM-FERRARI
+- type: Contestant
+  code: MOT-F1-SEASON_1960-ROUND_08-RACE-TEAM-TEAM_LOTUS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1960-ROUND_08-RACE
+    campaign: MOT-F1-SEASON_1960-TEAM-TEAM_LOTUS
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_08-RACE-PLAYER-BRABHAM_JACK
+  attributes:
+    jersey_number: '2'
+    statistics:
+      finish_position: 1
+      position_text: '1'
+      grid: 3
+      laps: 55
+      points: 8
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-BRABHAM_JACK
+    contestant: MOT-F1-SEASON_1960-ROUND_08-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_08-RACE-PLAYER-MCLAREN_BRUCE
+  attributes:
+    jersey_number: '4'
+    statistics:
+      finish_position: 2
+      position_text: '2'
+      grid: 6
+      laps: 55
+      points: 6
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-MCLAREN_BRUCE
+    contestant: MOT-F1-SEASON_1960-ROUND_08-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_08-RACE-PLAYER-CLARK_JIM
+  attributes:
+    jersey_number: '14'
+    statistics:
+      finish_position: 3
+      position_text: '3'
+      grid: 8
+      laps: 55
+      points: 4
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-CLARK_JIM
+    contestant: MOT-F1-SEASON_1960-ROUND_08-RACE-TEAM-TEAM_LOTUS
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_08-RACE-PLAYER-VON_TRIPS_WOLFGANG
+  attributes:
+    jersey_number: '28'
+    statistics:
+      finish_position: 4
+      position_text: '4'
+      grid: 9
+      laps: 55
+      points: 3
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-VON_TRIPS_WOLFGANG
+    contestant: MOT-F1-SEASON_1960-ROUND_08-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_08-RACE-PLAYER-BROOKS_TONY
+  attributes:
+    jersey_number: '6'
+    statistics:
+      finish_position: 5
+      position_text: '5'
+      grid: 12
+      laps: 49
+      points: 2
+      status: "+6 Laps"
+  references:
+    player: MOT-F1-PLAYER-BROOKS_TONY
+    contestant: MOT-F1-SEASON_1960-ROUND_08-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_08-RACE-PLAYER-IRELAND_INNES
+  attributes:
+    jersey_number: '16'
+    statistics:
+      finish_position: 6
+      position_text: '6'
+      grid: 7
+      laps: 48
+      points: 1
+      status: "+7 Laps"
+  references:
+    player: MOT-F1-PLAYER-IRELAND_INNES
+    contestant: MOT-F1-SEASON_1960-ROUND_08-RACE-TEAM-TEAM_LOTUS
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_08-RACE-PLAYER-GENDEBIEN_OLIVIER
+  attributes:
+    jersey_number: '8'
+    statistics:
+      finish_position: 7
+      position_text: '7'
+      grid: 14
+      laps: 46
+      points: 0
+      status: "+9 Laps"
+  references:
+    player: MOT-F1-PLAYER-GENDEBIEN_OLIVIER
+    contestant: MOT-F1-SEASON_1960-ROUND_08-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_08-RACE-PLAYER-MOSS_STIRLING
+  attributes:
+    jersey_number: '12'
+    statistics:
+      finish_position: 8
+      position_text: D
+      grid: 4
+      laps: 51
+      points: 0
+      status: Disqualified
+  references:
+    player: MOT-F1-PLAYER-MOSS_STIRLING
+    contestant: MOT-F1-SEASON_1960-ROUND_08-RACE-TEAM-TEAM_LOTUS
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_08-RACE-PLAYER-CABRAL_MARIO_DE_ARAUJO
+  attributes:
+    jersey_number: '32'
+    statistics:
+      finish_position: 9
+      position_text: R
+      grid: 15
+      laps: 38
+      points: 0
+      status: Accident
+  references:
+    player: MOT-F1-PLAYER-CABRAL_MARIO_DE_ARAUJO
+    contestant: MOT-F1-SEASON_1960-ROUND_08-RACE-TEAM-COOPER_MASERATI
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_08-RACE-PLAYER-SURTEES_JOHN
+  attributes:
+    jersey_number: '18'
+    statistics:
+      finish_position: 10
+      position_text: R
+      grid: 1
+      laps: 37
+      points: 0
+      status: Radiator
+  references:
+    player: MOT-F1-PLAYER-SURTEES_JOHN
+    contestant: MOT-F1-SEASON_1960-ROUND_08-RACE-TEAM-TEAM_LOTUS
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_08-RACE-PLAYER-HILL_PHIL
+  attributes:
+    jersey_number: '26'
+    statistics:
+      finish_position: 11
+      position_text: R
+      grid: 10
+      laps: 30
+      points: 0
+      status: Accident
+  references:
+    player: MOT-F1-PLAYER-HILL_PHIL
+    contestant: MOT-F1-SEASON_1960-ROUND_08-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_08-RACE-PLAYER-GURNEY_DAN
+  attributes:
+    jersey_number: '24'
+    statistics:
+      finish_position: 12
+      position_text: R
+      grid: 2
+      laps: 25
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-GURNEY_DAN
+    contestant: MOT-F1-SEASON_1960-ROUND_08-RACE-TEAM-BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_08-RACE-PLAYER-GREGORY_MASTEN
+  attributes:
+    jersey_number: '30'
+    statistics:
+      finish_position: 13
+      position_text: R
+      grid: 11
+      laps: 21
+      points: 0
+      status: Gearbox
+  references:
+    player: MOT-F1-PLAYER-GREGORY_MASTEN
+    contestant: MOT-F1-SEASON_1960-ROUND_08-RACE-TEAM-COOPER_MASERATI
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_08-RACE-PLAYER-HILL_GRAHAM
+  attributes:
+    jersey_number: '22'
+    statistics:
+      finish_position: 14
+      position_text: R
+      grid: 5
+      laps: 9
+      points: 0
+      status: Gearbox
+  references:
+    player: MOT-F1-PLAYER-HILL_GRAHAM
+    contestant: MOT-F1-SEASON_1960-ROUND_08-RACE-TEAM-BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_08-RACE-PLAYER-BONNIER_JO
+  attributes:
+    jersey_number: '20'
+    statistics:
+      finish_position: 15
+      position_text: R
+      grid: 13
+      laps: 6
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-BONNIER_JO
+    contestant: MOT-F1-SEASON_1960-ROUND_08-RACE-TEAM-BRM
+- type: Game
+  code: MOT-F1-SEASON_1960-ROUND_09-RACE
+  attributes:
+    name: Italian Grand Prix
+    begin_date: '1960-09-04'
+    end_date: '1960-09-04'
+    details:
+      provider: jolpica
+      round: 9
+      session: race
+  references:
+    context: MOT-LEAGUE-F1
+    season: MOT-F1-SEASON_1960
+    stadium: STADIUM-IT-25-MONZA-AUTODROMO_NAZIONALE_DI_MONZA
+  source:
+    url: https://en.wikipedia.org/wiki/1960_Italian_Grand_Prix
+    captured_on: '2026-12-14'
+- type: ContestGame
+  code: MOT-F1-SEASON_1960-ROUND_09-RACE-CHAMPIONSHIP
+  attributes:
+    metadata:
+      round: round_9
+  references:
+    contest: MOT-F1-SEASON_1960-CHAMPIONSHIP
+    game: MOT-F1-SEASON_1960-ROUND_09-RACE
+- type: Contestant
+  code: MOT-F1-SEASON_1960-ROUND_09-RACE-TEAM-BEHRA_PORSCHE
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1960-ROUND_09-RACE
+    campaign: MOT-F1-SEASON_1960-TEAM-BEHRA_PORSCHE
+- type: Contestant
+  code: MOT-F1-SEASON_1960-ROUND_09-RACE-TEAM-COOPER_CASTELLOTTI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1960-ROUND_09-RACE
+    campaign: MOT-F1-SEASON_1960-TEAM-COOPER_CASTELLOTTI
+- type: Contestant
+  code: MOT-F1-SEASON_1960-ROUND_09-RACE-TEAM-COOPER_CLIMAX
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1960-ROUND_09-RACE
+    campaign: MOT-F1-SEASON_1960-TEAM-COOPER_CLIMAX
+- type: Contestant
+  code: MOT-F1-SEASON_1960-ROUND_09-RACE-TEAM-COOPER_MASERATI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1960-ROUND_09-RACE
+    campaign: MOT-F1-SEASON_1960-TEAM-COOPER_MASERATI
+- type: Contestant
+  code: MOT-F1-SEASON_1960-ROUND_09-RACE-TEAM-FERRARI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1960-ROUND_09-RACE
+    campaign: MOT-F1-SEASON_1960-TEAM-FERRARI
+- type: Contestant
+  code: MOT-F1-SEASON_1960-ROUND_09-RACE-TEAM-JBW
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1960-ROUND_09-RACE
+    campaign: MOT-F1-SEASON_1960-TEAM-JBW
+- type: Contestant
+  code: MOT-F1-SEASON_1960-ROUND_09-RACE-TEAM-MASERATI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1960-ROUND_09-RACE
+    campaign: MOT-F1-SEASON_1960-TEAM-MASERATI
+- type: Contestant
+  code: MOT-F1-SEASON_1960-ROUND_09-RACE-TEAM-PORSCHE
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1960-ROUND_09-RACE
+    campaign: MOT-F1-SEASON_1960-TEAM-PORSCHE
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_09-RACE-PLAYER-HILL_PHIL
+  attributes:
+    jersey_number: '20'
+    statistics:
+      finish_position: 1
+      position_text: '1'
+      grid: 1
+      laps: 50
+      points: 8
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-HILL_PHIL
+    contestant: MOT-F1-SEASON_1960-ROUND_09-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_09-RACE-PLAYER-GINTHER_RICHIE
+  attributes:
+    jersey_number: '18'
+    statistics:
+      finish_position: 2
+      position_text: '2'
+      grid: 2
+      laps: 50
+      points: 6
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-GINTHER_RICHIE
+    contestant: MOT-F1-SEASON_1960-ROUND_09-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_09-RACE-PLAYER-MAIRESSE_WILLY
+  attributes:
+    jersey_number: '16'
+    statistics:
+      finish_position: 3
+      position_text: '3'
+      grid: 3
+      laps: 49
+      points: 4
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-MAIRESSE_WILLY
+    contestant: MOT-F1-SEASON_1960-ROUND_09-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_09-RACE-PLAYER-CABIANCA_GIULIO
+  attributes:
+    jersey_number: '2'
+    statistics:
+      finish_position: 4
+      position_text: '4'
+      grid: 4
+      laps: 48
+      points: 3
+      status: "+2 Laps"
+  references:
+    player: MOT-F1-PLAYER-CABIANCA_GIULIO
+    contestant: MOT-F1-SEASON_1960-ROUND_09-RACE-TEAM-COOPER_CASTELLOTTI
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_09-RACE-PLAYER-VON_TRIPS_WOLFGANG
+  attributes:
+    jersey_number: '22'
+    statistics:
+      finish_position: 5
+      position_text: '5'
+      grid: 6
+      laps: 48
+      points: 2
+      status: "+2 Laps"
+  references:
+    player: MOT-F1-PLAYER-VON_TRIPS_WOLFGANG
+    contestant: MOT-F1-SEASON_1960-ROUND_09-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_09-RACE-PLAYER-HERRMANN_HANS
+  attributes:
+    jersey_number: '26'
+    statistics:
+      finish_position: 6
+      position_text: '6'
+      grid: 10
+      laps: 47
+      points: 1
+      status: "+3 Laps"
+  references:
+    player: MOT-F1-PLAYER-HERRMANN_HANS
+    contestant: MOT-F1-SEASON_1960-ROUND_09-RACE-TEAM-PORSCHE
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_09-RACE-PLAYER-BARTH_EDGAR
+  attributes:
+    jersey_number: '24'
+    statistics:
+      finish_position: 7
+      position_text: '7'
+      grid: 12
+      laps: 47
+      points: 0
+      status: "+3 Laps"
+  references:
+    player: MOT-F1-PLAYER-BARTH_EDGAR
+    contestant: MOT-F1-SEASON_1960-ROUND_09-RACE-TEAM-PORSCHE
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_09-RACE-PLAYER-DROGO_PIERO
+  attributes:
+    jersey_number: '12'
+    statistics:
+      finish_position: 8
+      position_text: '8'
+      grid: 15
+      laps: 45
+      points: 0
+      status: "+5 Laps"
+  references:
+    player: MOT-F1-PLAYER-DROGO_PIERO
+    contestant: MOT-F1-SEASON_1960-ROUND_09-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_09-RACE-PLAYER-SEIDEL_WOLFGANG
+  attributes:
+    jersey_number: '10'
+    statistics:
+      finish_position: 9
+      position_text: '9'
+      grid: 13
+      laps: 44
+      points: 0
+      status: "+6 Laps"
+  references:
+    player: MOT-F1-PLAYER-SEIDEL_WOLFGANG
+    contestant: MOT-F1-SEASON_1960-ROUND_09-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_09-RACE-PLAYER-GAMBLE_FRED
+  attributes:
+    jersey_number: '28'
+    statistics:
+      finish_position: 10
+      position_text: '10'
+      grid: 14
+      laps: 41
+      points: 0
+      status: "+9 Laps"
+  references:
+    player: MOT-F1-PLAYER-GAMBLE_FRED
+    contestant: MOT-F1-SEASON_1960-ROUND_09-RACE-TEAM-BEHRA_PORSCHE
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_09-RACE-PLAYER-NAYLOR_BRIAN
+  attributes:
+    jersey_number: '6'
+    statistics:
+      finish_position: 11
+      position_text: R
+      grid: 7
+      laps: 41
+      points: 0
+      status: Gearbox
+  references:
+    player: MOT-F1-PLAYER-NAYLOR_BRIAN
+    contestant: MOT-F1-SEASON_1960-ROUND_09-RACE-TEAM-JBW
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_09-RACE-PLAYER-THIELE_ALFONSO
+  attributes:
+    jersey_number: '34'
+    statistics:
+      finish_position: 12
+      position_text: R
+      grid: 9
+      laps: 32
+      points: 0
+      status: Gearbox
+  references:
+    player: MOT-F1-PLAYER-THIELE_ALFONSO
+    contestant: MOT-F1-SEASON_1960-ROUND_09-RACE-TEAM-COOPER_MASERATI
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_09-RACE-PLAYER-MUNARON_GINO
+  attributes:
+    jersey_number: '4'
+    statistics:
+      finish_position: 13
+      position_text: R
+      grid: 8
+      laps: 27
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-MUNARON_GINO
+    contestant: MOT-F1-SEASON_1960-ROUND_09-RACE-TEAM-COOPER_CASTELLOTTI
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_09-RACE-PLAYER-SCARLATTI_GIORGIO
+  attributes:
+    jersey_number: '36'
+    statistics:
+      finish_position: 14
+      position_text: R
+      grid: 5
+      laps: 26
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-SCARLATTI_GIORGIO
+    contestant: MOT-F1-SEASON_1960-ROUND_09-RACE-TEAM-COOPER_MASERATI
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_09-RACE-PLAYER-WILSON_VIC
+  attributes:
+    jersey_number: '30'
+    statistics:
+      finish_position: 15
+      position_text: R
+      grid: 16
+      laps: 23
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-WILSON_VIC
+    contestant: MOT-F1-SEASON_1960-ROUND_09-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_09-RACE-PLAYER-OWEN_ARTHUR
+  attributes:
+    jersey_number: '8'
+    statistics:
+      finish_position: 16
+      position_text: R
+      grid: 11
+      laps: 0
+      points: 0
+      status: Accident
+  references:
+    player: MOT-F1-PLAYER-OWEN_ARTHUR
+    contestant: MOT-F1-SEASON_1960-ROUND_09-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_09-RACE-PLAYER-GOULD_HORACE
+  attributes:
+    jersey_number: '14'
+    statistics:
+      finish_position: 17
+      position_text: W
+      grid: 0
+      laps: 0
+      points: 0
+      status: Fuel system
+  references:
+    player: MOT-F1-PLAYER-GOULD_HORACE
+    contestant: MOT-F1-SEASON_1960-ROUND_09-RACE-TEAM-MASERATI
+- type: Game
+  code: MOT-F1-SEASON_1960-ROUND_10-RACE
+  attributes:
+    name: United States Grand Prix
+    begin_date: '1960-11-20'
+    end_date: '1960-11-20'
+    details:
+      provider: jolpica
+      round: 10
+      session: race
+  references:
+    context: MOT-LEAGUE-F1
+    season: MOT-F1-SEASON_1960
+    stadium: STADIUM-US-CA-MORENO_VALLEY-RIVERSIDE_INTERNATIONAL_RACEWAY
+  source:
+    url: https://en.wikipedia.org/wiki/1960_United_States_Grand_Prix
+    captured_on: '2026-12-14'
+- type: ContestGame
+  code: MOT-F1-SEASON_1960-ROUND_10-RACE-CHAMPIONSHIP
+  attributes:
+    metadata:
+      round: round_10
+  references:
+    contest: MOT-F1-SEASON_1960-CHAMPIONSHIP
+    game: MOT-F1-SEASON_1960-ROUND_10-RACE
+- type: Contestant
+  code: MOT-F1-SEASON_1960-ROUND_10-RACE-TEAM-BRM
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1960-ROUND_10-RACE
+    campaign: MOT-F1-SEASON_1960-TEAM-BRM
+- type: Contestant
+  code: MOT-F1-SEASON_1960-ROUND_10-RACE-TEAM-COOPER_CASTELLOTTI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1960-ROUND_10-RACE
+    campaign: MOT-F1-SEASON_1960-TEAM-COOPER_CASTELLOTTI
+- type: Contestant
+  code: MOT-F1-SEASON_1960-ROUND_10-RACE-TEAM-COOPER_CLIMAX
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1960-ROUND_10-RACE
+    campaign: MOT-F1-SEASON_1960-TEAM-COOPER_CLIMAX
+- type: Contestant
+  code: MOT-F1-SEASON_1960-ROUND_10-RACE-TEAM-COOPER_MASERATI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1960-ROUND_10-RACE
+    campaign: MOT-F1-SEASON_1960-TEAM-COOPER_MASERATI
+- type: Contestant
+  code: MOT-F1-SEASON_1960-ROUND_10-RACE-TEAM-MASERATI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1960-ROUND_10-RACE
+    campaign: MOT-F1-SEASON_1960-TEAM-MASERATI
+- type: Contestant
+  code: MOT-F1-SEASON_1960-ROUND_10-RACE-TEAM-SCARAB
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1960-ROUND_10-RACE
+    campaign: MOT-F1-SEASON_1960-TEAM-SCARAB
+- type: Contestant
+  code: MOT-F1-SEASON_1960-ROUND_10-RACE-TEAM-TEAM_LOTUS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1960-ROUND_10-RACE
+    campaign: MOT-F1-SEASON_1960-TEAM-TEAM_LOTUS
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_10-RACE-PLAYER-MOSS_STIRLING
+  attributes:
+    jersey_number: '5'
+    statistics:
+      finish_position: 1
+      position_text: '1'
+      grid: 1
+      laps: 75
+      points: 8
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-MOSS_STIRLING
+    contestant: MOT-F1-SEASON_1960-ROUND_10-RACE-TEAM-TEAM_LOTUS
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_10-RACE-PLAYER-IRELAND_INNES
+  attributes:
+    jersey_number: '10'
+    statistics:
+      finish_position: 2
+      position_text: '2'
+      grid: 7
+      laps: 75
+      points: 6
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-IRELAND_INNES
+    contestant: MOT-F1-SEASON_1960-ROUND_10-RACE-TEAM-TEAM_LOTUS
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_10-RACE-PLAYER-MCLAREN_BRUCE
+  attributes:
+    jersey_number: '3'
+    statistics:
+      finish_position: 3
+      position_text: '3'
+      grid: 10
+      laps: 75
+      points: 4
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-MCLAREN_BRUCE
+    contestant: MOT-F1-SEASON_1960-ROUND_10-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_10-RACE-PLAYER-BRABHAM_JACK
+  attributes:
+    jersey_number: '2'
+    statistics:
+      finish_position: 4
+      position_text: '4'
+      grid: 2
+      laps: 74
+      points: 3
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-BRABHAM_JACK
+    contestant: MOT-F1-SEASON_1960-ROUND_10-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_10-RACE-PLAYER-BONNIER_JO
+  attributes:
+    jersey_number: '15'
+    statistics:
+      finish_position: 5
+      position_text: '5'
+      grid: 4
+      laps: 74
+      points: 2
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-BONNIER_JO
+    contestant: MOT-F1-SEASON_1960-ROUND_10-RACE-TEAM-BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_10-RACE-PLAYER-HILL_PHIL
+  attributes:
+    jersey_number: '9'
+    statistics:
+      finish_position: 6
+      position_text: '6'
+      grid: 13
+      laps: 74
+      points: 1
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-HILL_PHIL
+    contestant: MOT-F1-SEASON_1960-ROUND_10-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_10-RACE-PLAYER-HALL_JIM
+  attributes:
+    jersey_number: '24'
+    statistics:
+      finish_position: 7
+      position_text: '7'
+      grid: 12
+      laps: 73
+      points: 0
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-HALL_JIM
+    contestant: MOT-F1-SEASON_1960-ROUND_10-RACE-TEAM-TEAM_LOTUS
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_10-RACE-PLAYER-SALVADORI_ROY
+  attributes:
+    jersey_number: '14'
+    statistics:
+      finish_position: 8
+      position_text: '8'
+      grid: 15
+      laps: 73
+      points: 0
+      status: "+2 Laps"
+  references:
+    player: MOT-F1-PLAYER-SALVADORI_ROY
+    contestant: MOT-F1-SEASON_1960-ROUND_10-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_10-RACE-PLAYER-VON_TRIPS_WOLFGANG
+  attributes:
+    jersey_number: '26'
+    statistics:
+      finish_position: 9
+      position_text: '9'
+      grid: 16
+      laps: 72
+      points: 0
+      status: "+3 Laps"
+  references:
+    player: MOT-F1-PLAYER-VON_TRIPS_WOLFGANG
+    contestant: MOT-F1-SEASON_1960-ROUND_10-RACE-TEAM-COOPER_MASERATI
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_10-RACE-PLAYER-DAIGH_CHUCK
+  attributes:
+    jersey_number: '23'
+    statistics:
+      finish_position: 10
+      position_text: '10'
+      grid: 18
+      laps: 70
+      points: 0
+      status: "+5 Laps"
+  references:
+    player: MOT-F1-PLAYER-DAIGH_CHUCK
+    contestant: MOT-F1-SEASON_1960-ROUND_10-RACE-TEAM-SCARAB
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_10-RACE-PLAYER-LOVELY_PETE
+  attributes:
+    jersey_number: '25'
+    statistics:
+      finish_position: 11
+      position_text: '11'
+      grid: 20
+      laps: 69
+      points: 0
+      status: "+6 Laps"
+  references:
+    player: MOT-F1-PLAYER-LOVELY_PETE
+    contestant: MOT-F1-SEASON_1960-ROUND_10-RACE-TEAM-COOPER_CASTELLOTTI
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_10-RACE-PLAYER-GENDEBIEN_OLIVIER
+  attributes:
+    jersey_number: '7'
+    statistics:
+      finish_position: 12
+      position_text: '12'
+      grid: 8
+      laps: 69
+      points: 0
+      status: "+6 Laps"
+  references:
+    player: MOT-F1-PLAYER-GENDEBIEN_OLIVIER
+    contestant: MOT-F1-SEASON_1960-ROUND_10-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_10-RACE-PLAYER-DRAKE_BOB
+  attributes:
+    jersey_number: '20'
+    statistics:
+      finish_position: 13
+      position_text: '13'
+      grid: 22
+      laps: 68
+      points: 0
+      status: "+7 Laps"
+  references:
+    player: MOT-F1-PLAYER-DRAKE_BOB
+    contestant: MOT-F1-SEASON_1960-ROUND_10-RACE-TEAM-MASERATI
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_10-RACE-PLAYER-TAYLOR_HENRY
+  attributes:
+    jersey_number: '8'
+    statistics:
+      finish_position: 14
+      position_text: '14'
+      grid: 14
+      laps: 68
+      points: 0
+      status: "+7 Laps"
+  references:
+    player: MOT-F1-PLAYER-TAYLOR_HENRY
+    contestant: MOT-F1-SEASON_1960-ROUND_10-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_10-RACE-PLAYER-TRINTIGNANT_MAURICE
+  attributes:
+    jersey_number: '18'
+    statistics:
+      finish_position: 15
+      position_text: '15'
+      grid: 19
+      laps: 66
+      points: 0
+      status: "+9 Laps"
+  references:
+    player: MOT-F1-PLAYER-TRINTIGNANT_MAURICE
+    contestant: MOT-F1-SEASON_1960-ROUND_10-RACE-TEAM-COOPER_MASERATI
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_10-RACE-PLAYER-CLARK_JIM
+  attributes:
+    jersey_number: '12'
+    statistics:
+      finish_position: 16
+      position_text: '16'
+      grid: 5
+      laps: 61
+      points: 0
+      status: "+14 Laps"
+  references:
+    player: MOT-F1-PLAYER-CLARK_JIM
+    contestant: MOT-F1-SEASON_1960-ROUND_10-RACE-TEAM-TEAM_LOTUS
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_10-RACE-PLAYER-HILL_GRAHAM
+  attributes:
+    jersey_number: '17'
+    statistics:
+      finish_position: 17
+      position_text: R
+      grid: 11
+      laps: 34
+      points: 0
+      status: Gearbox
+  references:
+    player: MOT-F1-PLAYER-HILL_GRAHAM
+    contestant: MOT-F1-SEASON_1960-ROUND_10-RACE-TEAM-BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_10-RACE-PLAYER-BURGESS_IAN
+  attributes:
+    jersey_number: '19'
+    statistics:
+      finish_position: 18
+      position_text: R
+      grid: 23
+      laps: 29
+      points: 0
+      status: Ignition
+  references:
+    player: MOT-F1-PLAYER-BURGESS_IAN
+    contestant: MOT-F1-SEASON_1960-ROUND_10-RACE-TEAM-COOPER_MASERATI
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_10-RACE-PLAYER-NAYLOR_BRIAN
+  attributes:
+    jersey_number: '21'
+    statistics:
+      finish_position: 19
+      position_text: R
+      grid: 17
+      laps: 20
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-NAYLOR_BRIAN
+    contestant: MOT-F1-SEASON_1960-ROUND_10-RACE-TEAM-COOPER_MASERATI
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_10-RACE-PLAYER-GURNEY_DAN
+  attributes:
+    jersey_number: '16'
+    statistics:
+      finish_position: 20
+      position_text: R
+      grid: 3
+      laps: 18
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-GURNEY_DAN
+    contestant: MOT-F1-SEASON_1960-ROUND_10-RACE-TEAM-BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_10-RACE-PLAYER-FLOCKHART_RON
+  attributes:
+    jersey_number: '4'
+    statistics:
+      finish_position: 21
+      position_text: R
+      grid: 21
+      laps: 11
+      points: 0
+      status: Transmission
+  references:
+    player: MOT-F1-PLAYER-FLOCKHART_RON
+    contestant: MOT-F1-SEASON_1960-ROUND_10-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_10-RACE-PLAYER-BROOKS_TONY
+  attributes:
+    jersey_number: '6'
+    statistics:
+      finish_position: 22
+      position_text: R
+      grid: 9
+      laps: 6
+      points: 0
+      status: Spun off
+  references:
+    player: MOT-F1-PLAYER-BROOKS_TONY
+    contestant: MOT-F1-SEASON_1960-ROUND_10-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1960-ROUND_10-RACE-PLAYER-SURTEES_JOHN
+  attributes:
+    jersey_number: '11'
+    statistics:
+      finish_position: 23
+      position_text: R
+      grid: 6
+      laps: 3
+      points: 0
+      status: Accident
+  references:
+    player: MOT-F1-PLAYER-SURTEES_JOHN
+    contestant: MOT-F1-SEASON_1960-ROUND_10-RACE-TEAM-TEAM_LOTUS
+- type: TitleAward
+  code: MOT-F1-SEASON_1960-CHAMPIONSHIP-DRIVERS_TITLE
+  attributes:
+    key: f1_drivers_championship
+    name: World Drivers' Championship
+    details:
+      points: 43
+      wins: 5
+  references:
+    contest: MOT-F1-SEASON_1960-CHAMPIONSHIP
+    player: MOT-F1-PLAYER-BRABHAM_JACK
+  source:
+    url: https://api.jolpi.ca/ergast/f1/1960/driverstandings.json
+    captured_on: '2026-12-14'
+- type: TitleAward
+  code: MOT-F1-SEASON_1960-CHAMPIONSHIP-CONSTRUCTORS_TITLE
+  attributes:
+    key: f1_constructors_championship
+    name: International Cup for F1 Constructors
+    details:
+      points: 48
+      wins: 6
+  references:
+    contest: MOT-F1-SEASON_1960-CHAMPIONSHIP
+    winner: MOT-F1-SEASON_1960-CHAMPIONSHIP-TEAM-COOPER_CLIMAX
+  source:
+    url: https://api.jolpi.ca/ergast/f1/1960/constructorstandings.json
+    captured_on: '2026-12-14'

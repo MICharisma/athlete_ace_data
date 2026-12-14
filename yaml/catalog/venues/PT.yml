@@ -4,6 +4,51 @@ namespace: MIC
 catalog: ALA
 records:
 - type: Stadium
+  code: STADIUM-PT-08-PORTIMAO-AUTODROMO_INTERNACIONAL_DO_ALGARVE
+  attributes:
+    name: Autódromo Internacional do Algarve
+    url: https://en.wikipedia.org/wiki/Algarve_International_Circuit
+  references:
+    city: CITY-PT-08-PORTIMAO
+  source:
+    url: https://api.jolpi.ca/ergast/f1/circuits/portimao.json
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 2020 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Stadium
+  code: STADIUM-PT-11-ESTORIL-AUTODROMO_DO_ESTORIL
+  attributes:
+    name: Autódromo do Estoril
+    url: https://en.wikipedia.org/wiki/Circuito_do_Estoril
+  references:
+    city: CITY-PT-11-ESTORIL
+  source:
+    url: https://api.jolpi.ca/ergast/f1/circuits/estoril.json
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1984 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Stadium
+  code: STADIUM-PT-11-LISBON-MONSANTO_PARK_CIRCUIT
+  attributes:
+    name: Monsanto Park Circuit
+    url: https://en.wikipedia.org/wiki/Circuito_de_Monsanto
+  references:
+    city: CITY-PT-11-LISBON
+  source:
+    url: https://api.jolpi.ca/ergast/f1/circuits/monsanto.json
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1959 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Stadium
   code: STADIUM-PT-13-OPORTO-CIRCUITO_DA_BOAVISTA
   attributes:
     name: Circuito da Boavista

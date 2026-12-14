@@ -1,0 +1,35 @@
+---
+format: micharisma-seeds/v1
+namespace: MIC
+catalog: ALA
+records:
+- type: Stadium
+  code: STADIUM-ZA-EC-EAST_LONDON-PRINCE_GEORGE_CIRCUIT
+  attributes:
+    name: Prince George Circuit
+    url: https://en.wikipedia.org/wiki/Prince_George_Circuit
+  references:
+    city: CITY-ZA-EC-EAST_LONDON
+  source:
+    url: https://api.jolpi.ca/ergast/f1/circuits/george.json
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1962 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Stadium
+  code: STADIUM-ZA-GP-MIDRAND-KYALAMI
+  attributes:
+    name: Kyalami
+    url: https://en.wikipedia.org/wiki/Kyalami
+  references:
+    city: CITY-ZA-GP-MIDRAND
+  source:
+    url: https://api.jolpi.ca/ergast/f1/circuits/kyalami.json
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1967 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.

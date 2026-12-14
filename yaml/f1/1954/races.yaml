@@ -1,0 +1,3800 @@
+---
+format: micharisma-seeds/v1
+namespace: MIC
+catalog: ALA
+source:
+  url: https://api.jolpi.ca/ergast/f1/1954.json
+  captured_on: '2026-12-14'
+  note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1954 season,
+    with every published race and sprint result and the latest standings as of the
+    capture date. The driver table includes drivers who entered but never started;
+    only drivers with results are race entrants. Races after the capture date have
+    no results.
+records:
+- type: Contest
+  code: MOT-F1-SEASON_1954-CHAMPIONSHIP
+  attributes:
+    name: 1954 FIA Formula One World Championship
+    kind: championship
+    begin_date: '1954-01-17'
+    end_date: '1954-10-24'
+  references:
+    context: MOT-LEAGUE-F1
+    season: MOT-F1-SEASON_1954
+  source:
+    url: https://api.jolpi.ca/ergast/f1/1954.json
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1954 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Contestant
+  code: MOT-F1-SEASON_1954-CHAMPIONSHIP-TEAM-BROMME
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1954-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1954-TEAM-BROMME
+- type: Contestant
+  code: MOT-F1-SEASON_1954-CHAMPIONSHIP-TEAM-CONNAUGHT
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1954-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1954-TEAM-CONNAUGHT
+- type: Contestant
+  code: MOT-F1-SEASON_1954-CHAMPIONSHIP-TEAM-COOPER
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1954-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1954-TEAM-COOPER
+- type: Contestant
+  code: MOT-F1-SEASON_1954-CHAMPIONSHIP-TEAM-FERRARI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1954-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1954-TEAM-FERRARI
+- type: Contestant
+  code: MOT-F1-SEASON_1954-CHAMPIONSHIP-TEAM-GORDINI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1954-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1954-TEAM-GORDINI
+- type: Contestant
+  code: MOT-F1-SEASON_1954-CHAMPIONSHIP-TEAM-HWM
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1954-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1954-TEAM-HWM
+- type: Contestant
+  code: MOT-F1-SEASON_1954-CHAMPIONSHIP-TEAM-KLENK
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1954-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1954-TEAM-KLENK
+- type: Contestant
+  code: MOT-F1-SEASON_1954-CHAMPIONSHIP-TEAM-KURTIS_KRAFT
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1954-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1954-TEAM-KURTIS_KRAFT
+- type: Contestant
+  code: MOT-F1-SEASON_1954-CHAMPIONSHIP-TEAM-KUZMA
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1954-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1954-TEAM-KUZMA
+- type: Contestant
+  code: MOT-F1-SEASON_1954-CHAMPIONSHIP-TEAM-LANCIA
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1954-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1954-TEAM-LANCIA
+- type: Contestant
+  code: MOT-F1-SEASON_1954-CHAMPIONSHIP-TEAM-MASERATI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1954-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1954-TEAM-MASERATI
+- type: Contestant
+  code: MOT-F1-SEASON_1954-CHAMPIONSHIP-TEAM-MERCEDES_1954
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1954-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1954-TEAM-MERCEDES_1954
+- type: Contestant
+  code: MOT-F1-SEASON_1954-CHAMPIONSHIP-TEAM-NICHELS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1954-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1954-TEAM-NICHELS
+- type: Contestant
+  code: MOT-F1-SEASON_1954-CHAMPIONSHIP-TEAM-PANKRATZ
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1954-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1954-TEAM-PANKRATZ
+- type: Contestant
+  code: MOT-F1-SEASON_1954-CHAMPIONSHIP-TEAM-PAWL
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1954-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1954-TEAM-PAWL
+- type: Contestant
+  code: MOT-F1-SEASON_1954-CHAMPIONSHIP-TEAM-PHILLIPS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1954-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1954-TEAM-PHILLIPS
+- type: Contestant
+  code: MOT-F1-SEASON_1954-CHAMPIONSHIP-TEAM-SCHROEDER
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1954-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1954-TEAM-SCHROEDER
+- type: Contestant
+  code: MOT-F1-SEASON_1954-CHAMPIONSHIP-TEAM-STEVENS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1954-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1954-TEAM-STEVENS
+- type: Contestant
+  code: MOT-F1-SEASON_1954-CHAMPIONSHIP-TEAM-VANWALL
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1954-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1954-TEAM-VANWALL
+- type: Game
+  code: MOT-F1-SEASON_1954-ROUND_01-RACE
+  attributes:
+    name: Argentine Grand Prix
+    begin_date: '1954-01-17'
+    end_date: '1954-01-17'
+    details:
+      provider: jolpica
+      round: 1
+      session: race
+  references:
+    context: MOT-LEAGUE-F1
+    season: MOT-F1-SEASON_1954
+    stadium: STADIUM-AR-C-BUENOS_AIRES-AUTODROMO_JUAN_Y_OSCAR_GALVEZ
+  source:
+    url: https://en.wikipedia.org/wiki/1954_Argentine_Grand_Prix
+    captured_on: '2026-12-14'
+- type: ContestGame
+  code: MOT-F1-SEASON_1954-ROUND_01-RACE-CHAMPIONSHIP
+  attributes:
+    metadata:
+      round: round_1
+  references:
+    contest: MOT-F1-SEASON_1954-CHAMPIONSHIP
+    game: MOT-F1-SEASON_1954-ROUND_01-RACE
+- type: Contestant
+  code: MOT-F1-SEASON_1954-ROUND_01-RACE-TEAM-FERRARI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1954-ROUND_01-RACE
+    campaign: MOT-F1-SEASON_1954-TEAM-FERRARI
+- type: Contestant
+  code: MOT-F1-SEASON_1954-ROUND_01-RACE-TEAM-GORDINI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1954-ROUND_01-RACE
+    campaign: MOT-F1-SEASON_1954-TEAM-GORDINI
+- type: Contestant
+  code: MOT-F1-SEASON_1954-ROUND_01-RACE-TEAM-MASERATI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1954-ROUND_01-RACE
+    campaign: MOT-F1-SEASON_1954-TEAM-MASERATI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_01-RACE-PLAYER-FANGIO_JUAN
+  attributes:
+    jersey_number: '2'
+    statistics:
+      finish_position: 1
+      position_text: '1'
+      grid: 3
+      laps: 87
+      points: 8
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-FANGIO_JUAN
+    contestant: MOT-F1-SEASON_1954-ROUND_01-RACE-TEAM-MASERATI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_01-RACE-PLAYER-FARINA_NINO
+  attributes:
+    jersey_number: '10'
+    statistics:
+      finish_position: 2
+      position_text: '2'
+      grid: 1
+      laps: 87
+      points: 6
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-FARINA_NINO
+    contestant: MOT-F1-SEASON_1954-ROUND_01-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_01-RACE-PLAYER-GONZALEZ_JOSE_FROILAN
+  attributes:
+    jersey_number: '12'
+    statistics:
+      finish_position: 3
+      position_text: '3'
+      grid: 2
+      laps: 87
+      points: 5
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-GONZALEZ_JOSE_FROILAN
+    contestant: MOT-F1-SEASON_1954-ROUND_01-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_01-RACE-PLAYER-TRINTIGNANT_MAURICE
+  attributes:
+    jersey_number: '26'
+    statistics:
+      finish_position: 4
+      position_text: '4'
+      grid: 5
+      laps: 86
+      points: 3
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-TRINTIGNANT_MAURICE
+    contestant: MOT-F1-SEASON_1954-ROUND_01-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_01-RACE-PLAYER-BAYOL_ELIE
+  attributes:
+    jersey_number: '20'
+    statistics:
+      finish_position: 5
+      position_text: '5'
+      grid: 15
+      laps: 85
+      points: 2
+      status: "+2 Laps"
+  references:
+    player: MOT-F1-PLAYER-BAYOL_ELIE
+    contestant: MOT-F1-SEASON_1954-ROUND_01-RACE-TEAM-GORDINI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_01-RACE-PLAYER-SCHELL_HARRY
+  attributes:
+    jersey_number: '28'
+    statistics:
+      finish_position: 6
+      position_text: '6'
+      grid: 11
+      laps: 84
+      points: 0
+      status: "+3 Laps"
+  references:
+    player: MOT-F1-PLAYER-SCHELL_HARRY
+    contestant: MOT-F1-SEASON_1954-ROUND_01-RACE-TEAM-MASERATI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_01-RACE-PLAYER-BIRA_PRINCE
+  attributes:
+    jersey_number: '8'
+    statistics:
+      finish_position: 7
+      position_text: '7'
+      grid: 10
+      laps: 83
+      points: 0
+      status: "+4 Laps"
+  references:
+    player: MOT-F1-PLAYER-BIRA_PRINCE
+    contestant: MOT-F1-SEASON_1954-ROUND_01-RACE-TEAM-MASERATI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_01-RACE-PLAYER-DE_GRAFFENRIED_TOULO
+  attributes:
+    jersey_number: '30'
+    statistics:
+      finish_position: 8
+      position_text: '8'
+      grid: 13
+      laps: 83
+      points: 0
+      status: "+4 Laps"
+  references:
+    player: MOT-F1-PLAYER-DE_GRAFFENRIED_TOULO
+    contestant: MOT-F1-SEASON_1954-ROUND_01-RACE-TEAM-MASERATI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_01-RACE-PLAYER-MAGLIOLI_UMBERTO
+  attributes:
+    jersey_number: '16'
+    statistics:
+      finish_position: 9
+      position_text: '9'
+      grid: 12
+      laps: 82
+      points: 0
+      status: "+5 Laps"
+  references:
+    player: MOT-F1-PLAYER-MAGLIOLI_UMBERTO
+    contestant: MOT-F1-SEASON_1954-ROUND_01-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_01-RACE-PLAYER-BEHRA_JEAN
+  attributes:
+    jersey_number: '18'
+    statistics:
+      finish_position: 10
+      position_text: D
+      grid: 17
+      laps: 61
+      points: 0
+      status: Disqualified
+  references:
+    player: MOT-F1-PLAYER-BEHRA_JEAN
+    contestant: MOT-F1-SEASON_1954-ROUND_01-RACE-TEAM-GORDINI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_01-RACE-PLAYER-HAWTHORN_MIKE
+  attributes:
+    jersey_number: '14'
+    statistics:
+      finish_position: 11
+      position_text: D
+      grid: 4
+      laps: 52
+      points: 0
+      status: Disqualified
+  references:
+    player: MOT-F1-PLAYER-HAWTHORN_MIKE
+    contestant: MOT-F1-SEASON_1954-ROUND_01-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_01-RACE-PLAYER-MARIMON_ONOFRE
+  attributes:
+    jersey_number: '4'
+    statistics:
+      finish_position: 12
+      position_text: R
+      grid: 6
+      laps: 48
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-MARIMON_ONOFRE
+    contestant: MOT-F1-SEASON_1954-ROUND_01-RACE-TEAM-MASERATI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_01-RACE-PLAYER-MIERES_ROBERTO
+  attributes:
+    jersey_number: '32'
+    statistics:
+      finish_position: 13
+      position_text: R
+      grid: 8
+      laps: 37
+      points: 0
+      status: Oil leak
+  references:
+    player: MOT-F1-PLAYER-MIERES_ROBERTO
+    contestant: MOT-F1-SEASON_1954-ROUND_01-RACE-TEAM-MASERATI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_01-RACE-PLAYER-LOYER_ROGER
+  attributes:
+    jersey_number: '22'
+    statistics:
+      finish_position: 14
+      position_text: R
+      grid: 16
+      laps: 19
+      points: 0
+      status: Oil pressure
+  references:
+    player: MOT-F1-PLAYER-LOYER_ROGER
+    contestant: MOT-F1-SEASON_1954-ROUND_01-RACE-TEAM-GORDINI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_01-RACE-PLAYER-DAPONTE_JORGE
+  attributes:
+    jersey_number: '34'
+    statistics:
+      finish_position: 15
+      position_text: R
+      grid: 18
+      laps: 19
+      points: 0
+      status: Gearbox
+  references:
+    player: MOT-F1-PLAYER-DAPONTE_JORGE
+    contestant: MOT-F1-SEASON_1954-ROUND_01-RACE-TEAM-MASERATI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_01-RACE-PLAYER-ROSIER_LOUIS
+  attributes:
+    jersey_number: '24'
+    statistics:
+      finish_position: 16
+      position_text: R
+      grid: 14
+      laps: 1
+      points: 0
+      status: Accident
+  references:
+    player: MOT-F1-PLAYER-ROSIER_LOUIS
+    contestant: MOT-F1-SEASON_1954-ROUND_01-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_01-RACE-PLAYER-MUSSO_LUIGI
+  attributes:
+    jersey_number: '6'
+    statistics:
+      finish_position: 17
+      position_text: W
+      grid: 7
+      laps: 0
+      points: 0
+      status: Withdrew
+  references:
+    player: MOT-F1-PLAYER-MUSSO_LUIGI
+    contestant: MOT-F1-SEASON_1954-ROUND_01-RACE-TEAM-MASERATI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_01-RACE-PLAYER-MENDITEGUY_CARLOS
+  attributes:
+    jersey_number: '36'
+    statistics:
+      finish_position: 18
+      position_text: W
+      grid: 9
+      laps: 0
+      points: 0
+      status: Withdrew
+  references:
+    player: MOT-F1-PLAYER-MENDITEGUY_CARLOS
+    contestant: MOT-F1-SEASON_1954-ROUND_01-RACE-TEAM-MASERATI
+- type: Game
+  code: MOT-F1-SEASON_1954-ROUND_02-RACE
+  attributes:
+    name: Indianapolis 500
+    begin_date: '1954-05-31'
+    end_date: '1954-05-31'
+    details:
+      provider: jolpica
+      round: 2
+      session: race
+  references:
+    context: MOT-LEAGUE-F1
+    season: MOT-F1-SEASON_1954
+    stadium: STADIUM-US-IN-INDIANAPOLIS-INDIANAPOLIS_MOTOR_SPEEDWAY
+  source:
+    url: https://en.wikipedia.org/wiki/1954_Indianapolis_500
+    captured_on: '2026-12-14'
+- type: ContestGame
+  code: MOT-F1-SEASON_1954-ROUND_02-RACE-CHAMPIONSHIP
+  attributes:
+    metadata:
+      round: round_2
+  references:
+    contest: MOT-F1-SEASON_1954-CHAMPIONSHIP
+    game: MOT-F1-SEASON_1954-ROUND_02-RACE
+- type: Contestant
+  code: MOT-F1-SEASON_1954-ROUND_02-RACE-TEAM-BROMME
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1954-ROUND_02-RACE
+    campaign: MOT-F1-SEASON_1954-TEAM-BROMME
+- type: Contestant
+  code: MOT-F1-SEASON_1954-ROUND_02-RACE-TEAM-KURTIS_KRAFT
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1954-ROUND_02-RACE
+    campaign: MOT-F1-SEASON_1954-TEAM-KURTIS_KRAFT
+- type: Contestant
+  code: MOT-F1-SEASON_1954-ROUND_02-RACE-TEAM-KUZMA
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1954-ROUND_02-RACE
+    campaign: MOT-F1-SEASON_1954-TEAM-KUZMA
+- type: Contestant
+  code: MOT-F1-SEASON_1954-ROUND_02-RACE-TEAM-NICHELS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1954-ROUND_02-RACE
+    campaign: MOT-F1-SEASON_1954-TEAM-NICHELS
+- type: Contestant
+  code: MOT-F1-SEASON_1954-ROUND_02-RACE-TEAM-PANKRATZ
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1954-ROUND_02-RACE
+    campaign: MOT-F1-SEASON_1954-TEAM-PANKRATZ
+- type: Contestant
+  code: MOT-F1-SEASON_1954-ROUND_02-RACE-TEAM-PAWL
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1954-ROUND_02-RACE
+    campaign: MOT-F1-SEASON_1954-TEAM-PAWL
+- type: Contestant
+  code: MOT-F1-SEASON_1954-ROUND_02-RACE-TEAM-PHILLIPS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1954-ROUND_02-RACE
+    campaign: MOT-F1-SEASON_1954-TEAM-PHILLIPS
+- type: Contestant
+  code: MOT-F1-SEASON_1954-ROUND_02-RACE-TEAM-SCHROEDER
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1954-ROUND_02-RACE
+    campaign: MOT-F1-SEASON_1954-TEAM-SCHROEDER
+- type: Contestant
+  code: MOT-F1-SEASON_1954-ROUND_02-RACE-TEAM-STEVENS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1954-ROUND_02-RACE
+    campaign: MOT-F1-SEASON_1954-TEAM-STEVENS
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_02-RACE-PLAYER-VUKOVICH_BILL
+  attributes:
+    jersey_number: '14'
+    statistics:
+      finish_position: 1
+      position_text: '1'
+      grid: 19
+      laps: 200
+      points: 8
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-VUKOVICH_BILL
+    contestant: MOT-F1-SEASON_1954-ROUND_02-RACE-TEAM-KURTIS_KRAFT
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_02-RACE-PLAYER-BRYAN_JIMMY
+  attributes:
+    jersey_number: '9'
+    statistics:
+      finish_position: 2
+      position_text: '2'
+      grid: 3
+      laps: 200
+      points: 6
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-BRYAN_JIMMY
+    contestant: MOT-F1-SEASON_1954-ROUND_02-RACE-TEAM-KUZMA
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_02-RACE-PLAYER-MCGRATH_JACK
+  attributes:
+    jersey_number: '2'
+    statistics:
+      finish_position: 3
+      position_text: '3'
+      grid: 1
+      laps: 200
+      points: 5
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-MCGRATH_JACK
+    contestant: MOT-F1-SEASON_1954-ROUND_02-RACE-TEAM-KURTIS_KRAFT
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_02-RACE-PLAYER-CARTER_DUANE
+  attributes:
+    jersey_number: '34'
+    statistics:
+      finish_position: 4
+      position_text: '4'
+      grid: 11
+      laps: 200
+      points: 1.5
+      status: Finished
+      additional_cars:
+      - car_number: '16'
+        finish_position: 15
+        position_text: '15'
+        grid: 8
+        laps: 196
+        points: 0
+        status: "+4 Laps"
+  references:
+    player: MOT-F1-PLAYER-CARTER_DUANE
+    contestant: MOT-F1-SEASON_1954-ROUND_02-RACE-TEAM-KURTIS_KRAFT
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_02-RACE-PLAYER-RUTTMAN_TROY
+  attributes:
+    jersey_number: '34'
+    statistics:
+      finish_position: 4
+      position_text: '4'
+      grid: 11
+      laps: 200
+      points: 1.5
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-RUTTMAN_TROY
+    contestant: MOT-F1-SEASON_1954-ROUND_02-RACE-TEAM-KURTIS_KRAFT
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_02-RACE-PLAYER-NAZARUK_MIKE
+  attributes:
+    jersey_number: '73'
+    statistics:
+      finish_position: 5
+      position_text: '5'
+      grid: 14
+      laps: 200
+      points: 2
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-NAZARUK_MIKE
+    contestant: MOT-F1-SEASON_1954-ROUND_02-RACE-TEAM-KURTIS_KRAFT
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_02-RACE-PLAYER-AGABASHIAN_FRED
+  attributes:
+    jersey_number: '77'
+    statistics:
+      finish_position: 6
+      position_text: '6'
+      grid: 24
+      laps: 200
+      points: 0
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-AGABASHIAN_FRED
+    contestant: MOT-F1-SEASON_1954-ROUND_02-RACE-TEAM-KURTIS_KRAFT
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_02-RACE-PLAYER-FREELAND_DON
+  attributes:
+    jersey_number: '7'
+    statistics:
+      finish_position: 7
+      position_text: '7'
+      grid: 6
+      laps: 200
+      points: 0
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-FREELAND_DON
+    contestant: MOT-F1-SEASON_1954-ROUND_02-RACE-TEAM-PHILLIPS
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_02-RACE-PLAYER-HOYT_JERRY
+  attributes:
+    jersey_number: '5'
+    statistics:
+      finish_position: 8
+      position_text: '8'
+      grid: 32
+      laps: 200
+      points: 0
+      status: Finished
+      additional_cars:
+      - car_number: '99'
+        finish_position: 26
+        position_text: R
+        grid: 30
+        laps: 130
+        points: 0
+        status: Engine
+  references:
+    player: MOT-F1-PLAYER-HOYT_JERRY
+    contestant: MOT-F1-SEASON_1954-ROUND_02-RACE-TEAM-KURTIS_KRAFT
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_02-RACE-PLAYER-RUSSO_PAUL
+  attributes:
+    jersey_number: '5'
+    statistics:
+      finish_position: 8
+      position_text: '8'
+      grid: 32
+      laps: 200
+      points: 0
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-RUSSO_PAUL
+    contestant: MOT-F1-SEASON_1954-ROUND_02-RACE-TEAM-KURTIS_KRAFT
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_02-RACE-PLAYER-CROCKETT_LARRY
+  attributes:
+    jersey_number: '28'
+    statistics:
+      finish_position: 9
+      position_text: '9'
+      grid: 25
+      laps: 200
+      points: 0
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-CROCKETT_LARRY
+    contestant: MOT-F1-SEASON_1954-ROUND_02-RACE-TEAM-KURTIS_KRAFT
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_02-RACE-PLAYER-NIDAY_CAL
+  attributes:
+    jersey_number: '24'
+    statistics:
+      finish_position: 10
+      position_text: '10'
+      grid: 13
+      laps: 200
+      points: 0
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-NIDAY_CAL
+    contestant: MOT-F1-SEASON_1954-ROUND_02-RACE-TEAM-STEVENS
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_02-RACE-PLAYER-CROSS_ART
+  attributes:
+    jersey_number: '45'
+    statistics:
+      finish_position: 11
+      position_text: '11'
+      grid: 27
+      laps: 200
+      points: 0
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-CROSS_ART
+    contestant: MOT-F1-SEASON_1954-ROUND_02-RACE-TEAM-KURTIS_KRAFT
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_02-RACE-PLAYER-DAVIES_JIMMY
+  attributes:
+    jersey_number: '45'
+    statistics:
+      finish_position: 11
+      position_text: '11'
+      grid: 27
+      laps: 200
+      points: 0
+      status: Finished
+      additional_cars:
+      - car_number: '1'
+        finish_position: 20
+        position_text: R
+        grid: 10
+        laps: 191
+        points: 0
+        status: Spun off
+  references:
+    player: MOT-F1-PLAYER-DAVIES_JIMMY
+    contestant: MOT-F1-SEASON_1954-ROUND_02-RACE-TEAM-KURTIS_KRAFT
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_02-RACE-PLAYER-HANKS_SAM
+  attributes:
+    jersey_number: '45'
+    statistics:
+      finish_position: 11
+      position_text: '11'
+      grid: 27
+      laps: 200
+      points: 0
+      status: Finished
+      additional_cars:
+      - car_number: '1'
+        finish_position: 20
+        position_text: R
+        grid: 10
+        laps: 191
+        points: 0
+        status: Spun off
+  references:
+    player: MOT-F1-PLAYER-HANKS_SAM
+    contestant: MOT-F1-SEASON_1954-ROUND_02-RACE-TEAM-KURTIS_KRAFT
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_02-RACE-PLAYER-LINDEN_ANDY-CAR_45
+  attributes:
+    jersey_number: '45'
+    statistics:
+      finish_position: 11
+      position_text: '11'
+      grid: 27
+      laps: 200
+      points: 0
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-LINDEN_ANDY
+    contestant: MOT-F1-SEASON_1954-ROUND_02-RACE-TEAM-KURTIS_KRAFT
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_02-RACE-PLAYER-PARSONS_JOHNNIE
+  attributes:
+    jersey_number: '45'
+    statistics:
+      finish_position: 11
+      position_text: '11'
+      grid: 27
+      laps: 200
+      points: 0
+      status: Finished
+      additional_cars:
+      - car_number: '15'
+        finish_position: 32
+        position_text: R
+        grid: 15
+        laps: 79
+        points: 0
+        status: Engine
+  references:
+    player: MOT-F1-PLAYER-PARSONS_JOHNNIE
+    contestant: MOT-F1-SEASON_1954-ROUND_02-RACE-TEAM-KURTIS_KRAFT
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_02-RACE-PLAYER-FAULKNER_WALT
+  attributes:
+    jersey_number: '98'
+    statistics:
+      finish_position: 12
+      position_text: '12'
+      grid: 5
+      laps: 199
+      points: 0
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-FAULKNER_WALT
+    contestant: MOT-F1-SEASON_1954-ROUND_02-RACE-TEAM-KUZMA
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_02-RACE-PLAYER-STEVENSON_CHUCK
+  attributes:
+    jersey_number: '98'
+    statistics:
+      finish_position: 12
+      position_text: '12'
+      grid: 5
+      laps: 199
+      points: 0
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-STEVENSON_CHUCK
+    contestant: MOT-F1-SEASON_1954-ROUND_02-RACE-TEAM-KUZMA
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_02-RACE-PLAYER-AYULO_MANNY
+  attributes:
+    jersey_number: '88'
+    statistics:
+      finish_position: 13
+      position_text: '13'
+      grid: 22
+      laps: 197
+      points: 0
+      status: "+3 Laps"
+  references:
+    player: MOT-F1-PLAYER-AYULO_MANNY
+    contestant: MOT-F1-SEASON_1954-ROUND_02-RACE-TEAM-KUZMA
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_02-RACE-PLAYER-SWEIKERT_BOB
+  attributes:
+    jersey_number: '17'
+    statistics:
+      finish_position: 14
+      position_text: '14'
+      grid: 9
+      laps: 197
+      points: 0
+      status: "+3 Laps"
+  references:
+    player: MOT-F1-PLAYER-SWEIKERT_BOB
+    contestant: MOT-F1-SEASON_1954-ROUND_02-RACE-TEAM-KURTIS_KRAFT
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_02-RACE-PLAYER-BETTENHAUSEN_TONY
+  attributes:
+    jersey_number: '16'
+    statistics:
+      finish_position: 15
+      position_text: '15'
+      grid: 8
+      laps: 196
+      points: 0
+      status: "+4 Laps"
+      additional_cars:
+      - car_number: '10'
+        finish_position: 29
+        position_text: R
+        grid: 21
+        laps: 105
+        points: 0
+        status: Wheel bearing
+  references:
+    player: MOT-F1-PLAYER-BETTENHAUSEN_TONY
+    contestant: MOT-F1-SEASON_1954-ROUND_02-RACE-TEAM-KURTIS_KRAFT
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_02-RACE-PLAYER-JACKSON_JIMMY
+  attributes:
+    jersey_number: '16'
+    statistics:
+      finish_position: 15
+      position_text: '15'
+      grid: 8
+      laps: 196
+      points: 0
+      status: "+4 Laps"
+  references:
+    player: MOT-F1-PLAYER-JACKSON_JIMMY
+    contestant: MOT-F1-SEASON_1954-ROUND_02-RACE-TEAM-KURTIS_KRAFT
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_02-RACE-PLAYER-TEAGUE_MARSHALL
+  attributes:
+    jersey_number: '16'
+    statistics:
+      finish_position: 15
+      position_text: '15'
+      grid: 8
+      laps: 196
+      points: 0
+      status: "+4 Laps"
+      additional_cars:
+      - car_number: '31'
+        finish_position: 23
+        position_text: R
+        grid: 17
+        laps: 168
+        points: 0
+        status: Clutch
+  references:
+    player: MOT-F1-PLAYER-TEAGUE_MARSHALL
+    contestant: MOT-F1-SEASON_1954-ROUND_02-RACE-TEAM-KURTIS_KRAFT
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_02-RACE-PLAYER-MCCOY_ERNIE
+  attributes:
+    jersey_number: '32'
+    statistics:
+      finish_position: 16
+      position_text: '16'
+      grid: 20
+      laps: 194
+      points: 0
+      status: "+6 Laps"
+  references:
+    player: MOT-F1-PLAYER-MCCOY_ERNIE
+    contestant: MOT-F1-SEASON_1954-ROUND_02-RACE-TEAM-KURTIS_KRAFT
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_02-RACE-PLAYER-REECE_JIMMY
+  attributes:
+    jersey_number: '25'
+    statistics:
+      finish_position: 17
+      position_text: '17'
+      grid: 7
+      laps: 194
+      points: 0
+      status: "+6 Laps"
+  references:
+    player: MOT-F1-PLAYER-REECE_JIMMY
+    contestant: MOT-F1-SEASON_1954-ROUND_02-RACE-TEAM-PANKRATZ
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_02-RACE-PLAYER-SCOTT_BOB-CAR_27
+  attributes:
+    jersey_number: '27'
+    statistics:
+      finish_position: 18
+      position_text: '18'
+      grid: 31
+      laps: 193
+      points: 0
+      status: "+7 Laps"
+  references:
+    player: MOT-F1-PLAYER-SCOTT_BOB
+    contestant: MOT-F1-SEASON_1954-ROUND_02-RACE-TEAM-STEVENS
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_02-RACE-PLAYER-ELISIAN_ED
+  attributes:
+    jersey_number: '27'
+    statistics:
+      finish_position: 18
+      position_text: '18'
+      grid: 31
+      laps: 193
+      points: 0
+      status: "+7 Laps"
+  references:
+    player: MOT-F1-PLAYER-ELISIAN_ED
+    contestant: MOT-F1-SEASON_1954-ROUND_02-RACE-TEAM-STEVENS
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_02-RACE-PLAYER-ARMI_FRANK
+  attributes:
+    jersey_number: '71'
+    statistics:
+      finish_position: 19
+      position_text: '19'
+      grid: 33
+      laps: 193
+      points: 0
+      status: "+7 Laps"
+  references:
+    player: MOT-F1-PLAYER-ARMI_FRANK
+    contestant: MOT-F1-SEASON_1954-ROUND_02-RACE-TEAM-KURTIS_KRAFT
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_02-RACE-PLAYER-FONDER_GEORGE-CAR_71
+  attributes:
+    jersey_number: '71'
+    statistics:
+      finish_position: 19
+      position_text: '19'
+      grid: 33
+      laps: 193
+      points: 0
+      status: "+7 Laps"
+  references:
+    player: MOT-F1-PLAYER-FONDER_GEORGE
+    contestant: MOT-F1-SEASON_1954-ROUND_02-RACE-TEAM-KURTIS_KRAFT
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_02-RACE-PLAYER-RATHMANN_JIM
+  attributes:
+    jersey_number: '1'
+    statistics:
+      finish_position: 20
+      position_text: R
+      grid: 10
+      laps: 191
+      points: 0
+      status: Spun off
+      additional_cars:
+      - car_number: '38'
+        finish_position: 28
+        position_text: R
+        grid: 28
+        laps: 110
+        points: 0
+        status: Accident
+  references:
+    player: MOT-F1-PLAYER-RATHMANN_JIM
+    contestant: MOT-F1-SEASON_1954-ROUND_02-RACE-TEAM-KURTIS_KRAFT
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_02-RACE-PLAYER-O_CONNOR_PAT
+  attributes:
+    jersey_number: '35'
+    statistics:
+      finish_position: 21
+      position_text: R
+      grid: 12
+      laps: 181
+      points: 0
+      status: Spun off
+  references:
+    player: MOT-F1-PLAYER-O_CONNOR_PAT
+    contestant: MOT-F1-SEASON_1954-ROUND_02-RACE-TEAM-KURTIS_KRAFT
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_02-RACE-PLAYER-JOHNSON_EDDIE
+  attributes:
+    jersey_number: '12'
+    statistics:
+      finish_position: 22
+      position_text: R
+      grid: 16
+      laps: 172
+      points: 0
+      status: Retired
+  references:
+    player: MOT-F1-PLAYER-JOHNSON_EDDIE
+    contestant: MOT-F1-SEASON_1954-ROUND_02-RACE-TEAM-PAWL
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_02-RACE-PLAYER-WARD_RODGER
+  attributes:
+    jersey_number: '12'
+    statistics:
+      finish_position: 22
+      position_text: R
+      grid: 16
+      laps: 172
+      points: 0
+      status: Retired
+  references:
+    player: MOT-F1-PLAYER-WARD_RODGER
+    contestant: MOT-F1-SEASON_1954-ROUND_02-RACE-TEAM-PAWL
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_02-RACE-PLAYER-HARTLEY_GENE
+  attributes:
+    jersey_number: '31'
+    statistics:
+      finish_position: 23
+      position_text: '23'
+      grid: 17
+      laps: 168
+      points: 0
+      status: Clutch
+  references:
+    player: MOT-F1-PLAYER-HARTLEY_GENE
+    contestant: MOT-F1-SEASON_1954-ROUND_02-RACE-TEAM-KURTIS_KRAFT
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_02-RACE-PLAYER-DAYWALT_JIMMY-CAR_43
+  attributes:
+    jersey_number: '43'
+    statistics:
+      finish_position: 24
+      position_text: R
+      grid: 4
+      laps: 165
+      points: 0
+      status: Retired
+  references:
+    player: MOT-F1-PLAYER-DAYWALT_JIMMY
+    contestant: MOT-F1-SEASON_1954-ROUND_02-RACE-TEAM-NICHELS
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_02-RACE-PLAYER-LINDEN_ANDY-CAR_43
+  attributes:
+    jersey_number: '43'
+    statistics:
+      finish_position: 24
+      position_text: R
+      grid: 4
+      laps: 165
+      points: 0
+      status: Retired
+  references:
+    player: MOT-F1-PLAYER-LINDEN_ANDY
+    contestant: MOT-F1-SEASON_1954-ROUND_02-RACE-TEAM-NICHELS
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_02-RACE-PLAYER-THOMSON_JOHNNY
+  attributes:
+    jersey_number: '43'
+    statistics:
+      finish_position: 24
+      position_text: R
+      grid: 4
+      laps: 165
+      points: 0
+      status: Retired
+  references:
+    player: MOT-F1-PLAYER-THOMSON_JOHNNY
+    contestant: MOT-F1-SEASON_1954-ROUND_02-RACE-TEAM-NICHELS
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_02-RACE-PLAYER-SCOTT_BOB-CAR_74
+  attributes:
+    jersey_number: '74'
+    statistics:
+      finish_position: 25
+      position_text: R
+      grid: 23
+      laps: 165
+      points: 0
+      status: Suspension
+  references:
+    player: MOT-F1-PLAYER-SCOTT_BOB
+    contestant: MOT-F1-SEASON_1954-ROUND_02-RACE-TEAM-SCHROEDER
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_02-RACE-PLAYER-LINDEN_ANDY-CAR_74
+  attributes:
+    jersey_number: '74'
+    statistics:
+      finish_position: 25
+      position_text: R
+      grid: 23
+      laps: 165
+      points: 0
+      status: Suspension
+  references:
+    player: MOT-F1-PLAYER-LINDEN_ANDY
+    contestant: MOT-F1-SEASON_1954-ROUND_02-RACE-TEAM-SCHROEDER
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_02-RACE-PLAYER-DAYWALT_JIMMY-CAR_19
+  attributes:
+    jersey_number: '19'
+    statistics:
+      finish_position: 27
+      position_text: R
+      grid: 2
+      laps: 111
+      points: 0
+      status: Accident
+  references:
+    player: MOT-F1-PLAYER-DAYWALT_JIMMY
+    contestant: MOT-F1-SEASON_1954-ROUND_02-RACE-TEAM-KURTIS_KRAFT
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_02-RACE-PLAYER-FLAHERTY_PAT
+  attributes:
+    jersey_number: '38'
+    statistics:
+      finish_position: 28
+      position_text: R
+      grid: 28
+      laps: 110
+      points: 0
+      status: Accident
+  references:
+    player: MOT-F1-PLAYER-FLAHERTY_PAT
+    contestant: MOT-F1-SEASON_1954-ROUND_02-RACE-TEAM-KURTIS_KRAFT
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_02-RACE-PLAYER-KLADIS_DANNY
+  attributes:
+    jersey_number: '65'
+    statistics:
+      finish_position: 30
+      position_text: R
+      grid: 29
+      laps: 104
+      points: 0
+      status: Fuel pump
+  references:
+    player: MOT-F1-PLAYER-KLADIS_DANNY
+    contestant: MOT-F1-SEASON_1954-ROUND_02-RACE-TEAM-BROMME
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_02-RACE-PLAYER-WEBB_TRAVIS
+  attributes:
+    jersey_number: '65'
+    statistics:
+      finish_position: 30
+      position_text: R
+      grid: 29
+      laps: 104
+      points: 0
+      status: Fuel pump
+  references:
+    player: MOT-F1-PLAYER-WEBB_TRAVIS
+    contestant: MOT-F1-SEASON_1954-ROUND_02-RACE-TEAM-BROMME
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_02-RACE-PLAYER-DUNCAN_LEN
+  attributes:
+    jersey_number: '33'
+    statistics:
+      finish_position: 31
+      position_text: R
+      grid: 26
+      laps: 101
+      points: 0
+      status: Brakes
+  references:
+    player: MOT-F1-PLAYER-DUNCAN_LEN
+    contestant: MOT-F1-SEASON_1954-ROUND_02-RACE-TEAM-SCHROEDER
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_02-RACE-PLAYER-FONDER_GEORGE-CAR_33
+  attributes:
+    jersey_number: '33'
+    statistics:
+      finish_position: 31
+      position_text: R
+      grid: 26
+      laps: 101
+      points: 0
+      status: Brakes
+  references:
+    player: MOT-F1-PLAYER-FONDER_GEORGE
+    contestant: MOT-F1-SEASON_1954-ROUND_02-RACE-TEAM-SCHROEDER
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_02-RACE-PLAYER-HOMEIER_BILL
+  attributes:
+    jersey_number: '51'
+    statistics:
+      finish_position: 33
+      position_text: R
+      grid: 18
+      laps: 74
+      points: 0
+      status: Accident
+  references:
+    player: MOT-F1-PLAYER-HOMEIER_BILL
+    contestant: MOT-F1-SEASON_1954-ROUND_02-RACE-TEAM-KURTIS_KRAFT
+- type: Game
+  code: MOT-F1-SEASON_1954-ROUND_03-RACE
+  attributes:
+    name: Belgian Grand Prix
+    begin_date: '1954-06-20'
+    end_date: '1954-06-20'
+    details:
+      provider: jolpica
+      round: 3
+      session: race
+  references:
+    context: MOT-LEAGUE-F1
+    season: MOT-F1-SEASON_1954
+    stadium: STADIUM-BE-WAL-SPA-CIRCUIT_DE_SPA_FRANCORCHAMPS
+  source:
+    url: https://en.wikipedia.org/wiki/1954_Belgian_Grand_Prix
+    captured_on: '2026-12-14'
+- type: ContestGame
+  code: MOT-F1-SEASON_1954-ROUND_03-RACE-CHAMPIONSHIP
+  attributes:
+    metadata:
+      round: round_3
+  references:
+    contest: MOT-F1-SEASON_1954-CHAMPIONSHIP
+    game: MOT-F1-SEASON_1954-ROUND_03-RACE
+- type: Contestant
+  code: MOT-F1-SEASON_1954-ROUND_03-RACE-TEAM-FERRARI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1954-ROUND_03-RACE
+    campaign: MOT-F1-SEASON_1954-TEAM-FERRARI
+- type: Contestant
+  code: MOT-F1-SEASON_1954-ROUND_03-RACE-TEAM-GORDINI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1954-ROUND_03-RACE
+    campaign: MOT-F1-SEASON_1954-TEAM-GORDINI
+- type: Contestant
+  code: MOT-F1-SEASON_1954-ROUND_03-RACE-TEAM-MASERATI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1954-ROUND_03-RACE
+    campaign: MOT-F1-SEASON_1954-TEAM-MASERATI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_03-RACE-PLAYER-FANGIO_JUAN
+  attributes:
+    jersey_number: '26'
+    statistics:
+      finish_position: 1
+      position_text: '1'
+      grid: 1
+      laps: 36
+      points: 9
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-FANGIO_JUAN
+    contestant: MOT-F1-SEASON_1954-ROUND_03-RACE-TEAM-MASERATI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_03-RACE-PLAYER-TRINTIGNANT_MAURICE
+  attributes:
+    jersey_number: '8'
+    statistics:
+      finish_position: 2
+      position_text: '2'
+      grid: 6
+      laps: 36
+      points: 6
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-TRINTIGNANT_MAURICE
+    contestant: MOT-F1-SEASON_1954-ROUND_03-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_03-RACE-PLAYER-MOSS_STIRLING
+  attributes:
+    jersey_number: '22'
+    statistics:
+      finish_position: 3
+      position_text: '3'
+      grid: 9
+      laps: 35
+      points: 4
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-MOSS_STIRLING
+    contestant: MOT-F1-SEASON_1954-ROUND_03-RACE-TEAM-MASERATI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_03-RACE-PLAYER-GONZALEZ_JOSE_FROILAN
+  attributes:
+    jersey_number: '10'
+    statistics:
+      finish_position: 4
+      position_text: '4'
+      grid: 5
+      laps: 35
+      points: 1.5
+      status: "+1 Lap"
+      additional_cars:
+      - car_number: '6'
+        finish_position: 12
+        position_text: R
+        grid: 2
+        laps: 1
+        points: 0
+        status: Engine
+  references:
+    player: MOT-F1-PLAYER-GONZALEZ_JOSE_FROILAN
+    contestant: MOT-F1-SEASON_1954-ROUND_03-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_03-RACE-PLAYER-HAWTHORN_MIKE
+  attributes:
+    jersey_number: '10'
+    statistics:
+      finish_position: 4
+      position_text: '4'
+      grid: 5
+      laps: 35
+      points: 1.5
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-HAWTHORN_MIKE
+    contestant: MOT-F1-SEASON_1954-ROUND_03-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_03-RACE-PLAYER-PILETTE_ANDRE
+  attributes:
+    jersey_number: '18'
+    statistics:
+      finish_position: 5
+      position_text: '5'
+      grid: 8
+      laps: 35
+      points: 2
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-PILETTE_ANDRE
+    contestant: MOT-F1-SEASON_1954-ROUND_03-RACE-TEAM-GORDINI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_03-RACE-PLAYER-BIRA_PRINCE
+  attributes:
+    jersey_number: '20'
+    statistics:
+      finish_position: 6
+      position_text: '6'
+      grid: 13
+      laps: 35
+      points: 0
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-BIRA_PRINCE
+    contestant: MOT-F1-SEASON_1954-ROUND_03-RACE-TEAM-MASERATI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_03-RACE-PLAYER-MANTOVANI_SERGIO
+  attributes:
+    jersey_number: '30'
+    statistics:
+      finish_position: 7
+      position_text: '7'
+      grid: 11
+      laps: 34
+      points: 0
+      status: "+2 Laps"
+  references:
+    player: MOT-F1-PLAYER-MANTOVANI_SERGIO
+    contestant: MOT-F1-SEASON_1954-ROUND_03-RACE-TEAM-MASERATI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_03-RACE-PLAYER-FARINA_NINO
+  attributes:
+    jersey_number: '4'
+    statistics:
+      finish_position: 8
+      position_text: R
+      grid: 3
+      laps: 14
+      points: 0
+      status: Ignition
+  references:
+    player: MOT-F1-PLAYER-FARINA_NINO
+    contestant: MOT-F1-SEASON_1954-ROUND_03-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_03-RACE-PLAYER-FRERE_PAUL
+  attributes:
+    jersey_number: '16'
+    statistics:
+      finish_position: 9
+      position_text: R
+      grid: 10
+      laps: 14
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-FRERE_PAUL
+    contestant: MOT-F1-SEASON_1954-ROUND_03-RACE-TEAM-GORDINI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_03-RACE-PLAYER-BEHRA_JEAN
+  attributes:
+    jersey_number: '12'
+    statistics:
+      finish_position: 10
+      position_text: R
+      grid: 7
+      laps: 12
+      points: 0
+      status: Suspension
+  references:
+    player: MOT-F1-PLAYER-BEHRA_JEAN
+    contestant: MOT-F1-SEASON_1954-ROUND_03-RACE-TEAM-GORDINI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_03-RACE-PLAYER-MARIMON_ONOFRE
+  attributes:
+    jersey_number: '28'
+    statistics:
+      finish_position: 11
+      position_text: R
+      grid: 4
+      laps: 3
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-MARIMON_ONOFRE
+    contestant: MOT-F1-SEASON_1954-ROUND_03-RACE-TEAM-MASERATI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_03-RACE-PLAYER-SWATERS_JACQUES
+  attributes:
+    jersey_number: '2'
+    statistics:
+      finish_position: 13
+      position_text: R
+      grid: 14
+      laps: 1
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-SWATERS_JACQUES
+    contestant: MOT-F1-SEASON_1954-ROUND_03-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_03-RACE-PLAYER-MIERES_ROBERTO
+  attributes:
+    jersey_number: '24'
+    statistics:
+      finish_position: 14
+      position_text: R
+      grid: 12
+      laps: 0
+      points: 0
+      status: Heat shield fire
+  references:
+    player: MOT-F1-PLAYER-MIERES_ROBERTO
+    contestant: MOT-F1-SEASON_1954-ROUND_03-RACE-TEAM-MASERATI
+- type: Game
+  code: MOT-F1-SEASON_1954-ROUND_04-RACE
+  attributes:
+    name: French Grand Prix
+    begin_date: '1954-07-04'
+    end_date: '1954-07-04'
+    details:
+      provider: jolpica
+      round: 4
+      session: race
+  references:
+    context: MOT-LEAGUE-F1
+    season: MOT-F1-SEASON_1954
+    stadium: STADIUM-FR-GES-REIMS-REIMS_GUEUX
+  source:
+    url: https://en.wikipedia.org/wiki/1954_French_Grand_Prix
+    captured_on: '2026-12-14'
+- type: ContestGame
+  code: MOT-F1-SEASON_1954-ROUND_04-RACE-CHAMPIONSHIP
+  attributes:
+    metadata:
+      round: round_4
+  references:
+    contest: MOT-F1-SEASON_1954-CHAMPIONSHIP
+    game: MOT-F1-SEASON_1954-ROUND_04-RACE
+- type: Contestant
+  code: MOT-F1-SEASON_1954-ROUND_04-RACE-TEAM-FERRARI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1954-ROUND_04-RACE
+    campaign: MOT-F1-SEASON_1954-TEAM-FERRARI
+- type: Contestant
+  code: MOT-F1-SEASON_1954-ROUND_04-RACE-TEAM-GORDINI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1954-ROUND_04-RACE
+    campaign: MOT-F1-SEASON_1954-TEAM-GORDINI
+- type: Contestant
+  code: MOT-F1-SEASON_1954-ROUND_04-RACE-TEAM-HWM
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1954-ROUND_04-RACE
+    campaign: MOT-F1-SEASON_1954-TEAM-HWM
+- type: Contestant
+  code: MOT-F1-SEASON_1954-ROUND_04-RACE-TEAM-MASERATI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1954-ROUND_04-RACE
+    campaign: MOT-F1-SEASON_1954-TEAM-MASERATI
+- type: Contestant
+  code: MOT-F1-SEASON_1954-ROUND_04-RACE-TEAM-MERCEDES_1954
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1954-ROUND_04-RACE
+    campaign: MOT-F1-SEASON_1954-TEAM-MERCEDES_1954
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_04-RACE-PLAYER-FANGIO_JUAN
+  attributes:
+    jersey_number: '18'
+    statistics:
+      finish_position: 1
+      position_text: '1'
+      grid: 1
+      laps: 61
+      points: 8
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-FANGIO_JUAN
+    contestant: MOT-F1-SEASON_1954-ROUND_04-RACE-TEAM-MERCEDES_1954
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_04-RACE-PLAYER-KLING_KARL
+  attributes:
+    jersey_number: '20'
+    statistics:
+      finish_position: 2
+      position_text: '2'
+      grid: 2
+      laps: 61
+      points: 6
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-KLING_KARL
+    contestant: MOT-F1-SEASON_1954-ROUND_04-RACE-TEAM-MERCEDES_1954
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_04-RACE-PLAYER-MANZON_ROBERT
+  attributes:
+    jersey_number: '34'
+    statistics:
+      finish_position: 3
+      position_text: '3'
+      grid: 12
+      laps: 60
+      points: 4
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-MANZON_ROBERT
+    contestant: MOT-F1-SEASON_1954-ROUND_04-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_04-RACE-PLAYER-BIRA_PRINCE
+  attributes:
+    jersey_number: '46'
+    statistics:
+      finish_position: 4
+      position_text: '4'
+      grid: 6
+      laps: 60
+      points: 3
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-BIRA_PRINCE
+    contestant: MOT-F1-SEASON_1954-ROUND_04-RACE-TEAM-MASERATI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_04-RACE-PLAYER-VILLORESI_LUIGI
+  attributes:
+    jersey_number: '14'
+    statistics:
+      finish_position: 5
+      position_text: '5'
+      grid: 14
+      laps: 58
+      points: 2
+      status: "+3 Laps"
+  references:
+    player: MOT-F1-PLAYER-VILLORESI_LUIGI
+    contestant: MOT-F1-SEASON_1954-ROUND_04-RACE-TEAM-MASERATI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_04-RACE-PLAYER-BEHRA_JEAN
+  attributes:
+    jersey_number: '24'
+    statistics:
+      finish_position: 6
+      position_text: '6'
+      grid: 17
+      laps: 56
+      points: 0
+      status: "+5 Laps"
+  references:
+    player: MOT-F1-PLAYER-BEHRA_JEAN
+    contestant: MOT-F1-SEASON_1954-ROUND_04-RACE-TEAM-GORDINI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_04-RACE-PLAYER-FRERE_PAUL
+  attributes:
+    jersey_number: '28'
+    statistics:
+      finish_position: 7
+      position_text: R
+      grid: 19
+      laps: 50
+      points: 0
+      status: Axle
+  references:
+    player: MOT-F1-PLAYER-FRERE_PAUL
+    contestant: MOT-F1-SEASON_1954-ROUND_04-RACE-TEAM-GORDINI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_04-RACE-PLAYER-TRINTIGNANT_MAURICE
+  attributes:
+    jersey_number: '4'
+    statistics:
+      finish_position: 8
+      position_text: R
+      grid: 9
+      laps: 36
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-TRINTIGNANT_MAURICE
+    contestant: MOT-F1-SEASON_1954-ROUND_04-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_04-RACE-PLAYER-ROSIER_LOUIS
+  attributes:
+    jersey_number: '36'
+    statistics:
+      finish_position: 9
+      position_text: R
+      grid: 13
+      laps: 27
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-ROSIER_LOUIS
+    contestant: MOT-F1-SEASON_1954-ROUND_04-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_04-RACE-PLAYER-MARIMON_ONOFRE
+  attributes:
+    jersey_number: '12'
+    statistics:
+      finish_position: 10
+      position_text: R
+      grid: 5
+      laps: 27
+      points: 0
+      status: Gearbox
+  references:
+    player: MOT-F1-PLAYER-MARIMON_ONOFRE
+    contestant: MOT-F1-SEASON_1954-ROUND_04-RACE-TEAM-MASERATI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_04-RACE-PLAYER-MIERES_ROBERTO
+  attributes:
+    jersey_number: '16'
+    statistics:
+      finish_position: 11
+      position_text: R
+      grid: 11
+      laps: 24
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-MIERES_ROBERTO
+    contestant: MOT-F1-SEASON_1954-ROUND_04-RACE-TEAM-MASERATI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_04-RACE-PLAYER-WHARTON_KEN
+  attributes:
+    jersey_number: '42'
+    statistics:
+      finish_position: 12
+      position_text: R
+      grid: 16
+      laps: 19
+      points: 0
+      status: Transmission
+  references:
+    player: MOT-F1-PLAYER-WHARTON_KEN
+    contestant: MOT-F1-SEASON_1954-ROUND_04-RACE-TEAM-MASERATI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_04-RACE-PLAYER-SCHELL_HARRY
+  attributes:
+    jersey_number: '48'
+    statistics:
+      finish_position: 13
+      position_text: R
+      grid: 21
+      laps: 19
+      points: 0
+      status: Fuel pump
+  references:
+    player: MOT-F1-PLAYER-SCHELL_HARRY
+    contestant: MOT-F1-SEASON_1954-ROUND_04-RACE-TEAM-MASERATI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_04-RACE-PLAYER-HERRMANN_HANS
+  attributes:
+    jersey_number: '22'
+    statistics:
+      finish_position: 14
+      position_text: R
+      grid: 7
+      laps: 16
+      points: 1
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-HERRMANN_HANS
+    contestant: MOT-F1-SEASON_1954-ROUND_04-RACE-TEAM-MERCEDES_1954
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_04-RACE-PLAYER-SALVADORI_ROY
+  attributes:
+    jersey_number: '44'
+    statistics:
+      finish_position: 15
+      position_text: R
+      grid: 10
+      laps: 15
+      points: 0
+      status: Halfshaft
+  references:
+    player: MOT-F1-PLAYER-SALVADORI_ROY
+    contestant: MOT-F1-SEASON_1954-ROUND_04-RACE-TEAM-MASERATI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_04-RACE-PLAYER-GONZALEZ_JOSE_FROILAN
+  attributes:
+    jersey_number: '2'
+    statistics:
+      finish_position: 16
+      position_text: R
+      grid: 4
+      laps: 13
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-GONZALEZ_JOSE_FROILAN
+    contestant: MOT-F1-SEASON_1954-ROUND_04-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_04-RACE-PLAYER-MACKLIN_LANCE
+  attributes:
+    jersey_number: '32'
+    statistics:
+      finish_position: 17
+      position_text: R
+      grid: 15
+      laps: 10
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-MACKLIN_LANCE
+    contestant: MOT-F1-SEASON_1954-ROUND_04-RACE-TEAM-HWM
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_04-RACE-PLAYER-BERGER_GEORGES
+  attributes:
+    jersey_number: '30'
+    statistics:
+      finish_position: 18
+      position_text: R
+      grid: 20
+      laps: 9
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-BERGER_GEORGES
+    contestant: MOT-F1-SEASON_1954-ROUND_04-RACE-TEAM-GORDINI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_04-RACE-PLAYER-HAWTHORN_MIKE
+  attributes:
+    jersey_number: '6'
+    statistics:
+      finish_position: 19
+      position_text: R
+      grid: 8
+      laps: 9
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-HAWTHORN_MIKE
+    contestant: MOT-F1-SEASON_1954-ROUND_04-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_04-RACE-PLAYER-POLLET_JACQUES
+  attributes:
+    jersey_number: '26'
+    statistics:
+      finish_position: 20
+      position_text: R
+      grid: 18
+      laps: 8
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-POLLET_JACQUES
+    contestant: MOT-F1-SEASON_1954-ROUND_04-RACE-TEAM-GORDINI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_04-RACE-PLAYER-ASCARI_ALBERTO
+  attributes:
+    jersey_number: '10'
+    statistics:
+      finish_position: 21
+      position_text: R
+      grid: 3
+      laps: 1
+      points: 0
+      status: Transmission
+  references:
+    player: MOT-F1-PLAYER-ASCARI_ALBERTO
+    contestant: MOT-F1-SEASON_1954-ROUND_04-RACE-TEAM-MASERATI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_04-RACE-PLAYER-MANTOVANI_SERGIO
+  attributes:
+    jersey_number: '40'
+    statistics:
+      finish_position: 22
+      position_text: W
+      grid: 0
+      laps: 0
+      points: 0
+      status: Withdrew
+  references:
+    player: MOT-F1-PLAYER-MANTOVANI_SERGIO
+    contestant: MOT-F1-SEASON_1954-ROUND_04-RACE-TEAM-MASERATI
+- type: Game
+  code: MOT-F1-SEASON_1954-ROUND_05-RACE
+  attributes:
+    name: British Grand Prix
+    begin_date: '1954-07-17'
+    end_date: '1954-07-17'
+    details:
+      provider: jolpica
+      round: 5
+      session: race
+  references:
+    context: MOT-LEAGUE-F1
+    season: MOT-F1-SEASON_1954
+    stadium: STADIUM-GB-ENG-SILVERSTONE-SILVERSTONE_CIRCUIT
+  source:
+    url: https://en.wikipedia.org/wiki/1954_British_Grand_Prix
+    captured_on: '2026-12-14'
+- type: ContestGame
+  code: MOT-F1-SEASON_1954-ROUND_05-RACE-CHAMPIONSHIP
+  attributes:
+    metadata:
+      round: round_5
+  references:
+    contest: MOT-F1-SEASON_1954-CHAMPIONSHIP
+    game: MOT-F1-SEASON_1954-ROUND_05-RACE
+- type: Contestant
+  code: MOT-F1-SEASON_1954-ROUND_05-RACE-TEAM-CONNAUGHT
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1954-ROUND_05-RACE
+    campaign: MOT-F1-SEASON_1954-TEAM-CONNAUGHT
+- type: Contestant
+  code: MOT-F1-SEASON_1954-ROUND_05-RACE-TEAM-COOPER
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1954-ROUND_05-RACE
+    campaign: MOT-F1-SEASON_1954-TEAM-COOPER
+- type: Contestant
+  code: MOT-F1-SEASON_1954-ROUND_05-RACE-TEAM-FERRARI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1954-ROUND_05-RACE
+    campaign: MOT-F1-SEASON_1954-TEAM-FERRARI
+- type: Contestant
+  code: MOT-F1-SEASON_1954-ROUND_05-RACE-TEAM-GORDINI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1954-ROUND_05-RACE
+    campaign: MOT-F1-SEASON_1954-TEAM-GORDINI
+- type: Contestant
+  code: MOT-F1-SEASON_1954-ROUND_05-RACE-TEAM-MASERATI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1954-ROUND_05-RACE
+    campaign: MOT-F1-SEASON_1954-TEAM-MASERATI
+- type: Contestant
+  code: MOT-F1-SEASON_1954-ROUND_05-RACE-TEAM-MERCEDES_1954
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1954-ROUND_05-RACE
+    campaign: MOT-F1-SEASON_1954-TEAM-MERCEDES_1954
+- type: Contestant
+  code: MOT-F1-SEASON_1954-ROUND_05-RACE-TEAM-VANWALL
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1954-ROUND_05-RACE
+    campaign: MOT-F1-SEASON_1954-TEAM-VANWALL
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_05-RACE-PLAYER-GONZALEZ_JOSE_FROILAN
+  attributes:
+    jersey_number: '9'
+    statistics:
+      finish_position: 1
+      position_text: '1'
+      grid: 2
+      laps: 90
+      points: 8.14
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-GONZALEZ_JOSE_FROILAN
+    contestant: MOT-F1-SEASON_1954-ROUND_05-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_05-RACE-PLAYER-HAWTHORN_MIKE
+  attributes:
+    jersey_number: '11'
+    statistics:
+      finish_position: 2
+      position_text: '2'
+      grid: 3
+      laps: 90
+      points: 6.14
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-HAWTHORN_MIKE
+    contestant: MOT-F1-SEASON_1954-ROUND_05-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_05-RACE-PLAYER-MARIMON_ONOFRE
+  attributes:
+    jersey_number: '33'
+    statistics:
+      finish_position: 3
+      position_text: '3'
+      grid: 28
+      laps: 89
+      points: 4.14
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-MARIMON_ONOFRE
+    contestant: MOT-F1-SEASON_1954-ROUND_05-RACE-TEAM-MASERATI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_05-RACE-PLAYER-FANGIO_JUAN
+  attributes:
+    jersey_number: '1'
+    statistics:
+      finish_position: 4
+      position_text: '4'
+      grid: 1
+      laps: 89
+      points: 3.14
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-FANGIO_JUAN
+    contestant: MOT-F1-SEASON_1954-ROUND_05-RACE-TEAM-MERCEDES_1954
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_05-RACE-PLAYER-TRINTIGNANT_MAURICE
+  attributes:
+    jersey_number: '10'
+    statistics:
+      finish_position: 5
+      position_text: '5'
+      grid: 8
+      laps: 87
+      points: 2
+      status: "+3 Laps"
+  references:
+    player: MOT-F1-PLAYER-TRINTIGNANT_MAURICE
+    contestant: MOT-F1-SEASON_1954-ROUND_05-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_05-RACE-PLAYER-MIERES_ROBERTO
+  attributes:
+    jersey_number: '4'
+    statistics:
+      finish_position: 6
+      position_text: '6'
+      grid: 32
+      laps: 87
+      points: 0
+      status: "+3 Laps"
+  references:
+    player: MOT-F1-PLAYER-MIERES_ROBERTO
+    contestant: MOT-F1-SEASON_1954-ROUND_05-RACE-TEAM-MASERATI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_05-RACE-PLAYER-KLING_KARL
+  attributes:
+    jersey_number: '2'
+    statistics:
+      finish_position: 7
+      position_text: '7'
+      grid: 6
+      laps: 87
+      points: 0
+      status: "+3 Laps"
+  references:
+    player: MOT-F1-PLAYER-KLING_KARL
+    contestant: MOT-F1-SEASON_1954-ROUND_05-RACE-TEAM-MERCEDES_1954
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_05-RACE-PLAYER-WHARTON_KEN
+  attributes:
+    jersey_number: '8'
+    statistics:
+      finish_position: 8
+      position_text: '8'
+      grid: 9
+      laps: 86
+      points: 0
+      status: "+4 Laps"
+  references:
+    player: MOT-F1-PLAYER-WHARTON_KEN
+    contestant: MOT-F1-SEASON_1954-ROUND_05-RACE-TEAM-MASERATI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_05-RACE-PLAYER-PILETTE_ANDRE
+  attributes:
+    jersey_number: '19'
+    statistics:
+      finish_position: 9
+      position_text: '9'
+      grid: 12
+      laps: 86
+      points: 0
+      status: "+4 Laps"
+  references:
+    player: MOT-F1-PLAYER-PILETTE_ANDRE
+    contestant: MOT-F1-SEASON_1954-ROUND_05-RACE-TEAM-GORDINI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_05-RACE-PLAYER-GERARD_BOB
+  attributes:
+    jersey_number: '29'
+    statistics:
+      finish_position: 10
+      position_text: '10'
+      grid: 18
+      laps: 85
+      points: 0
+      status: "+5 Laps"
+  references:
+    player: MOT-F1-PLAYER-GERARD_BOB
+    contestant: MOT-F1-SEASON_1954-ROUND_05-RACE-TEAM-COOPER
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_05-RACE-PLAYER-BEAUMAN_DON
+  attributes:
+    jersey_number: '25'
+    statistics:
+      finish_position: 11
+      position_text: '11'
+      grid: 17
+      laps: 84
+      points: 0
+      status: "+6 Laps"
+  references:
+    player: MOT-F1-PLAYER-BEAUMAN_DON
+    contestant: MOT-F1-SEASON_1954-ROUND_05-RACE-TEAM-CONNAUGHT
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_05-RACE-PLAYER-SCHELL_HARRY
+  attributes:
+    jersey_number: '3'
+    statistics:
+      finish_position: 12
+      position_text: '12'
+      grid: 16
+      laps: 83
+      points: 0
+      status: "+7 Laps"
+  references:
+    player: MOT-F1-PLAYER-SCHELL_HARRY
+    contestant: MOT-F1-SEASON_1954-ROUND_05-RACE-TEAM-MASERATI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_05-RACE-PLAYER-MARR_LESLIE
+  attributes:
+    jersey_number: '23'
+    statistics:
+      finish_position: 13
+      position_text: '13'
+      grid: 22
+      laps: 82
+      points: 0
+      status: "+8 Laps"
+  references:
+    player: MOT-F1-PLAYER-MARR_LESLIE
+    contestant: MOT-F1-SEASON_1954-ROUND_05-RACE-TEAM-CONNAUGHT
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_05-RACE-PLAYER-THORNE_LESLIE
+  attributes:
+    jersey_number: '26'
+    statistics:
+      finish_position: 14
+      position_text: '14'
+      grid: 23
+      laps: 78
+      points: 0
+      status: "+12 Laps"
+  references:
+    player: MOT-F1-PLAYER-THORNE_LESLIE
+    contestant: MOT-F1-SEASON_1954-ROUND_05-RACE-TEAM-CONNAUGHT
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_05-RACE-PLAYER-GOULD_HORACE
+  attributes:
+    jersey_number: '28'
+    statistics:
+      finish_position: 15
+      position_text: '15'
+      grid: 20
+      laps: 44
+      points: 0
+      status: "+46 Laps"
+  references:
+    player: MOT-F1-PLAYER-GOULD_HORACE
+    contestant: MOT-F1-SEASON_1954-ROUND_05-RACE-TEAM-COOPER
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_05-RACE-PLAYER-MOSS_STIRLING
+  attributes:
+    jersey_number: '7'
+    statistics:
+      finish_position: 16
+      position_text: R
+      grid: 4
+      laps: 80
+      points: 0.14
+      status: Axle
+  references:
+    player: MOT-F1-PLAYER-MOSS_STIRLING
+    contestant: MOT-F1-SEASON_1954-ROUND_05-RACE-TEAM-MASERATI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_05-RACE-PLAYER-WHITEHOUSE_BILL
+  attributes:
+    jersey_number: '22'
+    statistics:
+      finish_position: 17
+      position_text: R
+      grid: 19
+      laps: 63
+      points: 0
+      status: Fuel system
+  references:
+    player: MOT-F1-PLAYER-WHITEHOUSE_BILL
+    contestant: MOT-F1-SEASON_1954-ROUND_05-RACE-TEAM-CONNAUGHT
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_05-RACE-PLAYER-BEHRA_JEAN
+  attributes:
+    jersey_number: '17'
+    statistics:
+      finish_position: 18
+      position_text: R
+      grid: 5
+      laps: 54
+      points: 0.14
+      status: Suspension
+  references:
+    player: MOT-F1-PLAYER-BEHRA_JEAN
+    contestant: MOT-F1-SEASON_1954-ROUND_05-RACE-TEAM-GORDINI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_05-RACE-PLAYER-SALVADORI_ROY
+  attributes:
+    jersey_number: '5'
+    statistics:
+      finish_position: 19
+      position_text: R
+      grid: 7
+      laps: 53
+      points: 0
+      status: Transmission
+  references:
+    player: MOT-F1-PLAYER-SALVADORI_ROY
+    contestant: MOT-F1-SEASON_1954-ROUND_05-RACE-TEAM-MASERATI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_05-RACE-PLAYER-BIRA_PRINCE
+  attributes:
+    jersey_number: '6'
+    statistics:
+      finish_position: 20
+      position_text: R
+      grid: 10
+      laps: 44
+      points: 0
+      status: Accident
+  references:
+    player: MOT-F1-PLAYER-BIRA_PRINCE
+    contestant: MOT-F1-SEASON_1954-ROUND_05-RACE-TEAM-MASERATI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_05-RACE-PLAYER-FLOCKHART_RON
+  attributes:
+    jersey_number: '6'
+    statistics:
+      finish_position: 20
+      position_text: R
+      grid: 10
+      laps: 44
+      points: 0
+      status: Accident
+  references:
+    player: MOT-F1-PLAYER-FLOCKHART_RON
+    contestant: MOT-F1-SEASON_1954-ROUND_05-RACE-TEAM-MASERATI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_05-RACE-PLAYER-ASCARI_ALBERTO
+  attributes:
+    jersey_number: '32'
+    statistics:
+      finish_position: 21
+      position_text: R
+      grid: 27
+      laps: 40
+      points: 0
+      status: Engine
+      additional_cars:
+      - car_number: '31'
+        finish_position: 24
+        position_text: R
+        grid: 30
+        laps: 21
+        points: 0.14
+        status: Engine
+  references:
+    player: MOT-F1-PLAYER-ASCARI_ALBERTO
+    contestant: MOT-F1-SEASON_1954-ROUND_05-RACE-TEAM-MASERATI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_05-RACE-PLAYER-VILLORESI_LUIGI
+  attributes:
+    jersey_number: '32'
+    statistics:
+      finish_position: 21
+      position_text: R
+      grid: 27
+      laps: 40
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-VILLORESI_LUIGI
+    contestant: MOT-F1-SEASON_1954-ROUND_05-RACE-TEAM-MASERATI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_05-RACE-PLAYER-RISELEY_PRICHARD_JOHN
+  attributes:
+    jersey_number: '24'
+    statistics:
+      finish_position: 22
+      position_text: R
+      grid: 21
+      laps: 40
+      points: 0
+      status: Accident
+  references:
+    player: MOT-F1-PLAYER-RISELEY_PRICHARD_JOHN
+    contestant: MOT-F1-SEASON_1954-ROUND_05-RACE-TEAM-CONNAUGHT
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_05-RACE-PLAYER-PARNELL_REG
+  attributes:
+    jersey_number: '12'
+    statistics:
+      finish_position: 23
+      position_text: R
+      grid: 14
+      laps: 25
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-PARNELL_REG
+    contestant: MOT-F1-SEASON_1954-ROUND_05-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_05-RACE-PLAYER-BUCCI_CLEMAR
+  attributes:
+    jersey_number: '18'
+    statistics:
+      finish_position: 25
+      position_text: R
+      grid: 13
+      laps: 18
+      points: 0
+      status: Accident
+  references:
+    player: MOT-F1-PLAYER-BUCCI_CLEMAR
+    contestant: MOT-F1-SEASON_1954-ROUND_05-RACE-TEAM-GORDINI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_05-RACE-PLAYER-COLLINS_PETER
+  attributes:
+    jersey_number: '20'
+    statistics:
+      finish_position: 26
+      position_text: R
+      grid: 11
+      laps: 16
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-COLLINS_PETER
+    contestant: MOT-F1-SEASON_1954-ROUND_05-RACE-TEAM-VANWALL
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_05-RACE-PLAYER-MANZON_ROBERT
+  attributes:
+    jersey_number: '14'
+    statistics:
+      finish_position: 27
+      position_text: R
+      grid: 15
+      laps: 16
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-MANZON_ROBERT
+    contestant: MOT-F1-SEASON_1954-ROUND_05-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_05-RACE-PLAYER-WHITEHEAD_PETER
+  attributes:
+    jersey_number: '21'
+    statistics:
+      finish_position: 28
+      position_text: R
+      grid: 24
+      laps: 4
+      points: 0
+      status: Oil leak
+  references:
+    player: MOT-F1-PLAYER-WHITEHEAD_PETER
+    contestant: MOT-F1-SEASON_1954-ROUND_05-RACE-TEAM-COOPER
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_05-RACE-PLAYER-BRANDON_ERIC
+  attributes:
+    jersey_number: '30'
+    statistics:
+      finish_position: 29
+      position_text: R
+      grid: 25
+      laps: 2
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-BRANDON_ERIC
+    contestant: MOT-F1-SEASON_1954-ROUND_05-RACE-TEAM-COOPER
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_05-RACE-PLAYER-ROSIER_LOUIS
+  attributes:
+    jersey_number: '15'
+    statistics:
+      finish_position: 30
+      position_text: R
+      grid: 31
+      laps: 2
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-ROSIER_LOUIS
+    contestant: MOT-F1-SEASON_1954-ROUND_05-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_05-RACE-PLAYER-BROWN_ALAN
+  attributes:
+    jersey_number: '27'
+    statistics:
+      finish_position: 31
+      position_text: W
+      grid: 26
+      laps: 0
+      points: 0
+      status: Withdrew
+  references:
+    player: MOT-F1-PLAYER-BROWN_ALAN
+    contestant: MOT-F1-SEASON_1954-ROUND_05-RACE-TEAM-COOPER
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_05-RACE-PLAYER-NUCKEY_RODNEY
+  attributes:
+    jersey_number: '30'
+    statistics:
+      finish_position: 32
+      position_text: W
+      grid: 29
+      laps: 0
+      points: 0
+      status: Withdrew
+  references:
+    player: MOT-F1-PLAYER-NUCKEY_RODNEY
+    contestant: MOT-F1-SEASON_1954-ROUND_05-RACE-TEAM-COOPER
+- type: Game
+  code: MOT-F1-SEASON_1954-ROUND_06-RACE
+  attributes:
+    name: German Grand Prix
+    begin_date: '1954-08-01'
+    end_date: '1954-08-01'
+    details:
+      provider: jolpica
+      round: 6
+      session: race
+  references:
+    context: MOT-LEAGUE-F1
+    season: MOT-F1-SEASON_1954
+    stadium: STADIUM-DE-RP-NURBURG-NURBURGRING
+  source:
+    url: https://en.wikipedia.org/wiki/1954_German_Grand_Prix
+    captured_on: '2026-12-14'
+- type: ContestGame
+  code: MOT-F1-SEASON_1954-ROUND_06-RACE-CHAMPIONSHIP
+  attributes:
+    metadata:
+      round: round_6
+  references:
+    contest: MOT-F1-SEASON_1954-CHAMPIONSHIP
+    game: MOT-F1-SEASON_1954-ROUND_06-RACE
+- type: Contestant
+  code: MOT-F1-SEASON_1954-ROUND_06-RACE-TEAM-FERRARI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1954-ROUND_06-RACE
+    campaign: MOT-F1-SEASON_1954-TEAM-FERRARI
+- type: Contestant
+  code: MOT-F1-SEASON_1954-ROUND_06-RACE-TEAM-GORDINI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1954-ROUND_06-RACE
+    campaign: MOT-F1-SEASON_1954-TEAM-GORDINI
+- type: Contestant
+  code: MOT-F1-SEASON_1954-ROUND_06-RACE-TEAM-KLENK
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1954-ROUND_06-RACE
+    campaign: MOT-F1-SEASON_1954-TEAM-KLENK
+- type: Contestant
+  code: MOT-F1-SEASON_1954-ROUND_06-RACE-TEAM-MASERATI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1954-ROUND_06-RACE
+    campaign: MOT-F1-SEASON_1954-TEAM-MASERATI
+- type: Contestant
+  code: MOT-F1-SEASON_1954-ROUND_06-RACE-TEAM-MERCEDES_1954
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1954-ROUND_06-RACE
+    campaign: MOT-F1-SEASON_1954-TEAM-MERCEDES_1954
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_06-RACE-PLAYER-FANGIO_JUAN
+  attributes:
+    jersey_number: '18'
+    statistics:
+      finish_position: 1
+      position_text: '1'
+      grid: 1
+      laps: 22
+      points: 8
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-FANGIO_JUAN
+    contestant: MOT-F1-SEASON_1954-ROUND_06-RACE-TEAM-MERCEDES_1954
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_06-RACE-PLAYER-GONZALEZ_JOSE_FROILAN
+  attributes:
+    jersey_number: '1'
+    statistics:
+      finish_position: 2
+      position_text: '2'
+      grid: 5
+      laps: 22
+      points: 3
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-GONZALEZ_JOSE_FROILAN
+    contestant: MOT-F1-SEASON_1954-ROUND_06-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_06-RACE-PLAYER-HAWTHORN_MIKE
+  attributes:
+    jersey_number: '1'
+    statistics:
+      finish_position: 2
+      position_text: '2'
+      grid: 5
+      laps: 22
+      points: 3
+      status: Finished
+      additional_cars:
+      - car_number: '3'
+        finish_position: 17
+        position_text: R
+        grid: 3
+        laps: 3
+        points: 0
+        status: Transmission
+  references:
+    player: MOT-F1-PLAYER-HAWTHORN_MIKE
+    contestant: MOT-F1-SEASON_1954-ROUND_06-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_06-RACE-PLAYER-TRINTIGNANT_MAURICE
+  attributes:
+    jersey_number: '2'
+    statistics:
+      finish_position: 3
+      position_text: '3'
+      grid: 7
+      laps: 22
+      points: 4
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-TRINTIGNANT_MAURICE
+    contestant: MOT-F1-SEASON_1954-ROUND_06-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_06-RACE-PLAYER-KLING_KARL
+  attributes:
+    jersey_number: '19'
+    statistics:
+      finish_position: 4
+      position_text: '4'
+      grid: 23
+      laps: 22
+      points: 4
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-KLING_KARL
+    contestant: MOT-F1-SEASON_1954-ROUND_06-RACE-TEAM-MERCEDES_1954
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_06-RACE-PLAYER-MANTOVANI_SERGIO
+  attributes:
+    jersey_number: '7'
+    statistics:
+      finish_position: 5
+      position_text: '5'
+      grid: 15
+      laps: 22
+      points: 2
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-MANTOVANI_SERGIO
+    contestant: MOT-F1-SEASON_1954-ROUND_06-RACE-TEAM-MASERATI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_06-RACE-PLAYER-TARUFFI_PIERO
+  attributes:
+    jersey_number: '4'
+    statistics:
+      finish_position: 6
+      position_text: '6'
+      grid: 13
+      laps: 21
+      points: 0
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-TARUFFI_PIERO
+    contestant: MOT-F1-SEASON_1954-ROUND_06-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_06-RACE-PLAYER-SCHELL_HARRY
+  attributes:
+    jersey_number: '15'
+    statistics:
+      finish_position: 7
+      position_text: '7'
+      grid: 14
+      laps: 21
+      points: 0
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-SCHELL_HARRY
+    contestant: MOT-F1-SEASON_1954-ROUND_06-RACE-TEAM-MASERATI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_06-RACE-PLAYER-ROSIER_LOUIS
+  attributes:
+    jersey_number: '25'
+    statistics:
+      finish_position: 8
+      position_text: '8'
+      grid: 11
+      laps: 21
+      points: 0
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-ROSIER_LOUIS
+    contestant: MOT-F1-SEASON_1954-ROUND_06-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_06-RACE-PLAYER-MANZON_ROBERT
+  attributes:
+    jersey_number: '24'
+    statistics:
+      finish_position: 9
+      position_text: '9'
+      grid: 12
+      laps: 20
+      points: 0
+      status: "+2 Laps"
+  references:
+    player: MOT-F1-PLAYER-MANZON_ROBERT
+    contestant: MOT-F1-SEASON_1954-ROUND_06-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_06-RACE-PLAYER-BEHRA_JEAN
+  attributes:
+    jersey_number: '9'
+    statistics:
+      finish_position: 10
+      position_text: '10'
+      grid: 9
+      laps: 20
+      points: 0
+      status: "+2 Laps"
+  references:
+    player: MOT-F1-PLAYER-BEHRA_JEAN
+    contestant: MOT-F1-SEASON_1954-ROUND_06-RACE-TEAM-GORDINI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_06-RACE-PLAYER-BIRA_PRINCE
+  attributes:
+    jersey_number: '14'
+    statistics:
+      finish_position: 11
+      position_text: R
+      grid: 19
+      laps: 18
+      points: 0
+      status: Steering
+  references:
+    player: MOT-F1-PLAYER-BIRA_PRINCE
+    contestant: MOT-F1-SEASON_1954-ROUND_06-RACE-TEAM-MASERATI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_06-RACE-PLAYER-LANG_HERMANN
+  attributes:
+    jersey_number: '21'
+    statistics:
+      finish_position: 12
+      position_text: R
+      grid: 13
+      laps: 10
+      points: 0
+      status: Spun off
+  references:
+    player: MOT-F1-PLAYER-LANG_HERMANN
+    contestant: MOT-F1-SEASON_1954-ROUND_06-RACE-TEAM-MERCEDES_1954
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_06-RACE-PLAYER-BUCCI_CLEMAR
+  attributes:
+    jersey_number: '11'
+    statistics:
+      finish_position: 13
+      position_text: R
+      grid: 16
+      laps: 8
+      points: 0
+      status: Wheel
+  references:
+    player: MOT-F1-PLAYER-BUCCI_CLEMAR
+    contestant: MOT-F1-SEASON_1954-ROUND_06-RACE-TEAM-GORDINI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_06-RACE-PLAYER-HELFRICH_THEO
+  attributes:
+    jersey_number: '22'
+    statistics:
+      finish_position: 14
+      position_text: R
+      grid: 21
+      laps: 8
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-HELFRICH_THEO
+    contestant: MOT-F1-SEASON_1954-ROUND_06-RACE-TEAM-KLENK
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_06-RACE-PLAYER-HERRMANN_HANS
+  attributes:
+    jersey_number: '20'
+    statistics:
+      finish_position: 15
+      position_text: R
+      grid: 4
+      laps: 7
+      points: 0
+      status: Fuel leak
+  references:
+    player: MOT-F1-PLAYER-HERRMANN_HANS
+    contestant: MOT-F1-SEASON_1954-ROUND_06-RACE-TEAM-MERCEDES_1954
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_06-RACE-PLAYER-FRERE_PAUL
+  attributes:
+    jersey_number: '10'
+    statistics:
+      finish_position: 16
+      position_text: R
+      grid: 4
+      laps: 4
+      points: 0
+      status: Wheel
+  references:
+    player: MOT-F1-PLAYER-FRERE_PAUL
+    contestant: MOT-F1-SEASON_1954-ROUND_06-RACE-TEAM-GORDINI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_06-RACE-PLAYER-MIERES_ROBERTO
+  attributes:
+    jersey_number: '8'
+    statistics:
+      finish_position: 18
+      position_text: R
+      grid: 17
+      laps: 2
+      points: 0
+      status: Fuel leak
+  references:
+    player: MOT-F1-PLAYER-MIERES_ROBERTO
+    contestant: MOT-F1-SEASON_1954-ROUND_06-RACE-TEAM-MASERATI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_06-RACE-PLAYER-MOSS_STIRLING
+  attributes:
+    jersey_number: '16'
+    statistics:
+      finish_position: 19
+      position_text: R
+      grid: 3
+      laps: 1
+      points: 0
+      status: Wheel bearing
+  references:
+    player: MOT-F1-PLAYER-MOSS_STIRLING
+    contestant: MOT-F1-SEASON_1954-ROUND_06-RACE-TEAM-MASERATI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_06-RACE-PLAYER-PILETTE_ANDRE
+  attributes:
+    jersey_number: '12'
+    statistics:
+      finish_position: 20
+      position_text: R
+      grid: 20
+      laps: 0
+      points: 0
+      status: Suspension
+  references:
+    player: MOT-F1-PLAYER-PILETTE_ANDRE
+    contestant: MOT-F1-SEASON_1954-ROUND_06-RACE-TEAM-GORDINI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_06-RACE-PLAYER-MARIMON_ONOFRE
+  attributes:
+    jersey_number: '6'
+    statistics:
+      finish_position: 21
+      position_text: W
+      grid: 8
+      laps: 0
+      points: 0
+      status: Accident
+  references:
+    player: MOT-F1-PLAYER-MARIMON_ONOFRE
+    contestant: MOT-F1-SEASON_1954-ROUND_06-RACE-TEAM-MASERATI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_06-RACE-PLAYER-VILLORESI_LUIGI
+  attributes:
+    jersey_number: '5'
+    statistics:
+      finish_position: 22
+      position_text: W
+      grid: 10
+      laps: 0
+      points: 0
+      status: Withdrew
+  references:
+    player: MOT-F1-PLAYER-VILLORESI_LUIGI
+    contestant: MOT-F1-SEASON_1954-ROUND_06-RACE-TEAM-MASERATI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_06-RACE-PLAYER-WHARTON_KEN
+  attributes:
+    jersey_number: '17'
+    statistics:
+      finish_position: 23
+      position_text: W
+      grid: 22
+      laps: 0
+      points: 0
+      status: Withdrew
+  references:
+    player: MOT-F1-PLAYER-WHARTON_KEN
+    contestant: MOT-F1-SEASON_1954-ROUND_06-RACE-TEAM-MASERATI
+- type: Game
+  code: MOT-F1-SEASON_1954-ROUND_07-RACE
+  attributes:
+    name: Swiss Grand Prix
+    begin_date: '1954-08-22'
+    end_date: '1954-08-22'
+    details:
+      provider: jolpica
+      round: 7
+      session: race
+  references:
+    context: MOT-LEAGUE-F1
+    season: MOT-F1-SEASON_1954
+    stadium: STADIUM-CH-BE-BERN-CIRCUIT_BREMGARTEN
+  source:
+    url: https://en.wikipedia.org/wiki/1954_Swiss_Grand_Prix
+    captured_on: '2026-12-14'
+- type: ContestGame
+  code: MOT-F1-SEASON_1954-ROUND_07-RACE-CHAMPIONSHIP
+  attributes:
+    metadata:
+      round: round_7
+  references:
+    contest: MOT-F1-SEASON_1954-CHAMPIONSHIP
+    game: MOT-F1-SEASON_1954-ROUND_07-RACE
+- type: Contestant
+  code: MOT-F1-SEASON_1954-ROUND_07-RACE-TEAM-FERRARI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1954-ROUND_07-RACE
+    campaign: MOT-F1-SEASON_1954-TEAM-FERRARI
+- type: Contestant
+  code: MOT-F1-SEASON_1954-ROUND_07-RACE-TEAM-GORDINI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1954-ROUND_07-RACE
+    campaign: MOT-F1-SEASON_1954-TEAM-GORDINI
+- type: Contestant
+  code: MOT-F1-SEASON_1954-ROUND_07-RACE-TEAM-MASERATI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1954-ROUND_07-RACE
+    campaign: MOT-F1-SEASON_1954-TEAM-MASERATI
+- type: Contestant
+  code: MOT-F1-SEASON_1954-ROUND_07-RACE-TEAM-MERCEDES_1954
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1954-ROUND_07-RACE
+    campaign: MOT-F1-SEASON_1954-TEAM-MERCEDES_1954
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_07-RACE-PLAYER-FANGIO_JUAN
+  attributes:
+    jersey_number: '4'
+    statistics:
+      finish_position: 1
+      position_text: '1'
+      grid: 2
+      laps: 66
+      points: 9
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-FANGIO_JUAN
+    contestant: MOT-F1-SEASON_1954-ROUND_07-RACE-TEAM-MERCEDES_1954
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_07-RACE-PLAYER-GONZALEZ_JOSE_FROILAN
+  attributes:
+    jersey_number: '20'
+    statistics:
+      finish_position: 2
+      position_text: '2'
+      grid: 1
+      laps: 66
+      points: 6
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-GONZALEZ_JOSE_FROILAN
+    contestant: MOT-F1-SEASON_1954-ROUND_07-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_07-RACE-PLAYER-HERRMANN_HANS
+  attributes:
+    jersey_number: '6'
+    statistics:
+      finish_position: 3
+      position_text: '3'
+      grid: 7
+      laps: 65
+      points: 4
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-HERRMANN_HANS
+    contestant: MOT-F1-SEASON_1954-ROUND_07-RACE-TEAM-MERCEDES_1954
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_07-RACE-PLAYER-MIERES_ROBERTO
+  attributes:
+    jersey_number: '30'
+    statistics:
+      finish_position: 4
+      position_text: '4'
+      grid: 12
+      laps: 64
+      points: 3
+      status: "+2 Laps"
+  references:
+    player: MOT-F1-PLAYER-MIERES_ROBERTO
+    contestant: MOT-F1-SEASON_1954-ROUND_07-RACE-TEAM-MASERATI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_07-RACE-PLAYER-MANTOVANI_SERGIO
+  attributes:
+    jersey_number: '28'
+    statistics:
+      finish_position: 5
+      position_text: '5'
+      grid: 9
+      laps: 64
+      points: 2
+      status: "+2 Laps"
+  references:
+    player: MOT-F1-PLAYER-MANTOVANI_SERGIO
+    contestant: MOT-F1-SEASON_1954-ROUND_07-RACE-TEAM-MASERATI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_07-RACE-PLAYER-WHARTON_KEN
+  attributes:
+    jersey_number: '18'
+    statistics:
+      finish_position: 6
+      position_text: '6'
+      grid: 8
+      laps: 64
+      points: 0
+      status: "+2 Laps"
+  references:
+    player: MOT-F1-PLAYER-WHARTON_KEN
+    contestant: MOT-F1-SEASON_1954-ROUND_07-RACE-TEAM-MASERATI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_07-RACE-PLAYER-MAGLIOLI_UMBERTO
+  attributes:
+    jersey_number: '24'
+    statistics:
+      finish_position: 7
+      position_text: '7'
+      grid: 11
+      laps: 61
+      points: 0
+      status: "+5 Laps"
+  references:
+    player: MOT-F1-PLAYER-MAGLIOLI_UMBERTO
+    contestant: MOT-F1-SEASON_1954-ROUND_07-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_07-RACE-PLAYER-SWATERS_JACQUES
+  attributes:
+    jersey_number: '2'
+    statistics:
+      finish_position: 8
+      position_text: '8'
+      grid: 16
+      laps: 58
+      points: 0
+      status: "+8 Laps"
+  references:
+    player: MOT-F1-PLAYER-SWATERS_JACQUES
+    contestant: MOT-F1-SEASON_1954-ROUND_07-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_07-RACE-PLAYER-KLING_KARL
+  attributes:
+    jersey_number: '8'
+    statistics:
+      finish_position: 9
+      position_text: R
+      grid: 5
+      laps: 38
+      points: 0
+      status: Fuel system
+  references:
+    player: MOT-F1-PLAYER-KLING_KARL
+    contestant: MOT-F1-SEASON_1954-ROUND_07-RACE-TEAM-MERCEDES_1954
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_07-RACE-PLAYER-TRINTIGNANT_MAURICE
+  attributes:
+    jersey_number: '26'
+    statistics:
+      finish_position: 10
+      position_text: R
+      grid: 4
+      laps: 33
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-TRINTIGNANT_MAURICE
+    contestant: MOT-F1-SEASON_1954-ROUND_07-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_07-RACE-PLAYER-HAWTHORN_MIKE
+  attributes:
+    jersey_number: '22'
+    statistics:
+      finish_position: 11
+      position_text: R
+      grid: 6
+      laps: 30
+      points: 0
+      status: Oil leak
+  references:
+    player: MOT-F1-PLAYER-HAWTHORN_MIKE
+    contestant: MOT-F1-SEASON_1954-ROUND_07-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_07-RACE-PLAYER-SCHELL_HARRY
+  attributes:
+    jersey_number: '34'
+    statistics:
+      finish_position: 12
+      position_text: R
+      grid: 13
+      laps: 23
+      points: 0
+      status: Oil pump
+  references:
+    player: MOT-F1-PLAYER-SCHELL_HARRY
+    contestant: MOT-F1-SEASON_1954-ROUND_07-RACE-TEAM-MASERATI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_07-RACE-PLAYER-MOSS_STIRLING
+  attributes:
+    jersey_number: '32'
+    statistics:
+      finish_position: 13
+      position_text: R
+      grid: 3
+      laps: 21
+      points: 0
+      status: Oil pump
+  references:
+    player: MOT-F1-PLAYER-MOSS_STIRLING
+    contestant: MOT-F1-SEASON_1954-ROUND_07-RACE-TEAM-MASERATI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_07-RACE-PLAYER-WACKER_FRED
+  attributes:
+    jersey_number: '14'
+    statistics:
+      finish_position: 14
+      position_text: R
+      grid: 15
+      laps: 10
+      points: 0
+      status: Transmission
+  references:
+    player: MOT-F1-PLAYER-WACKER_FRED
+    contestant: MOT-F1-SEASON_1954-ROUND_07-RACE-TEAM-GORDINI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_07-RACE-PLAYER-BEHRA_JEAN
+  attributes:
+    jersey_number: '10'
+    statistics:
+      finish_position: 15
+      position_text: R
+      grid: 14
+      laps: 8
+      points: 0
+      status: Clutch
+  references:
+    player: MOT-F1-PLAYER-BEHRA_JEAN
+    contestant: MOT-F1-SEASON_1954-ROUND_07-RACE-TEAM-GORDINI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_07-RACE-PLAYER-BUCCI_CLEMAR
+  attributes:
+    jersey_number: '12'
+    statistics:
+      finish_position: 16
+      position_text: R
+      grid: 10
+      laps: 0
+      points: 0
+      status: Fuel pump
+  references:
+    player: MOT-F1-PLAYER-BUCCI_CLEMAR
+    contestant: MOT-F1-SEASON_1954-ROUND_07-RACE-TEAM-GORDINI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_07-RACE-PLAYER-MANZON_ROBERT
+  attributes:
+    jersey_number: '24'
+    statistics:
+      finish_position: 17
+      position_text: W
+      grid: 0
+      laps: 0
+      points: 0
+      status: Accident
+  references:
+    player: MOT-F1-PLAYER-MANZON_ROBERT
+    contestant: MOT-F1-SEASON_1954-ROUND_07-RACE-TEAM-FERRARI
+- type: Game
+  code: MOT-F1-SEASON_1954-ROUND_08-RACE
+  attributes:
+    name: Italian Grand Prix
+    begin_date: '1954-09-05'
+    end_date: '1954-09-05'
+    details:
+      provider: jolpica
+      round: 8
+      session: race
+  references:
+    context: MOT-LEAGUE-F1
+    season: MOT-F1-SEASON_1954
+    stadium: STADIUM-IT-25-MONZA-AUTODROMO_NAZIONALE_DI_MONZA
+  source:
+    url: https://en.wikipedia.org/wiki/1954_Italian_Grand_Prix
+    captured_on: '2026-12-14'
+- type: ContestGame
+  code: MOT-F1-SEASON_1954-ROUND_08-RACE-CHAMPIONSHIP
+  attributes:
+    metadata:
+      round: round_8
+  references:
+    contest: MOT-F1-SEASON_1954-CHAMPIONSHIP
+    game: MOT-F1-SEASON_1954-ROUND_08-RACE
+- type: Contestant
+  code: MOT-F1-SEASON_1954-ROUND_08-RACE-TEAM-FERRARI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1954-ROUND_08-RACE
+    campaign: MOT-F1-SEASON_1954-TEAM-FERRARI
+- type: Contestant
+  code: MOT-F1-SEASON_1954-ROUND_08-RACE-TEAM-GORDINI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1954-ROUND_08-RACE
+    campaign: MOT-F1-SEASON_1954-TEAM-GORDINI
+- type: Contestant
+  code: MOT-F1-SEASON_1954-ROUND_08-RACE-TEAM-MASERATI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1954-ROUND_08-RACE
+    campaign: MOT-F1-SEASON_1954-TEAM-MASERATI
+- type: Contestant
+  code: MOT-F1-SEASON_1954-ROUND_08-RACE-TEAM-MERCEDES_1954
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1954-ROUND_08-RACE
+    campaign: MOT-F1-SEASON_1954-TEAM-MERCEDES_1954
+- type: Contestant
+  code: MOT-F1-SEASON_1954-ROUND_08-RACE-TEAM-VANWALL
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1954-ROUND_08-RACE
+    campaign: MOT-F1-SEASON_1954-TEAM-VANWALL
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_08-RACE-PLAYER-FANGIO_JUAN
+  attributes:
+    jersey_number: '16'
+    statistics:
+      finish_position: 1
+      position_text: '1'
+      grid: 1
+      laps: 80
+      points: 8
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-FANGIO_JUAN
+    contestant: MOT-F1-SEASON_1954-ROUND_08-RACE-TEAM-MERCEDES_1954
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_08-RACE-PLAYER-HAWTHORN_MIKE
+  attributes:
+    jersey_number: '40'
+    statistics:
+      finish_position: 2
+      position_text: '2'
+      grid: 7
+      laps: 79
+      points: 6
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-HAWTHORN_MIKE
+    contestant: MOT-F1-SEASON_1954-ROUND_08-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_08-RACE-PLAYER-GONZALEZ_JOSE_FROILAN
+  attributes:
+    jersey_number: '38'
+    statistics:
+      finish_position: 3
+      position_text: '3'
+      grid: 13
+      laps: 78
+      points: 3
+      status: "+2 Laps"
+      additional_cars:
+      - car_number: '32'
+        finish_position: 17
+        position_text: R
+        grid: 5
+        laps: 16
+        points: 0
+        status: Gearbox
+  references:
+    player: MOT-F1-PLAYER-GONZALEZ_JOSE_FROILAN
+    contestant: MOT-F1-SEASON_1954-ROUND_08-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_08-RACE-PLAYER-MAGLIOLI_UMBERTO
+  attributes:
+    jersey_number: '38'
+    statistics:
+      finish_position: 3
+      position_text: '3'
+      grid: 13
+      laps: 78
+      points: 2
+      status: "+2 Laps"
+  references:
+    player: MOT-F1-PLAYER-MAGLIOLI_UMBERTO
+    contestant: MOT-F1-SEASON_1954-ROUND_08-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_08-RACE-PLAYER-HERRMANN_HANS
+  attributes:
+    jersey_number: '12'
+    statistics:
+      finish_position: 4
+      position_text: '4'
+      grid: 8
+      laps: 77
+      points: 3
+      status: "+3 Laps"
+  references:
+    player: MOT-F1-PLAYER-HERRMANN_HANS
+    contestant: MOT-F1-SEASON_1954-ROUND_08-RACE-TEAM-MERCEDES_1954
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_08-RACE-PLAYER-TRINTIGNANT_MAURICE
+  attributes:
+    jersey_number: '30'
+    statistics:
+      finish_position: 5
+      position_text: '5'
+      grid: 11
+      laps: 75
+      points: 2
+      status: "+5 Laps"
+  references:
+    player: MOT-F1-PLAYER-TRINTIGNANT_MAURICE
+    contestant: MOT-F1-SEASON_1954-ROUND_08-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_08-RACE-PLAYER-WACKER_FRED
+  attributes:
+    jersey_number: '42'
+    statistics:
+      finish_position: 6
+      position_text: '6'
+      grid: 18
+      laps: 75
+      points: 0
+      status: "+5 Laps"
+  references:
+    player: MOT-F1-PLAYER-WACKER_FRED
+    contestant: MOT-F1-SEASON_1954-ROUND_08-RACE-TEAM-GORDINI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_08-RACE-PLAYER-COLLINS_PETER
+  attributes:
+    jersey_number: '10'
+    statistics:
+      finish_position: 7
+      position_text: '7'
+      grid: 16
+      laps: 75
+      points: 0
+      status: "+5 Laps"
+  references:
+    player: MOT-F1-PLAYER-COLLINS_PETER
+    contestant: MOT-F1-SEASON_1954-ROUND_08-RACE-TEAM-VANWALL
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_08-RACE-PLAYER-ROSIER_LOUIS
+  attributes:
+    jersey_number: '26'
+    statistics:
+      finish_position: 8
+      position_text: '8'
+      grid: 20
+      laps: 74
+      points: 0
+      status: "+6 Laps"
+  references:
+    player: MOT-F1-PLAYER-ROSIER_LOUIS
+    contestant: MOT-F1-SEASON_1954-ROUND_08-RACE-TEAM-MASERATI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_08-RACE-PLAYER-MANTOVANI_SERGIO
+  attributes:
+    jersey_number: '18'
+    statistics:
+      finish_position: 9
+      position_text: '9'
+      grid: 9
+      laps: 74
+      points: 0
+      status: "+6 Laps"
+  references:
+    player: MOT-F1-PLAYER-MANTOVANI_SERGIO
+    contestant: MOT-F1-SEASON_1954-ROUND_08-RACE-TEAM-MASERATI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_08-RACE-PLAYER-MOSS_STIRLING
+  attributes:
+    jersey_number: '28'
+    statistics:
+      finish_position: 10
+      position_text: '10'
+      grid: 3
+      laps: 71
+      points: 0
+      status: "+9 Laps"
+  references:
+    player: MOT-F1-PLAYER-MOSS_STIRLING
+    contestant: MOT-F1-SEASON_1954-ROUND_08-RACE-TEAM-MASERATI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_08-RACE-PLAYER-DAPONTE_JORGE
+  attributes:
+    jersey_number: '8'
+    statistics:
+      finish_position: 11
+      position_text: '11'
+      grid: 19
+      laps: 70
+      points: 0
+      status: "+10 Laps"
+  references:
+    player: MOT-F1-PLAYER-DAPONTE_JORGE
+    contestant: MOT-F1-SEASON_1954-ROUND_08-RACE-TEAM-MASERATI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_08-RACE-PLAYER-ASCARI_ALBERTO
+  attributes:
+    jersey_number: '34'
+    statistics:
+      finish_position: 12
+      position_text: R
+      grid: 2
+      laps: 48
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-ASCARI_ALBERTO
+    contestant: MOT-F1-SEASON_1954-ROUND_08-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_08-RACE-PLAYER-VILLORESI_LUIGI
+  attributes:
+    jersey_number: '22'
+    statistics:
+      finish_position: 13
+      position_text: R
+      grid: 6
+      laps: 42
+      points: 0
+      status: Clutch
+  references:
+    player: MOT-F1-PLAYER-VILLORESI_LUIGI
+    contestant: MOT-F1-SEASON_1954-ROUND_08-RACE-TEAM-MASERATI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_08-RACE-PLAYER-KLING_KARL
+  attributes:
+    jersey_number: '14'
+    statistics:
+      finish_position: 14
+      position_text: R
+      grid: 4
+      laps: 36
+      points: 0
+      status: Accident
+  references:
+    player: MOT-F1-PLAYER-KLING_KARL
+    contestant: MOT-F1-SEASON_1954-ROUND_08-RACE-TEAM-MERCEDES_1954
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_08-RACE-PLAYER-MIERES_ROBERTO
+  attributes:
+    jersey_number: '24'
+    statistics:
+      finish_position: 15
+      position_text: R
+      grid: 10
+      laps: 34
+      points: 0
+      status: Suspension
+  references:
+    player: MOT-F1-PLAYER-MIERES_ROBERTO
+    contestant: MOT-F1-SEASON_1954-ROUND_08-RACE-TEAM-MASERATI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_08-RACE-PLAYER-MUSSO_LUIGI
+  attributes:
+    jersey_number: '20'
+    statistics:
+      finish_position: 16
+      position_text: R
+      grid: 14
+      laps: 32
+      points: 0
+      status: Transmission
+  references:
+    player: MOT-F1-PLAYER-MUSSO_LUIGI
+    contestant: MOT-F1-SEASON_1954-ROUND_08-RACE-TEAM-MASERATI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_08-RACE-PLAYER-MANZON_ROBERT
+  attributes:
+    jersey_number: '6'
+    statistics:
+      finish_position: 18
+      position_text: R
+      grid: 15
+      laps: 16
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-MANZON_ROBERT
+    contestant: MOT-F1-SEASON_1954-ROUND_08-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_08-RACE-PLAYER-BUCCI_CLEMAR
+  attributes:
+    jersey_number: '46'
+    statistics:
+      finish_position: 19
+      position_text: R
+      grid: 17
+      laps: 13
+      points: 0
+      status: Transmission
+  references:
+    player: MOT-F1-PLAYER-BUCCI_CLEMAR
+    contestant: MOT-F1-SEASON_1954-ROUND_08-RACE-TEAM-GORDINI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_08-RACE-PLAYER-BEHRA_JEAN
+  attributes:
+    jersey_number: '44'
+    statistics:
+      finish_position: 20
+      position_text: R
+      grid: 12
+      laps: 2
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-BEHRA_JEAN
+    contestant: MOT-F1-SEASON_1954-ROUND_08-RACE-TEAM-GORDINI
+- type: Game
+  code: MOT-F1-SEASON_1954-ROUND_09-RACE
+  attributes:
+    name: Spanish Grand Prix
+    begin_date: '1954-10-24'
+    end_date: '1954-10-24'
+    details:
+      provider: jolpica
+      round: 9
+      session: race
+  references:
+    context: MOT-LEAGUE-F1
+    season: MOT-F1-SEASON_1954
+    stadium: STADIUM-ES-CT-BARCELONA-CIRCUIT_DE_PEDRALBES
+  source:
+    url: https://en.wikipedia.org/wiki/1954_Spanish_Grand_Prix
+    captured_on: '2026-12-14'
+- type: ContestGame
+  code: MOT-F1-SEASON_1954-ROUND_09-RACE-CHAMPIONSHIP
+  attributes:
+    metadata:
+      round: round_9
+  references:
+    contest: MOT-F1-SEASON_1954-CHAMPIONSHIP
+    game: MOT-F1-SEASON_1954-ROUND_09-RACE
+- type: Contestant
+  code: MOT-F1-SEASON_1954-ROUND_09-RACE-TEAM-FERRARI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1954-ROUND_09-RACE
+    campaign: MOT-F1-SEASON_1954-TEAM-FERRARI
+- type: Contestant
+  code: MOT-F1-SEASON_1954-ROUND_09-RACE-TEAM-GORDINI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1954-ROUND_09-RACE
+    campaign: MOT-F1-SEASON_1954-TEAM-GORDINI
+- type: Contestant
+  code: MOT-F1-SEASON_1954-ROUND_09-RACE-TEAM-LANCIA
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1954-ROUND_09-RACE
+    campaign: MOT-F1-SEASON_1954-TEAM-LANCIA
+- type: Contestant
+  code: MOT-F1-SEASON_1954-ROUND_09-RACE-TEAM-MASERATI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1954-ROUND_09-RACE
+    campaign: MOT-F1-SEASON_1954-TEAM-MASERATI
+- type: Contestant
+  code: MOT-F1-SEASON_1954-ROUND_09-RACE-TEAM-MERCEDES_1954
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1954-ROUND_09-RACE
+    campaign: MOT-F1-SEASON_1954-TEAM-MERCEDES_1954
+- type: Contestant
+  code: MOT-F1-SEASON_1954-ROUND_09-RACE-TEAM-VANWALL
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1954-ROUND_09-RACE
+    campaign: MOT-F1-SEASON_1954-TEAM-VANWALL
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_09-RACE-PLAYER-HAWTHORN_MIKE
+  attributes:
+    jersey_number: '38'
+    statistics:
+      finish_position: 1
+      position_text: '1'
+      grid: 3
+      laps: 80
+      points: 8
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-HAWTHORN_MIKE
+    contestant: MOT-F1-SEASON_1954-ROUND_09-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_09-RACE-PLAYER-MUSSO_LUIGI
+  attributes:
+    jersey_number: '14'
+    statistics:
+      finish_position: 2
+      position_text: '2'
+      grid: 7
+      laps: 80
+      points: 6
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-MUSSO_LUIGI
+    contestant: MOT-F1-SEASON_1954-ROUND_09-RACE-TEAM-MASERATI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_09-RACE-PLAYER-FANGIO_JUAN
+  attributes:
+    jersey_number: '2'
+    statistics:
+      finish_position: 3
+      position_text: '3'
+      grid: 2
+      laps: 79
+      points: 4
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-FANGIO_JUAN
+    contestant: MOT-F1-SEASON_1954-ROUND_09-RACE-TEAM-MERCEDES_1954
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_09-RACE-PLAYER-MIERES_ROBERTO
+  attributes:
+    jersey_number: '10'
+    statistics:
+      finish_position: 4
+      position_text: '4'
+      grid: 11
+      laps: 79
+      points: 3
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-MIERES_ROBERTO
+    contestant: MOT-F1-SEASON_1954-ROUND_09-RACE-TEAM-MASERATI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_09-RACE-PLAYER-KLING_KARL
+  attributes:
+    jersey_number: '4'
+    statistics:
+      finish_position: 5
+      position_text: '5'
+      grid: 12
+      laps: 79
+      points: 2
+      status: "+4 Laps"
+  references:
+    player: MOT-F1-PLAYER-KLING_KARL
+    contestant: MOT-F1-SEASON_1954-ROUND_09-RACE-TEAM-MERCEDES_1954
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_09-RACE-PLAYER-GODIA_PACO
+  attributes:
+    jersey_number: '16'
+    statistics:
+      finish_position: 6
+      position_text: '6'
+      grid: 13
+      laps: 76
+      points: 0
+      status: "+4 Laps"
+  references:
+    player: MOT-F1-PLAYER-GODIA_PACO
+    contestant: MOT-F1-SEASON_1954-ROUND_09-RACE-TEAM-MASERATI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_09-RACE-PLAYER-ROSIER_LOUIS
+  attributes:
+    jersey_number: '26'
+    statistics:
+      finish_position: 7
+      position_text: '7'
+      grid: 20
+      laps: 74
+      points: 0
+      status: "+6 Laps"
+  references:
+    player: MOT-F1-PLAYER-ROSIER_LOUIS
+    contestant: MOT-F1-SEASON_1954-ROUND_09-RACE-TEAM-MASERATI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_09-RACE-PLAYER-WHARTON_KEN
+  attributes:
+    jersey_number: '28'
+    statistics:
+      finish_position: 8
+      position_text: '8'
+      grid: 14
+      laps: 74
+      points: 0
+      status: "+6 Laps"
+  references:
+    player: MOT-F1-PLAYER-WHARTON_KEN
+    contestant: MOT-F1-SEASON_1954-ROUND_09-RACE-TEAM-MASERATI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_09-RACE-PLAYER-BIRA_PRINCE
+  attributes:
+    jersey_number: '18'
+    statistics:
+      finish_position: 9
+      position_text: '9'
+      grid: 15
+      laps: 68
+      points: 0
+      status: "+12 Laps"
+  references:
+    player: MOT-F1-PLAYER-BIRA_PRINCE
+    contestant: MOT-F1-SEASON_1954-ROUND_09-RACE-TEAM-MASERATI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_09-RACE-PLAYER-MANTOVANI_SERGIO
+  attributes:
+    jersey_number: '12'
+    statistics:
+      finish_position: 10
+      position_text: R
+      grid: 10
+      laps: 58
+      points: 0
+      status: Brakes
+  references:
+    player: MOT-F1-PLAYER-MANTOVANI_SERGIO
+    contestant: MOT-F1-SEASON_1954-ROUND_09-RACE-TEAM-MASERATI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_09-RACE-PLAYER-DE_GRAFFENRIED_TOULO
+  attributes:
+    jersey_number: '22'
+    statistics:
+      finish_position: 11
+      position_text: R
+      grid: 21
+      laps: 57
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-DE_GRAFFENRIED_TOULO
+    contestant: MOT-F1-SEASON_1954-ROUND_09-RACE-TEAM-MASERATI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_09-RACE-PLAYER-VOLONTERIO_OTTORINO
+  attributes:
+    jersey_number: '22'
+    statistics:
+      finish_position: 11
+      position_text: R
+      grid: 21
+      laps: 57
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-VOLONTERIO_OTTORINO
+    contestant: MOT-F1-SEASON_1954-ROUND_09-RACE-TEAM-MASERATI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_09-RACE-PLAYER-HERRMANN_HANS
+  attributes:
+    jersey_number: '6'
+    statistics:
+      finish_position: 12
+      position_text: R
+      grid: 9
+      laps: 50
+      points: 0
+      status: Injection
+  references:
+    player: MOT-F1-PLAYER-HERRMANN_HANS
+    contestant: MOT-F1-SEASON_1954-ROUND_09-RACE-TEAM-MERCEDES_1954
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_09-RACE-PLAYER-TRINTIGNANT_MAURICE
+  attributes:
+    jersey_number: '40'
+    statistics:
+      finish_position: 13
+      position_text: R
+      grid: 8
+      laps: 47
+      points: 0
+      status: Gearbox
+  references:
+    player: MOT-F1-PLAYER-TRINTIGNANT_MAURICE
+    contestant: MOT-F1-SEASON_1954-ROUND_09-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_09-RACE-PLAYER-POLLET_JACQUES
+  attributes:
+    jersey_number: '48'
+    statistics:
+      finish_position: 14
+      position_text: R
+      grid: 16
+      laps: 37
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-POLLET_JACQUES
+    contestant: MOT-F1-SEASON_1954-ROUND_09-RACE-TEAM-GORDINI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_09-RACE-PLAYER-SCHELL_HARRY
+  attributes:
+    jersey_number: '24'
+    statistics:
+      finish_position: 15
+      position_text: R
+      grid: 4
+      laps: 29
+      points: 0
+      status: Transmission
+  references:
+    player: MOT-F1-PLAYER-SCHELL_HARRY
+    contestant: MOT-F1-SEASON_1954-ROUND_09-RACE-TEAM-MASERATI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_09-RACE-PLAYER-MOSS_STIRLING
+  attributes:
+    jersey_number: '8'
+    statistics:
+      finish_position: 16
+      position_text: R
+      grid: 6
+      laps: 20
+      points: 0
+      status: Oil pump
+  references:
+    player: MOT-F1-PLAYER-MOSS_STIRLING
+    contestant: MOT-F1-SEASON_1954-ROUND_09-RACE-TEAM-MASERATI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_09-RACE-PLAYER-BEHRA_JEAN
+  attributes:
+    jersey_number: '46'
+    statistics:
+      finish_position: 17
+      position_text: R
+      grid: 18
+      laps: 17
+      points: 0
+      status: Brakes
+  references:
+    player: MOT-F1-PLAYER-BEHRA_JEAN
+    contestant: MOT-F1-SEASON_1954-ROUND_09-RACE-TEAM-GORDINI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_09-RACE-PLAYER-SWATERS_JACQUES
+  attributes:
+    jersey_number: '30'
+    statistics:
+      finish_position: 18
+      position_text: R
+      grid: 19
+      laps: 16
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-SWATERS_JACQUES
+    contestant: MOT-F1-SEASON_1954-ROUND_09-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_09-RACE-PLAYER-ASCARI_ALBERTO
+  attributes:
+    jersey_number: '34'
+    statistics:
+      finish_position: 19
+      position_text: R
+      grid: 1
+      laps: 10
+      points: 1
+      status: Clutch
+  references:
+    player: MOT-F1-PLAYER-ASCARI_ALBERTO
+    contestant: MOT-F1-SEASON_1954-ROUND_09-RACE-TEAM-LANCIA
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_09-RACE-PLAYER-VILLORESI_LUIGI
+  attributes:
+    jersey_number: '36'
+    statistics:
+      finish_position: 20
+      position_text: R
+      grid: 5
+      laps: 2
+      points: 0
+      status: Brakes
+  references:
+    player: MOT-F1-PLAYER-VILLORESI_LUIGI
+    contestant: MOT-F1-SEASON_1954-ROUND_09-RACE-TEAM-LANCIA
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_09-RACE-PLAYER-MANZON_ROBERT
+  attributes:
+    jersey_number: '20'
+    statistics:
+      finish_position: 21
+      position_text: R
+      grid: 17
+      laps: 2
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-MANZON_ROBERT
+    contestant: MOT-F1-SEASON_1954-ROUND_09-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1954-ROUND_09-RACE-PLAYER-COLLINS_PETER
+  attributes:
+    jersey_number: '42'
+    statistics:
+      finish_position: 22
+      position_text: W
+      grid: 0
+      laps: 0
+      points: 0
+      status: Accident
+  references:
+    player: MOT-F1-PLAYER-COLLINS_PETER
+    contestant: MOT-F1-SEASON_1954-ROUND_09-RACE-TEAM-VANWALL
+- type: TitleAward
+  code: MOT-F1-SEASON_1954-CHAMPIONSHIP-DRIVERS_TITLE
+  attributes:
+    key: f1_drivers_championship
+    name: World Drivers' Championship
+    details:
+      points: 42
+      wins: 6
+  references:
+    contest: MOT-F1-SEASON_1954-CHAMPIONSHIP
+    player: MOT-F1-PLAYER-FANGIO_JUAN
+  source:
+    url: https://api.jolpi.ca/ergast/f1/1954/driverstandings.json
+    captured_on: '2026-12-14'

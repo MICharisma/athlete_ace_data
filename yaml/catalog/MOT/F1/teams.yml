@@ -4,35 +4,246 @@ namespace: MIC
 catalog: ALA
 records:
 - type: Team
+  code: MOT-F1-TEAM-ADAMS
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_ADAMS
+  attributes:
+    mascot: Adams
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Adams_(constructor)
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1950 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-AFM
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_AFM
+  attributes:
+    mascot: AFM
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Alex_von_Falkenhausen_Motorenbau
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1952 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-AGS
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_AGS
+  attributes:
+    mascot: AGS
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Automobiles_Gonfaronnaises_Sportives
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1986 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-ALFA_ROMEO_1950
+  attributes:
+    mascot: Alfa Romeo
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Alfa_Romeo_in_Formula_One
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1950 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-ALFA_ROMEO_1979
+  attributes:
+    mascot: Alfa Romeo
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Alfa_Romeo_in_Formula_One
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1979 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-ALFA_SPECIAL
+  attributes:
+    mascot: Alfa Special
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Peter_de_Klerk
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1963 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
   code: MOT-F1-TEAM-ALPINE
   aliases:
   - MOT-JOLPICA-CONSTRUCTOR_ALPINE
+  - MOT-JOLPICA-CONSTRUCTOR_BENETTON
+  - MOT-JOLPICA-CONSTRUCTOR_LOTUS_F1
+  - MOT-JOLPICA-CONSTRUCTOR_TOLEMAN
   attributes:
     mascot: Alpine F1 Team
   references:
     league: MOT-LEAGUE-F1
   source:
-    url: https://api.jolpi.ca/ergast/f1/2026.json
-    captured_on: '2026-11-13'
-    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 2026 season,
-      with every published race and sprint result as of the capture date. The driver
-      table includes practice and reserve drivers; only drivers with race or sprint
-      results are race entrants. Races after the capture date have no results.
+    url: https://en.wikipedia.org/wiki/Alpine_F1_Team
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1981 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-ALTA
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_ALTA
+  attributes:
+    mascot: Alta
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Alta_Car_and_Engineering_Company
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1950 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-AMON
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_AMON
+  attributes:
+    mascot: Amon
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Chris_Amon_Racing
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1974 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-APOLLON
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_APOLLON
+  attributes:
+    mascot: Apollon
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Apollon_(Formula_One)
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1977 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-ARROWS
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_ARROWS
+  - MOT-JOLPICA-CONSTRUCTOR_FOOTWORK
+  attributes:
+    mascot: Arrows
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Arrows_Grand_Prix_International
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1978 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-ARZANI_VOLPINI
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_ARZANI_VOLPINI
+  attributes:
+    mascot: Arzani-Volpini
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Arzani-Volpini
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1955 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
 - type: Team
   code: MOT-F1-TEAM-ASTON_MARTIN
   aliases:
-  - MOT-JOLPICA-CONSTRUCTOR_ASTON_MARTIN
+  - MOT-JOLPICA-CONSTRUCTOR_FORCE_INDIA
+  - MOT-JOLPICA-CONSTRUCTOR_JORDAN
+  - MOT-JOLPICA-CONSTRUCTOR_MF1
+  - MOT-JOLPICA-CONSTRUCTOR_RACING_POINT
+  - MOT-JOLPICA-CONSTRUCTOR_SPYKER
+  - MOT-JOLPICA-CONSTRUCTOR_SPYKER_MF1
   attributes:
     mascot: Aston Martin
   references:
     league: MOT-LEAGUE-F1
   source:
-    url: https://api.jolpi.ca/ergast/f1/2026.json
-    captured_on: '2026-11-13'
-    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 2026 season,
-      with every published race and sprint result as of the capture date. The driver
-      table includes practice and reserve drivers; only drivers with race or sprint
-      results are race entrants. Races after the capture date have no results.
+    url: https://en.wikipedia.org/wiki/Aston_Martin_in_Formula_One
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1991 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-ASTON_MARTIN_1959
+  attributes:
+    mascot: Aston Martin
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Aston_Martin_in_Formula_One
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1959 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-ATS
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_ATS
+  attributes:
+    mascot: ATS
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/ATS_Wheels
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1963 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
 - type: Team
   code: MOT-F1-TEAM-AUDI
   aliases:
@@ -44,12 +255,173 @@ records:
   references:
     league: MOT-LEAGUE-F1
   source:
-    url: https://api.jolpi.ca/ergast/f1/2026.json
-    captured_on: '2026-11-13'
-    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 2026 season,
-      with every published race and sprint result as of the capture date. The driver
-      table includes practice and reserve drivers; only drivers with race or sprint
-      results are race entrants. Races after the capture date have no results.
+    url: https://en.wikipedia.org/wiki/Sauber_Motorsport
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1993 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-BEHRA_PORSCHE
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_BEHRA_PORSCHE
+  attributes:
+    mascot: Behra-Porsche
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Behra-Porsche
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1960 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-BELLASI
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_BELLASI
+  attributes:
+    mascot: Bellasi
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Bellasi
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1970 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-BMW
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_BMW
+  attributes:
+    mascot: BMW
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/BMW
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1952 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-BORO
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_BORO
+  attributes:
+    mascot: Boro
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Boro_(Formula_One)
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1976 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-BRABHAM
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_BRABHAM
+  attributes:
+    mascot: Brabham
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Brabham
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1962 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-BRABHAM_ALFA_ROMEO
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_BRABHAM_ALFA_ROMEO
+  attributes:
+    mascot: Brabham-Alfa Romeo
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Brabham
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1976 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-BRABHAM_BRM
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_BRABHAM_BRM
+  attributes:
+    mascot: Brabham-BRM
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Brabham
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1964 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-BRABHAM_CLIMAX
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_BRABHAM_CLIMAX
+  attributes:
+    mascot: Brabham-Climax
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Brabham
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1964 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-BRABHAM_FORD
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_BRABHAM_FORD
+  attributes:
+    mascot: Brabham-Ford
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Brabham
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1964 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-BRABHAM_REPCO
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_BRABHAM_REPCO
+  attributes:
+    mascot: Brabham-Repco
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Brabham
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1966 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
 - type: Team
   code: MOT-F1-TEAM-BRM
   aliases:
@@ -61,7 +433,87 @@ records:
   source:
     url: https://en.wikipedia.org/wiki/British_Racing_Motors
     captured_on: '2026-12-13'
-    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1958 season,
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1951 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-BRM_FORD
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_BRM_FORD
+  attributes:
+    mascot: BRM-Ford
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/British_Racing_Motors
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1969 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-BROMME
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_BROMME
+  attributes:
+    mascot: Bromme
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Bromme
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1951 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-BRP
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_BRP
+  attributes:
+    mascot: BRP
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/British_Racing_Partnership
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1963 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-BUGATTI
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_BUGATTI
+  attributes:
+    mascot: Bugatti
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Bugatti
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1956 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-BUTTERWORTH
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_BUTTERWORTH
+  attributes:
+    mascot: Aston Butterworth
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Aston_Butterworth
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1952 season,
       with every published race and sprint result and the latest standings as of the
       capture date. The driver table includes drivers who entered but never started;
       only drivers with results are race entrants. Races after the capture date have
@@ -75,12 +527,62 @@ records:
   references:
     league: MOT-LEAGUE-F1
   source:
-    url: https://api.jolpi.ca/ergast/f1/2026.json
-    captured_on: '2026-11-13'
+    url: https://en.wikipedia.org/wiki/Cadillac_in_Formula_One
+    captured_on: '2026-12-13'
     note: Jolpica-F1 calendar, circuits, constructors and drivers for the 2026 season,
-      with every published race and sprint result as of the capture date. The driver
-      table includes practice and reserve drivers; only drivers with race or sprint
-      results are race entrants. Races after the capture date have no results.
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-CATERHAM
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_CATERHAM
+  - MOT-JOLPICA-CONSTRUCTOR_LOTUS_RACING
+  attributes:
+    mascot: Caterham F1 Team
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Caterham_F1
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 2010 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-CISITALIA
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_CISITALIA
+  attributes:
+    mascot: Cisitalia
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Cisitalia
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1952 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-COLONI
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_COLONI
+  attributes:
+    mascot: Coloni
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Scuderia_Coloni
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1987 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
 - type: Team
   code: MOT-F1-TEAM-CONNAUGHT
   aliases:
@@ -92,7 +594,23 @@ records:
   source:
     url: https://en.wikipedia.org/wiki/Connaught_Engineering
     captured_on: '2026-12-13'
-    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1958 season,
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1952 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-CONNEW
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_CONNEW
+  attributes:
+    mascot: Connew
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Connew
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1972 season,
       with every published race and sprint result and the latest standings as of the
       capture date. The driver table includes drivers who entered but never started;
       only drivers with results are race entrants. Races after the capture date have
@@ -108,7 +626,279 @@ records:
   source:
     url: https://en.wikipedia.org/wiki/Cooper_Car_Company
     captured_on: '2026-12-13'
-    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1958 season,
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1950 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-COOPER_ALFA_ROMEO
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_COOPER_ALFA_ROMEO
+  attributes:
+    mascot: Cooper-Alfa Romeo
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Cooper_Car_Company
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1962 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-COOPER_ATS
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_COOPER_ATS
+  attributes:
+    mascot: Cooper-ATS
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Cooper_Car_Company
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1967 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-COOPER_BORGWARD
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_COOPER_BORGWARD
+  attributes:
+    mascot: Cooper-Borgward
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Cooper_Car_Company
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1959 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-COOPER_BRM
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_COOPER_BRM
+  attributes:
+    mascot: Cooper-BRM
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Cooper_Car_Company
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1968 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-COOPER_CASTELLOTTI
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_COOPER_CASTELLOTTI
+  attributes:
+    mascot: Cooper-Castellotti
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Cooper_Car_Company
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1960 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-COOPER_CLIMAX
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_COOPER_CLIMAX
+  attributes:
+    mascot: Cooper-Climax
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Cooper_Car_Company
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1959 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-COOPER_FERRARI
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_COOPER_FERRARI
+  attributes:
+    mascot: Cooper-Ferrari
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Cooper_Car_Company
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1966 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-COOPER_FORD
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_COOPER_FORD
+  attributes:
+    mascot: Cooper-Ford
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Cooper_Car_Company
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1965 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-COOPER_MASERATI
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_COOPER_MASERATI
+  attributes:
+    mascot: Cooper-Maserati
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Cooper_Car_Company
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1959 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-COOPER_OSCA
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_COOPER_OSCA
+  attributes:
+    mascot: Cooper-OSCA
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Cooper_Car_Company
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1959 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-DALLARA
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_DALLARA
+  attributes:
+    mascot: Dallara
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Dallara
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1988 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-DEIDT
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_DEIDT
+  attributes:
+    mascot: Deidt
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Emil_Diedt
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1950 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-DEL_ROY
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_DEL_ROY
+  attributes:
+    mascot: Del Roy
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Frank_DelRoy
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1953 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-DERRINGTON
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_DERRINGTON
+  attributes:
+    mascot: Derrington
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Derrington-Francis
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1964 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-DE_TOMASO_ALFA_ROMEO
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_DE_TOMASO_ALFA_ROMEO
+  attributes:
+    mascot: De Tomaso-Alfa Romeo
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/De_Tomaso
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1961 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-DE_TOMASO_FERRARI
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_DE_TOMASO_FERRARI
+  attributes:
+    mascot: De Tomaso-Ferrari
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/De_Tomaso
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1963 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-DE_TOMASO_OSCA
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_DE_TOMASO_OSCA
+  attributes:
+    mascot: De Tomaso-Osca
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/De_Tomaso
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1961 season,
       with every published race and sprint result and the latest standings as of the
       capture date. The driver table includes drivers who entered but never started;
       only drivers with results are race entrants. Races after the capture date have
@@ -124,7 +914,119 @@ records:
   source:
     url: https://en.wikipedia.org/wiki/Dunn_Engineering
     captured_on: '2026-12-13'
-    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1958 season,
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1957 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-EAGLE_CLIMAX
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_EAGLE_CLIMAX
+  attributes:
+    mascot: Eagle-Climax
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/All_American_Racers
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1966 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-EAGLE_WESLAKE
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_EAGLE_WESLAKE
+  attributes:
+    mascot: Eagle-Weslake
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/All_American_Racers
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1966 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-ELDER
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_ELDER
+  attributes:
+    mascot: Elder
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Edgar_Elder
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1959 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-EMERYSON
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_EMERYSON
+  attributes:
+    mascot: Emeryson
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Emeryson
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1956 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-EMW
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_EMW
+  attributes:
+    mascot: EMW
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Eisenacher_Motorenwerk
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1953 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-ENB
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_ENB
+  attributes:
+    mascot: ENB
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Écurie_Nationale_Belge
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1962 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-ENSIGN
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_ENSIGN
+  attributes:
+    mascot: Ensign
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Ensign_Racing
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1973 season,
       with every published race and sprint result and the latest standings as of the
       capture date. The driver table includes drivers who entered but never started;
       only drivers with results are race entrants. Races after the capture date have
@@ -140,7 +1042,71 @@ records:
   source:
     url: https://en.wikipedia.org/wiki/Epperly
     captured_on: '2026-12-13'
-    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1958 season,
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1955 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-ERA
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_ERA
+  attributes:
+    mascot: ERA
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/English_Racing_Automobiles
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1950 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-EUROBRUN
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_EUROBRUN
+  attributes:
+    mascot: Euro Brun
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/EuroBrun
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1988 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-EWING
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_EWING
+  attributes:
+    mascot: Ewing
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Wayne_Ewing
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1950 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-FERGUSON
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_FERGUSON
+  attributes:
+    mascot: Ferguson
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Ferguson_Research
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1961 season,
       with every published race and sprint result and the latest standings as of the
       capture date. The driver table includes drivers who entered but never started;
       only drivers with results are race entrants. Races after the capture date have
@@ -154,12 +1120,125 @@ records:
   references:
     league: MOT-LEAGUE-F1
   source:
-    url: https://api.jolpi.ca/ergast/f1/2026.json
-    captured_on: '2026-11-13'
-    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 2026 season,
-      with every published race and sprint result as of the capture date. The driver
-      table includes practice and reserve drivers; only drivers with race or sprint
-      results are race entrants. Races after the capture date have no results.
+    url: https://en.wikipedia.org/wiki/Scuderia_Ferrari
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1950 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-FITTIPALDI
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_FITTIPALDI
+  attributes:
+    mascot: Fittipaldi
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Fittipaldi_Automotive
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1975 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-FONDMETAL
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_FONDMETAL
+  attributes:
+    mascot: Fondmetal
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Fondmetal
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1991 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-FORTI
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_FORTI
+  attributes:
+    mascot: Forti
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Forti
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1995 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-FRAZER_NASH
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_FRAZER_NASH
+  attributes:
+    mascot: Frazer Nash
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Frazer_Nash
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1952 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-FRY
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_FRY
+  attributes:
+    mascot: Fry
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Fry_(racing_team)
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1959 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-GILBY
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_GILBY
+  attributes:
+    mascot: Gilby
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Gilby
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1961 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-GORDINI
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_GORDINI
+  attributes:
+    mascot: Gordini
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Gordini
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1952 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
 - type: Team
   code: MOT-F1-TEAM-HAAS
   aliases:
@@ -169,12 +1248,187 @@ records:
   references:
     league: MOT-LEAGUE-F1
   source:
-    url: https://api.jolpi.ca/ergast/f1/2026.json
-    captured_on: '2026-11-13'
-    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 2026 season,
-      with every published race and sprint result as of the capture date. The driver
-      table includes practice and reserve drivers; only drivers with race or sprint
-      results are race entrants. Races after the capture date have no results.
+    url: https://en.wikipedia.org/wiki/Haas_F1_Team
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 2016 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-HALL
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_HALL
+  attributes:
+    mascot: Hall
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Hall_(constructor)
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1951 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-HESKETH
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_HESKETH
+  attributes:
+    mascot: Hesketh
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Hesketh_Racing
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1974 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-HILL
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_HILL
+  attributes:
+    mascot: Embassy Hill
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Embassy_Hill
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1975 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-HONDA_1964
+  attributes:
+    mascot: Honda
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Honda_in_Formula_One
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1964 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-HRT
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_HRT
+  attributes:
+    mascot: HRT
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/HRT_Formula_1_Team
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 2010 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-HWM
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_HWM
+  attributes:
+    mascot: HWM
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Hersham_and_Walton_Motors
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1951 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-ISO_MARLBORO
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_ISO_MARLBORO
+  attributes:
+    mascot: Iso Marlboro
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Frank_Williams_Racing_Cars
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1973 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-JBW
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_JBW
+  attributes:
+    mascot: JBW
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/JBW
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1959 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-KAUHSEN
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_KAUHSEN
+  attributes:
+    mascot: Kauhsen
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Kauhsen
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1979 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-KLENK
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_KLENK
+  attributes:
+    mascot: Klenk
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Klenk
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1954 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-KOJIMA
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_KOJIMA
+  attributes:
+    mascot: Kojima
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Kojima_Engineering
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1976 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
 - type: Team
   code: MOT-F1-TEAM-KURTIS_KRAFT
   aliases:
@@ -186,7 +1440,7 @@ records:
   source:
     url: https://en.wikipedia.org/wiki/Kurtis_Kraft
     captured_on: '2026-12-13'
-    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1958 season,
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1950 season,
       with every published race and sprint result and the latest standings as of the
       capture date. The driver table includes drivers who entered but never started;
       only drivers with results are race entrants. Races after the capture date have
@@ -202,7 +1456,151 @@ records:
   source:
     url: https://en.wikipedia.org/wiki/Eddie_Kuzma
     captured_on: '2026-12-13'
-    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1958 season,
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1951 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-LAGO
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_LAGO
+  attributes:
+    mascot: Talbot-Lago
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Talbot-Lago
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1950 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-LAMBO
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_LAMBO
+  attributes:
+    mascot: Lambo
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Modena_(racing_team)
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1991 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-LANCIA
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_LANCIA
+  attributes:
+    mascot: Lancia
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Scuderia_Lancia
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1954 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-LANGLEY
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_LANGLEY
+  attributes:
+    mascot: Langley
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Langley_(constructor)
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1950 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-LARROUSSE
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_LARROUSSE
+  attributes:
+    mascot: Larrousse
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Larrousse
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1987 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-LDS
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_LDS
+  attributes:
+    mascot: LDS
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/LDS_(automobile)
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1962 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-LDS_ALFA_ROMEO
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_LDS_ALFA_ROMEO
+  attributes:
+    mascot: LDS-Alfa Romeo
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/LDS_(automobile)
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1965 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-LDS_CLIMAX
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_LDS_CLIMAX
+  attributes:
+    mascot: LDS-Climax
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/LDS_(automobile)
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1965 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-LEC
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_LEC
+  attributes:
+    mascot: LEC
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/LEC_Refrigeration_Racing
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1977 season,
       with every published race and sprint result and the latest standings as of the
       capture date. The driver table includes drivers who entered but never started;
       only drivers with results are race entrants. Races after the capture date have
@@ -218,7 +1616,282 @@ records:
   source:
     url: https://en.wikipedia.org/wiki/Lesovsky
     captured_on: '2026-12-13'
-    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1958 season,
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1950 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-LIFE
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_LIFE
+  attributes:
+    mascot: Life
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Life_Racing_Engines
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1990 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-LIGIER
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_LIGIER
+  attributes:
+    mascot: Ligier
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Ligier
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1976 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-LOLA
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_LOLA
+  attributes:
+    mascot: Lola
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/MasterCard_Lola
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1962 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-LOTUS_BORGWARD
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_LOTUS_BORGWARD
+  attributes:
+    mascot: Lotus-Borgward
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Team_Lotus
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1962 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-LOTUS_BRM
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_LOTUS_BRM
+  attributes:
+    mascot: Lotus-BRM
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Team_Lotus
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1962 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-LOTUS_CLIMAX
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_LOTUS_CLIMAX
+  attributes:
+    mascot: Lotus-Climax
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Team_Lotus
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1961 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-LOTUS_FORD
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_LOTUS_FORD
+  attributes:
+    mascot: Lotus-Ford
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Team_Lotus
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1963 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-LOTUS_MASERATI
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_LOTUS_MASERATI
+  attributes:
+    mascot: Lotus-Maserati
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Team_Lotus
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1961 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-LOTUS_PW
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_LOTUS_PW
+  attributes:
+    mascot: Lotus-Pratt &amp; Whitney
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Team_Lotus
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1971 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-LYNCAR
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_LYNCAR
+  attributes:
+    mascot: Lyncar
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Lyncar
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1974 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-MAKI
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_MAKI
+  attributes:
+    mascot: Maki
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Maki_Engineering
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1974 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-MANOR
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_MANOR
+  - MOT-JOLPICA-CONSTRUCTOR_MARUSSIA
+  - MOT-JOLPICA-CONSTRUCTOR_VIRGIN
+  attributes:
+    mascot: Manor Racing
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Manor_Racing
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 2010 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-MARCH
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_LEYTON
+  - MOT-JOLPICA-CONSTRUCTOR_MARCH
+  attributes:
+    mascot: March
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Leyton_House_Racing
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1970 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-MARCHESE
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_MARCHESE
+  attributes:
+    mascot: Marchese
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Carl_Marchese
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1950 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-MARCH_ALFA_ROMEO
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_MARCH_ALFA_ROMEO
+  attributes:
+    mascot: March-Alfa Romeo
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/March_Engineering
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1971 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-MARCH_FORD
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_MARCH_FORD
+  attributes:
+    mascot: March-Ford
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/March_Engineering
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1971 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-MARTINI
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_MARTINI
+  attributes:
+    mascot: Martini
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Automobiles_Martini
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1978 season,
       with every published race and sprint result and the latest standings as of the
       capture date. The driver table includes drivers who entered but never started;
       only drivers with results are race entrants. Races after the capture date have
@@ -234,7 +1907,71 @@ records:
   source:
     url: https://en.wikipedia.org/wiki/Maserati
     captured_on: '2026-12-13'
-    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1958 season,
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1950 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-MATRA
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_MATRA
+  attributes:
+    mascot: Matra
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Matra
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1967 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-MATRA_FORD
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_MATRA_FORD
+  attributes:
+    mascot: Matra-Ford
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Matra
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1968 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-MBM
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_MBM
+  attributes:
+    mascot: MBM
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Monteverdi_(automobile)
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1961 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-MCGUIRE
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_MCGUIRE
+  attributes:
+    mascot: McGuire
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/McGuire_(Formula_One)
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1977 season,
       with every published race and sprint result and the latest standings as of the
       capture date. The driver table includes drivers who entered but never started;
       only drivers with results are race entrants. Races after the capture date have
@@ -248,27 +1985,236 @@ records:
   references:
     league: MOT-LEAGUE-F1
   source:
-    url: https://api.jolpi.ca/ergast/f1/2026.json
-    captured_on: '2026-11-13'
-    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 2026 season,
-      with every published race and sprint result as of the capture date. The driver
-      table includes practice and reserve drivers; only drivers with race or sprint
-      results are race entrants. Races after the capture date have no results.
+    url: https://en.wikipedia.org/wiki/McLaren
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1968 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-MCLAREN_ALFA_ROMEO
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_MCLAREN_ALFA_ROMEO
+  attributes:
+    mascot: McLaren-Alfa Romeo
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/McLaren
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1970 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-MCLAREN_BRM
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_MCLAREN_BRM
+  attributes:
+    mascot: McLaren-BRM
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/McLaren
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1967 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-MCLAREN_FORD
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_MCLAREN_FORD
+  attributes:
+    mascot: McLaren-Ford
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/McLaren
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1966 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-MCLAREN_SEREN
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_MCLAREN_SEREN
+  attributes:
+    mascot: McLaren-Serenissima
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/McLaren
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1966 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
 - type: Team
   code: MOT-F1-TEAM-MERCEDES
   aliases:
-  - MOT-JOLPICA-CONSTRUCTOR_MERCEDES
+  - MOT-JOLPICA-CONSTRUCTOR_BAR
+  - MOT-JOLPICA-CONSTRUCTOR_BRAWN
   attributes:
     mascot: Mercedes
   references:
     league: MOT-LEAGUE-F1
   source:
-    url: https://api.jolpi.ca/ergast/f1/2026.json
-    captured_on: '2026-11-13'
-    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 2026 season,
-      with every published race and sprint result as of the capture date. The driver
-      table includes practice and reserve drivers; only drivers with race or sprint
-      results are race entrants. Races after the capture date have no results.
+    url: https://en.wikipedia.org/wiki/Mercedes-Benz_in_Formula_One
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1999 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-MERCEDES_1954
+  attributes:
+    mascot: Mercedes-Benz
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Mercedes-Benz_in_Formula_One
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1954 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-MERZARIO
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_MERZARIO
+  attributes:
+    mascot: Merzario
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Merzario
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1978 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-MESKOWSKI
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_MESKOWSKI
+  attributes:
+    mascot: Meskowski
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Meskowski
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1960 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-MILANO
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_MILANO
+  attributes:
+    mascot: Milano
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Scuderia_Milano
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1950 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-MODA
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_MODA
+  attributes:
+    mascot: Andrea Moda
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Andrea_Moda_Formula
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1992 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-MOORE
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_MOORE
+  attributes:
+    mascot: Moore
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Lou_Moore
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1950 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-NICHELS
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_NICHELS
+  attributes:
+    mascot: Nichels
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Nichels
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1950 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-OLSON
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_OLSON
+  attributes:
+    mascot: Olson
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Olson_(constructor)
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1950 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-ONYX
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_ONYX
+  attributes:
+    mascot: Onyx
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Onyx_Grand_Prix
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1989 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
 - type: Team
   code: MOT-F1-TEAM-OSCA
   aliases:
@@ -280,7 +2226,103 @@ records:
   source:
     url: https://en.wikipedia.org/wiki/O.S.C.A.
     captured_on: '2026-12-13'
-    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1958 season,
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1951 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-OSELLA
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_OSELLA
+  attributes:
+    mascot: Osella
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Osella
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1980 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-PACIFIC
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_PACIFIC
+  attributes:
+    mascot: Pacific
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Pacific_Racing
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1994 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-PANKRATZ
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_PANKRATZ
+  attributes:
+    mascot: Pankratz
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Pankratz
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1954 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-PARNELLI
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_PARNELLI
+  attributes:
+    mascot: Parnelli
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Vel's_Parnelli_Jones_Racing
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1974 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-PAWL
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_PAWL
+  attributes:
+    mascot: Pawl
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Pawl_(constructor)
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1951 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-PENSKE
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_PENSKE
+  attributes:
+    mascot: Penske
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Team_Penske
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1974 season,
       with every published race and sprint result and the latest standings as of the
       capture date. The driver table includes drivers who entered but never started;
       only drivers with results are race entrants. Races after the capture date have
@@ -296,7 +2338,23 @@ records:
   source:
     url: https://en.wikipedia.org/wiki/Phillips_(constructor)
     captured_on: '2026-12-13'
-    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1958 season,
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1954 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-POLITOYS
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_POLITOYS
+  attributes:
+    mascot: Politoys
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Frank_Williams_Racing_Cars
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1972 season,
       with every published race and sprint result and the latest standings as of the
       capture date. The driver table includes drivers who entered but never started;
       only drivers with results are race entrants. Races after the capture date have
@@ -312,7 +2370,71 @@ records:
   source:
     url: https://en.wikipedia.org/wiki/Porsche_in_motorsport
     captured_on: '2026-12-13'
-    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1958 season,
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1957 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-PROST
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_PROST
+  attributes:
+    mascot: Prost
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Prost_Grand_Prix
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1997 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-PROTOS
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_PROTOS
+  attributes:
+    mascot: Protos
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Protos_(constructor)
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1967 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-RAE
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_RAE
+  attributes:
+    mascot: Rae
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Johnny_Rae_(motorsport)
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1950 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-RAM
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_RAM
+  attributes:
+    mascot: RAM
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/RAM_Racing
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1983 season,
       with every published race and sprint result and the latest standings as of the
       capture date. The driver table includes drivers who entered but never started;
       only drivers with results are race entrants. Races after the capture date have
@@ -321,6 +2443,7 @@ records:
   code: MOT-F1-TEAM-RB
   aliases:
   - MOT-JOLPICA-CONSTRUCTOR_ALPHATAURI
+  - MOT-JOLPICA-CONSTRUCTOR_MINARDI
   - MOT-JOLPICA-CONSTRUCTOR_RB
   - MOT-JOLPICA-CONSTRUCTOR_TORO_ROSSO
   attributes:
@@ -328,27 +2451,365 @@ records:
   references:
     league: MOT-LEAGUE-F1
   source:
-    url: https://api.jolpi.ca/ergast/f1/2026.json
-    captured_on: '2026-11-13'
-    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 2026 season,
-      with every published race and sprint result as of the capture date. The driver
-      table includes practice and reserve drivers; only drivers with race or sprint
-      results are race entrants. Races after the capture date have no results.
+    url: https://en.wikipedia.org/wiki/Racing_Bulls
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1985 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-RE
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_RE
+  attributes:
+    mascot: RE
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Realpha
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1965 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-REBAQUE
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_REBAQUE
+  attributes:
+    mascot: Rebaque
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Rebaque
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1979 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
 - type: Team
   code: MOT-F1-TEAM-RED_BULL
   aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_JAGUAR
   - MOT-JOLPICA-CONSTRUCTOR_RED_BULL
+  - MOT-JOLPICA-CONSTRUCTOR_STEWART
   attributes:
     mascot: Red Bull
   references:
     league: MOT-LEAGUE-F1
   source:
-    url: https://api.jolpi.ca/ergast/f1/2026.json
-    captured_on: '2026-11-13'
-    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 2026 season,
-      with every published race and sprint result as of the capture date. The driver
-      table includes practice and reserve drivers; only drivers with race or sprint
-      results are race entrants. Races after the capture date have no results.
+    url: https://en.wikipedia.org/wiki/Red_Bull_Racing
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1997 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-RENAULT_1977
+  attributes:
+    mascot: Renault
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Renault_in_Formula_One
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1977 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-RIAL
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_RIAL
+  attributes:
+    mascot: Rial
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Rial_Racing
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1988 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-SCARAB
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_SCARAB
+  attributes:
+    mascot: Scarab
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Scarab_(constructor)
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1960 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-SCHROEDER
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_SCHROEDER
+  attributes:
+    mascot: Schroeder
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Gordon_Schroeder
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1951 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-SCIROCCO
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_SCIROCCO
+  attributes:
+    mascot: Scirocco
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Scirocco-Powell
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1963 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-SHADOW
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_SHADOW
+  attributes:
+    mascot: Shadow
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Shadow_Racing_Cars
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1973 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-SHADOW_FORD
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_SHADOW_FORD
+  attributes:
+    mascot: Shadow-Ford
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Shadow_Racing_Cars
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1975 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-SHADOW_MATRA
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_SHADOW_MATRA
+  attributes:
+    mascot: Shadow-Matra
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Shadow_Racing_Cars
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1975 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-SHANNON
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_SHANNON
+  attributes:
+    mascot: Shannon
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Shannon_Racing_Cars
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1966 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-SHERMAN
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_SHERMAN
+  attributes:
+    mascot: Sherman
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Roy_Sherman
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1951 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-SIMCA
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_SIMCA
+  attributes:
+    mascot: Simca
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Simca
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1950 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-SIMTEK
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_SIMTEK
+  attributes:
+    mascot: Simtek
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Simtek
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1994 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-SNOWBERGER
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_SNOWBERGER
+  attributes:
+    mascot: Snowberger
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Russ_Snowberger
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1950 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-SPIRIT
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_SPIRIT
+  attributes:
+    mascot: Spirit
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Spirit_Racing
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1983 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-STEBRO
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_STEBRO
+  attributes:
+    mascot: Stebro
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Stebro
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1963 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-STEVENS
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_STEVENS
+  attributes:
+    mascot: Stevens
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Myron_Stevens
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1950 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-SUPER_AGURI
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_SUPER_AGURI
+  attributes:
+    mascot: Super Aguri
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Super_Aguri_F1
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 2006 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-SURTEES
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_SURTEES
+  attributes:
+    mascot: Surtees
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Surtees
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1970 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-SUTTON
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_SUTTON
+  attributes:
+    mascot: Sutton
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Sutton_(constructor)
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1959 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
 - type: Team
   code: MOT-F1-TEAM-TEAM_LOTUS
   aliases:
@@ -366,6 +2827,166 @@ records:
       only drivers with results are race entrants. Races after the capture date have
       no results.
 - type: Team
+  code: MOT-F1-TEAM-TECNO
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_TECNO
+  attributes:
+    mascot: Tecno
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Tecno
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1972 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-TEC_MEC
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_TEC_MEC
+  attributes:
+    mascot: Tec-Mec
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Tec-Mec
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1959 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-THEODORE
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_THEODORE
+  attributes:
+    mascot: Theodore
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Theodore_Racing
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1978 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-TOKEN
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_TOKEN
+  attributes:
+    mascot: Token
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Token_Racing
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1974 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-TOMASO
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_TOMASO
+  attributes:
+    mascot: De Tomaso
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/De_Tomaso
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1962 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-TOYOTA
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_TOYOTA
+  attributes:
+    mascot: Toyota
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Toyota_Racing
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 2002 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-TREVIS
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_TREVIS
+  attributes:
+    mascot: Trevis
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Trevis
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1951 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-TROJAN
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_TROJAN
+  attributes:
+    mascot: Trojan
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Trojan–Tauranac_Racing
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1974 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-TURNER
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_TURNER
+  attributes:
+    mascot: Turner
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Turner_(constructor)
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1953 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-TYRRELL
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_TYRRELL
+  attributes:
+    mascot: Tyrrell
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Tyrrell_Racing
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1970 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
   code: MOT-F1-TEAM-VANWALL
   aliases:
   - MOT-JOLPICA-CONSTRUCTOR_VANWALL
@@ -376,7 +2997,39 @@ records:
   source:
     url: https://en.wikipedia.org/wiki/Vanwall
     captured_on: '2026-12-13'
-    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1958 season,
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1954 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-VERITAS
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_VERITAS
+  attributes:
+    mascot: Veritas
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Veritas_(automobile)
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1951 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-VHRISTENSEN
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_VHRISTENSEN
+  attributes:
+    mascot: Christensen
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Christensen_(constructor)
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1959 season,
       with every published race and sprint result and the latest standings as of the
       capture date. The driver table includes drivers who entered but never started;
       only drivers with results are race entrants. Races after the capture date have
@@ -392,7 +3045,23 @@ records:
   source:
     url: https://en.wikipedia.org/wiki/A._J._Watson
     captured_on: '2026-12-13'
-    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1958 season,
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1950 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-WETTEROTH
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_WETTEROTH
+  attributes:
+    mascot: Wetteroth
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Wetteroth
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1950 season,
       with every published race and sprint result and the latest standings as of the
       capture date. The driver table includes drivers who entered but never started;
       only drivers with results are race entrants. Races after the capture date have
@@ -406,9 +3075,42 @@ records:
   references:
     league: MOT-LEAGUE-F1
   source:
-    url: https://api.jolpi.ca/ergast/f1/2026.json
-    captured_on: '2026-11-13'
-    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 2026 season,
-      with every published race and sprint result as of the capture date. The driver
-      table includes practice and reserve drivers; only drivers with race or sprint
-      results are race entrants. Races after the capture date have no results.
+    url: https://en.wikipedia.org/wiki/Williams_Racing
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1975 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-WOLF
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_WOLF
+  attributes:
+    mascot: Wolf
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Walter_Wolf_Racing
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1976 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Team
+  code: MOT-F1-TEAM-ZAKSPEED
+  aliases:
+  - MOT-JOLPICA-CONSTRUCTOR_ZAKSPEED
+  attributes:
+    mascot: Zakspeed
+  references:
+    league: MOT-LEAGUE-F1
+  source:
+    url: https://en.wikipedia.org/wiki/Zakspeed
+    captured_on: '2026-12-13'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1985 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.

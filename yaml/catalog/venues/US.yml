@@ -31,6 +31,21 @@ records:
     url: https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/28/schedule?season=2027&seasontype=2
     captured_on: '2026-10-27'
 - type: Stadium
+  code: STADIUM-US-AZ-PHOENIX-PHOENIX_STREET_CIRCUIT
+  attributes:
+    name: Phoenix street circuit
+    url: https://en.wikipedia.org/wiki/Phoenix_street_circuit
+  references:
+    city: CITY-US-AZ-PHOENIX
+  source:
+    url: https://api.jolpi.ca/ergast/f1/circuits/phoenix.json
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1989 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Stadium
   code: STADIUM-US-CA-ANAHEIM-ANGEL_STADIUM
   attributes:
     name: Angel Stadium
@@ -76,6 +91,21 @@ records:
     url: https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/21/schedule?season=2026&seasontype=2
     captured_on: '2026-10-27'
 - type: Stadium
+  code: STADIUM-US-CA-LONG_BEACH-LONG_BEACH
+  attributes:
+    name: Long Beach
+    url: https://en.wikipedia.org/wiki/Long_Beach,_California
+  references:
+    city: CITY-US-CA-LONG_BEACH
+  source:
+    url: https://api.jolpi.ca/ergast/f1/circuits/long_beach.json
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1976 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Stadium
   code: STADIUM-US-CA-LOS_ANGELES-BMO_STADIUM
   attributes:
     name: BMO Stadium
@@ -111,6 +141,21 @@ records:
   source:
     url: https://statsapi.mlb.com/api/v1/teams?sportId=1&season=2026&hydrate=venue(location,fieldInfo)
     captured_on: '2026-10-27'
+- type: Stadium
+  code: STADIUM-US-CA-MORENO_VALLEY-RIVERSIDE_INTERNATIONAL_RACEWAY
+  attributes:
+    name: Riverside International Raceway
+    url: https://en.wikipedia.org/wiki/Riverside_International_Raceway
+  references:
+    city: CITY-US-CA-MORENO_VALLEY
+  source:
+    url: https://api.jolpi.ca/ergast/f1/circuits/riverside.json
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1960 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
 - type: Stadium
   code: STADIUM-US-CA-SACRAMENTO-GOLDEN_1_CENTER
   attributes:
@@ -384,6 +429,21 @@ records:
     url: https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/27/schedule?season=2027&seasontype=2
     captured_on: '2026-10-27'
 - type: Stadium
+  code: STADIUM-US-FL-SEBRING-SEBRING_INTERNATIONAL_RACEWAY
+  attributes:
+    name: Sebring International Raceway
+    url: https://en.wikipedia.org/wiki/Sebring_International_Raceway
+  references:
+    city: CITY-US-FL-SEBRING
+  source:
+    url: https://api.jolpi.ca/ergast/f1/circuits/sebring.json
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1959 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Stadium
   code: STADIUM-US-FL-ST_PETERSBURG-TROPICANA_FIELD
   attributes:
     name: Tropicana Field
@@ -648,6 +708,21 @@ records:
     url: https://statsapi.mlb.com/api/v1/teams?sportId=1&season=2026&hydrate=venue(location,fieldInfo)
     captured_on: '2026-10-27'
 - type: Stadium
+  code: STADIUM-US-MI-DETROIT-DETROIT_STREET_CIRCUIT
+  attributes:
+    name: Detroit Street Circuit
+    url: https://en.wikipedia.org/wiki/Detroit_street_circuit
+  references:
+    city: CITY-US-MI-DETROIT
+  source:
+    url: https://api.jolpi.ca/ergast/f1/circuits/detroit.json
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1982 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Stadium
   code: STADIUM-US-MI-DETROIT-FORD_FIELD
   attributes:
     name: Ford Field
@@ -841,6 +916,21 @@ records:
     url: https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/18/schedule?season=2026&seasontype=2
     captured_on: '2026-10-27'
 - type: Stadium
+  code: STADIUM-US-NV-LAS_VEGAS-LAS_VEGAS_STREET_CIRCUIT
+  attributes:
+    name: Las Vegas Street Circuit
+    url: https://en.wikipedia.org/wiki/Las_Vegas_Strip_Circuit
+  references:
+    city: CITY-US-NV-LAS_VEGAS
+  source:
+    url: https://api.jolpi.ca/ergast/f1/circuits/las_vegas.json
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1981 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Stadium
   code: STADIUM-US-NV-LAS_VEGAS-LAS_VEGAS_STRIP_STREET_CIRCUIT
   attributes:
     name: Las Vegas Strip Street Circuit
@@ -882,6 +972,21 @@ records:
   source:
     url: https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/teams/5/schedule?season=2027&seasontype=2
     captured_on: '2026-10-27'
+- type: Stadium
+  code: STADIUM-US-NY-DIX-WATKINS_GLEN
+  attributes:
+    name: Watkins Glen
+    url: https://en.wikipedia.org/wiki/Watkins_Glen_International
+  references:
+    city: CITY-US-NY-DIX
+  source:
+    url: https://api.jolpi.ca/ergast/f1/circuits/watkins_glen.json
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1961 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
 - type: Stadium
   code: STADIUM-US-NY-ELMONT-UBS_ARENA
   attributes:
@@ -1227,6 +1332,21 @@ records:
   source:
     url: https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/11/schedule?season=2027&seasontype=2
     captured_on: '2026-10-27'
+- type: Stadium
+  code: STADIUM-US-TX-DALLAS-FAIR_PARK
+  attributes:
+    name: Fair Park
+    url: https://en.wikipedia.org/wiki/Fair_Park
+  references:
+    city: CITY-US-TX-DALLAS
+  source:
+    url: https://api.jolpi.ca/ergast/f1/circuits/dallas.json
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1984 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
 - type: Stadium
   code: STADIUM-US-TX-FRISCO-TOYOTA_STADIUM
   attributes:

@@ -4,6 +4,48 @@ namespace: MIC
 catalog: ALA
 records:
 - type: City
+  code: CITY-FR-ARA-CLERMONT_FERRAND
+  attributes:
+    name: Clermont-Ferrand
+  references:
+    state: STATE-FR-ARA
+  source:
+    url: https://api.jolpi.ca/ergast/f1/circuits/charade.json
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1965 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: City
+  code: CITY-FR-BFC-DIJON
+  attributes:
+    name: Dijon
+  references:
+    state: STATE-FR-BFC
+  source:
+    url: https://api.jolpi.ca/ergast/f1/circuits/dijon.json
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1974 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: City
+  code: CITY-FR-BFC-MAGNY_COURS
+  attributes:
+    name: Magny Cours
+  references:
+    state: STATE-FR-BFC
+  source:
+    url: https://api.jolpi.ca/ergast/f1/circuits/magny_cours.json
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1991 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: City
   code: CITY-FR-GES-REIMS
   attributes:
     name: Reims
@@ -13,6 +55,48 @@ records:
     url: https://api.jolpi.ca/ergast/f1/circuits/reims.json
     captured_on: '2026-12-13'
     note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1958 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: City
+  code: CITY-FR-NOR-ROUEN
+  attributes:
+    name: Rouen
+  references:
+    state: STATE-FR-NOR
+  source:
+    url: https://api.jolpi.ca/ergast/f1/circuits/essarts.json
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1952 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: City
+  code: CITY-FR-PAC-LE_CASTELLET
+  attributes:
+    name: Le Castellet
+  references:
+    state: STATE-FR-PAC
+  source:
+    url: https://api.jolpi.ca/ergast/f1/circuits/ricard.json
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1971 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: City
+  code: CITY-FR-PDL-LE_MANS
+  attributes:
+    name: Le Mans
+  references:
+    state: STATE-FR-PDL
+  source:
+    url: https://api.jolpi.ca/ergast/f1/circuits/lemans.json
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1967 season,
       with every published race and sprint result and the latest standings as of the
       capture date. The driver table includes drivers who entered but never started;
       only drivers with results are race entrants. Races after the capture date have
@@ -32,6 +116,36 @@ records:
       only drivers with results are race entrants. Races after the capture date have
       no results.
 - type: State
+  code: STATE-FR-ARA
+  attributes:
+    name: Auvergne-Rhône-Alpes
+    abbreviation: ARA
+  references:
+    country: COUNTRY-FR
+  source:
+    url: https://www.iso.org/obp/ui/#iso:code:3166:FR
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1965 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: State
+  code: STATE-FR-BFC
+  attributes:
+    name: Bourgogne-Franche-Comté
+    abbreviation: BFC
+  references:
+    country: COUNTRY-FR
+  source:
+    url: https://www.iso.org/obp/ui/#iso:code:3166:FR
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1974 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: State
   code: STATE-FR-GES
   attributes:
     name: Grand Est
@@ -42,6 +156,51 @@ records:
     url: https://www.iso.org/obp/ui/#iso:code:3166:FR
     captured_on: '2026-12-13'
     note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1958 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: State
+  code: STATE-FR-NOR
+  attributes:
+    name: Normandy
+    abbreviation: NOR
+  references:
+    country: COUNTRY-FR
+  source:
+    url: https://www.iso.org/obp/ui/#iso:code:3166:FR
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1952 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: State
+  code: STATE-FR-PAC
+  attributes:
+    name: Provence-Alpes-Côte d'Azur
+    abbreviation: PAC
+  references:
+    country: COUNTRY-FR
+  source:
+    url: https://www.iso.org/obp/ui/#iso:code:3166:FR
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1971 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: State
+  code: STATE-FR-PDL
+  attributes:
+    name: Pays de la Loire
+    abbreviation: PDL
+  references:
+    country: COUNTRY-FR
+  source:
+    url: https://www.iso.org/obp/ui/#iso:code:3166:FR
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1967 season,
       with every published race and sprint result and the latest standings as of the
       capture date. The driver table includes drivers who entered but never started;
       only drivers with results are race entrants. Races after the capture date have

@@ -4,6 +4,48 @@ namespace: MIC
 catalog: ALA
 records:
 - type: City
+  code: CITY-PT-08-PORTIMAO
+  attributes:
+    name: Portimão
+  references:
+    state: STATE-PT-08
+  source:
+    url: https://api.jolpi.ca/ergast/f1/circuits/portimao.json
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 2020 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: City
+  code: CITY-PT-11-ESTORIL
+  attributes:
+    name: Estoril
+  references:
+    state: STATE-PT-11
+  source:
+    url: https://api.jolpi.ca/ergast/f1/circuits/estoril.json
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1984 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: City
+  code: CITY-PT-11-LISBON
+  attributes:
+    name: Lisbon
+  references:
+    state: STATE-PT-11
+  source:
+    url: https://api.jolpi.ca/ergast/f1/circuits/monsanto.json
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1959 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: City
   code: CITY-PT-13-OPORTO
   attributes:
     name: Oporto
@@ -27,6 +69,36 @@ records:
     url: https://www.iso.org/obp/ui/#iso:code:3166:PT
     captured_on: '2026-12-13'
     note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1958 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: State
+  code: STATE-PT-08
+  attributes:
+    name: Faro
+    abbreviation: '08'
+  references:
+    country: COUNTRY-PT
+  source:
+    url: https://www.iso.org/obp/ui/#iso:code:3166:PT
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 2020 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: State
+  code: STATE-PT-11
+  attributes:
+    name: Lisbon
+    abbreviation: '11'
+  references:
+    country: COUNTRY-PT
+  source:
+    url: https://www.iso.org/obp/ui/#iso:code:3166:PT
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1959 season,
       with every published race and sprint result and the latest standings as of the
       capture date. The driver table includes drivers who entered but never started;
       only drivers with results are race entrants. Races after the capture date have

@@ -47,7 +47,7 @@ Proposal: full coverage for every season since 2000 in the oldest leagues, and s
 | LaLiga | 1929 | 95 (no league 1936–39) | 1992–93 on (35), as for the Premier League | Clubs, grounds and memberships; appearance rosters for 2025–26 |
 | NWSL | 2013 | 14 | Since founding (14) | Clubs, grounds and memberships; champion and appearance rosters for 2026 |
 | FIFA World Cup (men's) | 1930 | 23 tournaments | Every tournament (23) | Champions for all 23; squads for 2026, with the 48 national teams and their confederations |
-| Formula One | 1950 | 77 | Since founding (77); Jolpica-F1 has every season | Every race, result and title for 1958, 2025 and 2026 |
+| Formula One | 1950 | 77 | Since founding (77); Jolpica-F1 has every season | Every race, result and title, 1950–2026 |
 | NCAA Division I men's basketball | 1938–39 (first tournament) | 89 | Current season, adding conferences | Ivy League 2026–27 |
 | NCAA Division I women's basketball | 1981–82 (first NCAA tournament) | 46 | Current season, adding conferences | Ivy League 2026–27 |
 
@@ -72,12 +72,12 @@ These extend data already in the catalog, so each one reuses an existing source 
 
 | Batch | Source | What it adds | When |
 | --- | --- | --- | --- |
-| F1 history by era | Jolpica-F1 (`scripts/capture_f1.rb`) | Every remaining season from 1950, with titles; each era reviews its circuits and constructor lineage first | Any time |
+| F1 qualifying and championship placings | Jolpica-F1 (`scripts/capture_f1.rb`) | Qualifying sessions, and drivers' championship placings below first, for all 77 seasons | Any time |
 | Finals MVPs and season awards | League sites | First real person-level titles for seasons in championship history | Any time |
 | Positions for all MLB and NFL rosters | 2026 coverage captures | Listed positions for every team, not just four | Any time |
 | Ivy basketball positions | Ivy 2026 capture | Positions moved out of roster details into assignments | Next Ivy rebuild |
 | Game venues for other leagues | ESPN and MLB schedules | Venue and home/away for NBA, NFL, MLB and MLS games | Any time |
-| Circuit locality corrections | Circuit and municipal sites | The five F1 circuits where Jolpica names a nearby city | Any time |
+| Circuit locality corrections | Circuit and municipal sites | The F1 circuits in `circuits.json` `locality_notes`, where Jolpica names a nearby city | Any time |
 
 ## New coverage batches
 

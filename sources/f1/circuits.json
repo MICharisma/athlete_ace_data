@@ -1,54 +1,500 @@
 {
-  "policy": "City is the provider locality from Jolpica, as for the home-venue capture. The subdivision is the ISO 3166-2 code containing that locality. Known gaps between the provider locality and the circuit's municipality are listed under locality_notes for a later sourced correction; none is corrected here without a source.",
+  "policy": "City is the provider locality from Jolpica, as for the home-venue capture, or an existing catalog city (city_code). The subdivision is the ISO 3166-2 code containing that city. Where Jolpica's locality is a region rather than a municipality, or a different place, a city correction names the municipality from the circuit's Wikipedia article, with the revision read. Smaller gaps between the provider locality and the circuit's municipality are listed under locality_notes for a later sourced correction.",
   "iso_source": "https://www.iso.org/obp/ui/#iso:code:3166:",
-  "provider_countries": { "Canada": "CA", "Germany": "DE", "UAE": "AE", "UK": "GB", "USA": "US" },
+  "provider_countries": {
+    "Canada": "CA",
+    "Germany": "DE",
+    "UAE": "AE",
+    "UK": "GB",
+    "USA": "US",
+    "Sweden": "SE",
+    "Switzerland": "CH",
+    "South Africa": "ZA",
+    "Turkey": "TR",
+    "Korea": "KR"
+  },
   "countries": {
-    "AE": "United Arab Emirates", "AR": "Argentina", "AT": "Austria", "AU": "Australia", "AZ": "Azerbaijan",
-    "BE": "Belgium", "BH": "Bahrain", "BR": "Brazil", "CN": "China", "ES": "Spain", "FR": "France", "HU": "Hungary",
-    "IT": "Italy", "JP": "Japan", "MA": "Morocco", "MC": "Monaco", "MX": "Mexico", "MY": "Malaysia", "NL": "Netherlands",
-    "PT": "Portugal", "QA": "Qatar", "SA": "Saudi Arabia", "SG": "Singapore"
+    "AE": "United Arab Emirates",
+    "AR": "Argentina",
+    "AT": "Austria",
+    "AU": "Australia",
+    "AZ": "Azerbaijan",
+    "BE": "Belgium",
+    "BH": "Bahrain",
+    "BR": "Brazil",
+    "CN": "China",
+    "ES": "Spain",
+    "FR": "France",
+    "HU": "Hungary",
+    "IT": "Italy",
+    "JP": "Japan",
+    "MA": "Morocco",
+    "MC": "Monaco",
+    "MX": "Mexico",
+    "MY": "Malaysia",
+    "NL": "Netherlands",
+    "PT": "Portugal",
+    "QA": "Qatar",
+    "SA": "Saudi Arabia",
+    "SG": "Singapore",
+    "IN": "India",
+    "RU": "Russia"
   },
   "circuits": {
-    "ain-diab": { "country": "MA", "subdivision": "06", "subdivision_name": "Casablanca-Settat" },
-    "albert_park": { "country": "AU", "subdivision": "VIC", "subdivision_name": "Victoria" },
-    "americas": { "country": "US", "subdivision": "TX", "city_code": "CITY-US-TX-AUSTIN" },
-    "bahrain": { "country": "BH", "subdivision": "14", "subdivision_name": "Southern Governorate" },
-    "baku": { "country": "AZ", "subdivision": "BA", "subdivision_name": "Baku" },
-    "boavista": { "country": "PT", "subdivision": "13", "subdivision_name": "Porto" },
-    "catalunya": { "country": "ES", "subdivision": "CT", "subdivision_name": "Catalonia" },
-    "galvez": { "country": "AR", "subdivision": "C", "subdivision_name": "Ciudad Autónoma de Buenos Aires" },
-    "hungaroring": { "country": "HU", "subdivision": "BU", "subdivision_name": "Budapest" },
-    "imola": { "country": "IT", "subdivision": "45", "subdivision_name": "Emilia-Romagna" },
-    "indianapolis": { "country": "US", "subdivision": "IN", "city_code": "CITY-US-IN-INDIANAPOLIS" },
-    "interlagos": { "country": "BR", "subdivision": "SP", "subdivision_name": "São Paulo" },
-    "jeddah": { "country": "SA", "subdivision": "02", "subdivision_name": "Makkah" },
-    "losail": { "country": "QA", "subdivision": "ZA", "subdivision_name": "Al Daayen" },
-    "madring": { "country": "ES", "subdivision": "MD", "subdivision_name": "Community of Madrid" },
-    "marina_bay": { "country": "SG", "subdivision": "01", "subdivision_name": "Central Singapore" },
-    "miami": { "country": "US", "subdivision": "FL", "city_code": "CITY-US-FL-MIAMI" },
-    "monaco": { "country": "MC", "subdivision": "MC", "subdivision_name": "Monte-Carlo" },
-    "monza": { "country": "IT", "subdivision": "25", "subdivision_name": "Lombardy" },
-    "nurburgring": { "country": "DE", "subdivision": "RP", "subdivision_name": "Rhineland-Palatinate" },
-    "red_bull_ring": { "country": "AT", "subdivision": "6", "subdivision_name": "Styria" },
-    "reims": { "country": "FR", "subdivision": "GES", "subdivision_name": "Grand Est" },
-    "rodriguez": { "country": "MX", "subdivision": "CMX", "subdivision_name": "Mexico City" },
-    "sepang": { "country": "MY", "subdivision": "14", "subdivision_name": "Kuala Lumpur" },
-    "shanghai": { "country": "CN", "subdivision": "SH", "subdivision_name": "Shanghai" },
-    "silverstone": { "country": "GB", "subdivision": "ENG" },
-    "spa": { "country": "BE", "subdivision": "WAL", "subdivision_name": "Wallonia" },
-    "suzuka": { "country": "JP", "subdivision": "24", "subdivision_name": "Mie" },
-    "vegas": { "country": "US", "subdivision": "NV", "city_code": "CITY-US-NV-LAS_VEGAS" },
-    "villeneuve": { "country": "CA", "subdivision": "QC", "city_code": "CITY-CA-QC-MONTREAL" },
-    "yas_marina": { "country": "AE", "subdivision": "AZ", "subdivision_name": "Abu Dhabi" },
-    "zandvoort": { "country": "NL", "subdivision": "NH", "subdivision_name": "North Holland" }
+    "adelaide": {
+      "country": "AU",
+      "subdivision": "SA",
+      "subdivision_name": "South Australia"
+    },
+    "ain-diab": {
+      "country": "MA",
+      "subdivision": "06",
+      "subdivision_name": "Casablanca-Settat"
+    },
+    "aintree": {
+      "country": "GB",
+      "subdivision": "ENG",
+      "city_code": "CITY-GB-ENG-LIVERPOOL"
+    },
+    "albert_park": {
+      "country": "AU",
+      "subdivision": "VIC",
+      "subdivision_name": "Victoria"
+    },
+    "americas": {
+      "country": "US",
+      "subdivision": "TX",
+      "city_code": "CITY-US-TX-AUSTIN"
+    },
+    "anderstorp": {
+      "country": "SE",
+      "subdivision": "F",
+      "subdivision_name": "Jönköping County"
+    },
+    "avus": {
+      "country": "DE",
+      "subdivision": "BE",
+      "subdivision_name": "Berlin"
+    },
+    "bahrain": {
+      "country": "BH",
+      "subdivision": "14",
+      "subdivision_name": "Southern Governorate"
+    },
+    "baku": {
+      "country": "AZ",
+      "subdivision": "BA",
+      "subdivision_name": "Baku"
+    },
+    "boavista": {
+      "country": "PT",
+      "subdivision": "13",
+      "subdivision_name": "Porto"
+    },
+    "brands_hatch": {
+      "country": "GB",
+      "subdivision": "ENG",
+      "city": {
+        "name": "West Kingsdown",
+        "source": "https://en.wikipedia.org/wiki/Brands_Hatch",
+        "revision": 1387677483
+      }
+    },
+    "bremgarten": {
+      "country": "CH",
+      "subdivision": "BE",
+      "subdivision_name": "Bern"
+    },
+    "buddh": {
+      "country": "IN",
+      "subdivision": "UP",
+      "subdivision_name": "Uttar Pradesh",
+      "city": {
+        "name": "Greater Noida",
+        "source": "https://en.wikipedia.org/wiki/Buddh_International_Circuit",
+        "revision": 1388704202
+      }
+    },
+    "catalunya": {
+      "country": "ES",
+      "subdivision": "CT",
+      "subdivision_name": "Catalonia"
+    },
+    "charade": {
+      "country": "FR",
+      "subdivision": "ARA",
+      "subdivision_name": "Auvergne-Rhône-Alpes"
+    },
+    "dallas": {
+      "country": "US",
+      "subdivision": "TX",
+      "city_code": "CITY-US-TX-DALLAS"
+    },
+    "detroit": {
+      "country": "US",
+      "subdivision": "MI",
+      "city_code": "CITY-US-MI-DETROIT"
+    },
+    "dijon": {
+      "country": "FR",
+      "subdivision": "BFC",
+      "subdivision_name": "Bourgogne-Franche-Comté"
+    },
+    "donington": {
+      "country": "GB",
+      "subdivision": "ENG"
+    },
+    "essarts": {
+      "country": "FR",
+      "subdivision": "NOR",
+      "subdivision_name": "Normandy"
+    },
+    "estoril": {
+      "country": "PT",
+      "subdivision": "11",
+      "subdivision_name": "Lisbon"
+    },
+    "fuji": {
+      "country": "JP",
+      "subdivision": "22",
+      "subdivision_name": "Shizuoka"
+    },
+    "galvez": {
+      "country": "AR",
+      "subdivision": "C",
+      "subdivision_name": "Ciudad Autónoma de Buenos Aires"
+    },
+    "george": {
+      "country": "ZA",
+      "subdivision": "EC",
+      "subdivision_name": "Eastern Cape",
+      "city": {
+        "name": "East London",
+        "source": "https://en.wikipedia.org/wiki/Prince_George_Circuit",
+        "revision": 1370188784
+      }
+    },
+    "hockenheimring": {
+      "country": "DE",
+      "subdivision": "BW",
+      "subdivision_name": "Baden-Württemberg"
+    },
+    "hungaroring": {
+      "country": "HU",
+      "subdivision": "BU",
+      "subdivision_name": "Budapest"
+    },
+    "imola": {
+      "country": "IT",
+      "subdivision": "45",
+      "subdivision_name": "Emilia-Romagna"
+    },
+    "indianapolis": {
+      "country": "US",
+      "subdivision": "IN",
+      "city_code": "CITY-US-IN-INDIANAPOLIS"
+    },
+    "interlagos": {
+      "country": "BR",
+      "subdivision": "SP",
+      "subdivision_name": "São Paulo"
+    },
+    "istanbul": {
+      "country": "TR",
+      "subdivision": "34",
+      "subdivision_name": "Istanbul"
+    },
+    "jacarepagua": {
+      "country": "BR",
+      "subdivision": "RJ",
+      "subdivision_name": "Rio de Janeiro"
+    },
+    "jarama": {
+      "country": "ES",
+      "subdivision": "MD",
+      "city_code": "CITY-ES-MD-MADRID"
+    },
+    "jeddah": {
+      "country": "SA",
+      "subdivision": "02",
+      "subdivision_name": "Makkah"
+    },
+    "jerez": {
+      "country": "ES",
+      "subdivision": "AN"
+    },
+    "kyalami": {
+      "country": "ZA",
+      "subdivision": "GP",
+      "subdivision_name": "Gauteng"
+    },
+    "las_vegas": {
+      "country": "US",
+      "subdivision": "NV",
+      "city_code": "CITY-US-NV-LAS_VEGAS"
+    },
+    "lemans": {
+      "country": "FR",
+      "subdivision": "PDL",
+      "subdivision_name": "Pays de la Loire"
+    },
+    "long_beach": {
+      "country": "US",
+      "subdivision": "CA",
+      "city": {
+        "name": "Long Beach",
+        "source": "https://en.wikipedia.org/wiki/Long_Beach_Street_Circuit",
+        "revision": 1381878448
+      }
+    },
+    "losail": {
+      "country": "QA",
+      "subdivision": "ZA",
+      "subdivision_name": "Al Daayen"
+    },
+    "madring": {
+      "country": "ES",
+      "subdivision": "MD",
+      "subdivision_name": "Community of Madrid"
+    },
+    "magny_cours": {
+      "country": "FR",
+      "subdivision": "BFC",
+      "subdivision_name": "Bourgogne-Franche-Comté"
+    },
+    "marina_bay": {
+      "country": "SG",
+      "subdivision": "01",
+      "subdivision_name": "Central Singapore"
+    },
+    "miami": {
+      "country": "US",
+      "subdivision": "FL",
+      "city_code": "CITY-US-FL-MIAMI"
+    },
+    "monaco": {
+      "country": "MC",
+      "subdivision": "MC",
+      "subdivision_name": "Monte-Carlo"
+    },
+    "monsanto": {
+      "country": "PT",
+      "subdivision": "11",
+      "subdivision_name": "Lisbon"
+    },
+    "montjuic": {
+      "country": "ES",
+      "subdivision": "CT",
+      "city_code": "CITY-ES-CT-BARCELONA"
+    },
+    "monza": {
+      "country": "IT",
+      "subdivision": "25",
+      "subdivision_name": "Lombardy"
+    },
+    "mosport": {
+      "country": "CA",
+      "subdivision": "ON",
+      "city": {
+        "name": "Clarington",
+        "source": "https://en.wikipedia.org/wiki/Canadian_Tire_Motorsport_Park",
+        "revision": 1390039871
+      }
+    },
+    "mugello": {
+      "country": "IT",
+      "subdivision": "52",
+      "subdivision_name": "Tuscany",
+      "city": {
+        "name": "Scarperia e San Piero",
+        "source": "https://en.wikipedia.org/wiki/Mugello_Circuit",
+        "revision": 1385058296
+      }
+    },
+    "nivelles": {
+      "country": "BE",
+      "subdivision": "WAL",
+      "city": {
+        "name": "Nivelles",
+        "source": "https://en.wikipedia.org/wiki/Nivelles-Baulers",
+        "revision": 1349960241
+      }
+    },
+    "nurburgring": {
+      "country": "DE",
+      "subdivision": "RP",
+      "subdivision_name": "Rhineland-Palatinate"
+    },
+    "okayama": {
+      "country": "JP",
+      "subdivision": "33",
+      "subdivision_name": "Okayama"
+    },
+    "pedralbes": {
+      "country": "ES",
+      "subdivision": "CT",
+      "city_code": "CITY-ES-CT-BARCELONA"
+    },
+    "pescara": {
+      "country": "IT",
+      "subdivision": "65",
+      "subdivision_name": "Abruzzo"
+    },
+    "phoenix": {
+      "country": "US",
+      "subdivision": "AZ",
+      "city_code": "CITY-US-AZ-PHOENIX"
+    },
+    "portimao": {
+      "country": "PT",
+      "subdivision": "08",
+      "subdivision_name": "Faro"
+    },
+    "red_bull_ring": {
+      "country": "AT",
+      "subdivision": "6",
+      "subdivision_name": "Styria"
+    },
+    "reims": {
+      "country": "FR",
+      "subdivision": "GES",
+      "subdivision_name": "Grand Est"
+    },
+    "ricard": {
+      "country": "FR",
+      "subdivision": "PAC",
+      "subdivision_name": "Provence-Alpes-Côte d'Azur"
+    },
+    "riverside": {
+      "country": "US",
+      "subdivision": "CA",
+      "city": {
+        "name": "Moreno Valley",
+        "source": "https://en.wikipedia.org/wiki/Riverside_International_Raceway",
+        "revision": 1390486751
+      }
+    },
+    "rodriguez": {
+      "country": "MX",
+      "subdivision": "CMX",
+      "subdivision_name": "Mexico City"
+    },
+    "sebring": {
+      "country": "US",
+      "subdivision": "FL",
+      "city": {
+        "name": "Sebring",
+        "source": "https://en.wikipedia.org/wiki/Sebring_International_Raceway",
+        "revision": 1377122006
+      }
+    },
+    "sepang": {
+      "country": "MY",
+      "subdivision": "14",
+      "subdivision_name": "Kuala Lumpur"
+    },
+    "shanghai": {
+      "country": "CN",
+      "subdivision": "SH",
+      "subdivision_name": "Shanghai"
+    },
+    "silverstone": {
+      "country": "GB",
+      "subdivision": "ENG"
+    },
+    "sochi": {
+      "country": "RU",
+      "subdivision": "KDA",
+      "subdivision_name": "Krasnodar Krai"
+    },
+    "spa": {
+      "country": "BE",
+      "subdivision": "WAL",
+      "subdivision_name": "Wallonia"
+    },
+    "suzuka": {
+      "country": "JP",
+      "subdivision": "24",
+      "subdivision_name": "Mie"
+    },
+    "tremblant": {
+      "country": "CA",
+      "subdivision": "QC",
+      "city": {
+        "name": "Mont-Tremblant",
+        "source": "https://en.wikipedia.org/wiki/Circuit_Mont-Tremblant",
+        "revision": 1363411943
+      }
+    },
+    "valencia": {
+      "country": "ES",
+      "subdivision": "VC",
+      "city_code": "CITY-ES-VC-VALENCIA"
+    },
+    "vegas": {
+      "country": "US",
+      "subdivision": "NV",
+      "city_code": "CITY-US-NV-LAS_VEGAS"
+    },
+    "villeneuve": {
+      "country": "CA",
+      "subdivision": "QC",
+      "city_code": "CITY-CA-QC-MONTREAL"
+    },
+    "watkins_glen": {
+      "country": "US",
+      "subdivision": "NY",
+      "city": {
+        "name": "Dix",
+        "source": "https://en.wikipedia.org/wiki/Watkins_Glen_International",
+        "revision": 1386088863
+      }
+    },
+    "yas_marina": {
+      "country": "AE",
+      "subdivision": "AZ",
+      "subdivision_name": "Abu Dhabi"
+    },
+    "yeongam": {
+      "country": "KR",
+      "subdivision": "46",
+      "subdivision_name": "South Jeolla"
+    },
+    "zandvoort": {
+      "country": "NL",
+      "subdivision": "NH",
+      "subdivision_name": "North Holland"
+    },
+    "zeltweg": {
+      "country": "AT",
+      "subdivision": "6",
+      "city": {
+        "name": "Zeltweg",
+        "source": "https://en.wikipedia.org/wiki/Zeltweg_Air_Base",
+        "revision": 1363089033
+      }
+    },
+    "zolder": {
+      "country": "BE",
+      "subdivision": "VLG",
+      "subdivision_name": "Flanders"
+    }
   },
   "locality_notes": {
+    "aintree": "Jolpica says Liverpool; the circuit is at Aintree Racecourse in Aintree, Sefton, just north of the Liverpool city boundary.",
     "boavista": "Jolpica says Oporto, the English name for Porto; the street circuit was in the city of Porto.",
     "catalunya": "Jolpica says Barcelona; the circuit is in Montmeló, also in Catalonia.",
+    "dijon": "Jolpica says Dijon; the circuit is in Prenois, north-west of Dijon.",
+    "essarts": "Jolpica says Rouen; the Rouen-Les-Essarts road circuit ran through Grand-Couronne and Orival, south of Rouen.",
+    "estoril": "Jolpica says Estoril; the circuit is in Alcabideche, in the municipality of Cascais.",
     "hungaroring": "Jolpica says Budapest; the circuit is in Mogyoród, Pest County (HU-PE), outside Budapest.",
     "indianapolis": "Jolpica says Indianapolis; the speedway is in the town of Speedway, an enclave within Indianapolis.",
+    "jarama": "Jolpica says Madrid; the circuit is in San Sebastián de los Reyes, north of Madrid.",
+    "kyalami": "Jolpica says Midrand, a district of the City of Johannesburg.",
+    "las_vegas": "Jolpica says Nevada; the 1981–82 Caesars Palace circuit was in the hotel's car park in Paradise, the unincorporated town around the Las Vegas Strip, bound to Las Vegas as the 2023 circuit is.",
     "marina_bay": "Jolpica's locality is the Marina Bay district of Singapore, a city-state.",
     "miami": "Jolpica says Miami; the autodrome surrounds Hard Rock Stadium in Miami Gardens, which the catalog already has as a city.",
+    "okayama": "Jolpica says Okayama; the circuit is in Mimasaka, Okayama Prefecture.",
     "reims": "Jolpica says Reims; the Reims-Gueux circuit was on public roads in Gueux, west of Reims, in Grand Est (Champagne-Ardenne until 2016).",
     "sepang": "Jolpica says Kuala Lumpur; the circuit is in Sepang, Selangor (MY-10), outside the federal territory.",
     "spa": "Jolpica says Spa; the circuit lies mostly in Stavelot, Liège Province, Wallonia."

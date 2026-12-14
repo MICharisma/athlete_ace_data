@@ -4,6 +4,36 @@ namespace: MIC
 catalog: ALA
 records:
 - type: Stadium
+  code: STADIUM-BE-VLG-HEUSDEN_ZOLDER-ZOLDER
+  attributes:
+    name: Zolder
+    url: https://en.wikipedia.org/wiki/Circuit_Zolder
+  references:
+    city: CITY-BE-VLG-HEUSDEN_ZOLDER
+  source:
+    url: https://api.jolpi.ca/ergast/f1/circuits/zolder.json
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1973 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Stadium
+  code: STADIUM-BE-WAL-NIVELLES-NIVELLES_BAULERS
+  attributes:
+    name: Nivelles-Baulers
+    url: https://en.wikipedia.org/wiki/Nivelles-Baulers
+  references:
+    city: CITY-BE-WAL-NIVELLES
+  source:
+    url: https://api.jolpi.ca/ergast/f1/circuits/nivelles.json
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1972 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Stadium
   code: STADIUM-BE-WAL-SPA-CIRCUIT_DE_SPA_FRANCORCHAMPS
   attributes:
     name: Circuit de Spa-Francorchamps

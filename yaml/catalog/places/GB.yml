@@ -31,6 +31,20 @@ records:
     url: https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/teams/359/schedule?season=2026
     captured_on: '2026-10-27'
 - type: City
+  code: CITY-GB-ENG-CASTLE_DONINGTON
+  attributes:
+    name: Castle Donington
+  references:
+    state: STATE-GB-ENG
+  source:
+    url: https://api.jolpi.ca/ergast/f1/circuits/donington.json
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1993 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: City
   code: CITY-GB-ENG-COVENTRY
   attributes:
     name: Coventry
@@ -144,6 +158,16 @@ records:
     captured_on: '2026-10-27'
     note: The Premier League guide places the stadium in West Bridgford, south of
       Nottingham.
+- type: City
+  code: CITY-GB-ENG-WEST_KINGSDOWN
+  attributes:
+    name: West Kingsdown
+  references:
+    state: STATE-GB-ENG
+  source:
+    url: https://en.wikipedia.org/wiki/Brands_Hatch
+    captured_on: '2026-12-14'
+    note: Jolpica gives the locality as Kent; revision 1387677483.
 - type: Country
   code: COUNTRY-GB
   attributes:

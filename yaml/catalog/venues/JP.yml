@@ -4,6 +4,21 @@ namespace: MIC
 catalog: ALA
 records:
 - type: Stadium
+  code: STADIUM-JP-22-OYAMA-FUJI_SPEEDWAY
+  attributes:
+    name: Fuji Speedway
+    url: https://en.wikipedia.org/wiki/Fuji_Speedway
+  references:
+    city: CITY-JP-22-OYAMA
+  source:
+    url: https://api.jolpi.ca/ergast/f1/circuits/fuji.json
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1976 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Stadium
   code: STADIUM-JP-24-SUZUKA-SUZUKA_CIRCUIT
   attributes:
     name: Suzuka Circuit
@@ -17,3 +32,18 @@ records:
       with every published race and sprint result as of the capture date. The driver
       table includes practice and reserve drivers; only drivers with race or sprint
       results are race entrants. Races after the capture date have no results.
+- type: Stadium
+  code: STADIUM-JP-33-OKAYAMA-OKAYAMA_INTERNATIONAL_CIRCUIT
+  attributes:
+    name: Okayama International Circuit
+    url: https://en.wikipedia.org/wiki/Okayama_International_Circuit
+  references:
+    city: CITY-JP-33-OKAYAMA
+  source:
+    url: https://api.jolpi.ca/ergast/f1/circuits/okayama.json
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1994 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.

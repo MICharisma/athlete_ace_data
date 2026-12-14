@@ -4,6 +4,21 @@ namespace: MIC
 catalog: ALA
 records:
 - type: Stadium
+  code: STADIUM-ES-AN-JEREZ_DE_LA_FRONTERA-CIRCUITO_DE_JEREZ
+  attributes:
+    name: Circuito de Jerez
+    url: https://en.wikipedia.org/wiki/Circuito_de_Jerez
+  references:
+    city: CITY-ES-AN-JEREZ_DE_LA_FRONTERA
+  source:
+    url: https://api.jolpi.ca/ergast/f1/circuits/jerez.json
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1986 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Stadium
   code: STADIUM-ES-AN-SEVILLE-ESTADIO_DE_LA_CARTUJA
   attributes:
     name: Estadio de La Cartuja
@@ -51,6 +66,21 @@ records:
       table includes practice and reserve drivers; only drivers with race or sprint
       results are race entrants. Races after the capture date have no results.
 - type: Stadium
+  code: STADIUM-ES-CT-BARCELONA-CIRCUIT_DE_PEDRALBES
+  attributes:
+    name: Circuit de Pedralbes
+    url: https://en.wikipedia.org/wiki/Pedralbes_Circuit
+  references:
+    city: CITY-ES-CT-BARCELONA
+  source:
+    url: https://api.jolpi.ca/ergast/f1/circuits/pedralbes.json
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1951 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Stadium
   code: STADIUM-ES-CT-BARCELONA-ESTADI_JOHAN_CRUYFF
   attributes:
     name: Estadi Johan Cruyff
@@ -72,6 +102,21 @@ records:
     captured_on: '2026-12-13'
     note: Ground locality reviewed in sources/soccer_leagues/laliga/venues.json; ESPN's
       city fields are kept in the capture.
+- type: Stadium
+  code: STADIUM-ES-CT-BARCELONA-MONTJUIC
+  attributes:
+    name: Montjuïc
+    url: https://en.wikipedia.org/wiki/Montju%C3%AFc_circuit
+  references:
+    city: CITY-ES-CT-BARCELONA
+  source:
+    url: https://api.jolpi.ca/ergast/f1/circuits/montjuic.json
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1969 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
 - type: Stadium
   code: STADIUM-ES-CT-BARCELONA-SPOTIFY_CAMP_NOU
   attributes:
@@ -160,6 +205,21 @@ records:
     captured_on: '2026-12-13'
     note: Ground locality reviewed in sources/soccer_leagues/laliga/venues.json; ESPN's
       city fields are kept in the capture.
+- type: Stadium
+  code: STADIUM-ES-MD-MADRID-JARAMA
+  attributes:
+    name: Jarama
+    url: https://en.wikipedia.org/wiki/Circuito_del_Jarama
+  references:
+    city: CITY-ES-MD-MADRID
+  source:
+    url: https://api.jolpi.ca/ergast/f1/circuits/jarama.json
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1968 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
 - type: Stadium
   code: STADIUM-ES-MD-MADRID-MADRING
   attributes:
@@ -273,6 +333,21 @@ records:
     captured_on: '2026-12-13'
     note: Ground locality reviewed in sources/soccer_leagues/laliga/venues.json; ESPN's
       city fields are kept in the capture.
+- type: Stadium
+  code: STADIUM-ES-VC-VALENCIA-VALENCIA_STREET_CIRCUIT
+  attributes:
+    name: Valencia Street Circuit
+    url: https://en.wikipedia.org/wiki/Valencia_Street_Circuit
+  references:
+    city: CITY-ES-VC-VALENCIA
+  source:
+    url: https://api.jolpi.ca/ergast/f1/circuits/valencia.json
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 2008 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
 - type: Stadium
   code: STADIUM-ES-VC-VILLARREAL-ESTADIO_DE_LA_CERAMICA
   attributes:

@@ -40,6 +40,16 @@ records:
     url: https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/teams/23/schedule?season=2027&seasontype=2
     captured_on: '2026-10-27'
 - type: City
+  code: CITY-CA-ON-CLARINGTON
+  attributes:
+    name: Clarington
+  references:
+    state: STATE-CA-ON
+  source:
+    url: https://en.wikipedia.org/wiki/Canadian_Tire_Motorsport_Park
+    captured_on: '2026-12-14'
+    note: Jolpica gives the locality as Ontario; revision 1390039871.
+- type: City
   code: CITY-CA-ON-OTTAWA
   attributes:
     name: Ottawa
@@ -66,6 +76,16 @@ records:
   source:
     url: https://site.api.espn.com/apis/site/v2/sports/soccer/usa.1/teams/17362/schedule?season=2026
     captured_on: '2026-10-27'
+- type: City
+  code: CITY-CA-QC-MONT_TREMBLANT
+  attributes:
+    name: Mont-Tremblant
+  references:
+    state: STATE-CA-QC
+  source:
+    url: https://en.wikipedia.org/wiki/Circuit_Mont-Tremblant
+    captured_on: '2026-12-14'
+    note: Jolpica gives the locality as Quebec; revision 1363411943.
 - type: Country
   code: COUNTRY-CA
   attributes:
