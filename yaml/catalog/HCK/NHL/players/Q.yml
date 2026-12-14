@@ -4,6 +4,26 @@ namespace: MIC
 catalog: ALA
 records:
 - type: Player
+  code: HCK-NHL-PLAYER-QUENNEVILLE_JOHN
+  aliases:
+  - HCK-NHL-PLAYER_8477961
+  attributes:
+    first_name: John
+    last_name: Quenneville
+    birthdate: '1996-04-16'
+    photo_urls:
+    - https://assets.nhle.com/mugs/nhl/20162017/NJD/8477961.png
+  references:
+    sport: SPORT-HCK
+  source:
+    url: https://api-web.nhle.com/v1/roster/NJD/20162017
+    captured_on: '2026-12-14'
+    note: 'Every player who appeared for the club in the 2016-17 regular season or
+      playoffs: the NHL''s season roster, checked against the club''s regular-season
+      and playoff statistics. Traded players are listed by each club they played for.
+      Players who never appeared are absent. Sweater numbers are the roster''s single
+      number per player, not dated periods.'
+- type: Player
   code: HCK-NHL-PLAYER-QUICK_JONATHAN
   aliases:
   - HCK-NHL-PLAYER_8471734
@@ -73,6 +93,26 @@ records:
     url: https://api-web.nhle.com/v1/roster/NYI/20152016
     captured_on: '2026-12-13'
     note: 'Every player who appeared for the club in the 2015-16 regular season or
+      playoffs: the NHL''s season roster, checked against the club''s regular-season
+      and playoff statistics. Traded players are listed by each club they played for.
+      Players who never appeared are absent. Sweater numbers are the roster''s single
+      number per player, not dated periods.'
+- type: Player
+  code: HCK-NHL-PLAYER-QUINNEY_GAGE
+  aliases:
+  - HCK-NHL-PLAYER_8479748
+  attributes:
+    first_name: Gage
+    last_name: Quinney
+    birthdate: '1995-07-29'
+    photo_urls:
+    - https://assets.nhle.com/mugs/nhl/20192020/VGK/8479748.png
+  references:
+    sport: SPORT-HCK
+  source:
+    url: https://api-web.nhle.com/v1/roster/VGK/20192020
+    captured_on: '2026-12-14'
+    note: 'Every player who appeared for the club in the 2019-20 regular season or
       playoffs: the NHL''s season roster, checked against the club''s regular-season
       and playoff statistics. Traded players are listed by each club they played for.
       Players who never appeared are absent. Sweater numbers are the roster''s single

@@ -1,10 +1,15 @@
 # Past NHL season rosters
 
-This batch gives completed NHL seasons their rosters: every player who appeared for each club, from the NHL web API, one season per directory. The pilot is 2015–16, captured on 2026-12-13. Its Seasons, Campaigns and alignments already came from the championship history batch.
+This batch gives completed NHL seasons their rosters: every player who appeared for each club, from the NHL web API, one season per directory. The pilot is 2015–16 (captured 2026-12-13); 2016–17 through 2020–21 were captured 2026-12-14. Seasons, Campaigns and alignments already came from the championship history batch.
 
 | Season | Clubs | Roster entries | Players | With playoff games | Bound to catalog players | New players |
 | --- | --- | --- | --- | --- | --- | --- |
 | 2015–16 | 30 | 1,067 | 992 | 368 | 253 | 739 |
+| 2016–17 | 30 | 1,053 | 986 | 366 | 868 | 118 |
+| 2017–18 | 31 | 1,067 | 985 | 362 | 892 | 93 |
+| 2018–19 | 31 | 1,099 | 1,003 | 355 | 928 | 75 |
+| 2019–20 | 31 | 1,053 | 979 | 558 | 906 | 73 |
+| 2020–21 | 31 | 1,078 | 1,015 | 361 | 952 | 63 |
 
 ## What a roster means
 
@@ -25,6 +30,13 @@ Players are bound once per season by `build_nhl_rosters.rb --bind`, which writes
 4. **Otherwise a new Player**, `HCK-NHL-PLAYER-{LAST}_{FIRST}`, with name, birthdate and the season's headshot. A new player whose name another player already holds gets `_SOURCE_{NHL ID}`. None in 2015–16.
 
 A same-named catalog player with no NHL ID and no birthdate, or two such players, stops binding until an override decides it. Every bound player gains its `HCK-NHL-PLAYER_{ID}` alias, so later seasons bind by ID.
+
+## Season notes
+
+- **2017–18:** Vegas joins; 31 clubs.
+- **2019–20:** COVID-shortened regular season; playoffs in the bubble. Stats game type `3` still returns playoff appearances (checked in the capture).
+- **2020–21:** Division realignment is already in the Campaigns; the capture reads clubs from those files.
+- If a club abbreviation 404s at the API, check the Campaign's abbreviation rather than hard-coding a substitute.
 
 ## Known gaps
 

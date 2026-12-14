@@ -21,6 +21,46 @@ records:
       NHL's archived club statistics; no contract or exact membership dates are asserted.
       Only the first two source-listed players are selected.
 - type: Player
+  code: HCK-NHL-PLAYER-KAHKONEN_KAAPO
+  aliases:
+  - HCK-NHL-PLAYER_8478039
+  attributes:
+    first_name: Kaapo
+    last_name: Kahkonen
+    birthdate: '1996-08-16'
+    photo_urls:
+    - https://assets.nhle.com/mugs/nhl/20192020/MIN/8478039.png
+  references:
+    sport: SPORT-HCK
+  source:
+    url: https://api-web.nhle.com/v1/roster/MIN/20192020
+    captured_on: '2026-12-14'
+    note: 'Every player who appeared for the club in the 2019-20 regular season or
+      playoffs: the NHL''s season roster, checked against the club''s regular-season
+      and playoff statistics. Traded players are listed by each club they played for.
+      Players who never appeared are absent. Sweater numbers are the roster''s single
+      number per player, not dated periods.'
+- type: Player
+  code: HCK-NHL-PLAYER-KAHUN_DOMINIK
+  aliases:
+  - HCK-NHL-PLAYER_8480946
+  attributes:
+    first_name: Dominik
+    last_name: Kahun
+    birthdate: '1995-07-02'
+    photo_urls:
+    - https://assets.nhle.com/mugs/nhl/20182019/CHI/8480946.png
+  references:
+    sport: SPORT-HCK
+  source:
+    url: https://api-web.nhle.com/v1/roster/CHI/20182019
+    captured_on: '2026-12-14'
+    note: 'Every player who appeared for the club in the 2018-19 regular season or
+      playoffs: the NHL''s season roster, checked against the club''s regular-season
+      and playoff statistics. Traded players are listed by each club they played for.
+      Players who never appeared are absent. Sweater numbers are the roster''s single
+      number per player, not dated periods.'
+- type: Player
   code: HCK-NHL-PLAYER-KAISER_WYATT
   attributes:
     first_name: Wyatt
@@ -38,6 +78,8 @@ records:
       existing catalog; existing rows are not replaced.
 - type: Player
   code: HCK-NHL-PLAYER-KAKKO_KAAPO
+  aliases:
+  - HCK-NHL-PLAYER_8481554
   attributes:
     first_name: Kaapo
     last_name: Kakko
@@ -74,6 +116,8 @@ records:
       number per player, not dated periods.'
 - type: Player
   code: HCK-NHL-PLAYER-KALIYEV_ARTHUR
+  aliases:
+  - HCK-NHL-PLAYER_8481560
   attributes:
     first_name: Arthur
     last_name: Kaliyev
@@ -88,6 +132,46 @@ records:
       NHL's archived club statistics; no contract or exact membership dates are asserted.
       Every source-listed player is selected. Additional definitions supplement the
       existing catalog; existing rows are not replaced.
+- type: Player
+  code: HCK-NHL-PLAYER-KALYNUK_WYATT
+  aliases:
+  - HCK-NHL-PLAYER_8480293
+  attributes:
+    first_name: Wyatt
+    last_name: Kalynuk
+    birthdate: '1997-04-14'
+    photo_urls:
+    - https://assets.nhle.com/mugs/nhl/20202021/CHI/8480293.png
+  references:
+    sport: SPORT-HCK
+  source:
+    url: https://api-web.nhle.com/v1/roster/CHI/20202021
+    captured_on: '2026-12-14'
+    note: 'Every player who appeared for the club in the 2020-21 regular season or
+      playoffs: the NHL''s season roster, checked against the club''s regular-season
+      and playoff statistics. Traded players are listed by each club they played for.
+      Players who never appeared are absent. Sweater numbers are the roster''s single
+      number per player, not dated periods.'
+- type: Player
+  code: HCK-NHL-PLAYER-KAMENEV_VLADISLAV
+  aliases:
+  - HCK-NHL-PLAYER_8477973
+  attributes:
+    first_name: Vladislav
+    last_name: Kamenev
+    birthdate: '1996-08-12'
+    photo_urls:
+    - https://assets.nhle.com/mugs/nhl/20162017/NSH/8477973.png
+  references:
+    sport: SPORT-HCK
+  source:
+    url: https://api-web.nhle.com/v1/roster/NSH/20162017
+    captured_on: '2026-12-14'
+    note: 'Every player who appeared for the club in the 2016-17 regular season or
+      playoffs: the NHL''s season roster, checked against the club''s regular-season
+      and playoff statistics. Traded players are listed by each club they played for.
+      Players who never appeared are absent. Sweater numbers are the roster''s single
+      number per player, not dated periods.'
 - type: Player
   code: HCK-NHL-PLAYER-KAMPFER_STEVEN
   aliases:
@@ -110,6 +194,8 @@ records:
       number per player, not dated periods.'
 - type: Player
   code: HCK-NHL-PLAYER-KAMPF_DAVID
+  aliases:
+  - HCK-NHL-PLAYER_8480144
   attributes:
     first_name: David
     last_name: Kampf
@@ -211,7 +297,29 @@ records:
       Every source-listed player is selected. Additional definitions supplement the
       existing catalog; existing rows are not replaced.
 - type: Player
+  code: HCK-NHL-PLAYER-KAPLA_MICHAEL
+  aliases:
+  - HCK-NHL-PLAYER_8480081
+  attributes:
+    first_name: Michael
+    last_name: Kapla
+    birthdate: '1994-09-19'
+    photo_urls:
+    - https://assets.nhle.com/mugs/nhl/20162017/NJD/8480081.png
+  references:
+    sport: SPORT-HCK
+  source:
+    url: https://api-web.nhle.com/v1/roster/NJD/20162017
+    captured_on: '2026-12-14'
+    note: 'Every player who appeared for the club in the 2016-17 regular season or
+      playoffs: the NHL''s season roster, checked against the club''s regular-season
+      and playoff statistics. Traded players are listed by each club they played for.
+      Players who never appeared are absent. Sweater numbers are the roster''s single
+      number per player, not dated periods.'
+- type: Player
   code: HCK-NHL-PLAYER-KAPRIZOV_KIRILL
+  aliases:
+  - HCK-NHL-PLAYER_8478864
   attributes:
     first_name: Kirill
     last_name: Kaprizov
@@ -335,6 +443,46 @@ records:
       Players who never appeared are absent. Sweater numbers are the roster''s single
       number per player, not dated periods.'
 - type: Player
+  code: HCK-NHL-PLAYER-KASE_DAVID
+  aliases:
+  - HCK-NHL-PLAYER_8478436
+  attributes:
+    first_name: David
+    last_name: Kase
+    birthdate: '1997-01-28'
+    photo_urls:
+    - https://assets.nhle.com/mugs/nhl/20192020/PHI/8478436.png
+  references:
+    sport: SPORT-HCK
+  source:
+    url: https://api-web.nhle.com/v1/roster/PHI/20192020
+    captured_on: '2026-12-14'
+    note: 'Every player who appeared for the club in the 2019-20 regular season or
+      playoffs: the NHL''s season roster, checked against the club''s regular-season
+      and playoff statistics. Traded players are listed by each club they played for.
+      Players who never appeared are absent. Sweater numbers are the roster''s single
+      number per player, not dated periods.'
+- type: Player
+  code: HCK-NHL-PLAYER-KASE_ONDREJ
+  aliases:
+  - HCK-NHL-PLAYER_8478131
+  attributes:
+    first_name: Ondrej
+    last_name: Kase
+    birthdate: '1995-11-08'
+    photo_urls:
+    - https://assets.nhle.com/mugs/nhl/20162017/ANA/8478131.png
+  references:
+    sport: SPORT-HCK
+  source:
+    url: https://api-web.nhle.com/v1/roster/ANA/20162017
+    captured_on: '2026-12-14'
+    note: 'Every player who appeared for the club in the 2016-17 regular season or
+      playoffs: the NHL''s season roster, checked against the club''s regular-season
+      and playoff statistics. Traded players are listed by each club they played for.
+      Players who never appeared are absent. Sweater numbers are the roster''s single
+      number per player, not dated periods.'
+- type: Player
   code: HCK-NHL-PLAYER-KASKIMAKI_ALEKSANTERI
   attributes:
     first_name: Aleksanteri
@@ -349,6 +497,26 @@ records:
     note: All skaters and goalies with 2025_2026 regular-season appearances in the
       NHL's archived club statistics; no contract or exact membership dates are asserted.
       Every source-listed player is selected.
+- type: Player
+  code: HCK-NHL-PLAYER-KASKISUO_KASIMIR
+  aliases:
+  - HCK-NHL-PLAYER_8479288
+  attributes:
+    first_name: Kasimir
+    last_name: Kaskisuo
+    birthdate: '1993-10-02'
+    photo_urls:
+    - https://assets.nhle.com/mugs/nhl/20192020/TOR/8479288.png
+  references:
+    sport: SPORT-HCK
+  source:
+    url: https://api-web.nhle.com/v1/roster/TOR/20192020
+    captured_on: '2026-12-14'
+    note: 'Every player who appeared for the club in the 2019-20 regular season or
+      playoffs: the NHL''s season roster, checked against the club''s regular-season
+      and playoff statistics. Traded players are listed by each club they played for.
+      Players who never appeared are absent. Sweater numbers are the roster''s single
+      number per player, not dated periods.'
 - type: Player
   code: HCK-NHL-PLAYER-KASPER_MARCO
   attributes:
@@ -418,6 +586,46 @@ records:
       Every source-listed player is selected. Additional definitions supplement the
       existing catalog; existing rows are not replaced.
 - type: Player
+  code: HCK-NHL-PLAYER-KAUT_MARTIN
+  aliases:
+  - HCK-NHL-PLAYER_8480822
+  attributes:
+    first_name: Martin
+    last_name: Kaut
+    birthdate: '1999-10-02'
+    photo_urls:
+    - https://assets.nhle.com/mugs/nhl/20192020/COL/8480822.png
+  references:
+    sport: SPORT-HCK
+  source:
+    url: https://api-web.nhle.com/v1/roster/COL/20192020
+    captured_on: '2026-12-14'
+    note: 'Every player who appeared for the club in the 2019-20 regular season or
+      playoffs: the NHL''s season roster, checked against the club''s regular-season
+      and playoff statistics. Traded players are listed by each club they played for.
+      Players who never appeared are absent. Sweater numbers are the roster''s single
+      number per player, not dated periods.'
+- type: Player
+  code: HCK-NHL-PLAYER-KEANE_JOEY
+  aliases:
+  - HCK-NHL-PLAYER_8480466
+  attributes:
+    first_name: Joey
+    last_name: Keane
+    birthdate: '1999-07-02'
+    photo_urls:
+    - https://assets.nhle.com/mugs/nhl/20202021/CAR/8480466.png
+  references:
+    sport: SPORT-HCK
+  source:
+    url: https://api-web.nhle.com/v1/roster/CAR/20202021
+    captured_on: '2026-12-14'
+    note: 'Every player who appeared for the club in the 2020-21 regular season or
+      playoffs: the NHL''s season roster, checked against the club''s regular-season
+      and playoff statistics. Traded players are listed by each club they played for.
+      Players who never appeared are absent. Sweater numbers are the roster''s single
+      number per player, not dated periods.'
+- type: Player
   code: HCK-NHL-PLAYER-KEARNS_BRACKEN
   aliases:
   - HCK-NHL-PLAYER_8471996
@@ -433,6 +641,26 @@ records:
     url: https://api-web.nhle.com/v1/roster/NYI/20152016
     captured_on: '2026-12-13'
     note: 'Every player who appeared for the club in the 2015-16 regular season or
+      playoffs: the NHL''s season roster, checked against the club''s regular-season
+      and playoff statistics. Traded players are listed by each club they played for.
+      Players who never appeared are absent. Sweater numbers are the roster''s single
+      number per player, not dated periods.'
+- type: Player
+  code: HCK-NHL-PLAYER-KEEPER_BRADY
+  aliases:
+  - HCK-NHL-PLAYER_8481442
+  attributes:
+    first_name: Brady
+    last_name: Keeper
+    birthdate: '1996-06-05'
+    photo_urls:
+    - https://assets.nhle.com/mugs/nhl/20182019/FLA/8481442.png
+  references:
+    sport: SPORT-HCK
+  source:
+    url: https://api-web.nhle.com/v1/roster/FLA/20182019
+    captured_on: '2026-12-14'
+    note: 'Every player who appeared for the club in the 2018-19 regular season or
       playoffs: the NHL''s season roster, checked against the club''s regular-season
       and playoff statistics. Traded players are listed by each club they played for.
       Players who never appeared are absent. Sweater numbers are the roster''s single
@@ -459,6 +687,8 @@ records:
       number per player, not dated periods.'
 - type: Player
   code: HCK-NHL-PLAYER-KELLER_CLAYTON
+  aliases:
+  - HCK-NHL-PLAYER_8479343
   attributes:
     first_name: Clayton
     last_name: Keller
@@ -473,6 +703,26 @@ records:
       NHL's archived club statistics; no contract or exact membership dates are asserted.
       Every source-listed player is selected. Additional definitions supplement the
       existing catalog; existing rows are not replaced.
+- type: Player
+  code: HCK-NHL-PLAYER-KELLMAN_JOEL
+  aliases:
+  - HCK-NHL-PLAYER_8481516
+  attributes:
+    first_name: Joel
+    last_name: Kellman
+    birthdate: '1994-05-25'
+    photo_urls:
+    - https://assets.nhle.com/mugs/nhl/20192020/SJS/8481516.png
+  references:
+    sport: SPORT-HCK
+  source:
+    url: https://api-web.nhle.com/v1/roster/SJS/20192020
+    captured_on: '2026-12-14'
+    note: 'Every player who appeared for the club in the 2019-20 regular season or
+      playoffs: the NHL''s season roster, checked against the club''s regular-season
+      and playoff statistics. Traded players are listed by each club they played for.
+      Players who never appeared are absent. Sweater numbers are the roster''s single
+      number per player, not dated periods.'
 - type: Player
   code: HCK-NHL-PLAYER-KELLY_CHRIS
   aliases:
@@ -495,6 +745,8 @@ records:
       number per player, not dated periods.'
 - type: Player
   code: HCK-NHL-PLAYER-KELLY_PARKER
+  aliases:
+  - HCK-NHL-PLAYER_8480448
   attributes:
     first_name: Parker
     last_name: Kelly
@@ -527,6 +779,8 @@ records:
       existing catalog; existing rows are not replaced.
 - type: Player
   code: HCK-NHL-PLAYER-KEMPE_ADRIAN
+  aliases:
+  - HCK-NHL-PLAYER_8477960
   attributes:
     first_name: Adrian
     last_name: Kempe
@@ -541,6 +795,46 @@ records:
       NHL's archived club statistics; no contract or exact membership dates are asserted.
       Every source-listed player is selected. Additional definitions supplement the
       existing catalog; existing rows are not replaced.
+- type: Player
+  code: HCK-NHL-PLAYER-KEMPE_MARIO
+  aliases:
+  - HCK-NHL-PLAYER_8474131
+  attributes:
+    first_name: Mario
+    last_name: Kempe
+    birthdate: '1988-09-19'
+    photo_urls:
+    - https://assets.nhle.com/mugs/nhl/20172018/ARI/8474131.png
+  references:
+    sport: SPORT-HCK
+  source:
+    url: https://api-web.nhle.com/v1/roster/ARI/20172018
+    captured_on: '2026-12-14'
+    note: 'Every player who appeared for the club in the 2017-18 regular season or
+      playoffs: the NHL''s season roster, checked against the club''s regular-season
+      and playoff statistics. Traded players are listed by each club they played for.
+      Players who never appeared are absent. Sweater numbers are the roster''s single
+      number per player, not dated periods.'
+- type: Player
+  code: HCK-NHL-PLAYER-KEMPNY_MICHAL
+  aliases:
+  - HCK-NHL-PLAYER_8479482
+  attributes:
+    first_name: Michal
+    last_name: Kempny
+    birthdate: '1990-09-08'
+    photo_urls:
+    - https://assets.nhle.com/mugs/nhl/20162017/CHI/8479482.png
+  references:
+    sport: SPORT-HCK
+  source:
+    url: https://api-web.nhle.com/v1/roster/CHI/20162017
+    captured_on: '2026-12-14'
+    note: 'Every player who appeared for the club in the 2016-17 regular season or
+      playoffs: the NHL''s season roster, checked against the club''s regular-season
+      and playoff statistics. Traded players are listed by each club they played for.
+      Players who never appeared are absent. Sweater numbers are the roster''s single
+      number per player, not dated periods.'
 - type: Player
   code: HCK-NHL-PLAYER-KEMPPAINEN_JOONAS
   aliases:
@@ -622,7 +916,29 @@ records:
       Players who never appeared are absent. Sweater numbers are the roster''s single
       number per player, not dated periods.'
 - type: Player
+  code: HCK-NHL-PLAYER-KERDILES_NICOLAS
+  aliases:
+  - HCK-NHL-PLAYER_8476866
+  attributes:
+    first_name: Nicolas
+    last_name: Kerdiles
+    birthdate: '1994-01-11'
+    photo_urls:
+    - https://assets.nhle.com/mugs/nhl/20162017/ANA/8476866.png
+  references:
+    sport: SPORT-HCK
+  source:
+    url: https://api-web.nhle.com/v1/roster/ANA/20162017
+    captured_on: '2026-12-14'
+    note: 'Every player who appeared for the club in the 2016-17 regular season or
+      playoffs: the NHL''s season roster, checked against the club''s regular-season
+      and playoff statistics. Traded players are listed by each club they played for.
+      Players who never appeared are absent. Sweater numbers are the roster''s single
+      number per player, not dated periods.'
+- type: Player
   code: HCK-NHL-PLAYER-KERFOOT_ALEXANDER
+  aliases:
+  - HCK-NHL-PLAYER_8477021
   attributes:
     first_name: Alexander
     last_name: Kerfoot
@@ -822,6 +1138,8 @@ records:
       existing catalog; existing rows are not replaced.
 - type: Player
   code: HCK-NHL-PLAYER-KIERSTED_MATT
+  aliases:
+  - HCK-NHL-PLAYER_8482641
   attributes:
     first_name: Matt
     last_name: Kiersted
@@ -946,7 +1264,29 @@ records:
       Every source-listed player is selected. Additional definitions supplement the
       existing catalog; existing rows are not replaced.
 - type: Player
+  code: HCK-NHL-PLAYER-KISELEVICH_BOGDAN
+  aliases:
+  - HCK-NHL-PLAYER_8480955
+  attributes:
+    first_name: Bogdan
+    last_name: Kiselevich
+    birthdate: '1990-02-14'
+    photo_urls:
+    - https://assets.nhle.com/mugs/nhl/20182019/FLA/8480955.png
+  references:
+    sport: SPORT-HCK
+  source:
+    url: https://api-web.nhle.com/v1/roster/FLA/20182019
+    captured_on: '2026-12-14'
+    note: 'Every player who appeared for the club in the 2018-19 regular season or
+      playoffs: the NHL''s season roster, checked against the club''s regular-season
+      and playoff statistics. Traded players are listed by each club they played for.
+      Players who never appeared are absent. Sweater numbers are the roster''s single
+      number per player, not dated periods.'
+- type: Player
   code: HCK-NHL-PLAYER-KIVIRANTA_JOEL
+  aliases:
+  - HCK-NHL-PLAYER_8481641
   attributes:
     first_name: Joel
     last_name: Kiviranta
@@ -961,6 +1301,26 @@ records:
       NHL's archived club statistics; no contract or exact membership dates are asserted.
       Every source-listed player is selected. Additional definitions supplement the
       existing catalog; existing rows are not replaced.
+- type: Player
+  code: HCK-NHL-PLAYER-KIVLENIEKS_MATISS
+  aliases:
+  - HCK-NHL-PLAYER_8480162
+  attributes:
+    first_name: Matiss
+    last_name: Kivlenieks
+    birthdate: '1996-08-26'
+    photo_urls:
+    - https://assets.nhle.com/mugs/nhl/20192020/CBJ/8480162.png
+  references:
+    sport: SPORT-HCK
+  source:
+    url: https://api-web.nhle.com/v1/roster/CBJ/20192020
+    captured_on: '2026-12-14'
+    note: 'Every player who appeared for the club in the 2019-20 regular season or
+      playoffs: the NHL''s season roster, checked against the club''s regular-season
+      and playoff statistics. Traded players are listed by each club they played for.
+      Players who never appeared are absent. Sweater numbers are the roster''s single
+      number per player, not dated periods.'
 - type: Player
   code: HCK-NHL-PLAYER-KLAPKA_ADAM
   attributes:
@@ -1051,6 +1411,26 @@ records:
       Every source-listed player is selected. Additional definitions supplement the
       existing catalog; existing rows are not replaced.
 - type: Player
+  code: HCK-NHL-PLAYER-KLIMCHUK_MORGAN
+  aliases:
+  - HCK-NHL-PLAYER_8477449
+  attributes:
+    first_name: Morgan
+    last_name: Klimchuk
+    birthdate: '1995-03-02'
+    photo_urls:
+    - https://assets.nhle.com/mugs/nhl/20172018/CGY/8477449.png
+  references:
+    sport: SPORT-HCK
+  source:
+    url: https://api-web.nhle.com/v1/roster/CGY/20172018
+    captured_on: '2026-12-14'
+    note: 'Every player who appeared for the club in the 2017-18 regular season or
+      playoffs: the NHL''s season roster, checked against the club''s regular-season
+      and playoff statistics. Traded players are listed by each club they played for.
+      Players who never appeared are absent. Sweater numbers are the roster''s single
+      number per player, not dated periods.'
+- type: Player
   code: HCK-NHL-PLAYER-KLINGBERG_JOHN
   aliases:
   - HCK-NHL-PLAYER_8475906
@@ -1084,6 +1464,26 @@ records:
     url: https://api-web.nhle.com/v1/roster/EDM/20152016
     captured_on: '2026-12-13'
     note: 'Every player who appeared for the club in the 2015-16 regular season or
+      playoffs: the NHL''s season roster, checked against the club''s regular-season
+      and playoff statistics. Traded players are listed by each club they played for.
+      Players who never appeared are absent. Sweater numbers are the roster''s single
+      number per player, not dated periods.'
+- type: Player
+  code: HCK-NHL-PLAYER-KLOOS_JUSTIN
+  aliases:
+  - HCK-NHL-PLAYER_8480082
+  attributes:
+    first_name: Justin
+    last_name: Kloos
+    birthdate: '1993-11-30'
+    photo_urls:
+    - https://assets.nhle.com/mugs/nhl/20172018/MIN/8480082.png
+  references:
+    sport: SPORT-HCK
+  source:
+    url: https://api-web.nhle.com/v1/roster/MIN/20172018
+    captured_on: '2026-12-14'
+    note: 'Every player who appeared for the club in the 2017-18 regular season or
       playoffs: the NHL''s season roster, checked against the club''s regular-season
       and playoff statistics. Traded players are listed by each club they played for.
       Players who never appeared are absent. Sweater numbers are the roster''s single
@@ -1126,6 +1526,8 @@ records:
       number per player, not dated periods.'
 - type: Player
   code: HCK-NHL-PLAYER-KNIGHT_SPENCER
+  aliases:
+  - HCK-NHL-PLAYER_8481519
   attributes:
     first_name: Spencer
     last_name: Knight
@@ -1157,6 +1559,26 @@ records:
     captured_on: '2026-10-26'
     note: Complete official season roster listing captured on 2026-10-26; not an appearance
       union.
+- type: Player
+  code: HCK-NHL-PLAYER-KNYZHOV_NIKOLAI
+  aliases:
+  - HCK-NHL-PLAYER_8481812
+  attributes:
+    first_name: Nikolai
+    last_name: Knyzhov
+    birthdate: '1998-03-20'
+    photo_urls:
+    - https://assets.nhle.com/mugs/nhl/20192020/SJS/8481812.png
+  references:
+    sport: SPORT-HCK
+  source:
+    url: https://api-web.nhle.com/v1/roster/SJS/20192020
+    captured_on: '2026-12-14'
+    note: 'Every player who appeared for the club in the 2019-20 regular season or
+      playoffs: the NHL''s season roster, checked against the club''s regular-season
+      and playoff statistics. Traded players are listed by each club they played for.
+      Players who never appeared are absent. Sweater numbers are the roster''s single
+      number per player, not dated periods.'
 - type: Player
   code: HCK-NHL-PLAYER-KOCHETKOV_PYOTR
   attributes:
@@ -1209,6 +1631,26 @@ records:
       NHL's archived club statistics; no contract or exact membership dates are asserted.
       Every source-listed player is selected. Additional definitions supplement the
       existing catalog; existing rows are not replaced.
+- type: Player
+  code: HCK-NHL-PLAYER-KOIVULA_OTTO
+  aliases:
+  - HCK-NHL-PLAYER_8479526
+  attributes:
+    first_name: Otto
+    last_name: Koivula
+    birthdate: '1998-09-01'
+    photo_urls:
+    - https://assets.nhle.com/mugs/nhl/20192020/NYI/8479526.png
+  references:
+    sport: SPORT-HCK
+  source:
+    url: https://api-web.nhle.com/v1/roster/NYI/20192020
+    captured_on: '2026-12-14'
+    note: 'Every player who appeared for the club in the 2019-20 regular season or
+      playoffs: the NHL''s season roster, checked against the club''s regular-season
+      and playoff statistics. Traded players are listed by each club they played for.
+      Players who never appeared are absent. Sweater numbers are the roster''s single
+      number per player, not dated periods.'
 - type: Player
   code: HCK-NHL-PLAYER-KOIVUNEN_VILLE
   attributes:
@@ -1263,6 +1705,8 @@ records:
       existing catalog; existing rows are not replaced.
 - type: Player
   code: HCK-NHL-PLAYER-KOLESAR_KEEGAN
+  aliases:
+  - HCK-NHL-PLAYER_8478434
   attributes:
     first_name: Keegan
     last_name: Kolesar
@@ -1331,6 +1775,8 @@ records:
       number per player, not dated periods.'
 - type: Player
   code: HCK-NHL-PLAYER-KONECNY_TRAVIS
+  aliases:
+  - HCK-NHL-PLAYER_8478439
   attributes:
     first_name: Travis
     last_name: Konecny
@@ -1411,6 +1857,26 @@ records:
       Every source-listed player is selected. Additional definitions supplement the
       existing catalog; existing rows are not replaced.
 - type: Player
+  code: HCK-NHL-PLAYER-KORENAR_JOSEF
+  aliases:
+  - HCK-NHL-PLAYER_8480373
+  attributes:
+    first_name: Josef
+    last_name: Korenar
+    birthdate: '1998-01-31'
+    photo_urls:
+    - https://assets.nhle.com/mugs/nhl/20202021/SJS/8480373.png
+  references:
+    sport: SPORT-HCK
+  source:
+    url: https://api-web.nhle.com/v1/roster/SJS/20202021
+    captured_on: '2026-12-14'
+    note: 'Every player who appeared for the club in the 2020-21 regular season or
+      playoffs: the NHL''s season roster, checked against the club''s regular-season
+      and playoff statistics. Traded players are listed by each club they played for.
+      Players who never appeared are absent. Sweater numbers are the roster''s single
+      number per player, not dated periods.'
+- type: Player
   code: HCK-NHL-PLAYER-KORPIKOSKI_LAURI
   aliases:
   - HCK-NHL-PLAYER_8471232
@@ -1449,6 +1915,46 @@ records:
       Every source-listed player is selected. Additional definitions supplement the
       existing catalog; existing rows are not replaced.
 - type: Player
+  code: HCK-NHL-PLAYER-KORSHKOV_EGOR
+  aliases:
+  - HCK-NHL-PLAYER_8479510
+  attributes:
+    first_name: Egor
+    last_name: Korshkov
+    birthdate: '1996-07-10'
+    photo_urls:
+    - https://assets.nhle.com/mugs/nhl/20192020/TOR/8479510.png
+  references:
+    sport: SPORT-HCK
+  source:
+    url: https://api-web.nhle.com/v1/roster/TOR/20192020
+    captured_on: '2026-12-14'
+    note: 'Every player who appeared for the club in the 2019-20 regular season or
+      playoffs: the NHL''s season roster, checked against the club''s regular-season
+      and playoff statistics. Traded players are listed by each club they played for.
+      Players who never appeared are absent. Sweater numbers are the roster''s single
+      number per player, not dated periods.'
+- type: Player
+  code: HCK-NHL-PLAYER-KOSKINEN_MIKKO
+  aliases:
+  - HCK-NHL-PLAYER_8475156
+  attributes:
+    first_name: Mikko
+    last_name: Koskinen
+    birthdate: '1988-07-18'
+    photo_urls:
+    - https://assets.nhle.com/mugs/nhl/20182019/EDM/8475156.png
+  references:
+    sport: SPORT-HCK
+  source:
+    url: https://api-web.nhle.com/v1/roster/EDM/20182019
+    captured_on: '2026-12-14'
+    note: 'Every player who appeared for the club in the 2018-19 regular season or
+      playoffs: the NHL''s season roster, checked against the club''s regular-season
+      and playoff statistics. Traded players are listed by each club they played for.
+      Players who never appeared are absent. Sweater numbers are the roster''s single
+      number per player, not dated periods.'
+- type: Player
   code: HCK-NHL-PLAYER-KOSMACHUK_SCOTT
   aliases:
   - HCK-NHL-PLAYER_8476910
@@ -1464,6 +1970,46 @@ records:
     url: https://api-web.nhle.com/v1/roster/WPG/20152016
     captured_on: '2026-12-13'
     note: 'Every player who appeared for the club in the 2015-16 regular season or
+      playoffs: the NHL''s season roster, checked against the club''s regular-season
+      and playoff statistics. Traded players are listed by each club they played for.
+      Players who never appeared are absent. Sweater numbers are the roster''s single
+      number per player, not dated periods.'
+- type: Player
+  code: HCK-NHL-PLAYER-KOSSILA_KALLE
+  aliases:
+  - HCK-NHL-PLAYER_8479290
+  attributes:
+    first_name: Kalle
+    last_name: Kossila
+    birthdate: '1993-04-14'
+    photo_urls:
+    - https://assets.nhle.com/mugs/nhl/20162017/ANA/8479290.png
+  references:
+    sport: SPORT-HCK
+  source:
+    url: https://api-web.nhle.com/v1/roster/ANA/20162017
+    captured_on: '2026-12-14'
+    note: 'Every player who appeared for the club in the 2016-17 regular season or
+      playoffs: the NHL''s season roster, checked against the club''s regular-season
+      and playoff statistics. Traded players are listed by each club they played for.
+      Players who never appeared are absent. Sweater numbers are the roster''s single
+      number per player, not dated periods.'
+- type: Player
+  code: HCK-NHL-PLAYER-KOSTIN_KLIM
+  aliases:
+  - HCK-NHL-PLAYER_8480011
+  attributes:
+    first_name: Klim
+    last_name: Kostin
+    birthdate: '1999-05-05'
+    photo_urls:
+    - https://assets.nhle.com/mugs/nhl/20192020/STL/8480011.png
+  references:
+    sport: SPORT-HCK
+  source:
+    url: https://api-web.nhle.com/v1/roster/STL/20192020
+    captured_on: '2026-12-14'
+    note: 'Every player who appeared for the club in the 2019-20 regular season or
       playoffs: the NHL''s season roster, checked against the club''s regular-season
       and playoff statistics. Traded players are listed by each club they played for.
       Players who never appeared are absent. Sweater numbers are the roster''s single
@@ -1490,6 +2036,8 @@ records:
       number per player, not dated periods.'
 - type: Player
   code: HCK-NHL-PLAYER-KOTKANIEMI_JESPERI
+  aliases:
+  - HCK-NHL-PLAYER_8480829
   attributes:
     first_name: Jesperi
     last_name: Kotkaniemi
@@ -1521,6 +2069,26 @@ records:
       Every source-listed player is selected. Additional definitions supplement the
       existing catalog; existing rows are not replaced.
 - type: Player
+  code: HCK-NHL-PLAYER-KOVALCHUK_ILYA
+  aliases:
+  - HCK-NHL-PLAYER_8469454
+  attributes:
+    first_name: Ilya
+    last_name: Kovalchuk
+    birthdate: '1983-04-15'
+    photo_urls:
+    - https://assets.nhle.com/mugs/nhl/20182019/LAK/8469454.png
+  references:
+    sport: SPORT-HCK
+  source:
+    url: https://api-web.nhle.com/v1/roster/LAK/20182019
+    captured_on: '2026-12-14'
+    note: 'Every player who appeared for the club in the 2018-19 regular season or
+      playoffs: the NHL''s season roster, checked against the club''s regular-season
+      and playoff statistics. Traded players are listed by each club they played for.
+      Players who never appeared are absent. Sweater numbers are the roster''s single
+      number per player, not dated periods.'
+- type: Player
   code: HCK-NHL-PLAYER-KOZAK_TYSON
   attributes:
     first_name: Tyson
@@ -1537,7 +2105,29 @@ records:
       Every source-listed player is selected. Additional definitions supplement the
       existing catalog; existing rows are not replaced.
 - type: Player
+  code: HCK-NHL-PLAYER-KRAVTSOV_VITALI
+  aliases:
+  - HCK-NHL-PLAYER_8480833
+  attributes:
+    first_name: Vitali
+    last_name: Kravtsov
+    birthdate: '1999-12-23'
+    photo_urls:
+    - https://assets.nhle.com/mugs/nhl/20202021/NYR/8480833.png
+  references:
+    sport: SPORT-HCK
+  source:
+    url: https://api-web.nhle.com/v1/roster/NYR/20202021
+    captured_on: '2026-12-14'
+    note: 'Every player who appeared for the club in the 2020-21 regular season or
+      playoffs: the NHL''s season roster, checked against the club''s regular-season
+      and playoff statistics. Traded players are listed by each club they played for.
+      Players who never appeared are absent. Sweater numbers are the roster''s single
+      number per player, not dated periods.'
+- type: Player
   code: HCK-NHL-PLAYER-KREBS_PEYTON
+  aliases:
+  - HCK-NHL-PLAYER_8481522
   attributes:
     first_name: Peyton
     last_name: Krebs
@@ -1651,6 +2241,26 @@ records:
       Players who never appeared are absent. Sweater numbers are the roster''s single
       number per player, not dated periods.'
 - type: Player
+  code: HCK-NHL-PLAYER-KUBALIK_DOMINIK
+  aliases:
+  - HCK-NHL-PLAYER_8477330
+  attributes:
+    first_name: Dominik
+    last_name: Kubalik
+    birthdate: '1995-08-21'
+    photo_urls:
+    - https://assets.nhle.com/mugs/nhl/20192020/CHI/8477330.png
+  references:
+    sport: SPORT-HCK
+  source:
+    url: https://api-web.nhle.com/v1/roster/CHI/20192020
+    captured_on: '2026-12-14'
+    note: 'Every player who appeared for the club in the 2019-20 regular season or
+      playoffs: the NHL''s season roster, checked against the club''s regular-season
+      and playoff statistics. Traded players are listed by each club they played for.
+      Players who never appeared are absent. Sweater numbers are the roster''s single
+      number per player, not dated periods.'
+- type: Player
   code: HCK-NHL-PLAYER-KUCHEROV_NIKITA
   aliases:
   - HCK-NHL-PLAYER_8476453
@@ -1702,6 +2312,46 @@ records:
       NHL's archived club statistics; no contract or exact membership dates are asserted.
       Every source-listed player is selected. Additional definitions supplement the
       existing catalog; existing rows are not replaced.
+- type: Player
+  code: HCK-NHL-PLAYER-KUFFNER_RYAN
+  aliases:
+  - HCK-NHL-PLAYER_8481426
+  attributes:
+    first_name: Ryan
+    last_name: Kuffner
+    birthdate: '1996-06-12'
+    photo_urls:
+    - https://assets.nhle.com/mugs/nhl/20182019/DET/8481426.png
+  references:
+    sport: SPORT-HCK
+  source:
+    url: https://api-web.nhle.com/v1/roster/DET/20182019
+    captured_on: '2026-12-14'
+    note: 'Every player who appeared for the club in the 2018-19 regular season or
+      playoffs: the NHL''s season roster, checked against the club''s regular-season
+      and playoff statistics. Traded players are listed by each club they played for.
+      Players who never appeared are absent. Sweater numbers are the roster''s single
+      number per player, not dated periods.'
+- type: Player
+  code: HCK-NHL-PLAYER-KUHLMAN_KARSON
+  aliases:
+  - HCK-NHL-PLAYER_8480901
+  attributes:
+    first_name: Karson
+    last_name: Kuhlman
+    birthdate: '1995-09-26'
+    photo_urls:
+    - https://assets.nhle.com/mugs/nhl/20182019/BOS/8480901.png
+  references:
+    sport: SPORT-HCK
+  source:
+    url: https://api-web.nhle.com/v1/roster/BOS/20182019
+    captured_on: '2026-12-14'
+    note: 'Every player who appeared for the club in the 2018-19 regular season or
+      playoffs: the NHL''s season roster, checked against the club''s regular-season
+      and playoff statistics. Traded players are listed by each club they played for.
+      Players who never appeared are absent. Sweater numbers are the roster''s single
+      number per player, not dated periods.'
 - type: Player
   code: HCK-NHL-PLAYER-KUHNHACKL_TOM
   aliases:
@@ -1816,6 +2466,8 @@ records:
       existing catalog; existing rows are not replaced.
 - type: Player
   code: HCK-NHL-PLAYER-KUNIN_LUKE
+  aliases:
+  - HCK-NHL-PLAYER_8479316
   attributes:
     first_name: Luke
     last_name: Kunin
@@ -1867,7 +2519,49 @@ records:
       Every source-listed player is selected. Additional definitions supplement the
       existing catalog; existing rows are not replaced.
 - type: Player
+  code: HCK-NHL-PLAYER-KUOKKANEN_JANNE
+  aliases:
+  - HCK-NHL-PLAYER_8479511
+  attributes:
+    first_name: Janne
+    last_name: Kuokkanen
+    birthdate: '1998-05-25'
+    photo_urls:
+    - https://assets.nhle.com/mugs/nhl/20172018/CAR/8479511.png
+  references:
+    sport: SPORT-HCK
+  source:
+    url: https://api-web.nhle.com/v1/roster/CAR/20172018
+    captured_on: '2026-12-14'
+    note: 'Every player who appeared for the club in the 2017-18 regular season or
+      playoffs: the NHL''s season roster, checked against the club''s regular-season
+      and playoff statistics. Traded players are listed by each club they played for.
+      Players who never appeared are absent. Sweater numbers are the roster''s single
+      number per player, not dated periods.'
+- type: Player
+  code: HCK-NHL-PLAYER-KUPARI_RASMUS
+  aliases:
+  - HCK-NHL-PLAYER_8480845
+  attributes:
+    first_name: Rasmus
+    last_name: Kupari
+    birthdate: '2000-03-15'
+    photo_urls:
+    - https://assets.nhle.com/mugs/nhl/20202021/LAK/8480845.png
+  references:
+    sport: SPORT-HCK
+  source:
+    url: https://api-web.nhle.com/v1/roster/LAK/20202021
+    captured_on: '2026-12-14'
+    note: 'Every player who appeared for the club in the 2020-21 regular season or
+      playoffs: the NHL''s season roster, checked against the club''s regular-season
+      and playoff statistics. Traded players are listed by each club they played for.
+      Players who never appeared are absent. Sweater numbers are the roster''s single
+      number per player, not dated periods.'
+- type: Player
   code: HCK-NHL-PLAYER-KURALY_SEAN
+  aliases:
+  - HCK-NHL-PLAYER_8476374
   attributes:
     first_name: Sean
     last_name: Kuraly
@@ -1883,6 +2577,8 @@ records:
       Only the first two source-listed players are selected.
 - type: Player
   code: HCK-NHL-PLAYER-KURASHEV_PHILIPP
+  aliases:
+  - HCK-NHL-PLAYER_8480798
   attributes:
     first_name: Philipp
     last_name: Kurashev
@@ -1971,6 +2667,8 @@ records:
       number per player, not dated periods.'
 - type: Player
   code: HCK-NHL-PLAYER-KYROU_JORDAN
+  aliases:
+  - HCK-NHL-PLAYER_8479385
   attributes:
     first_name: Jordan
     last_name: Kyrou

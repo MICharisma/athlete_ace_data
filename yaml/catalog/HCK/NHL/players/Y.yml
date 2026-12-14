@@ -36,6 +36,26 @@ records:
       Every source-listed player is selected. Additional definitions supplement the
       existing catalog; existing rows are not replaced.
 - type: Player
+  code: HCK-NHL-PLAYER-YAKOVLEV_EGOR
+  aliases:
+  - HCK-NHL-PLAYER_8480948
+  attributes:
+    first_name: Egor
+    last_name: Yakovlev
+    birthdate: '1991-09-17'
+    photo_urls:
+    - https://assets.nhle.com/mugs/nhl/20182019/NJD/8480948.png
+  references:
+    sport: SPORT-HCK
+  source:
+    url: https://api-web.nhle.com/v1/roster/NJD/20182019
+    captured_on: '2026-12-14'
+    note: 'Every player who appeared for the club in the 2018-19 regular season or
+      playoffs: the NHL''s season roster, checked against the club''s regular-season
+      and playoff statistics. Traded players are listed by each club they played for.
+      Players who never appeared are absent. Sweater numbers are the roster''s single
+      number per player, not dated periods.'
+- type: Player
   code: HCK-NHL-PLAYER-YAKUPOV_NAIL
   aliases:
   - HCK-NHL-PLAYER_8476855
@@ -57,6 +77,8 @@ records:
       number per player, not dated periods.'
 - type: Player
   code: HCK-NHL-PLAYER-YAMAMOTO_KAILER
+  aliases:
+  - HCK-NHL-PLAYER_8479977
   attributes:
     first_name: Kailer
     last_name: Yamamoto
@@ -92,7 +114,49 @@ records:
       Players who never appeared are absent. Sweater numbers are the roster''s single
       number per player, not dated periods.'
 - type: Player
+  code: HCK-NHL-PLAYER-YELESIN_ALEXANDER
+  aliases:
+  - HCK-NHL-PLAYER_8481630
+  attributes:
+    first_name: Alexander
+    last_name: Yelesin
+    birthdate: '1996-02-07'
+    photo_urls:
+    - https://assets.nhle.com/mugs/nhl/20192020/CGY/8481630.png
+  references:
+    sport: SPORT-HCK
+  source:
+    url: https://api-web.nhle.com/v1/roster/CGY/20192020
+    captured_on: '2026-12-14'
+    note: 'Every player who appeared for the club in the 2019-20 regular season or
+      playoffs: the NHL''s season roster, checked against the club''s regular-season
+      and playoff statistics. Traded players are listed by each club they played for.
+      Players who never appeared are absent. Sweater numbers are the roster''s single
+      number per player, not dated periods.'
+- type: Player
+  code: HCK-NHL-PLAYER-YLONEN_JESSE
+  aliases:
+  - HCK-NHL-PLAYER_8481058
+  attributes:
+    first_name: Jesse
+    last_name: Ylonen
+    birthdate: '1999-10-03'
+    photo_urls:
+    - https://assets.nhle.com/mugs/nhl/20202021/MTL/8481058.png
+  references:
+    sport: SPORT-HCK
+  source:
+    url: https://api-web.nhle.com/v1/roster/MTL/20202021
+    captured_on: '2026-12-14'
+    note: 'Every player who appeared for the club in the 2020-21 regular season or
+      playoffs: the NHL''s season roster, checked against the club''s regular-season
+      and playoff statistics. Traded players are listed by each club they played for.
+      Players who never appeared are absent. Sweater numbers are the roster''s single
+      number per player, not dated periods.'
+- type: Player
   code: HCK-NHL-PLAYER-YORK_CAM
+  aliases:
+  - HCK-NHL-PLAYER_8481546
   attributes:
     first_name: Cam
     last_name: York
@@ -123,3 +187,23 @@ records:
       NHL's archived club statistics; no contract or exact membership dates are asserted.
       Every source-listed player is selected. Additional definitions supplement the
       existing catalog; existing rows are not replaced.
+- type: Player
+  code: HCK-NHL-PLAYER-YURTAYKIN_DANIL
+  aliases:
+  - HCK-NHL-PLAYER_8481515
+  attributes:
+    first_name: Danil
+    last_name: Yurtaykin
+    birthdate: '1997-07-01'
+    photo_urls:
+    - https://assets.nhle.com/mugs/nhl/20192020/SJS/8481515.png
+  references:
+    sport: SPORT-HCK
+  source:
+    url: https://api-web.nhle.com/v1/roster/SJS/20192020
+    captured_on: '2026-12-14'
+    note: 'Every player who appeared for the club in the 2019-20 regular season or
+      playoffs: the NHL''s season roster, checked against the club''s regular-season
+      and playoff statistics. Traded players are listed by each club they played for.
+      Players who never appeared are absent. Sweater numbers are the roster''s single
+      number per player, not dated periods.'
