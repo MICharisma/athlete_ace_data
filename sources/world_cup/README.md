@@ -32,7 +32,7 @@ The build writes `yaml/world_cup.yaml` and identity records in `yaml/catalog/`.
 - **Wikipedia**, [List of FIFA World Cup finals](https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_finals), through the MediaWiki API (the revision is recorded): the tournament years and winners, as a second source for champions.
 - Confederations: ESPN's team lists for the six confederations' 2026 World Cup qualifying competitions. The hosts (Canada, Mexico and the United States) qualified automatically, so their CONCACAF membership comes from ESPN's CONCACAF Nations League list.
 
-FIFA's own site was not used; its data pages are rendered in the browser.
+FIFA's own site (fifa.com) wasn't tried; ESPN and Wikipedia covered everything this batch needed.
 
 ## What the records mean
 
