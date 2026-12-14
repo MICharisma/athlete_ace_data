@@ -22,9 +22,11 @@ class TeamNamingsBuilder
 
   def initialize(check: false, library: File.join(ROOT, "yaml"), output: File.join(ROOT, "yaml/team_namings/team_namings.yml"),
     nicknames: File.join(ROOT, "sources/team_namings/nicknames.yml"), variants: File.join(ROOT, "sources/team_namings/spelling_variants.yml"), leagues: LEAGUES,
-    earlier_codes: File.join(ROOT, "sources/team_namings/earlier_codes.yml"))
+    earlier_codes: (File.join(ROOT, "sources/team_namings/earlier_codes.yml") if library == File.join(ROOT, "yaml")))
     @check, @output, @leagues = check, output, leagues
-    @earlier = File.file?(earlier_codes) ? YAML.safe_load(File.read(earlier_codes)).fetch("codes").to_h { [ it.fetch("code"), it.fetch("earlier") ] } : {}
+    # The earlier codes describe this repository's library, so another library
+    # only gets them when it names its own file.
+    @earlier = earlier_codes && File.file?(earlier_codes) ? YAML.safe_load(File.read(earlier_codes)).fetch("codes").to_h { [ it.fetch("code"), it.fetch("earlier") ] } : {}
     @historical = File.file?(nicknames) ? YAML.safe_load(File.read(nicknames)).fetch("nicknames").map { it.fetch("text") } : []
     @preferred = (File.file?(variants) ? YAML.safe_load(File.read(variants, encoding: "UTF-8")).fetch("variants") : [])
       .flat_map { |entry| entry.fetch("spellings").map { [ it, entry.fetch("preferred") ] } }.to_h
