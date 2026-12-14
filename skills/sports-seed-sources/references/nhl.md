@@ -4,7 +4,8 @@ Base: `https://api-web.nhle.com/v1`. Season identifiers are the full pair, e.g. 
 
 ## Endpoints
 
-- Season roster: `/roster/{CLUB}/{YYYYYYYY}` — season roster snapshot.
+- Season roster: `/roster/{CLUB}/{YYYYYYYY}`. For the current season, a roster snapshot. For a completed season, every player who appeared for the club in the regular season or playoffs, traded players with each club (checked for 2015–16 against `club-stats`; worked example `sources/nhl_rosters/`).
+- Club statistics: `/club-stats/{CLUB}/{YYYYYYYY}/{2|3}`, regular season or playoffs, with games played.
 - Club schedule: `/club-schedule-season/{CLUB}/{YYYYYYYY}` — every game for that club.
 - Archived gamecenter boxscores supply single-game facts (see `sources/leddy_game_20220322.json` for a reviewed example).
 
@@ -24,4 +25,4 @@ After recapturing, regenerating, and reviewing the diff, apply date/venue/time/s
 
 ## Older captures
 
-Archived club statistics list every skater and goalie with regular-season appearances, including departed players. They become Activations, not Roster observations.
+Archived club statistics list every skater and goalie with appearances, including departed players. A completed season's roster equals the union of its regular-season and playoff statistics (a playoff-only call-up is on it), so `scripts/capture_nhl_rosters.rb` seeds it as a `season_appearance_union` Roster. Bind players by NHL ID; most catalog players from before the 2026 coverage carry their ID only in `sources/coverage_2025.json` source keys or `sources/coverage_2026/report.json`, not as an alias.

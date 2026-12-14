@@ -1,0 +1,9 @@
+{
+  "note": "Reviewed bindings for NHL IDs the binder can't decide on its own: the catalog has a same-named player with no NHL ID or birthdate. code is the catalog Player, or \"new\" for a different person.",
+  "overrides": {
+    "8475181": {
+      "code": "HCK-NHL-CHI-2010-LEDDY_NICK",
+      "reason": "The reviewed NHL gamecenter capture sources/leddy_game_20220322.json gives playerId 8475181 for N. Leddy (STL, March 22, 2022), the catalog's Nick Leddy."
+    }
+  }
+}

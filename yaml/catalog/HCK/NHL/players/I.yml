@@ -20,6 +20,26 @@ records:
       Every source-listed player is selected. Additional definitions supplement the
       existing catalog; existing rows are not replaced.
 - type: Player
+  code: HCK-NHL-PLAYER-IGINLA_JAROME
+  aliases:
+  - HCK-NHL-PLAYER_8462042
+  attributes:
+    first_name: Jarome
+    last_name: Iginla
+    birthdate: '1977-07-01'
+    photo_urls:
+    - https://assets.nhle.com/mugs/nhl/20152016/COL/8462042.png
+  references:
+    sport: SPORT-HCK
+  source:
+    url: https://api-web.nhle.com/v1/roster/COL/20152016
+    captured_on: '2026-12-13'
+    note: 'Every player who appeared for the club in the 2015-16 regular season or
+      playoffs: the NHL''s season roster, checked against the club''s regular-season
+      and playoff statistics. Traded players are listed by each club they played for.
+      Players who never appeared are absent. Sweater numbers are the roster''s single
+      number per player, not dated periods.'
+- type: Player
   code: HCK-NHL-PLAYER-IMAMA_BOKONDJI
   attributes:
     first_name: Bokondji
@@ -67,6 +87,26 @@ records:
       NHL's archived club statistics; no contract or exact membership dates are asserted.
       Every source-listed player is selected. Additional definitions supplement the
       existing catalog; existing rows are not replaced.
+- type: Player
+  code: HCK-NHL-PLAYER-IRWIN_MATT
+  aliases:
+  - HCK-NHL-PLAYER_8475625
+  attributes:
+    first_name: Matt
+    last_name: Irwin
+    birthdate: '1987-11-29'
+    photo_urls:
+    - https://assets.nhle.com/mugs/nhl/20152016/BOS/8475625.png
+  references:
+    sport: SPORT-HCK
+  source:
+    url: https://api-web.nhle.com/v1/roster/BOS/20152016
+    captured_on: '2026-12-13'
+    note: 'Every player who appeared for the club in the 2015-16 regular season or
+      playoffs: the NHL''s season roster, checked against the club''s regular-season
+      and playoff statistics. Traded players are listed by each club they played for.
+      Players who never appeared are absent. Sweater numbers are the roster''s single
+      number per player, not dated periods.'
 - type: Player
   code: HCK-NHL-PLAYER-IVAN_IVAN
   attributes:
