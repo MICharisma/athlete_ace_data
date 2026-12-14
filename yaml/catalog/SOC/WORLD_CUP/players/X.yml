@@ -1,0 +1,19 @@
+---
+format: micharisma-seeds/v1
+namespace: MIC
+catalog: ALA
+records:
+- type: Player
+  code: SOC-WORLD_CUP-PLAYER-XAMROBEKOV_ODILJON
+  aliases:
+  - SOC-ESPN-PLAYER_195266
+  attributes:
+    first_name: Odiljon
+    last_name: Xamrobekov
+    birthdate: '1996-02-13'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/2570/roster?season=2026
+    note: ESPN's FIFA World Cup data with reviewed identities in sources/world_cup.
+    captured_on: '2026-12-14'

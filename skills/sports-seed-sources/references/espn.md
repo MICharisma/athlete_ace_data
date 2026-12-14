@@ -50,6 +50,15 @@ For historical NBA participation use Basketball Reference instead.
 - ESPN keeps two venue IDs for most grounds, sometimes under old and new names, and its venue city is often wrong (Mestalla in "Manises"). Map grounds by venue ID and review localities.
 - Worked example: `sources/soccer_leagues/README.md`.
 
+## FIFA World Cup
+
+- `soccer/fifa.world`. Scoreboard date ranges return 400; use a single day (`dates=20260611`) or a whole year (`dates=1954`, capped at 100 events). The year form reaches back to 1930, and the event whose `season.slug` is `final` is the final (1950 has none: its last stage is `final-stage`).
+- A World Cup match summary's `rosters` list the whole registered squad for each side (26 in 2026), so their union is the tournament squad. The team roster listing (`/teams/{id}/roster?season=2026`) can name a player replaced before the first match instead; trust the match sheets.
+- The roster listing carries names and birthdates. The core athlete endpoint takes seconds a request, so use it only for players no listing has.
+- ESPN keeps West Germany (`Germany FR`, team 6655) apart from Germany (481), and abbreviates it `GFR` where FIFA writes `FRG`.
+- Confederation membership: the team lists of `fifa.worldq.{uefa,conmebol,concacaf,caf,afc,ofc}`. Hosts that skipped qualifying appear in `concacaf.nations.league` and similar confederation competitions.
+- Team and athlete IDs are shared with club data, so a club player's `SOC-ESPN-PLAYER` alias binds their national-team appearances.
+
 ## College basketball
 
 - Sports paths are `basketball/mens-college-basketball` and `basketball/womens-college-basketball`. Team IDs are shared across the two (Harvard is `108` in both).

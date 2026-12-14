@@ -524,6 +524,26 @@
                 },
                 "text": {
                   "type": "string"
+                },
+                "wire_label": {
+                  "anyOf": [
+                    {
+                      "type": "string"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "wire_payload_digest": {
+                  "anyOf": [
+                    {
+                      "type": "string"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
                 }
               },
               "required": [],
@@ -545,6 +565,9 @@
                   "$ref": "#/$defs/reference"
                 },
                 "topic": {
+                  "$ref": "#/$defs/reference"
+                },
+                "wire_ace": {
                   "$ref": "#/$defs/reference"
                 }
               },
@@ -3111,6 +3134,9 @@
                   "$ref": "#/$defs/reference"
                 },
                 "primary_logo": {
+                  "$ref": "#/$defs/reference"
+                },
+                "represented_country": {
                   "$ref": "#/$defs/reference"
                 },
                 "stadium": {

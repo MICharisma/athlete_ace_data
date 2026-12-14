@@ -1,0 +1,17 @@
+{
+  "reviewed_on": "2026-12-14",
+  "overrides": {
+    "274272": {
+      "code": "SOC-EPL-PLAYER-BAYINDIR_ALTAY",
+      "basis": "reviewed_club_roster",
+      "reason": "The catalog's Altay Bayindir comes from Manchester United's 2025-26 Premier League registration, and ESPN's Manchester United 2025 roster (eng.1/teams/360/roster?season=2025) lists ESPN athlete 274272, Altay Bayindir.",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/teams/360/roster?season=2025"
+    },
+    "317404": {
+      "code": "SOC-EPL-PLAYER-ADINGRA_SIMON",
+      "basis": "reviewed_club_match_sheets",
+      "reason": "The catalog's Simon Adingra comes from Sunderland's 2025-26 Premier League registration of 12 September 2025, and ESPN athlete 317404, Simon Adingra, is on Sunderland's league match sheets from 16 August to 28 December 2025 (for example eng.1 event 740628, 13 September 2025). ESPN's current Sunderland listing omits him because he later joined Ajax.",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=740628"
+    }
+  }
+}

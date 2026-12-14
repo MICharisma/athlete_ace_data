@@ -1,0 +1,173 @@
+---
+format: micharisma-seeds/v1
+namespace: MIC
+catalog: ALA
+records:
+- type: Player
+  code: SOC-WORLD_CUP-PLAYER-ZAKARIA_DENIS
+  aliases:
+  - SOC-ESPN-PLAYER_222628
+  attributes:
+    first_name: Denis
+    last_name: Zakaria
+    birthdate: '1996-11-20'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/475/roster?season=2026
+    note: ESPN's FIFA World Cup data with reviewed identities in sources/world_cup.
+    captured_on: '2026-12-14'
+- type: Player
+  code: SOC-WORLD_CUP-PLAYER-ZAKARIA_SALAH
+  aliases:
+  - SOC-ESPN-PLAYER_288537
+  attributes:
+    first_name: Salah
+    last_name: Zakaria
+    birthdate: '1999-04-24'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/4398/roster?season=2026
+    note: ESPN's FIFA World Cup data with reviewed identities in sources/world_cup.
+    captured_on: '2026-12-14'
+- type: Player
+  code: SOC-WORLD_CUP-PLAYER-ZELENY_JAROSLAV
+  aliases:
+  - SOC-ESPN-PLAYER_276659
+  attributes:
+    first_name: Jaroslav
+    last_name: Zelený
+    birthdate: '1992-08-20'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/450/roster?season=2026
+    note: ESPN's FIFA World Cup data with reviewed identities in sources/world_cup.
+    captured_on: '2026-12-14'
+- type: Player
+  code: SOC-WORLD_CUP-PLAYER-ZENDEJAS_ALEJANDRO
+  aliases:
+  - SOC-ESPN-PLAYER_212824
+  attributes:
+    first_name: Alejandro
+    last_name: Zendejas
+    birthdate: '1998-02-07'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/660/roster?season=2026
+    note: ESPN's FIFA World Cup data with reviewed identities in sources/world_cup.
+    captured_on: '2026-12-14'
+- type: Player
+  code: SOC-WORLD_CUP-PLAYER-ZENELI_BESFORT
+  aliases:
+  - SOC-ESPN-PLAYER_334024
+  attributes:
+    first_name: Besfort
+    last_name: Zeneli
+    birthdate: '2002-11-21'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/466/roster?season=2026
+    note: ESPN's FIFA World Cup data with reviewed identities in sources/world_cup.
+    captured_on: '2026-12-14'
+- type: Player
+  code: SOC-WORLD_CUP-PLAYER-ZERROUKI_RAMIZ
+  aliases:
+  - SOC-ESPN-PLAYER_290517
+  attributes:
+    first_name: Ramiz
+    last_name: Zerrouki
+    birthdate: '1998-05-26'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/624/roster?season=2026
+    note: ESPN's FIFA World Cup data with reviewed identities in sources/world_cup.
+    captured_on: '2026-12-14'
+- type: Player
+  code: SOC-WORLD_CUP-PLAYER-ZICO_MOSTAFA
+  aliases:
+  - SOC-ESPN-PLAYER_378495
+  attributes:
+    first_name: Mostafa
+    last_name: Zico
+    birthdate: '1997-04-27'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/2620/roster?season=2026
+    note: ESPN's FIFA World Cup data with reviewed identities in sources/world_cup.
+    captured_on: '2026-12-14'
+- type: Player
+  code: SOC-WORLD_CUP-PLAYER-ZIDANE_LUCA
+  aliases:
+  - SOC-ESPN-PLAYER_225561
+  attributes:
+    first_name: Luca
+    last_name: Zidane
+    birthdate: '1998-05-13'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/624/roster?season=2026
+    note: ESPN's FIFA World Cup data with reviewed identities in sources/world_cup.
+    captured_on: '2026-12-14'
+- type: Player
+  code: SOC-WORLD_CUP-PLAYER-ZIGI_LAWRENCE_ATI
+  aliases:
+  - SOC-ESPN-PLAYER_219562
+  attributes:
+    first_name: Lawrence Ati
+    last_name: Zigi
+    birthdate: '1996-11-29'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/4469/roster?season=2026
+    note: ESPN's FIFA World Cup data with reviewed identities in sources/world_cup.
+    captured_on: '2026-12-14'
+- type: Player
+  code: SOC-WORLD_CUP-PLAYER-ZIZO
+  aliases:
+  - SOC-ESPN-PLAYER_195154
+  attributes:
+    first_name: Zizo
+    last_name: ''
+    birthdate: '1996-01-10'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/2620/roster?season=2026
+    note: ESPN's FIFA World Cup data with reviewed identities in sources/world_cup.
+    captured_on: '2026-12-14'
+- type: Player
+  code: SOC-WORLD_CUP-PLAYER-ZLOMISLIC_MARTIN
+  aliases:
+  - SOC-ESPN-PLAYER_258757
+  attributes:
+    first_name: Martin
+    last_name: Zlomislic
+    birthdate: '1998-08-16'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/452/roster?season=2026
+    note: ESPN's FIFA World Cup data with reviewed identities in sources/world_cup.
+    captured_on: '2026-12-14'
+- type: Player
+  code: SOC-WORLD_CUP-PLAYER-ZWANE_THEMBA
+  aliases:
+  - SOC-ESPN-PLAYER_157046
+  attributes:
+    first_name: Themba
+    last_name: Zwane
+    birthdate: '1989-08-03'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/467/roster?season=2026
+    note: ESPN's FIFA World Cup data with reviewed identities in sources/world_cup.
+    captured_on: '2026-12-14'

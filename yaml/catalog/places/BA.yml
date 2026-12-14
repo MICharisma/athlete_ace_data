@@ -1,0 +1,15 @@
+---
+format: micharisma-seeds/v1
+namespace: MIC
+catalog: ALA
+records:
+- type: Country
+  code: COUNTRY-BA
+  attributes:
+    name: Bosnia and Herzegovina
+    abbreviation: BA
+  references: {}
+  source:
+    url: https://www.iso.org/obp/ui/#iso:code:3166:BA
+    note: ESPN's FIFA World Cup data with reviewed identities in sources/world_cup.
+    captured_on: '2026-12-14'

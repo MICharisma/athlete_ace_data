@@ -1,0 +1,973 @@
+---
+format: micharisma-seeds/v1
+namespace: MIC
+catalog: ALA
+records:
+- type: Campaign
+  code: SOC-WORLD_CUP-SEASON_2026-TEAM-ALG
+  attributes:
+    display_name: Algeria
+    abbreviation: ALG
+    details:
+      played: 4
+      wins: 1
+      draws: 1
+      losses: 2
+      goals_for: 5
+      goals_against: 9
+      last_stage: Round of 32
+  references:
+    team: SOC-FIFA_MEN-TEAM-ALG
+    season: SOC-WORLD_CUP-SEASON_2026
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/624
+    note: Results from ESPN's match summaries; a penalty shoot-out counts as a draw.
+    captured_on: '2026-12-14'
+- type: Campaign
+  code: SOC-WORLD_CUP-SEASON_2026-TEAM-ARG
+  attributes:
+    display_name: Argentina
+    abbreviation: ARG
+    details:
+      played: 8
+      wins: 7
+      draws: 0
+      losses: 1
+      goals_for: 19
+      goals_against: 8
+      last_stage: Final
+  references:
+    team: SOC-FIFA_MEN-TEAM-ARG
+    season: SOC-WORLD_CUP-SEASON_2026
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/202
+    note: Results from ESPN's match summaries; a penalty shoot-out counts as a draw.
+    captured_on: '2026-12-14'
+- type: Campaign
+  code: SOC-WORLD_CUP-SEASON_2026-TEAM-AUS
+  attributes:
+    display_name: Australia
+    abbreviation: AUS
+    details:
+      played: 4
+      wins: 1
+      draws: 2
+      losses: 1
+      goals_for: 3
+      goals_against: 3
+      shootout_losses: 1
+      last_stage: Round of 32
+  references:
+    team: SOC-FIFA_MEN-TEAM-AUS
+    season: SOC-WORLD_CUP-SEASON_2026
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/628
+    note: Results from ESPN's match summaries; a penalty shoot-out counts as a draw.
+    captured_on: '2026-12-14'
+- type: Campaign
+  code: SOC-WORLD_CUP-SEASON_2026-TEAM-AUT
+  attributes:
+    display_name: Austria
+    abbreviation: AUT
+    details:
+      played: 4
+      wins: 1
+      draws: 1
+      losses: 2
+      goals_for: 6
+      goals_against: 9
+      last_stage: Round of 32
+  references:
+    team: SOC-FIFA_MEN-TEAM-AUT
+    season: SOC-WORLD_CUP-SEASON_2026
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/474
+    note: Results from ESPN's match summaries; a penalty shoot-out counts as a draw.
+    captured_on: '2026-12-14'
+- type: Campaign
+  code: SOC-WORLD_CUP-SEASON_2026-TEAM-BEL
+  attributes:
+    display_name: Belgium
+    abbreviation: BEL
+    details:
+      played: 6
+      wins: 3
+      draws: 2
+      losses: 1
+      goals_for: 14
+      goals_against: 7
+      last_stage: Quarterfinals
+  references:
+    team: SOC-FIFA_MEN-TEAM-BEL
+    season: SOC-WORLD_CUP-SEASON_2026
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/459
+    note: Results from ESPN's match summaries; a penalty shoot-out counts as a draw.
+    captured_on: '2026-12-14'
+- type: Campaign
+  code: SOC-WORLD_CUP-SEASON_2026-TEAM-BIH
+  attributes:
+    display_name: Bosnia-Herzegovina
+    abbreviation: BIH
+    details:
+      played: 4
+      wins: 1
+      draws: 1
+      losses: 2
+      goals_for: 5
+      goals_against: 8
+      last_stage: Round of 32
+  references:
+    team: SOC-FIFA_MEN-TEAM-BIH
+    season: SOC-WORLD_CUP-SEASON_2026
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/452
+    note: Results from ESPN's match summaries; a penalty shoot-out counts as a draw.
+    captured_on: '2026-12-14'
+- type: Campaign
+  code: SOC-WORLD_CUP-SEASON_2026-TEAM-BRA
+  attributes:
+    display_name: Brazil
+    abbreviation: BRA
+    details:
+      played: 5
+      wins: 3
+      draws: 1
+      losses: 1
+      goals_for: 10
+      goals_against: 4
+      last_stage: Round of 16
+  references:
+    team: SOC-FIFA_MEN-TEAM-BRA
+    season: SOC-WORLD_CUP-SEASON_2026
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/205
+    note: Results from ESPN's match summaries; a penalty shoot-out counts as a draw.
+    captured_on: '2026-12-14'
+- type: Campaign
+  code: SOC-WORLD_CUP-SEASON_2026-TEAM-CAN
+  attributes:
+    display_name: Canada
+    abbreviation: CAN
+    details:
+      played: 5
+      wins: 2
+      draws: 1
+      losses: 2
+      goals_for: 9
+      goals_against: 6
+      last_stage: Round of 16
+  references:
+    team: SOC-FIFA_MEN-TEAM-CAN
+    season: SOC-WORLD_CUP-SEASON_2026
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/206
+    note: Results from ESPN's match summaries; a penalty shoot-out counts as a draw.
+    captured_on: '2026-12-14'
+- type: Campaign
+  code: SOC-WORLD_CUP-SEASON_2026-TEAM-CIV
+  attributes:
+    display_name: Ivory Coast
+    abbreviation: CIV
+    details:
+      played: 4
+      wins: 2
+      draws: 0
+      losses: 2
+      goals_for: 5
+      goals_against: 4
+      last_stage: Round of 32
+  references:
+    team: SOC-FIFA_MEN-TEAM-CIV
+    season: SOC-WORLD_CUP-SEASON_2026
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/4789
+    note: Results from ESPN's match summaries; a penalty shoot-out counts as a draw.
+    captured_on: '2026-12-14'
+- type: Campaign
+  code: SOC-WORLD_CUP-SEASON_2026-TEAM-COD
+  attributes:
+    display_name: Congo DR
+    abbreviation: COD
+    details:
+      played: 4
+      wins: 1
+      draws: 1
+      losses: 2
+      goals_for: 5
+      goals_against: 5
+      last_stage: Round of 32
+  references:
+    team: SOC-FIFA_MEN-TEAM-COD
+    season: SOC-WORLD_CUP-SEASON_2026
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/2850
+    note: Results from ESPN's match summaries; a penalty shoot-out counts as a draw.
+    captured_on: '2026-12-14'
+- type: Campaign
+  code: SOC-WORLD_CUP-SEASON_2026-TEAM-COL
+  attributes:
+    display_name: Colombia
+    abbreviation: COL
+    details:
+      played: 5
+      wins: 3
+      draws: 2
+      losses: 0
+      goals_for: 5
+      goals_against: 1
+      shootout_losses: 1
+      last_stage: Round of 16
+  references:
+    team: SOC-FIFA_MEN-TEAM-COL
+    season: SOC-WORLD_CUP-SEASON_2026
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/208
+    note: Results from ESPN's match summaries; a penalty shoot-out counts as a draw.
+    captured_on: '2026-12-14'
+- type: Campaign
+  code: SOC-WORLD_CUP-SEASON_2026-TEAM-CPV
+  attributes:
+    display_name: Cape Verde
+    abbreviation: CPV
+    details:
+      played: 4
+      wins: 0
+      draws: 3
+      losses: 1
+      goals_for: 4
+      goals_against: 5
+      last_stage: Round of 32
+  references:
+    team: SOC-FIFA_MEN-TEAM-CPV
+    season: SOC-WORLD_CUP-SEASON_2026
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/2597
+    note: Results from ESPN's match summaries; a penalty shoot-out counts as a draw.
+    captured_on: '2026-12-14'
+- type: Campaign
+  code: SOC-WORLD_CUP-SEASON_2026-TEAM-CRO
+  attributes:
+    display_name: Croatia
+    abbreviation: CRO
+    details:
+      played: 4
+      wins: 2
+      draws: 0
+      losses: 2
+      goals_for: 6
+      goals_against: 7
+      last_stage: Round of 32
+  references:
+    team: SOC-FIFA_MEN-TEAM-CRO
+    season: SOC-WORLD_CUP-SEASON_2026
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/477
+    note: Results from ESPN's match summaries; a penalty shoot-out counts as a draw.
+    captured_on: '2026-12-14'
+- type: Campaign
+  code: SOC-WORLD_CUP-SEASON_2026-TEAM-CUW
+  attributes:
+    display_name: Curaçao
+    abbreviation: CUW
+    details:
+      played: 3
+      wins: 0
+      draws: 1
+      losses: 2
+      goals_for: 1
+      goals_against: 9
+      last_stage: Group Stage
+  references:
+    team: SOC-FIFA_MEN-TEAM-CUW
+    season: SOC-WORLD_CUP-SEASON_2026
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/11678
+    note: Results from ESPN's match summaries; a penalty shoot-out counts as a draw.
+    captured_on: '2026-12-14'
+- type: Campaign
+  code: SOC-WORLD_CUP-SEASON_2026-TEAM-CZE
+  attributes:
+    display_name: Czechia
+    abbreviation: CZE
+    details:
+      played: 3
+      wins: 0
+      draws: 1
+      losses: 2
+      goals_for: 2
+      goals_against: 6
+      last_stage: Group Stage
+  references:
+    team: SOC-FIFA_MEN-TEAM-CZE
+    season: SOC-WORLD_CUP-SEASON_2026
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/450
+    note: Results from ESPN's match summaries; a penalty shoot-out counts as a draw.
+    captured_on: '2026-12-14'
+- type: Campaign
+  code: SOC-WORLD_CUP-SEASON_2026-TEAM-ECU
+  attributes:
+    display_name: Ecuador
+    abbreviation: ECU
+    details:
+      played: 4
+      wins: 1
+      draws: 1
+      losses: 2
+      goals_for: 2
+      goals_against: 4
+      last_stage: Round of 32
+  references:
+    team: SOC-FIFA_MEN-TEAM-ECU
+    season: SOC-WORLD_CUP-SEASON_2026
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/209
+    note: Results from ESPN's match summaries; a penalty shoot-out counts as a draw.
+    captured_on: '2026-12-14'
+- type: Campaign
+  code: SOC-WORLD_CUP-SEASON_2026-TEAM-EGY
+  attributes:
+    display_name: Egypt
+    abbreviation: EGY
+    details:
+      played: 5
+      wins: 1
+      draws: 3
+      losses: 1
+      goals_for: 8
+      goals_against: 7
+      shootout_wins: 1
+      last_stage: Round of 16
+  references:
+    team: SOC-FIFA_MEN-TEAM-EGY
+    season: SOC-WORLD_CUP-SEASON_2026
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/2620
+    note: Results from ESPN's match summaries; a penalty shoot-out counts as a draw.
+    captured_on: '2026-12-14'
+- type: Campaign
+  code: SOC-WORLD_CUP-SEASON_2026-TEAM-ENG
+  attributes:
+    display_name: England
+    abbreviation: ENG
+    details:
+      played: 8
+      wins: 6
+      draws: 1
+      losses: 1
+      goals_for: 20
+      goals_against: 12
+      last_stage: 3rd-Place Match
+  references:
+    team: SOC-FIFA_MEN-TEAM-ENG
+    season: SOC-WORLD_CUP-SEASON_2026
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/448
+    note: Results from ESPN's match summaries; a penalty shoot-out counts as a draw.
+    captured_on: '2026-12-14'
+- type: Campaign
+  code: SOC-WORLD_CUP-SEASON_2026-TEAM-ESP
+  attributes:
+    display_name: Spain
+    abbreviation: ESP
+    details:
+      played: 8
+      wins: 7
+      draws: 1
+      losses: 0
+      goals_for: 14
+      goals_against: 1
+      last_stage: Final
+  references:
+    team: SOC-FIFA_MEN-TEAM-ESP
+    season: SOC-WORLD_CUP-SEASON_2026
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/164
+    note: Results from ESPN's match summaries; a penalty shoot-out counts as a draw.
+    captured_on: '2026-12-14'
+- type: Campaign
+  code: SOC-WORLD_CUP-SEASON_2026-TEAM-FRA
+  attributes:
+    display_name: France
+    abbreviation: FRA
+    details:
+      played: 8
+      wins: 6
+      draws: 0
+      losses: 2
+      goals_for: 20
+      goals_against: 10
+      last_stage: 3rd-Place Match
+  references:
+    team: SOC-FIFA_MEN-TEAM-FRA
+    season: SOC-WORLD_CUP-SEASON_2026
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/478
+    note: Results from ESPN's match summaries; a penalty shoot-out counts as a draw.
+    captured_on: '2026-12-14'
+- type: Campaign
+  code: SOC-WORLD_CUP-SEASON_2026-TEAM-GER
+  attributes:
+    display_name: Germany
+    abbreviation: GER
+    details:
+      played: 4
+      wins: 2
+      draws: 1
+      losses: 1
+      goals_for: 11
+      goals_against: 5
+      shootout_losses: 1
+      last_stage: Round of 32
+  references:
+    team: SOC-FIFA_MEN-TEAM-GER
+    season: SOC-WORLD_CUP-SEASON_2026
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/481
+    note: Results from ESPN's match summaries; a penalty shoot-out counts as a draw.
+    captured_on: '2026-12-14'
+- type: Campaign
+  code: SOC-WORLD_CUP-SEASON_2026-TEAM-GHA
+  attributes:
+    display_name: Ghana
+    abbreviation: GHA
+    details:
+      played: 4
+      wins: 1
+      draws: 1
+      losses: 2
+      goals_for: 2
+      goals_against: 3
+      last_stage: Round of 32
+  references:
+    team: SOC-FIFA_MEN-TEAM-GHA
+    season: SOC-WORLD_CUP-SEASON_2026
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/4469
+    note: Results from ESPN's match summaries; a penalty shoot-out counts as a draw.
+    captured_on: '2026-12-14'
+- type: Campaign
+  code: SOC-WORLD_CUP-SEASON_2026-TEAM-HAI
+  attributes:
+    display_name: Haiti
+    abbreviation: HAI
+    details:
+      played: 3
+      wins: 0
+      draws: 0
+      losses: 3
+      goals_for: 2
+      goals_against: 8
+      last_stage: Group Stage
+  references:
+    team: SOC-FIFA_MEN-TEAM-HAI
+    season: SOC-WORLD_CUP-SEASON_2026
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/2654
+    note: Results from ESPN's match summaries; a penalty shoot-out counts as a draw.
+    captured_on: '2026-12-14'
+- type: Campaign
+  code: SOC-WORLD_CUP-SEASON_2026-TEAM-IRN
+  attributes:
+    display_name: Iran
+    abbreviation: IRN
+    details:
+      played: 3
+      wins: 0
+      draws: 3
+      losses: 0
+      goals_for: 3
+      goals_against: 3
+      last_stage: Group Stage
+  references:
+    team: SOC-FIFA_MEN-TEAM-IRN
+    season: SOC-WORLD_CUP-SEASON_2026
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/469
+    note: Results from ESPN's match summaries; a penalty shoot-out counts as a draw.
+    captured_on: '2026-12-14'
+- type: Campaign
+  code: SOC-WORLD_CUP-SEASON_2026-TEAM-IRQ
+  attributes:
+    display_name: Iraq
+    abbreviation: IRQ
+    details:
+      played: 3
+      wins: 0
+      draws: 0
+      losses: 3
+      goals_for: 1
+      goals_against: 12
+      last_stage: Group Stage
+  references:
+    team: SOC-FIFA_MEN-TEAM-IRQ
+    season: SOC-WORLD_CUP-SEASON_2026
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/4375
+    note: Results from ESPN's match summaries; a penalty shoot-out counts as a draw.
+    captured_on: '2026-12-14'
+- type: Campaign
+  code: SOC-WORLD_CUP-SEASON_2026-TEAM-JOR
+  attributes:
+    display_name: Jordan
+    abbreviation: JOR
+    details:
+      played: 3
+      wins: 0
+      draws: 0
+      losses: 3
+      goals_for: 3
+      goals_against: 8
+      last_stage: Group Stage
+  references:
+    team: SOC-FIFA_MEN-TEAM-JOR
+    season: SOC-WORLD_CUP-SEASON_2026
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/2917
+    note: Results from ESPN's match summaries; a penalty shoot-out counts as a draw.
+    captured_on: '2026-12-14'
+- type: Campaign
+  code: SOC-WORLD_CUP-SEASON_2026-TEAM-JPN
+  attributes:
+    display_name: Japan
+    abbreviation: JPN
+    details:
+      played: 4
+      wins: 1
+      draws: 2
+      losses: 1
+      goals_for: 8
+      goals_against: 5
+      last_stage: Round of 32
+  references:
+    team: SOC-FIFA_MEN-TEAM-JPN
+    season: SOC-WORLD_CUP-SEASON_2026
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/627
+    note: Results from ESPN's match summaries; a penalty shoot-out counts as a draw.
+    captured_on: '2026-12-14'
+- type: Campaign
+  code: SOC-WORLD_CUP-SEASON_2026-TEAM-KOR
+  attributes:
+    display_name: South Korea
+    abbreviation: KOR
+    details:
+      played: 3
+      wins: 1
+      draws: 0
+      losses: 2
+      goals_for: 2
+      goals_against: 3
+      last_stage: Group Stage
+  references:
+    team: SOC-FIFA_MEN-TEAM-KOR
+    season: SOC-WORLD_CUP-SEASON_2026
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/451
+    note: Results from ESPN's match summaries; a penalty shoot-out counts as a draw.
+    captured_on: '2026-12-14'
+- type: Campaign
+  code: SOC-WORLD_CUP-SEASON_2026-TEAM-KSA
+  attributes:
+    display_name: Saudi Arabia
+    abbreviation: KSA
+    details:
+      played: 3
+      wins: 0
+      draws: 2
+      losses: 1
+      goals_for: 1
+      goals_against: 5
+      last_stage: Group Stage
+  references:
+    team: SOC-FIFA_MEN-TEAM-KSA
+    season: SOC-WORLD_CUP-SEASON_2026
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/655
+    note: Results from ESPN's match summaries; a penalty shoot-out counts as a draw.
+    captured_on: '2026-12-14'
+- type: Campaign
+  code: SOC-WORLD_CUP-SEASON_2026-TEAM-MAR
+  attributes:
+    display_name: Morocco
+    abbreviation: MAR
+    details:
+      played: 6
+      wins: 3
+      draws: 2
+      losses: 1
+      goals_for: 10
+      goals_against: 6
+      shootout_wins: 1
+      last_stage: Quarterfinals
+  references:
+    team: SOC-FIFA_MEN-TEAM-MAR
+    season: SOC-WORLD_CUP-SEASON_2026
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/2869
+    note: Results from ESPN's match summaries; a penalty shoot-out counts as a draw.
+    captured_on: '2026-12-14'
+- type: Campaign
+  code: SOC-WORLD_CUP-SEASON_2026-TEAM-MEX
+  attributes:
+    display_name: Mexico
+    abbreviation: MEX
+    details:
+      played: 5
+      wins: 4
+      draws: 0
+      losses: 1
+      goals_for: 10
+      goals_against: 3
+      last_stage: Round of 16
+  references:
+    team: SOC-FIFA_MEN-TEAM-MEX
+    season: SOC-WORLD_CUP-SEASON_2026
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/203
+    note: Results from ESPN's match summaries; a penalty shoot-out counts as a draw.
+    captured_on: '2026-12-14'
+- type: Campaign
+  code: SOC-WORLD_CUP-SEASON_2026-TEAM-NED
+  attributes:
+    display_name: Netherlands
+    abbreviation: NED
+    details:
+      played: 4
+      wins: 2
+      draws: 2
+      losses: 0
+      goals_for: 11
+      goals_against: 5
+      shootout_losses: 1
+      last_stage: Round of 32
+  references:
+    team: SOC-FIFA_MEN-TEAM-NED
+    season: SOC-WORLD_CUP-SEASON_2026
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/449
+    note: Results from ESPN's match summaries; a penalty shoot-out counts as a draw.
+    captured_on: '2026-12-14'
+- type: Campaign
+  code: SOC-WORLD_CUP-SEASON_2026-TEAM-NOR
+  attributes:
+    display_name: Norway
+    abbreviation: NOR
+    details:
+      played: 6
+      wins: 4
+      draws: 0
+      losses: 2
+      goals_for: 13
+      goals_against: 11
+      last_stage: Quarterfinals
+  references:
+    team: SOC-FIFA_MEN-TEAM-NOR
+    season: SOC-WORLD_CUP-SEASON_2026
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/464
+    note: Results from ESPN's match summaries; a penalty shoot-out counts as a draw.
+    captured_on: '2026-12-14'
+- type: Campaign
+  code: SOC-WORLD_CUP-SEASON_2026-TEAM-NZL
+  attributes:
+    display_name: New Zealand
+    abbreviation: NZL
+    details:
+      played: 3
+      wins: 0
+      draws: 1
+      losses: 2
+      goals_for: 4
+      goals_against: 10
+      last_stage: Group Stage
+  references:
+    team: SOC-FIFA_MEN-TEAM-NZL
+    season: SOC-WORLD_CUP-SEASON_2026
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/2666
+    note: Results from ESPN's match summaries; a penalty shoot-out counts as a draw.
+    captured_on: '2026-12-14'
+- type: Campaign
+  code: SOC-WORLD_CUP-SEASON_2026-TEAM-PAN
+  attributes:
+    display_name: Panama
+    abbreviation: PAN
+    details:
+      played: 3
+      wins: 0
+      draws: 0
+      losses: 3
+      goals_for: 0
+      goals_against: 4
+      last_stage: Group Stage
+  references:
+    team: SOC-FIFA_MEN-TEAM-PAN
+    season: SOC-WORLD_CUP-SEASON_2026
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/2659
+    note: Results from ESPN's match summaries; a penalty shoot-out counts as a draw.
+    captured_on: '2026-12-14'
+- type: Campaign
+  code: SOC-WORLD_CUP-SEASON_2026-TEAM-PAR
+  attributes:
+    display_name: Paraguay
+    abbreviation: PAR
+    details:
+      played: 5
+      wins: 1
+      draws: 2
+      losses: 2
+      goals_for: 3
+      goals_against: 6
+      shootout_wins: 1
+      last_stage: Round of 16
+  references:
+    team: SOC-FIFA_MEN-TEAM-PAR
+    season: SOC-WORLD_CUP-SEASON_2026
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/210
+    note: Results from ESPN's match summaries; a penalty shoot-out counts as a draw.
+    captured_on: '2026-12-14'
+- type: Campaign
+  code: SOC-WORLD_CUP-SEASON_2026-TEAM-POR
+  attributes:
+    display_name: Portugal
+    abbreviation: POR
+    details:
+      played: 5
+      wins: 2
+      draws: 2
+      losses: 1
+      goals_for: 8
+      goals_against: 3
+      last_stage: Round of 16
+  references:
+    team: SOC-FIFA_MEN-TEAM-POR
+    season: SOC-WORLD_CUP-SEASON_2026
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/482
+    note: Results from ESPN's match summaries; a penalty shoot-out counts as a draw.
+    captured_on: '2026-12-14'
+- type: Campaign
+  code: SOC-WORLD_CUP-SEASON_2026-TEAM-QAT
+  attributes:
+    display_name: Qatar
+    abbreviation: QAT
+    details:
+      played: 3
+      wins: 0
+      draws: 1
+      losses: 2
+      goals_for: 2
+      goals_against: 10
+      last_stage: Group Stage
+  references:
+    team: SOC-FIFA_MEN-TEAM-QAT
+    season: SOC-WORLD_CUP-SEASON_2026
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/4398
+    note: Results from ESPN's match summaries; a penalty shoot-out counts as a draw.
+    captured_on: '2026-12-14'
+- type: Campaign
+  code: SOC-WORLD_CUP-SEASON_2026-TEAM-RSA
+  attributes:
+    display_name: South Africa
+    abbreviation: RSA
+    details:
+      played: 4
+      wins: 1
+      draws: 1
+      losses: 2
+      goals_for: 2
+      goals_against: 4
+      last_stage: Round of 32
+  references:
+    team: SOC-FIFA_MEN-TEAM-RSA
+    season: SOC-WORLD_CUP-SEASON_2026
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/467
+    note: Results from ESPN's match summaries; a penalty shoot-out counts as a draw.
+    captured_on: '2026-12-14'
+- type: Campaign
+  code: SOC-WORLD_CUP-SEASON_2026-TEAM-SCO
+  attributes:
+    display_name: Scotland
+    abbreviation: SCO
+    details:
+      played: 3
+      wins: 1
+      draws: 0
+      losses: 2
+      goals_for: 1
+      goals_against: 4
+      last_stage: Group Stage
+  references:
+    team: SOC-FIFA_MEN-TEAM-SCO
+    season: SOC-WORLD_CUP-SEASON_2026
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/580
+    note: Results from ESPN's match summaries; a penalty shoot-out counts as a draw.
+    captured_on: '2026-12-14'
+- type: Campaign
+  code: SOC-WORLD_CUP-SEASON_2026-TEAM-SEN
+  attributes:
+    display_name: Senegal
+    abbreviation: SEN
+    details:
+      played: 4
+      wins: 1
+      draws: 0
+      losses: 3
+      goals_for: 10
+      goals_against: 9
+      last_stage: Round of 32
+  references:
+    team: SOC-FIFA_MEN-TEAM-SEN
+    season: SOC-WORLD_CUP-SEASON_2026
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/654
+    note: Results from ESPN's match summaries; a penalty shoot-out counts as a draw.
+    captured_on: '2026-12-14'
+- type: Campaign
+  code: SOC-WORLD_CUP-SEASON_2026-TEAM-SUI
+  attributes:
+    display_name: Switzerland
+    abbreviation: SUI
+    details:
+      played: 6
+      wins: 3
+      draws: 2
+      losses: 1
+      goals_for: 10
+      goals_against: 6
+      shootout_wins: 1
+      last_stage: Quarterfinals
+  references:
+    team: SOC-FIFA_MEN-TEAM-SUI
+    season: SOC-WORLD_CUP-SEASON_2026
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/475
+    note: Results from ESPN's match summaries; a penalty shoot-out counts as a draw.
+    captured_on: '2026-12-14'
+- type: Campaign
+  code: SOC-WORLD_CUP-SEASON_2026-TEAM-SWE
+  attributes:
+    display_name: Sweden
+    abbreviation: SWE
+    details:
+      played: 4
+      wins: 1
+      draws: 1
+      losses: 2
+      goals_for: 7
+      goals_against: 10
+      last_stage: Round of 32
+  references:
+    team: SOC-FIFA_MEN-TEAM-SWE
+    season: SOC-WORLD_CUP-SEASON_2026
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/466
+    note: Results from ESPN's match summaries; a penalty shoot-out counts as a draw.
+    captured_on: '2026-12-14'
+- type: Campaign
+  code: SOC-WORLD_CUP-SEASON_2026-TEAM-TUN
+  attributes:
+    display_name: Tunisia
+    abbreviation: TUN
+    details:
+      played: 3
+      wins: 0
+      draws: 0
+      losses: 3
+      goals_for: 2
+      goals_against: 12
+      last_stage: Group Stage
+  references:
+    team: SOC-FIFA_MEN-TEAM-TUN
+    season: SOC-WORLD_CUP-SEASON_2026
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/659
+    note: Results from ESPN's match summaries; a penalty shoot-out counts as a draw.
+    captured_on: '2026-12-14'
+- type: Campaign
+  code: SOC-WORLD_CUP-SEASON_2026-TEAM-TUR
+  attributes:
+    display_name: Türkiye
+    abbreviation: TUR
+    details:
+      played: 3
+      wins: 1
+      draws: 0
+      losses: 2
+      goals_for: 3
+      goals_against: 5
+      last_stage: Group Stage
+  references:
+    team: SOC-FIFA_MEN-TEAM-TUR
+    season: SOC-WORLD_CUP-SEASON_2026
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/465
+    note: Results from ESPN's match summaries; a penalty shoot-out counts as a draw.
+    captured_on: '2026-12-14'
+- type: Campaign
+  code: SOC-WORLD_CUP-SEASON_2026-TEAM-URU
+  attributes:
+    display_name: Uruguay
+    abbreviation: URU
+    details:
+      played: 3
+      wins: 0
+      draws: 2
+      losses: 1
+      goals_for: 3
+      goals_against: 4
+      last_stage: Group Stage
+  references:
+    team: SOC-FIFA_MEN-TEAM-URU
+    season: SOC-WORLD_CUP-SEASON_2026
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/212
+    note: Results from ESPN's match summaries; a penalty shoot-out counts as a draw.
+    captured_on: '2026-12-14'
+- type: Campaign
+  code: SOC-WORLD_CUP-SEASON_2026-TEAM-USA
+  attributes:
+    display_name: United States
+    abbreviation: USA
+    details:
+      played: 5
+      wins: 3
+      draws: 0
+      losses: 2
+      goals_for: 11
+      goals_against: 8
+      last_stage: Round of 16
+  references:
+    team: SOC-FIFA_MEN-TEAM-USA
+    season: SOC-WORLD_CUP-SEASON_2026
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/660
+    note: Results from ESPN's match summaries; a penalty shoot-out counts as a draw.
+    captured_on: '2026-12-14'
+- type: Campaign
+  code: SOC-WORLD_CUP-SEASON_2026-TEAM-UZB
+  attributes:
+    display_name: Uzbekistan
+    abbreviation: UZB
+    details:
+      played: 3
+      wins: 0
+      draws: 0
+      losses: 3
+      goals_for: 2
+      goals_against: 11
+      last_stage: Group Stage
+  references:
+    team: SOC-FIFA_MEN-TEAM-UZB
+    season: SOC-WORLD_CUP-SEASON_2026
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/teams/2570
+    note: Results from ESPN's match summaries; a penalty shoot-out counts as a draw.
+    captured_on: '2026-12-14'
