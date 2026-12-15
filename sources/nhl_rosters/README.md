@@ -23,7 +23,7 @@ For a completed season, the appearance union is every player in the club's regul
 - James Reimer, traded from Toronto to San Jose in February 2016, is on both rosters.
 - Pontus Åberg (the NHL spells him "Aberg"), who played only two playoff games for Nashville, is on Nashville's. So the listing is the season's appearance union, not the regular-season list alone.
 
-Each club gets a Roster of kind `season_appearance_union` with `coverage: complete`. Each player gets an Activation and a RosterEntry, whose details keep the NHL ID, the listed position, and regular-season and playoff games played. Players who never appeared, such as scratches and call-ups who didn't play, are absent. Like the NBA history rosters, these don't establish membership dates.
+Each club gets a Roster of kind `season_appearance_union` with `coverage: complete`. Each player gets an Activation and a RosterEntry, whose details keep the NHL ID, the listed position, and regular-season and playoff games played. When another batch already defines that Activation code, this batch reuses it and emits only the RosterEntry; observation codes are defined in one file only. Players who never appeared, such as scratches and call-ups who didn't play, are absent. Like the NBA history rosters, these don't establish membership dates.
 
 ## Identity
 
@@ -41,10 +41,11 @@ A same-named catalog player with no NHL ID and no birthdate, or two such players
 - **2017–18:** Vegas joins; 31 clubs.
 - **2019–20:** COVID-shortened regular season; playoffs in the bubble. Stats game type `3` still returns playoff appearances (checked in the capture).
 - **2020–21:** Division realignment is already in the Campaigns; the capture reads clubs from those files.
-- **2021–22:** Seattle joins; 32 clubs. Nick Leddy's DET and STL Activations reuse `…-PLAYER-LEDDY_NICK` from `yaml/nhl_leddy_2021_2022.yaml`.
+- **2021–22:** Seattle joins; 32 clubs. Nick Leddy's DET and STL Activations are already defined by `yaml/nhl_leddy_2021_2022.yaml` with code `…-PLAYER-LEDDY_NICK`, so these rosters reuse them.
+- **2022–23:** Leddy's STL Activation is already defined by `yaml/participation/nhl_leddy_history.yaml`, so these rosters reuse it.
 - **2023–24 onward:** `/roster/{CLUB}/{SEASON}` no longer equals club-stats; capture builds from club-stats (see above).
 - **2024–25:** Utah Hockey Club (`UTA`) replaces Arizona in the Campaigns; the API uses `UTA`, not `ARI`.
-- **2025–26:** Completed season (captured after it ended). Utah's Campaign display name is Utah Mammoth; same `HCK-NHL-TEAM-UTA` team. Overlaps `yaml/coverage_2025` Activations by NHL ID.
+- **2025–26:** Completed season (captured after it ended). Utah's Campaign display name is Utah Mammoth; same `HCK-NHL-TEAM-UTA` team. All 1,123 Activations are already defined by `yaml/coverage_2025/nhl.yaml` and `yaml/play_roster_expansion/nhl.yaml`, so these rosters reuse them and add the 32 Rosters and 1,123 RosterEntries.
 - If a club abbreviation 404s at the API, check the Campaign's abbreviation rather than hard-coding a substitute.
 
 ## Known gaps
