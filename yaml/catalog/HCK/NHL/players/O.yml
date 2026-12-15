@@ -61,6 +61,8 @@ records:
       existing catalog; existing rows are not replaced.
 - type: Player
   code: HCK-NHL-PLAYER-OHGREN_LIAM
+  aliases:
+  - HCK-NHL-PLAYER_8483499
   attributes:
     first_name: Liam
     last_name: Ohgren
@@ -75,6 +77,27 @@ records:
       NHL's archived club statistics; no contract or exact membership dates are asserted.
       Every source-listed player is selected. Additional definitions supplement the
       existing catalog; existing rows are not replaced.
+- type: Player
+  code: HCK-NHL-PLAYER-OKHOTIUK_NIKITA
+  aliases:
+  - HCK-NHL-PLAYER_8481537
+  attributes:
+    first_name: Nikita
+    last_name: Okhotiuk
+    birthdate: '2000-12-04'
+    photo_urls:
+    - https://assets.nhle.com/mugs/nhl/20212022/NJD/8481537.png
+  references:
+    sport: SPORT-HCK
+  source:
+    url: https://api-web.nhle.com/v1/roster/NJD/20212022
+    captured_on: '2026-12-15'
+    note: 'Every player who appeared for the club in the 2021-22 regular season or
+      playoffs: the union of the club''s regular-season and playoff statistics, with
+      the season roster used when it still matches that union. Traded players are
+      listed by each club they played for. Players who never appeared are absent.
+      Sweater numbers are the roster''s single number per player when the roster lists
+      them, not dated periods.'
 - type: Player
   code: HCK-NHL-PLAYER-OKPOSO_KYLE
   aliases:
@@ -95,6 +118,27 @@ records:
       and playoff statistics. Traded players are listed by each club they played for.
       Players who never appeared are absent. Sweater numbers are the roster''s single
       number per player, not dated periods.'
+- type: Player
+  code: HCK-NHL-PLAYER-OLAUSSON_OSKAR
+  aliases:
+  - HCK-NHL-PLAYER_8482712
+  attributes:
+    first_name: Oskar
+    last_name: Olausson
+    birthdate: '2002-11-10'
+    photo_urls:
+    - https://assets.nhle.com/mugs/nhl/20222023/COL/8482712.png
+  references:
+    sport: SPORT-HCK
+  source:
+    url: https://api-web.nhle.com/v1/roster/COL/20222023
+    captured_on: '2026-12-15'
+    note: 'Every player who appeared for the club in the 2022-23 regular season or
+      playoffs: the union of the club''s regular-season and playoff statistics, with
+      the season roster used when it still matches that union. Traded players are
+      listed by each club they played for. Players who never appeared are absent.
+      Sweater numbers are the roster''s single number per player when the roster lists
+      them, not dated periods.'
 - type: Player
   code: HCK-NHL-PLAYER-OLEKSIAK_JAMIE
   aliases:
@@ -151,6 +195,27 @@ records:
       NHL's archived club statistics; no contract or exact membership dates are asserted.
       Every source-listed player is selected. Additional definitions supplement the
       existing catalog; existing rows are not replaced.
+- type: Player
+  code: HCK-NHL-PLAYER-OLOFSSON_FREDRIK
+  aliases:
+  - HCK-NHL-PLAYER_8478028
+  attributes:
+    first_name: Fredrik
+    last_name: Olofsson
+    birthdate: '1996-05-27'
+    photo_urls:
+    - https://assets.nhle.com/mugs/nhl/20222023/DAL/8478028.png
+  references:
+    sport: SPORT-HCK
+  source:
+    url: https://api-web.nhle.com/v1/roster/DAL/20222023
+    captured_on: '2026-12-15'
+    note: 'Every player who appeared for the club in the 2022-23 regular season or
+      playoffs: the union of the club''s regular-season and playoff statistics, with
+      the season roster used when it still matches that union. Traded players are
+      listed by each club they played for. Players who never appeared are absent.
+      Sweater numbers are the roster''s single number per player when the roster lists
+      them, not dated periods.'
 - type: Player
   code: HCK-NHL-PLAYER-OLOFSSON_GUSTAV
   aliases:
@@ -289,6 +354,8 @@ records:
       number per player, not dated periods.'
 - type: Player
   code: HCK-NHL-PLAYER-OSTAPCHUK_ZACK
+  aliases:
+  - HCK-NHL-PLAYER_8482859
   attributes:
     first_name: Zack
     last_name: Ostapchuk
@@ -305,6 +372,8 @@ records:
       existing catalog; existing rows are not replaced.
 - type: Player
   code: HCK-NHL-PLAYER-OSTLUND_NOAH
+  aliases:
+  - HCK-NHL-PLAYER_8483500
   attributes:
     first_name: Noah
     last_name: Ostlund
@@ -321,6 +390,8 @@ records:
       existing catalog; existing rows are not replaced.
 - type: Player
   code: HCK-NHL-PLAYER-OSTMAN_VICTOR
+  aliases:
+  - HCK-NHL-PLAYER_8484910
   attributes:
     first_name: Victor
     last_name: Ostman
@@ -337,6 +408,8 @@ records:
       existing catalog; existing rows are not replaced.
 - type: Player
   code: HCK-NHL-PLAYER-OTHMANN_BRENNAN
+  aliases:
+  - HCK-NHL-PLAYER_8482747
   attributes:
     first_name: Brennan
     last_name: Othmann
@@ -578,6 +651,8 @@ records:
       number per player, not dated periods.'
 - type: Player
   code: HCK-NHL-PLAYER-O_HARA_COLE
+  aliases:
+  - HCK-NHL-PLAYER_8483696
   attributes:
     first_name: Cole
     last_name: O'Hara
