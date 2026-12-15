@@ -20,7 +20,7 @@ Bound/New are from that season's `identity_bindings.json` when it was bound (new
 
 ## Layout
 
-- `teams.json` (reviewed): ESPN team ID → WNBA team code, territory and mascot, with the club's Basketball Reference abbreviation for the appearance check. Per-season overrides under `seasons` cover former names (San Antonio Stars for ESPN id 17 in 2016–2017); the Team code stays `LVA`.
+- `teams.json` (reviewed): ESPN team ID → WNBA team code, territory and mascot, with the club's Basketball Reference abbreviation for the appearance check. Per-season overrides under `seasons` cover former names (San Antonio Stars for ESPN id 17 in 2016–2017); the Team code stays `LVA`. If a provider reuses an ID across different Teams, resolve it by source (ESPN), ID and season before assigning records, and set the season override's `team_code` to the full Team code for that era.
 - `venues.json` (reviewed): ESPN schedule venue names → Stadium codes, with the places and stadiums new to the catalog.
 - `{season}/season.json`: the capture. `{season}/identity_bindings.json` (reviewed), `{season}/reference_check.json` (reviewed name variants), optional `{season}/appearance_patches.json` (reviewed ESPN box-score fixes), `{season}/report.json` and `{season}/catalog_codes.json`.
 - Output: `yaml/wnba/{season}/season.yaml` (memberships, tenancies, rosters, entries, activations) and `yaml/catalog/BKT/WNBA/` (league, conferences, seasons, teams, campaigns, players), plus new places and arenas in `yaml/catalog/places/` and `yaml/catalog/venues/`.
@@ -45,6 +45,8 @@ The Commissioner's Cup final is a regular-season game at ESPN but doesn't count 
 ## Teams, arenas and tenancies
 
 Each Team has an active Membership in its conference, with no start date. A club's home arena is the venue of most of its non-neutral regular-season home games **in the latest captured season** (2026). It becomes the Team's and that Campaign's stadium and an open-ended `home` Tenancy that starts at the first such game (the first observation, not a move-in date). Earlier seasons set the Campaign's stadium and city from that season's primary home venue without rewriting Team records.
+
+Dated WNBA names such as San Antonio Stars and Las Vegas Aces come from the Campaigns through `scripts/build_team_namings.rb`, which includes the WNBA alongside the other leagues.
 
 **Relocations and expansions in this range:**
 

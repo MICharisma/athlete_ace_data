@@ -103,10 +103,12 @@ class WnbaBuilder
     end
 
     def source(url, note = nil) = { "url" => url, "captured_on" => @as_of, "note" => note }.compact
-    # Franchise row in teams.json (stable Team code). Season overrides cover former names.
+    # Provider team rows live in teams.json keyed by ESPN team ID. Season
+    # overrides resolve that ID with the season before assigning records; a
+    # team_code override sends a provider ID reused across Teams to the right Team.
     def franchise(espn_id) = @teams.fetch(espn_id.to_s) { raise "ESPN team #{espn_id} is not in sources/wnba/teams.json" }
     def team(espn_id) = franchise(espn_id).merge(franchise(espn_id).dig("seasons", @label) || {})
-    def team_code(espn_id) = "BKT-WNBA-TEAM-#{franchise(espn_id).fetch('code')}"
+    def team_code(espn_id) = team(espn_id)["team_code"] || "BKT-WNBA-TEAM-#{franchise(espn_id).fetch('code')}"
     def conference_code(name) = "BKT-WNBA-CONFERENCE-#{WnbaBuilder.token(name)}"
     def player_code(id) = @bindings.fetch(id) { raise "ESPN athlete #{id} has no binding; run --bind" }.fetch("code")
 

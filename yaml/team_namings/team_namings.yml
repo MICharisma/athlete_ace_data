@@ -14,6 +14,11 @@ records:
     text: 76ers
   references: {}
 - type: Nickname
+  code: NICKNAME-ACES
+  attributes:
+    text: Aces
+  references: {}
+- type: Nickname
   code: NICKNAME-ANGELS
   attributes:
     text: Angels
@@ -209,6 +214,11 @@ records:
     text: Dolphins
   references: {}
 - type: Nickname
+  code: NICKNAME-DREAM
+  attributes:
+    text: Dream
+  references: {}
+- type: Nickname
   code: NICKNAME-DUCKS
   attributes:
     text: Ducks
@@ -227,6 +237,16 @@ records:
   code: NICKNAME-FALCONS
   attributes:
     text: Falcons
+  references: {}
+- type: Nickname
+  code: NICKNAME-FEVER
+  attributes:
+    text: Fever
+  references: {}
+- type: Nickname
+  code: NICKNAME-FIRE
+  attributes:
+    text: Fire
   references: {}
 - type: Nickname
   code: NICKNAME-FLAMES
@@ -324,6 +344,11 @@ records:
     text: Lakers
   references: {}
 - type: Nickname
+  code: NICKNAME-LIBERTY
+  attributes:
+    text: Liberty
+  references: {}
+- type: Nickname
   code: NICKNAME-LIGHTNING
   attributes:
     text: Lightning
@@ -332,6 +357,11 @@ records:
   code: NICKNAME-LIONS
   attributes:
     text: Lions
+  references: {}
+- type: Nickname
+  code: NICKNAME-LYNX
+  attributes:
+    text: Lynx
   references: {}
 - type: Nickname
   code: NICKNAME-MAGIC
@@ -364,9 +394,19 @@ records:
     text: Mavericks
   references: {}
 - type: Nickname
+  code: NICKNAME-MERCURY
+  attributes:
+    text: Mercury
+  references: {}
+- type: Nickname
   code: NICKNAME-METS
   attributes:
     text: Mets
+  references: {}
+- type: Nickname
+  code: NICKNAME-MYSTICS
+  attributes:
+    text: Mystics
   references: {}
 - type: Nickname
   code: NICKNAME-NATIONALS
@@ -539,6 +579,16 @@ records:
     text: Sharks
   references: {}
 - type: Nickname
+  code: NICKNAME-SKY
+  attributes:
+    text: Sky
+  references: {}
+- type: Nickname
+  code: NICKNAME-SPARKS
+  attributes:
+    text: Sparks
+  references: {}
+- type: Nickname
   code: NICKNAME-SPURS
   attributes:
     text: Spurs
@@ -554,6 +604,16 @@ records:
     text: Steelers
   references: {}
 - type: Nickname
+  code: NICKNAME-STORM
+  attributes:
+    text: Storm
+  references: {}
+- type: Nickname
+  code: NICKNAME-SUN
+  attributes:
+    text: Sun
+  references: {}
+- type: Nickname
   code: NICKNAME-SUNS
   attributes:
     text: Suns
@@ -562,6 +622,11 @@ records:
   code: NICKNAME-SUPERSONICS
   attributes:
     text: SuperSonics
+  references: {}
+- type: Nickname
+  code: NICKNAME-TEMPO
+  attributes:
+    text: Tempo
   references: {}
 - type: Nickname
   code: NICKNAME-TEXANS
@@ -604,6 +669,11 @@ records:
     text: Twins
   references: {}
 - type: Nickname
+  code: NICKNAME-VALKYRIES
+  attributes:
+    text: Valkyries
+  references: {}
+- type: Nickname
   code: NICKNAME-VIKINGS
   attributes:
     text: Vikings
@@ -622,6 +692,11 @@ records:
   code: NICKNAME-WILD
   attributes:
     text: Wild
+  references: {}
+- type: Nickname
+  code: NICKNAME-WINGS
+  attributes:
+    text: Wings
   references: {}
 - type: Nickname
   code: NICKNAME-WIZARDS
@@ -1328,6 +1403,295 @@ records:
   references:
     team: BKT-NBA-TEAM-WAS
     nickname: NICKNAME-WIZARDS
+- type: TeamNaming
+  code: BKT-WNBA-TEAM-ATL-NAMING-2016
+  attributes:
+    territory: Atlanta
+    abbreviation: ATL
+    start_date: '2016-05-14'
+    details:
+      bounds: season_level
+      first_season: BKT-WNBA-SEASON_2016
+      last_season: BKT-WNBA-SEASON_2026
+    source:
+      note: 'Season-level bounds: the naming starts on the start date of the first
+        season whose Campaign uses this name and ends the day before the next naming
+        starts. They are not announcement or approval dates.'
+      generator: scripts/build_team_namings.rb
+  references:
+    team: BKT-WNBA-TEAM-ATL
+    nickname: NICKNAME-DREAM
+- type: TeamNaming
+  code: BKT-WNBA-TEAM-CHI-NAMING-2016
+  attributes:
+    territory: Chicago
+    abbreviation: CHI
+    start_date: '2016-05-14'
+    details:
+      bounds: season_level
+      first_season: BKT-WNBA-SEASON_2016
+      last_season: BKT-WNBA-SEASON_2026
+    source:
+      note: 'Season-level bounds: the naming starts on the start date of the first
+        season whose Campaign uses this name and ends the day before the next naming
+        starts. They are not announcement or approval dates.'
+      generator: scripts/build_team_namings.rb
+  references:
+    team: BKT-WNBA-TEAM-CHI
+    nickname: NICKNAME-SKY
+- type: TeamNaming
+  code: BKT-WNBA-TEAM-CON-NAMING-2016
+  attributes:
+    territory: Connecticut
+    abbreviation: CON
+    start_date: '2016-05-14'
+    details:
+      bounds: season_level
+      first_season: BKT-WNBA-SEASON_2016
+      last_season: BKT-WNBA-SEASON_2026
+    source:
+      note: 'Season-level bounds: the naming starts on the start date of the first
+        season whose Campaign uses this name and ends the day before the next naming
+        starts. They are not announcement or approval dates.'
+      generator: scripts/build_team_namings.rb
+  references:
+    team: BKT-WNBA-TEAM-CON
+    nickname: NICKNAME-SUN
+- type: TeamNaming
+  code: BKT-WNBA-TEAM-DAL-NAMING-2016
+  attributes:
+    territory: Dallas
+    abbreviation: DAL
+    start_date: '2016-05-14'
+    details:
+      bounds: season_level
+      first_season: BKT-WNBA-SEASON_2016
+      last_season: BKT-WNBA-SEASON_2026
+    source:
+      note: 'Season-level bounds: the naming starts on the start date of the first
+        season whose Campaign uses this name and ends the day before the next naming
+        starts. They are not announcement or approval dates.'
+      generator: scripts/build_team_namings.rb
+  references:
+    team: BKT-WNBA-TEAM-DAL
+    nickname: NICKNAME-WINGS
+- type: TeamNaming
+  code: BKT-WNBA-TEAM-GSV-NAMING-2025
+  attributes:
+    territory: Golden State
+    abbreviation: GSV
+    start_date: '2025-05-16'
+    details:
+      bounds: season_level
+      first_season: BKT-WNBA-SEASON_2025
+      last_season: BKT-WNBA-SEASON_2026
+    source:
+      note: 'Season-level bounds: the naming starts on the start date of the first
+        season whose Campaign uses this name and ends the day before the next naming
+        starts. They are not announcement or approval dates.'
+      generator: scripts/build_team_namings.rb
+  references:
+    team: BKT-WNBA-TEAM-GSV
+    nickname: NICKNAME-VALKYRIES
+- type: TeamNaming
+  code: BKT-WNBA-TEAM-IND-NAMING-2016
+  attributes:
+    territory: Indiana
+    abbreviation: IND
+    start_date: '2016-05-14'
+    details:
+      bounds: season_level
+      first_season: BKT-WNBA-SEASON_2016
+      last_season: BKT-WNBA-SEASON_2026
+    source:
+      note: 'Season-level bounds: the naming starts on the start date of the first
+        season whose Campaign uses this name and ends the day before the next naming
+        starts. They are not announcement or approval dates.'
+      generator: scripts/build_team_namings.rb
+  references:
+    team: BKT-WNBA-TEAM-IND
+    nickname: NICKNAME-FEVER
+- type: TeamNaming
+  code: BKT-WNBA-TEAM-LAS-NAMING-2016
+  attributes:
+    territory: Los Angeles
+    abbreviation: LAS
+    start_date: '2016-05-14'
+    details:
+      bounds: season_level
+      first_season: BKT-WNBA-SEASON_2016
+      last_season: BKT-WNBA-SEASON_2026
+    source:
+      note: 'Season-level bounds: the naming starts on the start date of the first
+        season whose Campaign uses this name and ends the day before the next naming
+        starts. They are not announcement or approval dates.'
+      generator: scripts/build_team_namings.rb
+  references:
+    team: BKT-WNBA-TEAM-LAS
+    nickname: NICKNAME-SPARKS
+- type: TeamNaming
+  code: BKT-WNBA-TEAM-LVA-NAMING-2016
+  attributes:
+    territory: San Antonio
+    abbreviation: SAS
+    start_date: '2016-05-14'
+    end_date: '2018-05-17'
+    details:
+      bounds: season_level
+      first_season: BKT-WNBA-SEASON_2016
+      last_season: BKT-WNBA-SEASON_2017
+    source:
+      note: 'Season-level bounds: the naming starts on the start date of the first
+        season whose Campaign uses this name and ends the day before the next naming
+        starts. They are not announcement or approval dates.'
+      generator: scripts/build_team_namings.rb
+  references:
+    team: BKT-WNBA-TEAM-LVA
+    nickname: NICKNAME-STARS
+- type: TeamNaming
+  code: BKT-WNBA-TEAM-LVA-NAMING-2018
+  attributes:
+    territory: Las Vegas
+    abbreviation: LVA
+    start_date: '2018-05-18'
+    details:
+      bounds: season_level
+      first_season: BKT-WNBA-SEASON_2018
+      last_season: BKT-WNBA-SEASON_2026
+    source:
+      note: 'Season-level bounds: the naming starts on the start date of the first
+        season whose Campaign uses this name and ends the day before the next naming
+        starts. They are not announcement or approval dates.'
+      generator: scripts/build_team_namings.rb
+  references:
+    team: BKT-WNBA-TEAM-LVA
+    nickname: NICKNAME-ACES
+- type: TeamNaming
+  code: BKT-WNBA-TEAM-MIN-NAMING-2016
+  attributes:
+    territory: Minnesota
+    abbreviation: MIN
+    start_date: '2016-05-14'
+    details:
+      bounds: season_level
+      first_season: BKT-WNBA-SEASON_2016
+      last_season: BKT-WNBA-SEASON_2026
+    source:
+      note: 'Season-level bounds: the naming starts on the start date of the first
+        season whose Campaign uses this name and ends the day before the next naming
+        starts. They are not announcement or approval dates.'
+      generator: scripts/build_team_namings.rb
+  references:
+    team: BKT-WNBA-TEAM-MIN
+    nickname: NICKNAME-LYNX
+- type: TeamNaming
+  code: BKT-WNBA-TEAM-NYL-NAMING-2016
+  attributes:
+    territory: New York
+    abbreviation: NYL
+    start_date: '2016-05-14'
+    details:
+      bounds: season_level
+      first_season: BKT-WNBA-SEASON_2016
+      last_season: BKT-WNBA-SEASON_2026
+    source:
+      note: 'Season-level bounds: the naming starts on the start date of the first
+        season whose Campaign uses this name and ends the day before the next naming
+        starts. They are not announcement or approval dates.'
+      generator: scripts/build_team_namings.rb
+  references:
+    team: BKT-WNBA-TEAM-NYL
+    nickname: NICKNAME-LIBERTY
+- type: TeamNaming
+  code: BKT-WNBA-TEAM-PHX-NAMING-2016
+  attributes:
+    territory: Phoenix
+    abbreviation: PHX
+    start_date: '2016-05-14'
+    details:
+      bounds: season_level
+      first_season: BKT-WNBA-SEASON_2016
+      last_season: BKT-WNBA-SEASON_2026
+    source:
+      note: 'Season-level bounds: the naming starts on the start date of the first
+        season whose Campaign uses this name and ends the day before the next naming
+        starts. They are not announcement or approval dates.'
+      generator: scripts/build_team_namings.rb
+  references:
+    team: BKT-WNBA-TEAM-PHX
+    nickname: NICKNAME-MERCURY
+- type: TeamNaming
+  code: BKT-WNBA-TEAM-POR-NAMING-2026
+  attributes:
+    territory: Portland
+    abbreviation: POR
+    start_date: '2026-05-08'
+    details:
+      bounds: season_level
+      first_season: BKT-WNBA-SEASON_2026
+      last_season: BKT-WNBA-SEASON_2026
+    source:
+      note: 'Season-level bounds: the naming starts on the start date of the first
+        season whose Campaign uses this name and ends the day before the next naming
+        starts. They are not announcement or approval dates.'
+      generator: scripts/build_team_namings.rb
+  references:
+    team: BKT-WNBA-TEAM-POR
+    nickname: NICKNAME-FIRE
+- type: TeamNaming
+  code: BKT-WNBA-TEAM-SEA-NAMING-2016
+  attributes:
+    territory: Seattle
+    abbreviation: SEA
+    start_date: '2016-05-14'
+    details:
+      bounds: season_level
+      first_season: BKT-WNBA-SEASON_2016
+      last_season: BKT-WNBA-SEASON_2026
+    source:
+      note: 'Season-level bounds: the naming starts on the start date of the first
+        season whose Campaign uses this name and ends the day before the next naming
+        starts. They are not announcement or approval dates.'
+      generator: scripts/build_team_namings.rb
+  references:
+    team: BKT-WNBA-TEAM-SEA
+    nickname: NICKNAME-STORM
+- type: TeamNaming
+  code: BKT-WNBA-TEAM-TOR-NAMING-2026
+  attributes:
+    territory: Toronto
+    abbreviation: TOR
+    start_date: '2026-05-08'
+    details:
+      bounds: season_level
+      first_season: BKT-WNBA-SEASON_2026
+      last_season: BKT-WNBA-SEASON_2026
+    source:
+      note: 'Season-level bounds: the naming starts on the start date of the first
+        season whose Campaign uses this name and ends the day before the next naming
+        starts. They are not announcement or approval dates.'
+      generator: scripts/build_team_namings.rb
+  references:
+    team: BKT-WNBA-TEAM-TOR
+    nickname: NICKNAME-TEMPO
+- type: TeamNaming
+  code: BKT-WNBA-TEAM-WAS-NAMING-2016
+  attributes:
+    territory: Washington
+    abbreviation: WAS
+    start_date: '2016-05-14'
+    details:
+      bounds: season_level
+      first_season: BKT-WNBA-SEASON_2016
+      last_season: BKT-WNBA-SEASON_2026
+    source:
+      note: 'Season-level bounds: the naming starts on the start date of the first
+        season whose Campaign uses this name and ends the day before the next naming
+        starts. They are not announcement or approval dates.'
+      generator: scripts/build_team_namings.rb
+  references:
+    team: BKT-WNBA-TEAM-WAS
+    nickname: NICKNAME-MYSTICS
 - type: TeamNaming
   code: BSB-MLB-TEAM-ATH-NAMING-2000
   aliases:
