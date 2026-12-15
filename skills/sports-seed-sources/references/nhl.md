@@ -4,8 +4,8 @@ Base: `https://api-web.nhle.com/v1`. Season identifiers are the full pair, e.g. 
 
 ## Endpoints
 
-- Season roster: `/roster/{CLUB}/{YYYYYYYY}`. For the current season, a roster snapshot. For a completed season, every player who appeared for the club in the regular season or playoffs, traded players with each club (checked for 2015–16 against `club-stats`; worked example `sources/nhl_rosters/`).
-- Club statistics: `/club-stats/{CLUB}/{YYYYYYYY}/{2|3}`, regular season or playoffs, with games played.
+- Season roster: `/roster/{CLUB}/{YYYYYYYY}`. For the current season, a roster snapshot. Through 2022–23 it also returned the completed season's appearance union (checked against `club-stats`; worked example `sources/nhl_rosters/`). From 2023–24 on it returns a partial snapshot that no longer matches the statistics.
+- Club statistics: `/club-stats/{CLUB}/{YYYYYYYY}/{2|3}`, regular season or playoffs, with games played. The appearance union is always this pair; when the roster endpoint drifts, capture builds from club-stats and takes birthdates from `/player/{id}/landing` when the roster omits the player.
 - Club schedule: `/club-schedule-season/{CLUB}/{YYYYYYYY}` — every game for that club.
 - Archived gamecenter boxscores supply single-game facts (see `sources/leddy_game_20220322.json` for a reviewed example).
 

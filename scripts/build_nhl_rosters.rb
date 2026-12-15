@@ -27,6 +27,7 @@ class NhlRosterBuilder
     @seasons = seasons || captured
     missing = @seasons - captured
     raise "Seasons not captured: #{missing.join(', ')}" if missing.any?
+    @existing_activations = existing_activation_codes
   end
 
   def self.token(value)
@@ -36,13 +37,25 @@ class NhlRosterBuilder
   def self.name_code(player) = "HCK-NHL-PLAYER-#{token(player.fetch('last_name'))}_#{token(player.fetch('first_name'))}"
   def self.alias_code(source_id) = "HCK-NHL-PLAYER_#{source_id}"
 
+  # An Activation code defined by another batch is reused: each observation
+  # code belongs to one file (CONTRIBUTING.md, "Library layout").
+  def existing_activation_codes
+    registry = MICharismaSeeders::SequenceRegistry.read(File.join(ROOT, "yaml/entity_sequences.yaml"))
+    reader = MICharismaSeeders::Reader.new(registry: registry)
+    Dir.glob(File.join(ROOT, "yaml/**/*.{yaml,yml,json}"))
+      .reject { |path| path.end_with?("entity_sequences.yaml") || path.start_with?("#{OUTPUT}/") }
+      .flat_map { |path| reader.read(path) }
+      .filter_map { |record| record.code if record.type == "Activation" }
+      .to_h { |code| [ code, true ] }
+  end
+
   def bind
     binder = Binder.new
     @seasons.each { binder.bind(it) }
   end
 
   def run
-    @seasons.each { SeasonBuild.new(it, check: @check).run }
+    @seasons.each { SeasonBuild.new(it, check: @check, existing_activations: @existing_activations).run }
   end
 
   # Proposes each season's provider bindings from what the catalog already knows.
@@ -117,7 +130,7 @@ class NhlRosterBuilder
   end
 
   class SeasonBuild
-    def initialize(season, check:)
+    def initialize(season, check:, existing_activations: {})
       @label = season
       @capture = JSON.parse(File.read(File.join(SOURCES, season, "season.json"), encoding: "UTF-8"))
       raise "#{season}/season.json is season #{@capture.fetch('season')}" unless @capture.fetch("season") == season
@@ -125,6 +138,7 @@ class NhlRosterBuilder
       raise "#{path} is missing; run --bind and review it" unless File.file?(path)
       @bindings = JSON.parse(File.read(path, encoding: "UTF-8")).fetch("bindings")
       @check = check
+      @existing_activations = existing_activations
       @writer = SeedCatalog::Writer.new(check: check)
       @season = "HCK-NHL-SEASON_#{season}"
       @note = @capture.fetch("meaning")
@@ -139,9 +153,18 @@ class NhlRosterBuilder
 
     def player_code(id) = @bindings.fetch(id) { raise "NHL ID #{id} has no binding; run --bind" }.fetch("code")
 
+    # Activation codes use the HCK-NHL-PLAYER- suffix when present. Legacy debut
+    # codes such as HCK-NHL-CHI-2010-LEDDY_NICK keep only the trailing name token
+    # so they match reviewed samples (…-PLAYER-LEDDY_NICK).
+    def activation_token(code)
+      stripped = code.delete_prefix("HCK-NHL-PLAYER-")
+      stripped == code ? code.split("-").last : stripped
+    end
+
     def run
       records = []
       players = {}
+      @reused_activations = 0
       @capture.fetch("teams").each do |team|
         campaign = "#{@season}-TEAM-#{team.fetch('abbreviation')}"
         roster = "#{campaign}-ROSTER-APPEARANCES"
@@ -152,7 +175,12 @@ class NhlRosterBuilder
           id = player.fetch("source_id")
           code = player_code(id)
           players[id] ||= [ player, source ]
-          records << record("Activation", "#{campaign}-PLAYER-#{code.delete_prefix('HCK-NHL-PLAYER-')}", {}, { "player" => code, "campaign" => campaign }, source: source)
+          activation = "#{campaign}-PLAYER-#{activation_token(code)}"
+          if @existing_activations.key?(activation)
+            @reused_activations += 1
+          else
+            records << record("Activation", activation, {}, { "player" => code, "campaign" => campaign }, source: source)
+          end
           details = { "provider" => "nhl", "source_id" => id, "position_code" => player["position_code"],
             "regular_season_games" => player["regular_season_games"], "playoff_games" => player["playoff_games"] }.compact
           records << record("RosterEntry", "#{roster}-PLAYER_#{id}", { "details" => details }, { "roster" => roster, "player" => code }, source: source)
@@ -176,6 +204,7 @@ class NhlRosterBuilder
       @writer.finish(codes_path: File.join(SOURCES, @label, "catalog_codes.json"))
       report = { "as_of" => @capture.fetch("as_of"), "clubs" => @capture.fetch("teams").size,
         "records" => records.group_by { it.fetch("type") }.transform_values(&:size),
+        "reused_activations" => @reused_activations,
         "bindings" => @bindings.values.map { it.fetch("basis") }.tally.sort.to_h }
       text = JSON.pretty_generate(report) + "\n"
       path = File.join(SOURCES, @label, "report.json")
