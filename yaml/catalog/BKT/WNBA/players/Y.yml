@@ -42,6 +42,23 @@ records:
       season schedules. Traded players are listed by each club they played for. Players
       who never got into a game are absent.
 - type: Player
+  code: BKT-WNBA-PLAYER-YOUNG_TAMERA
+  aliases:
+  - BKT-ESPN-PLAYER_819
+  attributes:
+    first_name: Tamera
+    last_name: Young
+    birthdate: '1986-10-30'
+  references:
+    sport: SPORT-BKT
+  source:
+    url: https://sports.core.api.espn.com/v2/sports/basketball/leagues/wnba/athletes/819
+    captured_on: '2026-12-15'
+    note: Every player who got into at least one 2019 WNBA regular-season or playoff
+      game for the club, from ESPN box scores of every completed game in the clubs'
+      season schedules. Traded players are listed by each club they played for. Players
+      who never got into a game are absent.
+- type: Player
   code: BKT-WNBA-PLAYER-YUERU_LI
   aliases:
   - BKT-ESPN-PLAYER_4336633

@@ -1,6 +1,6 @@
 # Team namings
 
-`scripts/build_team_namings.rb` derives each NBA, NFL, NHL, MLB, MLS and Premier League team's dated `TeamNaming` records, and the shared `Nickname` records they use, from the per-season display names and abbreviations that Campaigns already record. It writes `yaml/team_namings/team_namings.yml`. Run it with `--check` to verify the committed file.
+`scripts/build_team_namings.rb` derives each NBA, NFL, NHL, MLB, MLS, Premier League and WNBA team's dated `TeamNaming` records, and the shared `Nickname` records they use, from the per-season display names and abbreviations that Campaigns already record. It writes `yaml/team_namings/team_namings.yml`. Run it with `--check` to verify the committed file.
 
 A run of consecutive seasons under one display name and abbreviation becomes one naming. It starts on the run's first season start date and ends the day before the next naming starts; the latest naming stays open. These bounds are season-level, not announcement or approval dates, and each naming records its first and last season in `details`.
 
@@ -23,3 +23,5 @@ Adding earlier seasons moves the start of 92 existing namings to an earlier seas
 On a database that already holds the earlier namings, the import matches each moved naming by its old code and reports its new start date as a conflict rather than changing it; those conflicts need review there before the earlier start dates are applied. A fresh database imports them with no conflicts.
 
 On 14 December main started 91 of these namings one season earlier (NFL 2014, NHL 2014-15, MLB 2015) under codes such as `BSB-MLB-TEAM-ATH-NAMING-2015`, with the same names and end dates. `earlier_codes.yml` lists those codes as well, so a database seeded from that version also finds the same rows. In the AthleteAce app, `bin/rails seeds:apply_earlier_naming_starts` moves the start dates of such existing namings back once, after the import.
+
+On 15 December the WNBA was added with its 2016–2026 Campaigns, including San Antonio Stars (2016–2017) becoming Las Vegas Aces (2018 on); the generator produced 218 namings for 193 teams and 141 nicknames.

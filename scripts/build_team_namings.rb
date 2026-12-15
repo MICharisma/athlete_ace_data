@@ -14,7 +14,7 @@ require_relative "lib/seed_catalog"
 # unknown dates are never filled in.
 class TeamNamingsBuilder
   ROOT = File.expand_path("..", __dir__)
-  LEAGUES = %w[BKT-LEAGUE-NBA FTB-LEAGUE-NFL HCK-LEAGUE-NHL BSB-LEAGUE-MLB SOC-LEAGUE-MLS SOC-LEAGUE-EPL].freeze
+  LEAGUES = %w[BKT-LEAGUE-NBA FTB-LEAGUE-NFL HCK-LEAGUE-NHL BSB-LEAGUE-MLB SOC-LEAGUE-MLS SOC-LEAGUE-EPL BKT-LEAGUE-WNBA].freeze
   NOTE = "Season-level bounds: the naming starts on the start date of the first season whose Campaign uses this name " \
     "and ends the day before the next naming starts. They are not announcement or approval dates.".freeze
 

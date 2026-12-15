@@ -109,6 +109,16 @@ records:
     url: https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/21/schedule?season=2026&seasontype=2
     captured_on: '2026-10-27'
 - type: Stadium
+  code: STADIUM-US-CA-LONG_BEACH-LBS_FINANCIAL_CREDIT_UNION_PYRAMID
+  attributes:
+    name: LBS Financial Credit Union Pyramid
+  references:
+    city: CITY-US-CA-LONG_BEACH
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/basketball/wnba
+    captured_on: '2026-12-15'
+    note: Venue locality from ESPN's 2025 WNBA season schedules, reviewed in sources/wnba/venues.json.
+- type: Stadium
   code: STADIUM-US-CA-LONG_BEACH-LONG_BEACH
   attributes:
     name: Long Beach
@@ -141,6 +151,16 @@ records:
   source:
     url: https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/17/schedule?season=2027&seasontype=2
     captured_on: '2026-10-27'
+- type: Stadium
+  code: STADIUM-US-CA-LOS_ANGELES-LOS_ANGELES_CONVENTION_CENTER
+  attributes:
+    name: Los Angeles Convention Center
+  references:
+    city: CITY-US-CA-LOS_ANGELES
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/basketball/wnba
+    captured_on: '2026-12-15'
+    note: Venue locality from ESPN's 2025 WNBA season schedules, reviewed in sources/wnba/venues.json.
 - type: Stadium
   code: STADIUM-US-CA-LOS_ANGELES-LOS_ANGELES_MEMORIAL_COLISEUM
   attributes:
@@ -408,6 +428,16 @@ records:
     url: https://statsapi.mlb.com/api/v1/teams?sportId=1&season=2026&hydrate=venue(location,fieldInfo)
     captured_on: '2026-10-27'
 - type: Stadium
+  code: STADIUM-US-FL-BRADENTON-IMG_ACADEMY
+  attributes:
+    name: IMG Academy
+  references:
+    city: CITY-US-FL-BRADENTON
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/basketball/wnba
+    captured_on: '2026-12-15'
+    note: Venue locality from ESPN's 2025 WNBA season schedules, reviewed in sources/wnba/venues.json.
+- type: Stadium
   code: STADIUM-US-FL-DUNEDIN-TD_BALLPARK
   attributes:
     name: TD Ballpark
@@ -563,6 +593,16 @@ records:
     url: https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/1/schedule?season=2015&seasontype=2
     captured_on: '2026-12-11'
 - type: Stadium
+  code: STADIUM-US-GA-ATLANTA-MCCAMISH_PAVILION
+  attributes:
+    name: McCamish Pavilion
+  references:
+    city: CITY-US-GA-ATLANTA
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/basketball/wnba
+    captured_on: '2026-12-15'
+    note: Venue locality from ESPN's 2025 WNBA season schedules, reviewed in sources/wnba/venues.json.
+- type: Stadium
   code: STADIUM-US-GA-ATLANTA-MERCEDES_BENZ_STADIUM
   attributes:
     name: Mercedes-Benz Stadium
@@ -666,6 +706,26 @@ records:
     note: Ground locality reviewed in sources/soccer_leagues/nwsl/venues.json; ESPN's
       city fields are kept in the capture.
 - type: Stadium
+  code: STADIUM-US-IL-ROSEMONT-ALLSTATE_ARENA
+  attributes:
+    name: Allstate Arena
+  references:
+    city: CITY-US-IL-ROSEMONT
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/basketball/wnba
+    captured_on: '2026-12-15'
+    note: Venue locality from ESPN's 2025 WNBA season schedules, reviewed in sources/wnba/venues.json.
+- type: Stadium
+  code: STADIUM-US-IN-INDIANAPOLIS-CORTEVA_COLISEUM
+  attributes:
+    name: Corteva Coliseum
+  references:
+    city: CITY-US-IN-INDIANAPOLIS
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/basketball/wnba
+    captured_on: '2026-12-15'
+    note: Venue locality from ESPN's 2025 WNBA season schedules, reviewed in sources/wnba/venues.json.
+- type: Stadium
   code: STADIUM-US-IN-INDIANAPOLIS-GAINBRIDGE_FIELDHOUSE
   attributes:
     name: Gainbridge Fieldhouse
@@ -674,6 +734,16 @@ records:
   source:
     url: https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/18/schedule?season=2027&seasontype=2
     captured_on: '2026-10-27'
+- type: Stadium
+  code: STADIUM-US-IN-INDIANAPOLIS-HINKLE_FIELDHOUSE
+  attributes:
+    name: Hinkle Fieldhouse
+  references:
+    city: CITY-US-IN-INDIANAPOLIS
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/basketball/wnba
+    captured_on: '2026-12-15'
+    note: Venue locality from ESPN's 2025 WNBA season schedules, reviewed in sources/wnba/venues.json.
 - type: Stadium
   code: STADIUM-US-IN-INDIANAPOLIS-INDIANAPOLIS_MOTOR_SPEEDWAY
   attributes:
@@ -763,6 +833,16 @@ records:
   source:
     url: https://site.api.espn.com/apis/site/v2/sports/soccer/usa.1/teams/7318/schedule?season=2026
     captured_on: '2026-10-27'
+- type: Stadium
+  code: STADIUM-US-MD-BALTIMORE-CFG_BANK_ARENA
+  attributes:
+    name: CFG Bank Arena
+  references:
+    city: CITY-US-MD-BALTIMORE
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/basketball/wnba
+    captured_on: '2026-12-15'
+    note: Venue locality from ESPN's 2025 WNBA season schedules, reviewed in sources/wnba/venues.json.
 - type: Stadium
   code: STADIUM-US-MD-BALTIMORE-M_T_BANK_STADIUM
   attributes:
@@ -1212,6 +1292,16 @@ records:
     url: https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/teams/12/schedule?season=2019&seasontype=2
     captured_on: '2026-12-11'
 - type: Stadium
+  code: STADIUM-US-NY-WHITE_PLAINS-WESTCHESTER_COUNTY_CENTER
+  attributes:
+    name: Westchester County Center
+  references:
+    city: CITY-US-NY-WHITE_PLAINS
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/basketball/wnba
+    captured_on: '2026-12-15'
+    note: Venue locality from ESPN's 2025 WNBA season schedules, reviewed in sources/wnba/venues.json.
+- type: Stadium
   code: STADIUM-US-OH-CINCINNATI-GREAT_AMERICAN_BALL_PARK
   attributes:
     name: Great American Ball Park
@@ -1598,6 +1688,36 @@ records:
   source:
     url: https://site.api.espn.com/apis/site/v2/sports/soccer/usa.1/teams/9726/schedule?season=2026
     captured_on: '2026-10-27'
+- type: Stadium
+  code: STADIUM-US-VA-FAIRFAX-EAGLEBANK_ARENA
+  attributes:
+    name: EagleBank Arena
+  references:
+    city: CITY-US-VA-FAIRFAX
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/basketball/wnba
+    captured_on: '2026-12-15'
+    note: Venue locality from ESPN's 2025 WNBA season schedules, reviewed in sources/wnba/venues.json.
+- type: Stadium
+  code: STADIUM-US-WA-EVERETT-ANGEL_OF_THE_WINDS_ARENA
+  attributes:
+    name: Angel of the Winds Arena
+  references:
+    city: CITY-US-WA-EVERETT
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/basketball/wnba
+    captured_on: '2026-12-15'
+    note: Venue locality from ESPN's 2025 WNBA season schedules, reviewed in sources/wnba/venues.json.
+- type: Stadium
+  code: STADIUM-US-WA-SEATTLE-ALASKA_AIRLINES_ARENA
+  attributes:
+    name: Alaska Airlines Arena
+  references:
+    city: CITY-US-WA-SEATTLE
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/basketball/wnba
+    captured_on: '2026-12-15'
+    note: Venue locality from ESPN's 2025 WNBA season schedules, reviewed in sources/wnba/venues.json.
 - type: Stadium
   code: STADIUM-US-WA-SEATTLE-CLIMATE_PLEDGE_ARENA
   attributes:

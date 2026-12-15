@@ -4,6 +4,44 @@ namespace: MIC
 catalog: ALA
 records:
 - type: Player
+  code: BKT-WNBA-PLAYER-NARED_JAIME
+  aliases:
+  - BKT-ESPN-PLAYER_3143136
+  attributes:
+    first_name: Jaime
+    last_name: Nared
+    birthdate: '1995-09-14'
+    photo_urls:
+    - https://a.espncdn.com/i/headshots/wnba/players/full/3143136.png
+  references:
+    sport: SPORT-BKT
+  source:
+    url: https://sports.core.api.espn.com/v2/sports/basketball/leagues/wnba/athletes/3143136
+    captured_on: '2026-12-15'
+    note: Every player who got into at least one 2019 WNBA regular-season or playoff
+      game for the club, from ESPN box scores of every completed game in the clubs'
+      season schedules. Traded players are listed by each club they played for. Players
+      who never got into a game are absent.
+- type: Player
+  code: BKT-WNBA-PLAYER-NDOUR_FALL_ASTOU
+  aliases:
+  - BKT-ESPN-PLAYER_3099025
+  attributes:
+    first_name: Astou
+    last_name: Ndour-Fall
+    birthdate: '1994-08-22'
+    photo_urls:
+    - https://a.espncdn.com/i/headshots/wnba/players/full/3099025.png
+  references:
+    sport: SPORT-BKT
+  source:
+    url: https://sports.core.api.espn.com/v2/sports/basketball/leagues/wnba/athletes/3099025
+    captured_on: '2026-12-15'
+    note: Every player who got into at least one 2024 WNBA regular-season or playoff
+      game for the club, from ESPN box scores of every completed game in the clubs'
+      season schedules. Traded players are listed by each club they played for. Players
+      who never got into a game are absent.
+- type: Player
   code: BKT-WNBA-PLAYER-NELSON_ODODA_OLIVIA
   aliases:
   - BKT-ESPN-PLAYER_4398966

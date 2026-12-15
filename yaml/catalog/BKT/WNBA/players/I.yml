@@ -4,6 +4,23 @@ namespace: MIC
 catalog: ALA
 records:
 - type: Player
+  code: BKT-WNBA-PLAYER-IBEKWE_IFY
+  aliases:
+  - BKT-ESPN-PLAYER_1010
+  attributes:
+    first_name: Ify
+    last_name: Ibekwe
+    birthdate: '1989-10-05'
+  references:
+    sport: SPORT-BKT
+  source:
+    url: https://sports.core.api.espn.com/v2/sports/basketball/leagues/wnba/athletes/1010
+    captured_on: '2026-12-15'
+    note: Every player who got into at least one 2017 WNBA regular-season or playoff
+      game for the club, from ESPN box scores of every completed game in the clubs'
+      season schedules. Traded players are listed by each club they played for. Players
+      who never got into a game are absent.
+- type: Player
   code: BKT-WNBA-PLAYER-IONESCU_SABRINA
   aliases:
   - BKT-ESPN-PLAYER_4066533

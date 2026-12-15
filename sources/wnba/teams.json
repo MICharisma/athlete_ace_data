@@ -10,7 +10,14 @@
     "11": { "code": "PHX", "territory": "Phoenix", "mascot": "Mercury", "wnba_team_id": 1611661317, "basketball_reference": "PHO" },
     "14": { "code": "SEA", "territory": "Seattle", "mascot": "Storm", "wnba_team_id": 1611661328, "basketball_reference": "SEA" },
     "16": { "code": "WAS", "territory": "Washington", "mascot": "Mystics", "wnba_team_id": 1611661322, "basketball_reference": "WAS" },
-    "17": { "code": "LVA", "territory": "Las Vegas", "mascot": "Aces", "wnba_team_id": 1611661319, "basketball_reference": "LVA" },
+    "17": {
+      "code": "LVA", "territory": "Las Vegas", "mascot": "Aces", "wnba_team_id": 1611661319, "basketball_reference": "LVA",
+      "note": "Same ESPN team id through the San Antonio Stars years and the 2018 move to Las Vegas. Campaigns before 2018 use the season overrides below; the Team stays LVA.",
+      "seasons": {
+        "2016": { "code": "SAS", "territory": "San Antonio", "mascot": "Stars", "basketball_reference": "SAS" },
+        "2017": { "code": "SAS", "territory": "San Antonio", "mascot": "Stars", "basketball_reference": "SAS" }
+      }
+    },
     "18": {
       "code": "CON", "territory": "Connecticut", "mascot": "Sun", "basketball_reference": "CON",
       "note": "No longer on wnba.com's teams page, and inactive at ESPN: the WNBA and NBA boards approved the franchise's sale and relocation to Houston for 2027 (https://www.wnba.com/news/wnba-nba-approve-connecticut-sun-sale). ESPN's 2026 standings and Basketball Reference both abbreviate it CON. The Houston team appears on wnba.com as the Comets with team ID 1611661316, so whether it continues this Team needs its own review."

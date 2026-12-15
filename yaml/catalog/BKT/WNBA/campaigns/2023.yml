@@ -1,0 +1,257 @@
+---
+format: micharisma-seeds/v1
+namespace: MIC
+catalog: ALA
+records:
+- type: Campaign
+  code: BKT-WNBA-SEASON_2023-TEAM-ATL
+  attributes:
+    display_name: Atlanta Dream
+    abbreviation: ATL
+    details:
+      wins: 19
+      losses: 21
+  references:
+    team: BKT-WNBA-TEAM-ATL
+    season: BKT-WNBA-SEASON_2023
+    conference: BKT-WNBA-CONFERENCE-EASTERN_CONFERENCE
+    stadium: STADIUM-US-GA-COLLEGE_PARK-GATEWAY_CENTER_ARENA
+    city: CITY-US-GA-COLLEGE_PARK
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/basketball/wnba/teams/20
+    captured_on: '2026-12-15'
+    note: Every player who got into at least one 2023 WNBA regular-season or playoff
+      game for the club, from ESPN box scores of every completed game in the clubs'
+      season schedules. Traded players are listed by each club they played for. Players
+      who never got into a game are absent.
+- type: Campaign
+  code: BKT-WNBA-SEASON_2023-TEAM-CHI
+  attributes:
+    display_name: Chicago Sky
+    abbreviation: CHI
+    details:
+      wins: 18
+      losses: 22
+  references:
+    team: BKT-WNBA-TEAM-CHI
+    season: BKT-WNBA-SEASON_2023
+    conference: BKT-WNBA-CONFERENCE-EASTERN_CONFERENCE
+    stadium: STADIUM-US-IL-CHICAGO-WINTRUST_ARENA
+    city: CITY-US-IL-CHICAGO
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/basketball/wnba/teams/19
+    captured_on: '2026-12-15'
+    note: Every player who got into at least one 2023 WNBA regular-season or playoff
+      game for the club, from ESPN box scores of every completed game in the clubs'
+      season schedules. Traded players are listed by each club they played for. Players
+      who never got into a game are absent.
+- type: Campaign
+  code: BKT-WNBA-SEASON_2023-TEAM-CON
+  attributes:
+    display_name: Connecticut Sun
+    abbreviation: CON
+    details:
+      wins: 27
+      losses: 13
+  references:
+    team: BKT-WNBA-TEAM-CON
+    season: BKT-WNBA-SEASON_2023
+    conference: BKT-WNBA-CONFERENCE-EASTERN_CONFERENCE
+    stadium: STADIUM-US-CT-UNCASVILLE-MOHEGAN_SUN_ARENA
+    city: CITY-US-CT-UNCASVILLE
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/basketball/wnba/teams/18
+    captured_on: '2026-12-15'
+    note: Every player who got into at least one 2023 WNBA regular-season or playoff
+      game for the club, from ESPN box scores of every completed game in the clubs'
+      season schedules. Traded players are listed by each club they played for. Players
+      who never got into a game are absent.
+- type: Campaign
+  code: BKT-WNBA-SEASON_2023-TEAM-DAL
+  attributes:
+    display_name: Dallas Wings
+    abbreviation: DAL
+    details:
+      wins: 22
+      losses: 18
+  references:
+    team: BKT-WNBA-TEAM-DAL
+    season: BKT-WNBA-SEASON_2023
+    conference: BKT-WNBA-CONFERENCE-WESTERN_CONFERENCE
+    stadium: STADIUM-US-TX-ARLINGTON-COLLEGE_PARK_CENTER
+    city: CITY-US-TX-ARLINGTON
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/basketball/wnba/teams/3
+    captured_on: '2026-12-15'
+    note: Every player who got into at least one 2023 WNBA regular-season or playoff
+      game for the club, from ESPN box scores of every completed game in the clubs'
+      season schedules. Traded players are listed by each club they played for. Players
+      who never got into a game are absent.
+- type: Campaign
+  code: BKT-WNBA-SEASON_2023-TEAM-IND
+  attributes:
+    display_name: Indiana Fever
+    abbreviation: IND
+    details:
+      wins: 13
+      losses: 27
+  references:
+    team: BKT-WNBA-TEAM-IND
+    season: BKT-WNBA-SEASON_2023
+    conference: BKT-WNBA-CONFERENCE-EASTERN_CONFERENCE
+    stadium: STADIUM-US-IN-INDIANAPOLIS-GAINBRIDGE_FIELDHOUSE
+    city: CITY-US-IN-INDIANAPOLIS
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/basketball/wnba/teams/5
+    captured_on: '2026-12-15'
+    note: Every player who got into at least one 2023 WNBA regular-season or playoff
+      game for the club, from ESPN box scores of every completed game in the clubs'
+      season schedules. Traded players are listed by each club they played for. Players
+      who never got into a game are absent.
+- type: Campaign
+  code: BKT-WNBA-SEASON_2023-TEAM-LAS
+  attributes:
+    display_name: Los Angeles Sparks
+    abbreviation: LAS
+    details:
+      wins: 17
+      losses: 23
+  references:
+    team: BKT-WNBA-TEAM-LAS
+    season: BKT-WNBA-SEASON_2023
+    conference: BKT-WNBA-CONFERENCE-WESTERN_CONFERENCE
+    stadium: STADIUM-US-CA-LOS_ANGELES-CRYPTO_COM_ARENA
+    city: CITY-US-CA-LOS_ANGELES
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/basketball/wnba/teams/6
+    captured_on: '2026-12-15'
+    note: Every player who got into at least one 2023 WNBA regular-season or playoff
+      game for the club, from ESPN box scores of every completed game in the clubs'
+      season schedules. Traded players are listed by each club they played for. Players
+      who never got into a game are absent.
+- type: Campaign
+  code: BKT-WNBA-SEASON_2023-TEAM-LVA
+  attributes:
+    display_name: Las Vegas Aces
+    abbreviation: LVA
+    details:
+      wins: 34
+      losses: 6
+  references:
+    team: BKT-WNBA-TEAM-LVA
+    season: BKT-WNBA-SEASON_2023
+    conference: BKT-WNBA-CONFERENCE-WESTERN_CONFERENCE
+    stadium: STADIUM-US-NV-LAS_VEGAS-MICHELOB_ULTRA_ARENA
+    city: CITY-US-NV-LAS_VEGAS
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/basketball/wnba/teams/17
+    captured_on: '2026-12-15'
+    note: Every player who got into at least one 2023 WNBA regular-season or playoff
+      game for the club, from ESPN box scores of every completed game in the clubs'
+      season schedules. Traded players are listed by each club they played for. Players
+      who never got into a game are absent.
+- type: Campaign
+  code: BKT-WNBA-SEASON_2023-TEAM-MIN
+  attributes:
+    display_name: Minnesota Lynx
+    abbreviation: MIN
+    details:
+      wins: 19
+      losses: 21
+  references:
+    team: BKT-WNBA-TEAM-MIN
+    season: BKT-WNBA-SEASON_2023
+    conference: BKT-WNBA-CONFERENCE-WESTERN_CONFERENCE
+    stadium: STADIUM-US-MN-MINNEAPOLIS-TARGET_CENTER
+    city: CITY-US-MN-MINNEAPOLIS
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/basketball/wnba/teams/8
+    captured_on: '2026-12-15'
+    note: Every player who got into at least one 2023 WNBA regular-season or playoff
+      game for the club, from ESPN box scores of every completed game in the clubs'
+      season schedules. Traded players are listed by each club they played for. Players
+      who never got into a game are absent.
+- type: Campaign
+  code: BKT-WNBA-SEASON_2023-TEAM-NYL
+  attributes:
+    display_name: New York Liberty
+    abbreviation: NYL
+    details:
+      wins: 32
+      losses: 8
+  references:
+    team: BKT-WNBA-TEAM-NYL
+    season: BKT-WNBA-SEASON_2023
+    conference: BKT-WNBA-CONFERENCE-EASTERN_CONFERENCE
+    stadium: STADIUM-US-NY-NEW_YORK-BARCLAYS_CENTER
+    city: CITY-US-NY-NEW_YORK
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/basketball/wnba/teams/9
+    captured_on: '2026-12-15'
+    note: Every player who got into at least one 2023 WNBA regular-season or playoff
+      game for the club, from ESPN box scores of every completed game in the clubs'
+      season schedules. Traded players are listed by each club they played for. Players
+      who never got into a game are absent.
+- type: Campaign
+  code: BKT-WNBA-SEASON_2023-TEAM-PHX
+  attributes:
+    display_name: Phoenix Mercury
+    abbreviation: PHX
+    details:
+      wins: 9
+      losses: 31
+  references:
+    team: BKT-WNBA-TEAM-PHX
+    season: BKT-WNBA-SEASON_2023
+    conference: BKT-WNBA-CONFERENCE-WESTERN_CONFERENCE
+    stadium: STADIUM-US-AZ-PHOENIX-MORTGAGE_MATCHUP_CENTER
+    city: CITY-US-AZ-PHOENIX
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/basketball/wnba/teams/11
+    captured_on: '2026-12-15'
+    note: Every player who got into at least one 2023 WNBA regular-season or playoff
+      game for the club, from ESPN box scores of every completed game in the clubs'
+      season schedules. Traded players are listed by each club they played for. Players
+      who never got into a game are absent.
+- type: Campaign
+  code: BKT-WNBA-SEASON_2023-TEAM-SEA
+  attributes:
+    display_name: Seattle Storm
+    abbreviation: SEA
+    details:
+      wins: 11
+      losses: 29
+  references:
+    team: BKT-WNBA-TEAM-SEA
+    season: BKT-WNBA-SEASON_2023
+    conference: BKT-WNBA-CONFERENCE-WESTERN_CONFERENCE
+    stadium: STADIUM-US-WA-SEATTLE-CLIMATE_PLEDGE_ARENA
+    city: CITY-US-WA-SEATTLE
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/basketball/wnba/teams/14
+    captured_on: '2026-12-15'
+    note: Every player who got into at least one 2023 WNBA regular-season or playoff
+      game for the club, from ESPN box scores of every completed game in the clubs'
+      season schedules. Traded players are listed by each club they played for. Players
+      who never got into a game are absent.
+- type: Campaign
+  code: BKT-WNBA-SEASON_2023-TEAM-WAS
+  attributes:
+    display_name: Washington Mystics
+    abbreviation: WAS
+    details:
+      wins: 19
+      losses: 21
+  references:
+    team: BKT-WNBA-TEAM-WAS
+    season: BKT-WNBA-SEASON_2023
+    conference: BKT-WNBA-CONFERENCE-EASTERN_CONFERENCE
+    stadium: STADIUM-US-DC-WASHINGTON-CAREFIRST_ARENA
+    city: CITY-US-DC-WASHINGTON
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/basketball/wnba/teams/16
+    captured_on: '2026-12-15'
+    note: Every player who got into at least one 2023 WNBA regular-season or playoff
+      game for the club, from ESPN box scores of every completed game in the clubs'
+      season schedules. Traded players are listed by each club they played for. Players
+      who never got into a game are absent.

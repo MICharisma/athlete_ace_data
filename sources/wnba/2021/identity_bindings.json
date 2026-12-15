@@ -1,0 +1,626 @@
+{
+  "season": "2021",
+  "rule": "An ESPN athlete ID binds to the catalog player already carrying its BKT-ESPN-PLAYER alias. Otherwise it is a new player; a new player whose code is taken is coded with _SOURCE_ESPN_{ID}. Names are never matched.",
+  "bindings": {
+    "91": {
+      "code": "BKT-WNBA-PLAYER-BIRD_SUE",
+      "basis": "existing_espn_id"
+    },
+    "585": {
+      "code": "BKT-WNBA-PLAYER-TAURASI_DIANA",
+      "basis": "existing_espn_id"
+    },
+    "689": {
+      "code": "BKT-WNBA-PLAYER-DUPREE_CANDICE",
+      "basis": "new"
+    },
+    "764": {
+      "code": "BKT-WNBA-PLAYER-QUIGLEY_ALLIE",
+      "basis": "existing_espn_id"
+    },
+    "766": {
+      "code": "BKT-WNBA-PLAYER-FOWLES_SYLVIA",
+      "basis": "existing_espn_id"
+    },
+    "796": {
+      "code": "BKT-WNBA-PLAYER-MITCHELL_LEILANI",
+      "basis": "new"
+    },
+    "812": {
+      "code": "BKT-WNBA-PLAYER-PARKER_CANDACE",
+      "basis": "existing_espn_id"
+    },
+    "838": {
+      "code": "BKT-WNBA-PLAYER-VAUGHN_KIA",
+      "basis": "existing_espn_id"
+    },
+    "851": {
+      "code": "BKT-WNBA-PLAYER-ZELLOUS_SHAVONTE",
+      "basis": "new"
+    },
+    "856": {
+      "code": "BKT-WNBA-PLAYER-TOLIVER_KRISTI",
+      "basis": "existing_espn_id"
+    },
+    "860": {
+      "code": "BKT-WNBA-PLAYER-JANUARY_BRIANN",
+      "basis": "existing_espn_id"
+    },
+    "869": {
+      "code": "BKT-WNBA-PLAYER-BONNER_DEWANNA",
+      "basis": "existing_espn_id"
+    },
+    "872": {
+      "code": "BKT-WNBA-PLAYER-MCCOUGHTRY_ANGEL",
+      "basis": "existing_espn_id"
+    },
+    "882": {
+      "code": "BKT-WNBA-PLAYER-PRINCE_EPIPHANNY",
+      "basis": "existing_espn_id"
+    },
+    "887": {
+      "code": "BKT-WNBA-PLAYER-WHITCOMB_SAMI",
+      "basis": "existing_espn_id"
+    },
+    "918": {
+      "code": "BKT-WNBA-PLAYER-CHARLES_TINA",
+      "basis": "existing_espn_id"
+    },
+    "981": {
+      "code": "BKT-WNBA-PLAYER-VANDERSLOOT_COURTNEY",
+      "basis": "existing_espn_id"
+    },
+    "1002": {
+      "code": "BKT-WNBA-PLAYER-BRELAND_JESSICA",
+      "basis": "new"
+    },
+    "1008": {
+      "code": "BKT-WNBA-PLAYER-THOMAS_JASMINE",
+      "basis": "existing_espn_id"
+    },
+    "1013": {
+      "code": "BKT-WNBA-PLAYER-LAVENDER_JANTEL",
+      "basis": "existing_espn_id"
+    },
+    "1014": {
+      "code": "BKT-WNBA-PLAYER-ROBINSON_DANIELLE",
+      "basis": "existing_espn_id"
+    },
+    "1017": {
+      "code": "BKT-WNBA-PLAYER-CAMBAGE_LIZ",
+      "basis": "existing_espn_id"
+    },
+    "1049": {
+      "code": "BKT-WNBA-PLAYER-WILLIAMS_RIQUNA",
+      "basis": "existing_espn_id"
+    },
+    "1054": {
+      "code": "BKT-WNBA-PLAYER-HAYES_TIFFANY",
+      "basis": "existing_espn_id"
+    },
+    "1068": {
+      "code": "BKT-WNBA-PLAYER-OGWUMIKE_NNEKA",
+      "basis": "existing_espn_id"
+    },
+    "1107": {
+      "code": "BKT-WNBA-PLAYER-PEDDY_SHEY",
+      "basis": "existing_espn_id"
+    },
+    "1110": {
+      "code": "BKT-WNBA-PLAYER-STRICKLEN_SHEKINNA",
+      "basis": "new"
+    },
+    "2284331": {
+      "code": "BKT-WNBA-PLAYER-CANNON_EMMA",
+      "basis": "existing_espn_id"
+    },
+    "2490514": {
+      "code": "BKT-WNBA-PLAYER-HAWKINS_TIANNA",
+      "basis": "existing_espn_id"
+    },
+    "2490553": {
+      "code": "BKT-WNBA-PLAYER-GRINER_BRITTNEY",
+      "basis": "existing_espn_id"
+    },
+    "2490794": {
+      "code": "BKT-WNBA-PLAYER-CLARENDON_LAYSHIA",
+      "basis": "new"
+    },
+    "2491205": {
+      "code": "BKT-WNBA-PLAYER-DIGGINS_SKYLAR",
+      "basis": "existing_espn_id"
+    },
+    "2491214": {
+      "code": "BKT-WNBA-PLAYER-WHEELER_ERICA",
+      "basis": "existing_espn_id"
+    },
+    "2491877": {
+      "code": "BKT-WNBA-PLAYER-DELLE_DONNE_ELENA",
+      "basis": "existing_espn_id"
+    },
+    "2529047": {
+      "code": "BKT-WNBA-PLAYER-SIMS_ODYSSEY",
+      "basis": "existing_espn_id"
+    },
+    "2529122": {
+      "code": "BKT-WNBA-PLAYER-GRAY_CHELSEA",
+      "basis": "existing_espn_id"
+    },
+    "2529130": {
+      "code": "BKT-WNBA-PLAYER-HOWARD_NATASHA",
+      "basis": "existing_espn_id"
+    },
+    "2529137": {
+      "code": "BKT-WNBA-PLAYER-CLOUD_NATASHA",
+      "basis": "existing_espn_id"
+    },
+    "2529140": {
+      "code": "BKT-WNBA-PLAYER-THOMAS_ALYSSA",
+      "basis": "existing_espn_id"
+    },
+    "2529183": {
+      "code": "BKT-WNBA-PLAYER-DOLSON_STEFANIE",
+      "basis": "existing_espn_id"
+    },
+    "2529185": {
+      "code": "BKT-WNBA-PLAYER-HARTLEY_BRIA",
+      "basis": "existing_espn_id"
+    },
+    "2529203": {
+      "code": "BKT-WNBA-PLAYER-ACHONWA_NATALIE",
+      "basis": "existing_espn_id"
+    },
+    "2529205": {
+      "code": "BKT-WNBA-PLAYER-MCBRIDE_KAYLA",
+      "basis": "existing_espn_id"
+    },
+    "2529458": {
+      "code": "BKT-WNBA-PLAYER-PARKER_TYUS_CHEYENNE",
+      "basis": "existing_espn_id"
+    },
+    "2529622": {
+      "code": "BKT-WNBA-PLAYER-THORNTON_KAYLA",
+      "basis": "existing_espn_id"
+    },
+    "2529950": {
+      "code": "BKT-WNBA-PLAYER-OGWUMIKE_CHINEY",
+      "basis": "existing_espn_id"
+    },
+    "2530082": {
+      "code": "BKT-WNBA-PLAYER-PLAISANCE_THERESA",
+      "basis": "existing_espn_id"
+    },
+    "2566081": {
+      "code": "BKT-WNBA-PLAYER-WILLIAMS_ELIZABETH",
+      "basis": "existing_espn_id"
+    },
+    "2566106": {
+      "code": "BKT-WNBA-PLAYER-HAMBY_DEARICA",
+      "basis": "existing_espn_id"
+    },
+    "2566186": {
+      "code": "BKT-WNBA-PLAYER-BANHAM_RACHEL",
+      "basis": "existing_espn_id"
+    },
+    "2566210": {
+      "code": "BKT-WNBA-PLAYER-BOYD_JONES_BRITTANY",
+      "basis": "new"
+    },
+    "2566211": {
+      "code": "BKT-WNBA-PLAYER-GRAY_RESHANDA",
+      "basis": "existing_espn_id"
+    },
+    "2566452": {
+      "code": "BKT-WNBA-PLAYER-BURDICK_CIERRA",
+      "basis": "new"
+    },
+    "2566453": {
+      "code": "BKT-WNBA-PLAYER-HARRISON_ISABELLE",
+      "basis": "existing_espn_id"
+    },
+    "2569047": {
+      "code": "BKT-WNBA-PLAYER-DIETRICK_BLAKE",
+      "basis": "new"
+    },
+    "2590093": {
+      "code": "BKT-WNBA-PLAYER-STOKES_KIAH",
+      "basis": "existing_espn_id"
+    },
+    "2591976": {
+      "code": "BKT-WNBA-PLAYER-BRADFORD_CRYSTAL",
+      "basis": "existing_espn_id"
+    },
+    "2593770": {
+      "code": "BKT-WNBA-PLAYER-LANEY_HAMILTON_BETNIJAH",
+      "basis": "existing_espn_id"
+    },
+    "2955898": {
+      "code": "BKT-WNBA-PLAYER-DANTAS_DAMIRIS",
+      "basis": "existing_espn_id"
+    },
+    "2984730": {
+      "code": "BKT-WNBA-PLAYER-ALLEYNE_JILLIAN",
+      "basis": "new"
+    },
+    "2984741": {
+      "code": "BKT-WNBA-PLAYER-MITCHELL_TIFFANY",
+      "basis": "existing_espn_id"
+    },
+    "2987869": {
+      "code": "BKT-WNBA-PLAYER-LOYD_JEWELL",
+      "basis": "existing_espn_id"
+    },
+    "2987891": {
+      "code": "BKT-WNBA-PLAYER-WILLIAMS_COURTNEY",
+      "basis": "existing_espn_id"
+    },
+    "2988756": {
+      "code": "BKT-WNBA-PLAYER-SYKES_BRITTNEY",
+      "basis": "existing_espn_id"
+    },
+    "2998927": {
+      "code": "BKT-WNBA-PLAYER-JEFFERSON_MORIAH",
+      "basis": "existing_espn_id"
+    },
+    "2998928": {
+      "code": "BKT-WNBA-PLAYER-STEWART_BREANNA",
+      "basis": "existing_espn_id"
+    },
+    "2998938": {
+      "code": "BKT-WNBA-PLAYER-COPPER_KAHLEAH",
+      "basis": "existing_espn_id"
+    },
+    "2999035": {
+      "code": "BKT-WNBA-PLAYER-POWERS_AERIAL",
+      "basis": "existing_espn_id"
+    },
+    "2999101": {
+      "code": "BKT-WNBA-PLAYER-JONES_JONQUEL",
+      "basis": "existing_espn_id"
+    },
+    "2999140": {
+      "code": "BKT-WNBA-PLAYER-HOLMES_BRIA",
+      "basis": "new"
+    },
+    "3007473": {
+      "code": "BKT-WNBA-PLAYER-ZAHUI_B_AMANDA",
+      "basis": "new"
+    },
+    "3054590": {
+      "code": "BKT-WNBA-PLAYER-BRODIE_NIA",
+      "basis": "existing_espn_id"
+    },
+    "3055808": {
+      "code": "BKT-WNBA-PLAYER-WIESE_SYDNEY",
+      "basis": "new"
+    },
+    "3056639": {
+      "code": "BKT-WNBA-PLAYER-HARPER_LINNAE",
+      "basis": "new"
+    },
+    "3056672": {
+      "code": "BKT-WNBA-PLAYER-RUSSELL_MERCEDES",
+      "basis": "existing_espn_id"
+    },
+    "3056728": {
+      "code": "BKT-WNBA-PLAYER-MCCALL_ERICA",
+      "basis": "new"
+    },
+    "3056730": {
+      "code": "BKT-WNBA-PLAYER-SAMUELSON_KARLIE",
+      "basis": "existing_espn_id"
+    },
+    "3058892": {
+      "code": "BKT-WNBA-PLAYER-BROWN_LEXIE",
+      "basis": "existing_espn_id"
+    },
+    "3058893": {
+      "code": "BKT-WNBA-PLAYER-WALKER_KIMBROUGH_SHATORI",
+      "basis": "existing_espn_id"
+    },
+    "3058895": {
+      "code": "BKT-WNBA-PLAYER-JONES_BRIONNA",
+      "basis": "existing_espn_id"
+    },
+    "3058901": {
+      "code": "BKT-WNBA-PLAYER-GRAY_ALLISHA",
+      "basis": "existing_espn_id"
+    },
+    "3058902": {
+      "code": "BKT-WNBA-PLAYER-DESHIELDS_DIAMOND",
+      "basis": "existing_espn_id"
+    },
+    "3058908": {
+      "code": "BKT-WNBA-PLAYER-ALLEN_LINDSAY",
+      "basis": "existing_espn_id"
+    },
+    "3065570": {
+      "code": "BKT-WNBA-PLAYER-PLUM_KELSEY",
+      "basis": "existing_espn_id"
+    },
+    "3099025": {
+      "code": "BKT-WNBA-PLAYER-NDOUR_FALL_ASTOU",
+      "basis": "new"
+    },
+    "3099736": {
+      "code": "BKT-WNBA-PLAYER-TALBOT_STEPHANIE",
+      "basis": "existing_espn_id"
+    },
+    "3102133": {
+      "code": "BKT-WNBA-PLAYER-ALLEN_REBECCA",
+      "basis": "existing_espn_id"
+    },
+    "3142010": {
+      "code": "BKT-WNBA-PLAYER-STEVENS_AZURA",
+      "basis": "existing_espn_id"
+    },
+    "3142055": {
+      "code": "BKT-WNBA-PLAYER-HINES_ALLEN_MYISHA",
+      "basis": "existing_espn_id"
+    },
+    "3142086": {
+      "code": "BKT-WNBA-PLAYER-TURNER_BRIANNA",
+      "basis": "existing_espn_id"
+    },
+    "3142149": {
+      "code": "BKT-WNBA-PLAYER-LESLIE_KIARA",
+      "basis": "new"
+    },
+    "3142191": {
+      "code": "BKT-WNBA-PLAYER-MITCHELL_KELSEY",
+      "basis": "existing_espn_id"
+    },
+    "3142250": {
+      "code": "BKT-WNBA-PLAYER-CANADA_JORDIN",
+      "basis": "existing_espn_id"
+    },
+    "3142255": {
+      "code": "BKT-WNBA-PLAYER-BILLINGS_MONIQUE",
+      "basis": "existing_espn_id"
+    },
+    "3142327": {
+      "code": "BKT-WNBA-PLAYER-NURSE_KIA",
+      "basis": "existing_espn_id"
+    },
+    "3142948": {
+      "code": "BKT-WNBA-PLAYER-VIVIANS_VICTORIA",
+      "basis": "existing_espn_id"
+    },
+    "3146151": {
+      "code": "BKT-WNBA-PLAYER-ATKINS_ARIEL",
+      "basis": "existing_espn_id"
+    },
+    "3149391": {
+      "code": "BKT-WNBA-PLAYER-WILSON_A_JA",
+      "basis": "existing_espn_id"
+    },
+    "3904544": {
+      "code": "BKT-WNBA-PLAYER-GORECKI_HALEY",
+      "basis": "new"
+    },
+    "3904576": {
+      "code": "BKT-WNBA-PLAYER-MABREY_MARINA",
+      "basis": "existing_espn_id"
+    },
+    "3904577": {
+      "code": "BKT-WNBA-PLAYER-OGUNBOWALE_ARIKE",
+      "basis": "existing_espn_id"
+    },
+    "3906753": {
+      "code": "BKT-WNBA-PLAYER-HIEDEMAN_NATISHA",
+      "basis": "existing_espn_id"
+    },
+    "3906949": {
+      "code": "BKT-WNBA-PLAYER-SHEPARD_JESSICA",
+      "basis": "existing_espn_id"
+    },
+    "3906972": {
+      "code": "BKT-WNBA-PLAYER-CARLETON_BRIDGET",
+      "basis": "existing_espn_id"
+    },
+    "3907781": {
+      "code": "BKT-WNBA-PLAYER-CUNNINGHAM_SOPHIE",
+      "basis": "existing_espn_id"
+    },
+    "3907789": {
+      "code": "BKT-WNBA-PLAYER-COOPER_TE_A",
+      "basis": "new"
+    },
+    "3913868": {
+      "code": "BKT-WNBA-PLAYER-ANIGWE_KRISTINE",
+      "basis": "existing_espn_id"
+    },
+    "3913881": {
+      "code": "BKT-WNBA-PLAYER-SMITH_ALANNA",
+      "basis": "existing_espn_id"
+    },
+    "3913903": {
+      "code": "BKT-WNBA-PLAYER-MCCOWAN_TEAIRA",
+      "basis": "existing_espn_id"
+    },
+    "3916514": {
+      "code": "BKT-WNBA-PLAYER-BROWN_KALANI",
+      "basis": "existing_espn_id"
+    },
+    "3916517": {
+      "code": "BKT-WNBA-PLAYER-MOMPREMIER_BEATRICE",
+      "basis": "existing_espn_id"
+    },
+    "3917450": {
+      "code": "BKT-WNBA-PLAYER-COLLIER_NAPHEESA",
+      "basis": "existing_espn_id"
+    },
+    "3917453": {
+      "code": "BKT-WNBA-PLAYER-SAMUELSON_KATIE_LOU",
+      "basis": "existing_espn_id"
+    },
+    "3922628": {
+      "code": "BKT-WNBA-PLAYER-BURKE_KENNEDY",
+      "basis": "existing_espn_id"
+    },
+    "3934218": {
+      "code": "BKT-WNBA-PLAYER-DILEO_MEGAN",
+      "basis": "existing_espn_id"
+    },
+    "3944151": {
+      "code": "BKT-WNBA-PLAYER-WATTS_STEPHANIE",
+      "basis": "new"
+    },
+    "4065692": {
+      "code": "BKT-WNBA-PLAYER-WILSON_AALIYAH",
+      "basis": "new"
+    },
+    "4065759": {
+      "code": "BKT-WNBA-PLAYER-HERBERT_HARRIGAN_MIKIAH",
+      "basis": "new"
+    },
+    "4065760": {
+      "code": "BKT-WNBA-PLAYER-HARRIS_TYASHA",
+      "basis": "existing_espn_id"
+    },
+    "4065780": {
+      "code": "BKT-WNBA-PLAYER-CHARLES_KAILA",
+      "basis": "existing_espn_id"
+    },
+    "4065781": {
+      "code": "BKT-WNBA-PLAYER-SLOCUM_DESTINY",
+      "basis": "existing_espn_id"
+    },
+    "4065785": {
+      "code": "BKT-WNBA-PLAYER-JONES_STEPHANIE",
+      "basis": "existing_espn_id"
+    },
+    "4065818": {
+      "code": "BKT-WNBA-PLAYER-ODOM_LEAONNA",
+      "basis": "new"
+    },
+    "4065820": {
+      "code": "BKT-WNBA-PLAYER-GONDREZICK_KYSRE",
+      "basis": "new"
+    },
+    "4065832": {
+      "code": "BKT-WNBA-PLAYER-WALKER_JASMINE",
+      "basis": "existing_espn_id"
+    },
+    "4065849": {
+      "code": "BKT-WNBA-PLAYER-SHOOK_KYLEE",
+      "basis": "new"
+    },
+    "4065850": {
+      "code": "BKT-WNBA-PLAYER-JONES_JAZMINE",
+      "basis": "existing_espn_id"
+    },
+    "4065870": {
+      "code": "BKT-WNBA-PLAYER-YOUNG_JACKIE",
+      "basis": "existing_espn_id"
+    },
+    "4066533": {
+      "code": "BKT-WNBA-PLAYER-IONESCU_SABRINA",
+      "basis": "existing_espn_id"
+    },
+    "4066534": {
+      "code": "BKT-WNBA-PLAYER-HEBARD_RUTHY",
+      "basis": "existing_espn_id"
+    },
+    "4066548": {
+      "code": "BKT-WNBA-PLAYER-CARRINGTON_DIJONAI",
+      "basis": "existing_espn_id"
+    },
+    "4066553": {
+      "code": "BKT-WNBA-PLAYER-MCDONALD_AARI",
+      "basis": "existing_espn_id"
+    },
+    "4066563": {
+      "code": "BKT-WNBA-PLAYER-COX_LAUREN",
+      "basis": "new"
+    },
+    "4066585": {
+      "code": "BKT-WNBA-PLAYER-DANGERFIELD_CRYSTAL",
+      "basis": "existing_espn_id"
+    },
+    "4068042": {
+      "code": "BKT-WNBA-PLAYER-MACK_NATASHA",
+      "basis": "existing_espn_id"
+    },
+    "4068110": {
+      "code": "BKT-WNBA-PLAYER-DUNGEE_CHELSEA",
+      "basis": "new"
+    },
+    "4068161": {
+      "code": "BKT-WNBA-PLAYER-HOLMES_JOYNER",
+      "basis": "existing_espn_id"
+    },
+    "4068178": {
+      "code": "BKT-WNBA-PLAYER-GUIRANTES_ARELLA",
+      "basis": "new"
+    },
+    "4068600": {
+      "code": "BKT-WNBA-PLAYER-ALARIE_BELLA",
+      "basis": "new"
+    },
+    "4068890": {
+      "code": "BKT-WNBA-PLAYER-JOHNSON_STELLA",
+      "basis": "new"
+    },
+    "4280892": {
+      "code": "BKT-WNBA-PLAYER-CARTER_CHENNEDY",
+      "basis": "existing_espn_id"
+    },
+    "4281077": {
+      "code": "BKT-WNBA-PLAYER-WALKER_MEGAN",
+      "basis": "existing_espn_id"
+    },
+    "4281190": {
+      "code": "BKT-WNBA-PLAYER-EVANS_DANA",
+      "basis": "existing_espn_id"
+    },
+    "4281253": {
+      "code": "BKT-WNBA-PLAYER-RICHARDS_DIDI",
+      "basis": "existing_espn_id"
+    },
+    "4281929": {
+      "code": "BKT-WNBA-PLAYER-SABALLY_SATOU",
+      "basis": "existing_espn_id"
+    },
+    "4282158": {
+      "code": "BKT-WNBA-PLAYER-GOODMAN_ALEAH",
+      "basis": "new"
+    },
+    "4282168": {
+      "code": "BKT-WNBA-PLAYER-WILLIAMS_KIANA",
+      "basis": "existing_espn_id"
+    },
+    "4282173": {
+      "code": "BKT-WNBA-PLAYER-ONYENWERE_MICHAELA",
+      "basis": "existing_espn_id"
+    },
+    "4282471": {
+      "code": "BKT-WNBA-PLAYER-PERRY_CHELSEY",
+      "basis": "new"
+    },
+    "4329389": {
+      "code": "BKT-WNBA-PLAYER-PARK_JI_SU",
+      "basis": "new"
+    },
+    "4398988": {
+      "code": "BKT-WNBA-PLAYER-COLLIER_CHARLI",
+      "basis": "existing_espn_id"
+    },
+    "4420318": {
+      "code": "BKT-WNBA-PLAYER-MAGBEGOR_EZI",
+      "basis": "existing_espn_id"
+    },
+    "4634697": {
+      "code": "BKT-WNBA-PLAYER-HATAR_BERNADETT",
+      "basis": "new"
+    },
+    "4790261": {
+      "code": "BKT-WNBA-PLAYER-HEAL_SHYLA",
+      "basis": "new"
+    },
+    "4790266": {
+      "code": "BKT-WNBA-PLAYER-KUIER_AWAK",
+      "basis": "existing_espn_id"
+    }
+  }
+}

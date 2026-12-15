@@ -4,6 +4,25 @@ namespace: MIC
 catalog: ALA
 records:
 - type: Player
+  code: BKT-WNBA-PLAYER-QUIGLEY_ALLIE
+  aliases:
+  - BKT-ESPN-PLAYER_764
+  attributes:
+    first_name: Allie
+    last_name: Quigley
+    birthdate: '1986-06-20'
+    photo_urls:
+    - https://a.espncdn.com/i/headshots/wnba/players/full/764.png
+  references:
+    sport: SPORT-BKT
+  source:
+    url: https://sports.core.api.espn.com/v2/sports/basketball/leagues/wnba/athletes/764
+    captured_on: '2026-12-15'
+    note: Every player who got into at least one 2022 WNBA regular-season or playoff
+      game for the club, from ESPN box scores of every completed game in the clubs'
+      season schedules. Traded players are listed by each club they played for. Players
+      who never got into a game are absent.
+- type: Player
   code: BKT-WNBA-PLAYER-QUINERLY_JJ
   aliases:
   - BKT-ESPN-PLAYER_4434015
@@ -19,6 +38,23 @@ records:
     url: https://sports.core.api.espn.com/v2/sports/basketball/leagues/wnba/athletes/4434015
     captured_on: '2026-12-13'
     note: Every player who got into at least one 2026 WNBA regular-season or playoff
+      game for the club, from ESPN box scores of every completed game in the clubs'
+      season schedules. Traded players are listed by each club they played for. Players
+      who never got into a game are absent.
+- type: Player
+  code: BKT-WNBA-PLAYER-QUINN_NOELLE
+  aliases:
+  - BKT-ESPN-PLAYER_737
+  attributes:
+    first_name: Noelle
+    last_name: Quinn
+    birthdate: '1985-01-03'
+  references:
+    sport: SPORT-BKT
+  source:
+    url: https://sports.core.api.espn.com/v2/sports/basketball/leagues/wnba/athletes/737
+    captured_on: '2026-12-15'
+    note: Every player who got into at least one 2018 WNBA regular-season or playoff
       game for the club, from ESPN box scores of every completed game in the clubs'
       season schedules. Traded players are listed by each club they played for. Players
       who never got into a game are absent.
