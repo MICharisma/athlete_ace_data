@@ -139,6 +139,14 @@ class NhlRosterBuilder
 
     def player_code(id) = @bindings.fetch(id) { raise "NHL ID #{id} has no binding; run --bind" }.fetch("code")
 
+    # Activation codes use the HCK-NHL-PLAYER- suffix when present. Legacy debut
+    # codes such as HCK-NHL-CHI-2010-LEDDY_NICK keep only the trailing name token
+    # so they match reviewed samples (…-PLAYER-LEDDY_NICK).
+    def activation_token(code)
+      stripped = code.delete_prefix("HCK-NHL-PLAYER-")
+      stripped == code ? code.split("-").last : stripped
+    end
+
     def run
       records = []
       players = {}
@@ -152,7 +160,7 @@ class NhlRosterBuilder
           id = player.fetch("source_id")
           code = player_code(id)
           players[id] ||= [ player, source ]
-          records << record("Activation", "#{campaign}-PLAYER-#{code.delete_prefix('HCK-NHL-PLAYER-')}", {}, { "player" => code, "campaign" => campaign }, source: source)
+          records << record("Activation", "#{campaign}-PLAYER-#{activation_token(code)}", {}, { "player" => code, "campaign" => campaign }, source: source)
           details = { "provider" => "nhl", "source_id" => id, "position_code" => player["position_code"],
             "regular_season_games" => player["regular_season_games"], "playoff_games" => player["playoff_games"] }.compact
           records << record("RosterEntry", "#{roster}-PLAYER_#{id}", { "details" => details }, { "roster" => roster, "player" => code }, source: source)

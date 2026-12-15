@@ -1,6 +1,6 @@
 # Past NHL season rosters
 
-This batch gives completed NHL seasons their rosters: every player who appeared for each club, from the NHL web API, one season per directory. The pilot is 2015–16 (captured 2026-12-13); 2016–17 through 2020–21 were captured 2026-12-14. Seasons, Campaigns and alignments already came from the championship history batch.
+This batch gives completed NHL seasons their rosters: every player who appeared for each club, from the NHL web API, one season per directory. The pilot is 2015–16 (captured 2026-12-13); 2016–17 through 2020–21 were captured 2026-12-14; 2021–22 through 2025–26 were captured 2026-12-15. Seasons, Campaigns and alignments already came from the championship history batch.
 
 | Season | Clubs | Roster entries | Players | With playoff games | Bound to catalog players | New players |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10,10 +10,15 @@ This batch gives completed NHL seasons their rosters: every player who appeared 
 | 2018–19 | 31 | 1,099 | 1,003 | 355 | 928 | 75 |
 | 2019–20 | 31 | 1,053 | 979 | 558 | 906 | 73 |
 | 2020–21 | 31 | 1,078 | 1,015 | 361 | 952 | 63 |
+| 2021–22 | 32 | 1,212 | 1,125 | 365 | 1,051 | 74 |
+| 2022–23 | 32 | 1,161 | 1,060 | 362 | 1,006 | 54 |
+| 2023–24 | 32 | 1,097 | 1,023 | 366 | 992 | 31 |
+| 2024–25 | 32 | 1,143 | 1,027 | 359 | 1,001 | 26 |
+| 2025–26 | 32 | 1,123 | 1,038 | 372 | 1,038 | 0 |
 
 ## What a roster means
 
-For a completed season, `/roster/{CLUB}/{SEASON}` lists **every player who appeared for the club in the regular season or the playoffs**. Traded players are listed by each club they played for. The capture checks the listing against the club's regular-season (`club-stats/{CLUB}/{SEASON}/2`) and playoff (`…/3`) statistics, and stops if they differ.
+For a completed season, the appearance union is every player in the club's regular-season (`club-stats/{CLUB}/{SEASON}/2`) or playoff (`…/3`) statistics. Through 2022–23, `/roster/{CLUB}/{SEASON}` still matched that union and is the capture's player source. From 2023–24 on the roster endpoint returns a partial snapshot, so the capture builds from club-stats and fills birthdates from the roster or `/player/{id}/landing`. Traded players are listed by each club they played for.
 
 - James Reimer, traded from Toronto to San Jose in February 2016, is on both rosters.
 - Pontus Åberg (the NHL spells him "Aberg"), who played only two playoff games for Nashville, is on Nashville's. So the listing is the season's appearance union, not the regular-season list alone.
@@ -36,6 +41,10 @@ A same-named catalog player with no NHL ID and no birthdate, or two such players
 - **2017–18:** Vegas joins; 31 clubs.
 - **2019–20:** COVID-shortened regular season; playoffs in the bubble. Stats game type `3` still returns playoff appearances (checked in the capture).
 - **2020–21:** Division realignment is already in the Campaigns; the capture reads clubs from those files.
+- **2021–22:** Seattle joins; 32 clubs. Nick Leddy's DET and STL Activations reuse `…-PLAYER-LEDDY_NICK` from `yaml/nhl_leddy_2021_2022.yaml`.
+- **2023–24 onward:** `/roster/{CLUB}/{SEASON}` no longer equals club-stats; capture builds from club-stats (see above).
+- **2024–25:** Utah Hockey Club (`UTA`) replaces Arizona in the Campaigns; the API uses `UTA`, not `ARI`.
+- **2025–26:** Completed season (captured after it ended). Utah's Campaign display name is Utah Mammoth; same `HCK-NHL-TEAM-UTA` team. Overlaps `yaml/coverage_2025` Activations by NHL ID.
 - If a club abbreviation 404s at the API, check the Campaign's abbreviation rather than hard-coding a substitute.
 
 ## Known gaps

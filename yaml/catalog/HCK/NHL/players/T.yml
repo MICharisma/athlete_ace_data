@@ -157,6 +157,8 @@ records:
       existing catalog; existing rows are not replaced.
 - type: Player
   code: HCK-NHL-PLAYER-TARASOV_DANIIL
+  aliases:
+  - HCK-NHL-PLAYER_8480193
   attributes:
     first_name: Daniil
     last_name: Tarasov
@@ -228,6 +230,27 @@ records:
       and playoff statistics. Traded players are listed by each club they played for.
       Players who never appeared are absent. Sweater numbers are the roster''s single
       number per player, not dated periods.'
+- type: Player
+  code: HCK-NHL-PLAYER-TEASDALE_JOEL
+  aliases:
+  - HCK-NHL-PLAYER_8480034
+  attributes:
+    first_name: Joel
+    last_name: Teasdale
+    birthdate: '1999-03-11'
+    photo_urls:
+    - https://assets.nhle.com/mugs/nhl/20222023/MTL/8480034.png
+  references:
+    sport: SPORT-HCK
+  source:
+    url: https://api-web.nhle.com/v1/roster/MTL/20222023
+    captured_on: '2026-12-15'
+    note: 'Every player who appeared for the club in the 2022-23 regular season or
+      playoffs: the union of the club''s regular-season and playoff statistics, with
+      the season roster used when it still matches that union. Traded players are
+      listed by each club they played for. Players who never appeared are absent.
+      Sweater numbers are the roster''s single number per player when the roster lists
+      them, not dated periods.'
 - type: Player
   code: HCK-NHL-PLAYER-TENNYSON_MATT
   aliases:
@@ -360,6 +383,27 @@ records:
       Every source-listed player is selected. Additional definitions supplement the
       existing catalog; existing rows are not replaced.
 - type: Player
+  code: HCK-NHL-PLAYER-THOMAS_AKIL
+  aliases:
+  - HCK-NHL-PLAYER_8480851
+  attributes:
+    first_name: Akil
+    last_name: Thomas
+    birthdate: '2000-01-02'
+    photo_urls:
+    - https://assets.nhle.com/mugs/nhl/20232024/LAK/8480851.png
+  references:
+    sport: SPORT-HCK
+  source:
+    url: https://api-web.nhle.com/v1/club-stats/LAK/20232024/2
+    captured_on: '2026-12-15'
+    note: 'Every player who appeared for the club in the 2023-24 regular season or
+      playoffs: the union of the club''s regular-season and playoff statistics, with
+      the season roster used when it still matches that union. Traded players are
+      listed by each club they played for. Players who never appeared are absent.
+      Sweater numbers are the roster''s single number per player when the roster lists
+      them, not dated periods.'
+- type: Player
   code: HCK-NHL-PLAYER-THOMAS_BEN
   aliases:
   - HCK-NHL-PLAYER_8478049
@@ -416,6 +460,27 @@ records:
     note: All skaters and goalies with 2025_2026 regular-season appearances in the
       NHL's archived club statistics; no contract or exact membership dates are asserted.
       Every source-listed player is selected.
+- type: Player
+  code: HCK-NHL-PLAYER-THOMPSON_JACK
+  aliases:
+  - HCK-NHL-PLAYER_8482144
+  attributes:
+    first_name: Jack
+    last_name: Thompson
+    birthdate: '2002-03-19'
+    photo_urls:
+    - https://assets.nhle.com/mugs/nhl/20232024/SJS/8482144.png
+  references:
+    sport: SPORT-HCK
+  source:
+    url: https://api-web.nhle.com/v1/club-stats/SJS/20232024/2
+    captured_on: '2026-12-15'
+    note: 'Every player who appeared for the club in the 2023-24 regular season or
+      playoffs: the union of the club''s regular-season and playoff statistics, with
+      the season roster used when it still matches that union. Traded players are
+      listed by each club they played for. Players who never appeared are absent.
+      Sweater numbers are the roster''s single number per player when the roster lists
+      them, not dated periods.'
 - type: Player
   code: HCK-NHL-PLAYER-THOMPSON_LOGAN
   aliases:
@@ -534,6 +599,8 @@ records:
       number per player, not dated periods.'
 - type: Player
   code: HCK-NHL-PLAYER-THOMSON_LASSI
+  aliases:
+  - HCK-NHL-PLAYER_8481575
   attributes:
     first_name: Lassi
     last_name: Thomson
@@ -610,6 +677,8 @@ records:
       number per player, not dated periods.'
 - type: Player
   code: HCK-NHL-PLAYER-THRUN_HENRY
+  aliases:
+  - HCK-NHL-PLAYER_8481567
   attributes:
     first_name: Henry
     last_name: Thrun
@@ -761,6 +830,27 @@ records:
       Every source-listed player is selected. Additional definitions supplement the
       existing catalog; existing rows are not replaced.
 - type: Player
+  code: HCK-NHL-PLAYER-TKACHEV_VLADIMIR
+  aliases:
+  - HCK-NHL-PLAYER_8478250
+  attributes:
+    first_name: Vladimir
+    last_name: Tkachev
+    birthdate: '1995-10-05'
+    photo_urls:
+    - https://assets.nhle.com/mugs/nhl/20212022/LAK/8478250.png
+  references:
+    sport: SPORT-HCK
+  source:
+    url: https://api-web.nhle.com/v1/roster/LAK/20212022
+    captured_on: '2026-12-15'
+    note: 'Every player who appeared for the club in the 2021-22 regular season or
+      playoffs: the union of the club''s regular-season and playoff statistics, with
+      the season roster used when it still matches that union. Traded players are
+      listed by each club they played for. Players who never appeared are absent.
+      Sweater numbers are the roster''s single number per player when the roster lists
+      them, not dated periods.'
+- type: Player
   code: HCK-NHL-PLAYER-TKACHUK_BRADY
   aliases:
   - HCK-NHL-PLAYER_8480801
@@ -911,6 +1001,8 @@ records:
       number per player, not dated periods.'
 - type: Player
   code: HCK-NHL-PLAYER-TOLOPILO_NIKITA
+  aliases:
+  - HCK-NHL-PLAYER_8484268
   attributes:
     first_name: Nikita
     last_name: Tolopilo
@@ -945,6 +1037,8 @@ records:
       existing catalog; existing rows are not replaced.
 - type: Player
   code: HCK-NHL-PLAYER-TOMASEK_DAVID
+  aliases:
+  - HCK-NHL-PLAYER_8485493
   attributes:
     first_name: David
     last_name: Tomasek
@@ -961,6 +1055,8 @@ records:
       existing catalog; existing rows are not replaced.
 - type: Player
   code: HCK-NHL-PLAYER-TOMASINO_PHILIP
+  aliases:
+  - HCK-NHL-PLAYER_8481577
   attributes:
     first_name: Philip
     last_name: Tomasino
@@ -1032,6 +1128,8 @@ records:
       number per player, not dated periods.'
 - type: Player
   code: HCK-NHL-PLAYER-TOROPCHENKO_ALEXEY
+  aliases:
+  - HCK-NHL-PLAYER_8480281
   attributes:
     first_name: Alexey
     last_name: Toropchenko
@@ -1045,6 +1143,27 @@ records:
     note: All skaters and goalies with 2025_2026 regular-season appearances in the
       NHL's archived club statistics; no contract or exact membership dates are asserted.
       Every source-listed player is selected.
+- type: Player
+  code: HCK-NHL-PLAYER-TRACEY_BRAYDEN
+  aliases:
+  - HCK-NHL-PLAYER_8481530
+  attributes:
+    first_name: Brayden
+    last_name: Tracey
+    birthdate: '2001-05-28'
+    photo_urls:
+    - https://assets.nhle.com/mugs/nhl/20212022/ANA/8481530.png
+  references:
+    sport: SPORT-HCK
+  source:
+    url: https://api-web.nhle.com/v1/roster/ANA/20212022
+    captured_on: '2026-12-15'
+    note: 'Every player who appeared for the club in the 2021-22 regular season or
+      playoffs: the union of the club''s regular-season and playoff statistics, with
+      the season roster used when it still matches that union. Traded players are
+      listed by each club they played for. Players who never appeared are absent.
+      Sweater numbers are the roster''s single number per player when the roster lists
+      them, not dated periods.'
 - type: Player
   code: HCK-NHL-PLAYER-TRENIN_YAKOV
   aliases:
@@ -1085,6 +1204,8 @@ records:
       number per player, not dated periods.'
 - type: Player
   code: HCK-NHL-PLAYER-TRINEYEV_BOGDAN
+  aliases:
+  - HCK-NHL-PLAYER_8482167
   attributes:
     first_name: Bogdan
     last_name: Trineyev
@@ -1234,6 +1355,8 @@ records:
       number per player, not dated periods.'
 - type: Player
   code: HCK-NHL-PLAYER-TSYPLAKOV_MAXIM
+  aliases:
+  - HCK-NHL-PLAYER_8484958
   attributes:
     first_name: Maxim
     last_name: Tsyplakov
@@ -1268,6 +1391,8 @@ records:
       existing catalog; existing rows are not replaced.
 - type: Player
   code: HCK-NHL-PLAYER-TUCKER_TYLER
+  aliases:
+  - HCK-NHL-PLAYER_8481006
   attributes:
     first_name: Tyler
     last_name: Tucker
@@ -1283,6 +1408,8 @@ records:
       Every source-listed player is selected.
 - type: Player
   code: HCK-NHL-PLAYER-TUFTE_RILEY
+  aliases:
+  - HCK-NHL-PLAYER_8479362
   attributes:
     first_name: Riley
     last_name: Tufte
@@ -1299,6 +1426,8 @@ records:
       existing catalog; existing rows are not replaced.
 - type: Player
   code: HCK-NHL-PLAYER-TURCOTTE_ALEX
+  aliases:
+  - HCK-NHL-PLAYER_8481532
   attributes:
     first_name: Alex
     last_name: Turcotte
@@ -1355,6 +1484,8 @@ records:
       number per player, not dated periods.'
 - type: Player
   code: HCK-NHL-PLAYER-TVERBERG_RYAN
+  aliases:
+  - HCK-NHL-PLAYER_8482525
   attributes:
     first_name: Ryan
     last_name: Tverberg
