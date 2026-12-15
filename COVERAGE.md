@@ -39,7 +39,7 @@ Proposal: full coverage for every season since 2000 in the oldest leagues, and s
 | NFL | 1920 | 107 | 2000–2026 (27) | Teams and annual alignments 2000–2026; champions for the 2000–2024 seasons; complete rosters 2026 |
 | NBA | 1946–47 (as the BAA) | 81 | 2000–01 to 2026–27 (27) | Teams and annual alignments 2000–01 on; champions 2000–01 to 2024–25; complete rosters 2023–24, 2024–25, 2026–27 |
 | MLB | 1876 (National League) | 151 | 2000–2026 (27) | Teams and annual alignments 2000–2026; champions 2000–2025; complete rosters 2026 |
-| NHL | 1917–18 | 110 (2004–05 cancelled) | 2000–01 to 2026–27 (26 played) | Teams and annual alignments 2000–01 on; champions 2000–01 to 2024–25 (none in 2004–05); complete rosters and full schedule with venues for 2026–27; appearance rosters for 2015–16 |
+| NHL | 1917–18 | 110 (2004–05 cancelled) | 2000–01 to 2026–27 (26 played) | Teams and annual alignments 2000–01 on; champions 2000–01 to 2024–25 (none in 2004–05); complete rosters and full schedule with venues for 2026–27; appearance rosters for 2015–16 through 2020–21 |
 | Premier League | 1992–93 | 35 | Since founding (35) | Complete rosters 2026–27; two-player samples 2025–26 |
 | UEFA Champions League | 1955–56 (as the European Cup) | 72 | 1992–93 on (35) | Complete squads 2026–27 for 36 clubs |
 | MLS | 1996 | 31 | Since founding (31) | Complete rosters 2026 |
