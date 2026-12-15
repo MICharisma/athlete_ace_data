@@ -4,6 +4,20 @@ namespace: MIC
 catalog: ALA
 records:
 - type: City
+  code: CITY-JP-22-OYAMA
+  attributes:
+    name: Oyama
+  references:
+    state: STATE-JP-22
+  source:
+    url: https://api.jolpi.ca/ergast/f1/circuits/fuji.json
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1976 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: City
   code: CITY-JP-24-SUZUKA
   attributes:
     name: Suzuka
@@ -16,6 +30,20 @@ records:
       with every published race and sprint result as of the capture date. The driver
       table includes practice and reserve drivers; only drivers with race or sprint
       results are race entrants. Races after the capture date have no results.
+- type: City
+  code: CITY-JP-33-OKAYAMA
+  attributes:
+    name: Okayama
+  references:
+    state: STATE-JP-33
+  source:
+    url: https://api.jolpi.ca/ergast/f1/circuits/okayama.json
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1994 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
 - type: Country
   code: COUNTRY-JP
   attributes:
@@ -30,6 +58,21 @@ records:
       table includes practice and reserve drivers; only drivers with race or sprint
       results are race entrants. Races after the capture date have no results.
 - type: State
+  code: STATE-JP-22
+  attributes:
+    name: Shizuoka
+    abbreviation: '22'
+  references:
+    country: COUNTRY-JP
+  source:
+    url: https://www.iso.org/obp/ui/#iso:code:3166:JP
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1976 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: State
   code: STATE-JP-24
   attributes:
     name: Mie
@@ -43,3 +86,18 @@ records:
       with every published race and sprint result as of the capture date. The driver
       table includes practice and reserve drivers; only drivers with race or sprint
       results are race entrants. Races after the capture date have no results.
+- type: State
+  code: STATE-JP-33
+  attributes:
+    name: Okayama
+    abbreviation: '33'
+  references:
+    country: COUNTRY-JP
+  source:
+    url: https://www.iso.org/obp/ui/#iso:code:3166:JP
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1994 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.

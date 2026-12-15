@@ -32,14 +32,14 @@ Unknown facts stay empty rather than estimated. A batch can cover one layer for 
 
 ## Major league seasons
 
-Proposal: full coverage for every season since 2000 in the oldest leagues, and since founding for the younger ones; champions for every season ever, since each is one record. The catalog today has core coverage for one or two recent seasons per league, plus champions back to 2015–16 (2000–01 for the NBA).
+Proposal: full coverage for every season since 2000 in the oldest leagues, and since founding for the younger ones; champions for every season ever, since each is one record. The catalog today has core coverage for one or two recent seasons per league, plus team seasons, annual alignments and champions back to 2000 (2000–01) for the NBA, NFL, NHL and MLB, and dated home venues since 2015.
 
 | League | First season | Seasons through 2026 | Proposed full-coverage window | In the catalog now |
 | --- | --- | --- | --- | --- |
-| NFL | 1920 | 107 | 2000–2026 (27) | Teams 2015–2026; champions 2015–2024; complete rosters 2026 |
+| NFL | 1920 | 107 | 2000–2026 (27) | Teams and annual alignments 2000–2026; champions for the 2000–2024 seasons; complete rosters 2026 |
 | NBA | 1946–47 (as the BAA) | 81 | 2000–01 to 2026–27 (27) | Teams and annual alignments 2000–01 on; champions 2000–01 to 2024–25; complete rosters 2023–24, 2024–25, 2026–27 |
-| MLB | 1876 (National League) | 151 | 2000–2026 (27) | Teams 2016–2026; champions 2016–2025; complete rosters 2026 |
-| NHL | 1917–18 | 110 (2004–05 cancelled) | 2000–01 to 2026–27 (26 played) | Teams 2015–16 on; champions to 2024–25; complete rosters and full schedule with venues for 2026–27; appearance rosters for 2015–16 through 2020–21 |
+| MLB | 1876 (National League) | 151 | 2000–2026 (27) | Teams and annual alignments 2000–2026; champions 2000–2025; complete rosters 2026 |
+| NHL | 1917–18 | 110 (2004–05 cancelled) | 2000–01 to 2026–27 (26 played) | Teams and annual alignments 2000–01 on; champions 2000–01 to 2024–25 (none in 2004–05); complete rosters and full schedule with venues for 2026–27; appearance rosters for 2015–16 through 2020–21 |
 | Premier League | 1992–93 | 35 | Since founding (35) | Complete rosters 2026–27; two-player samples 2025–26 |
 | UEFA Champions League | 1955–56 (as the European Cup) | 72 | 1992–93 on (35) | Complete squads 2026–27 for 36 clubs |
 | MLS | 1996 | 31 | Since founding (31) | Complete rosters 2026 |
@@ -47,7 +47,7 @@ Proposal: full coverage for every season since 2000 in the oldest leagues, and s
 | LaLiga | 1929 | 95 (no league 1936–39) | 1992–93 on (35), as for the Premier League | Clubs, grounds and memberships; appearance rosters for 2025–26 |
 | NWSL | 2013 | 14 | Since founding (14) | Clubs, grounds and memberships; champion and appearance rosters for 2026 |
 | FIFA World Cup (men's) | 1930 | 23 tournaments | Every tournament (23) | Champions for all 23; squads for 2026, with the 48 national teams and their confederations |
-| Formula One | 1950 | 77 | Since founding (77); Jolpica-F1 has every season | Every race, result and title for 1958, 2025 and 2026 |
+| Formula One | 1950 | 77 | Since founding (77); Jolpica-F1 has every season | Every race, result and title, 1950–2026 |
 | NCAA Division I men's basketball | 1938–39 (first tournament) | 89 | Current season, adding conferences | Ivy League 2026–27 |
 | NCAA Division I women's basketball | 1981–82 (first NCAA tournament) | 46 | Current season, adding conferences | Ivy League 2026–27 |
 
@@ -72,12 +72,12 @@ These extend data already in the catalog, so each one reuses an existing source 
 
 | Batch | Source | What it adds | When |
 | --- | --- | --- | --- |
-| F1 history by era | Jolpica-F1 (`scripts/capture_f1.rb`) | Every remaining season from 1950, with titles; each era reviews its circuits and constructor lineage first | Any time |
+| F1 qualifying and championship placings | Jolpica-F1 (`scripts/capture_f1.rb`) | Qualifying sessions, and drivers' championship placings below first, for all 77 seasons | Any time |
 | Finals MVPs and season awards | League sites | First real person-level titles for seasons in championship history | Any time |
 | Positions for all MLB and NFL rosters | 2026 coverage captures | Listed positions for every team, not just four | Any time |
 | Ivy basketball positions | Ivy 2026 capture | Positions moved out of roster details into assignments | Next Ivy rebuild |
 | Game venues for other leagues | ESPN and MLB schedules | Venue and home/away for NBA, NFL, MLB and MLS games | Any time |
-| Circuit locality corrections | Circuit and municipal sites | The five F1 circuits where Jolpica names a nearby city | Any time |
+| Circuit locality corrections | Circuit and municipal sites | The F1 circuits in `circuits.json` `locality_notes`, where Jolpica names a nearby city | Any time |
 
 ## New coverage batches
 

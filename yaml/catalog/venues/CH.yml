@@ -1,0 +1,20 @@
+---
+format: micharisma-seeds/v1
+namespace: MIC
+catalog: ALA
+records:
+- type: Stadium
+  code: STADIUM-CH-BE-BERN-CIRCUIT_BREMGARTEN
+  attributes:
+    name: Circuit Bremgarten
+    url: https://en.wikipedia.org/wiki/Circuit_Bremgarten
+  references:
+    city: CITY-CH-BE-BERN
+  source:
+    url: https://api.jolpi.ca/ergast/f1/circuits/bremgarten.json
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1950 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.

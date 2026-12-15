@@ -31,6 +31,21 @@ records:
     url: https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/teams/359/schedule?season=2026
     captured_on: '2026-10-27'
 - type: Stadium
+  code: STADIUM-GB-ENG-CASTLE_DONINGTON-DONINGTON_PARK
+  attributes:
+    name: Donington Park
+    url: https://en.wikipedia.org/wiki/Donington_Park
+  references:
+    city: CITY-GB-ENG-CASTLE_DONINGTON
+  source:
+    url: https://api.jolpi.ca/ergast/f1/circuits/donington.json
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1993 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Stadium
   code: STADIUM-GB-ENG-COVENTRY-COVENTRY_BUILDING_SOCIETY_ARENA
   attributes:
     name: Coventry Building Society Arena
@@ -75,6 +90,21 @@ records:
   source:
     url: https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/teams/363/schedule?season=2026
     captured_on: '2026-10-27'
+- type: Stadium
+  code: STADIUM-GB-ENG-LIVERPOOL-AINTREE
+  attributes:
+    name: Aintree
+    url: https://en.wikipedia.org/wiki/Aintree_Motor_Racing_Circuit
+  references:
+    city: CITY-GB-ENG-LIVERPOOL
+  source:
+    url: https://api.jolpi.ca/ergast/f1/circuits/aintree.json
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1955 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
 - type: Stadium
   code: STADIUM-GB-ENG-LIVERPOOL-ANFIELD
   attributes:
@@ -199,3 +229,18 @@ records:
     captured_on: '2026-10-27'
     note: The Premier League guide places the stadium in West Bridgford, south of
       Nottingham.
+- type: Stadium
+  code: STADIUM-GB-ENG-WEST_KINGSDOWN-BRANDS_HATCH
+  attributes:
+    name: Brands Hatch
+    url: https://en.wikipedia.org/wiki/Brands_Hatch
+  references:
+    city: CITY-GB-ENG-WEST_KINGSDOWN
+  source:
+    url: https://api.jolpi.ca/ergast/f1/circuits/brands_hatch.json
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1964 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.

@@ -1,0 +1,6924 @@
+---
+format: micharisma-seeds/v1
+namespace: MIC
+catalog: ALA
+source:
+  url: https://api.jolpi.ca/ergast/f1/1997.json
+  captured_on: '2026-12-14'
+  note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1997 season,
+    with every published race and sprint result and the latest standings as of the
+    capture date. The driver table includes drivers who entered but never started;
+    only drivers with results are race entrants. Races after the capture date have
+    no results.
+records:
+- type: Contest
+  code: MOT-F1-SEASON_1997-CHAMPIONSHIP
+  attributes:
+    name: 1997 FIA Formula One World Championship
+    kind: championship
+    begin_date: '1997-03-09'
+    end_date: '1997-10-26'
+  references:
+    context: MOT-LEAGUE-F1
+    season: MOT-F1-SEASON_1997
+  source:
+    url: https://api.jolpi.ca/ergast/f1/1997.json
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1997 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Contestant
+  code: MOT-F1-SEASON_1997-CHAMPIONSHIP-TEAM-ARROWS
+  attributes:
+    placing: 8
+  references:
+    contest: MOT-F1-SEASON_1997-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1997-TEAM-ARROWS
+- type: Contestant
+  code: MOT-F1-SEASON_1997-CHAMPIONSHIP-TEAM-ALPINE
+  attributes:
+    placing: 3
+  references:
+    contest: MOT-F1-SEASON_1997-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1997-TEAM-ALPINE
+- type: Contestant
+  code: MOT-F1-SEASON_1997-CHAMPIONSHIP-TEAM-FERRARI
+  attributes:
+    placing: 2
+  references:
+    contest: MOT-F1-SEASON_1997-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1997-TEAM-FERRARI
+- type: Contestant
+  code: MOT-F1-SEASON_1997-CHAMPIONSHIP-TEAM-ASTON_MARTIN
+  attributes:
+    placing: 5
+  references:
+    contest: MOT-F1-SEASON_1997-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1997-TEAM-ASTON_MARTIN
+- type: Contestant
+  code: MOT-F1-SEASON_1997-CHAMPIONSHIP-TEAM-LOLA
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1997-TEAM-LOLA
+- type: Contestant
+  code: MOT-F1-SEASON_1997-CHAMPIONSHIP-TEAM-MCLAREN
+  attributes:
+    placing: 4
+  references:
+    contest: MOT-F1-SEASON_1997-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1997-TEAM-MCLAREN
+- type: Contestant
+  code: MOT-F1-SEASON_1997-CHAMPIONSHIP-TEAM-RB
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1997-TEAM-RB
+- type: Contestant
+  code: MOT-F1-SEASON_1997-CHAMPIONSHIP-TEAM-PROST
+  attributes:
+    placing: 6
+  references:
+    contest: MOT-F1-SEASON_1997-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1997-TEAM-PROST
+- type: Contestant
+  code: MOT-F1-SEASON_1997-CHAMPIONSHIP-TEAM-AUDI
+  attributes:
+    placing: 7
+  references:
+    contest: MOT-F1-SEASON_1997-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1997-TEAM-AUDI
+- type: Contestant
+  code: MOT-F1-SEASON_1997-CHAMPIONSHIP-TEAM-RED_BULL
+  attributes:
+    placing: 9
+  references:
+    contest: MOT-F1-SEASON_1997-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1997-TEAM-RED_BULL
+- type: Contestant
+  code: MOT-F1-SEASON_1997-CHAMPIONSHIP-TEAM-TYRRELL
+  attributes:
+    placing: 10
+  references:
+    contest: MOT-F1-SEASON_1997-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1997-TEAM-TYRRELL
+- type: Contestant
+  code: MOT-F1-SEASON_1997-CHAMPIONSHIP-TEAM-WILLIAMS
+  attributes:
+    placing: 1
+  references:
+    contest: MOT-F1-SEASON_1997-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1997-TEAM-WILLIAMS
+- type: Game
+  code: MOT-F1-SEASON_1997-ROUND_01-RACE
+  attributes:
+    name: Australian Grand Prix
+    begin_date: '1997-03-09'
+    end_date: '1997-03-09'
+    details:
+      provider: jolpica
+      round: 1
+      session: race
+  references:
+    context: MOT-LEAGUE-F1
+    season: MOT-F1-SEASON_1997
+    stadium: STADIUM-AU-VIC-MELBOURNE-ALBERT_PARK_GRAND_PRIX_CIRCUIT
+  source:
+    url: https://en.wikipedia.org/wiki/1997_Australian_Grand_Prix
+    captured_on: '2026-12-14'
+- type: ContestGame
+  code: MOT-F1-SEASON_1997-ROUND_01-RACE-CHAMPIONSHIP
+  attributes:
+    metadata:
+      round: round_1
+  references:
+    contest: MOT-F1-SEASON_1997-CHAMPIONSHIP
+    game: MOT-F1-SEASON_1997-ROUND_01-RACE
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_01-RACE-TEAM-ALPINE
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_01-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-ALPINE
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_01-RACE-TEAM-ARROWS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_01-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-ARROWS
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_01-RACE-TEAM-ASTON_MARTIN
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_01-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-ASTON_MARTIN
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_01-RACE-TEAM-AUDI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_01-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-AUDI
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_01-RACE-TEAM-FERRARI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_01-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-FERRARI
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_01-RACE-TEAM-MCLAREN
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_01-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-MCLAREN
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_01-RACE-TEAM-PROST
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_01-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-PROST
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_01-RACE-TEAM-RB
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_01-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-RB
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_01-RACE-TEAM-RED_BULL
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_01-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-RED_BULL
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_01-RACE-TEAM-TYRRELL
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_01-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-TYRRELL
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_01-RACE-TEAM-WILLIAMS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_01-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-WILLIAMS
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_01-RACE-PLAYER-COULTHARD_DAVID
+  attributes:
+    jersey_number: '10'
+    statistics:
+      finish_position: 1
+      position_text: '1'
+      grid: 4
+      laps: 58
+      points: 10
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-COULTHARD_DAVID
+    contestant: MOT-F1-SEASON_1997-ROUND_01-RACE-TEAM-MCLAREN
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_01-RACE-PLAYER-SCHUMACHER_MICHAEL
+  attributes:
+    jersey_number: '5'
+    statistics:
+      finish_position: 2
+      position_text: '2'
+      grid: 3
+      laps: 58
+      points: 6
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-SCHUMACHER_MICHAEL
+    contestant: MOT-F1-SEASON_1997-ROUND_01-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_01-RACE-PLAYER-HAKKINEN_MIKA
+  attributes:
+    jersey_number: '9'
+    statistics:
+      finish_position: 3
+      position_text: '3'
+      grid: 6
+      laps: 58
+      points: 4
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-HAKKINEN_MIKA
+    contestant: MOT-F1-SEASON_1997-ROUND_01-RACE-TEAM-MCLAREN
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_01-RACE-PLAYER-BERGER_GERHARD
+  attributes:
+    jersey_number: '8'
+    statistics:
+      finish_position: 4
+      position_text: '4'
+      grid: 10
+      laps: 58
+      points: 3
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-BERGER_GERHARD
+    contestant: MOT-F1-SEASON_1997-ROUND_01-RACE-TEAM-ALPINE
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_01-RACE-PLAYER-PANIS_OLIVIER
+  attributes:
+    jersey_number: '14'
+    statistics:
+      finish_position: 5
+      position_text: '5'
+      grid: 9
+      laps: 58
+      points: 2
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-PANIS_OLIVIER
+    contestant: MOT-F1-SEASON_1997-ROUND_01-RACE-TEAM-PROST
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_01-RACE-PLAYER-LARINI_NICOLA
+  attributes:
+    jersey_number: '17'
+    statistics:
+      finish_position: 6
+      position_text: '6'
+      grid: 13
+      laps: 58
+      points: 1
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-LARINI_NICOLA
+    contestant: MOT-F1-SEASON_1997-ROUND_01-RACE-TEAM-AUDI
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_01-RACE-PLAYER-NAKANO_SHINJI
+  attributes:
+    jersey_number: '15'
+    statistics:
+      finish_position: 7
+      position_text: '7'
+      grid: 16
+      laps: 56
+      points: 0
+      status: "+2 Laps"
+  references:
+    player: MOT-F1-PLAYER-NAKANO_SHINJI
+    contestant: MOT-F1-SEASON_1997-ROUND_01-RACE-TEAM-PROST
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_01-RACE-PLAYER-FRENTZEN_HEINZ_HARALD
+  attributes:
+    jersey_number: '4'
+    statistics:
+      finish_position: 8
+      position_text: '8'
+      grid: 2
+      laps: 55
+      points: 0
+      status: Brakes
+  references:
+    player: MOT-F1-PLAYER-FRENTZEN_HEINZ_HARALD
+    contestant: MOT-F1-SEASON_1997-ROUND_01-RACE-TEAM-WILLIAMS
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_01-RACE-PLAYER-TRULLI_JARNO
+  attributes:
+    jersey_number: '21'
+    statistics:
+      finish_position: 9
+      position_text: '9'
+      grid: 17
+      laps: 55
+      points: 0
+      status: "+3 Laps"
+  references:
+    player: MOT-F1-PLAYER-TRULLI_JARNO
+    contestant: MOT-F1-SEASON_1997-ROUND_01-RACE-TEAM-RB
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_01-RACE-PLAYER-DINIZ_PEDRO
+  attributes:
+    jersey_number: '2'
+    statistics:
+      finish_position: 10
+      position_text: '10'
+      grid: 22
+      laps: 54
+      points: 0
+      status: "+4 Laps"
+  references:
+    player: MOT-F1-PLAYER-DINIZ_PEDRO
+    contestant: MOT-F1-SEASON_1997-ROUND_01-RACE-TEAM-ARROWS
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_01-RACE-PLAYER-BARRICHELLO_RUBENS
+  attributes:
+    jersey_number: '22'
+    statistics:
+      finish_position: 11
+      position_text: R
+      grid: 11
+      laps: 49
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-BARRICHELLO_RUBENS
+    contestant: MOT-F1-SEASON_1997-ROUND_01-RACE-TEAM-RED_BULL
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_01-RACE-PLAYER-SALO_MIKA
+  attributes:
+    jersey_number: '19'
+    statistics:
+      finish_position: 12
+      position_text: R
+      grid: 18
+      laps: 42
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-SALO_MIKA
+    contestant: MOT-F1-SEASON_1997-ROUND_01-RACE-TEAM-TYRRELL
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_01-RACE-PLAYER-MAGNUSSEN_JAN
+  attributes:
+    jersey_number: '23'
+    statistics:
+      finish_position: 13
+      position_text: R
+      grid: 19
+      laps: 36
+      points: 0
+      status: Suspension
+  references:
+    player: MOT-F1-PLAYER-MAGNUSSEN_JAN
+    contestant: MOT-F1-SEASON_1997-ROUND_01-RACE-TEAM-RED_BULL
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_01-RACE-PLAYER-ALESI_JEAN
+  attributes:
+    jersey_number: '7'
+    statistics:
+      finish_position: 14
+      position_text: R
+      grid: 8
+      laps: 34
+      points: 0
+      status: Fuel
+  references:
+    player: MOT-F1-PLAYER-ALESI_JEAN
+    contestant: MOT-F1-SEASON_1997-ROUND_01-RACE-TEAM-ALPINE
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_01-RACE-PLAYER-KATAYAMA_UKYO
+  attributes:
+    jersey_number: '20'
+    statistics:
+      finish_position: 15
+      position_text: R
+      grid: 15
+      laps: 32
+      points: 0
+      status: Electrical
+  references:
+    player: MOT-F1-PLAYER-KATAYAMA_UKYO
+    contestant: MOT-F1-SEASON_1997-ROUND_01-RACE-TEAM-RB
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_01-RACE-PLAYER-FISICHELLA_GIANCARLO
+  attributes:
+    jersey_number: '12'
+    statistics:
+      finish_position: 16
+      position_text: R
+      grid: 14
+      laps: 14
+      points: 0
+      status: Spun off
+  references:
+    player: MOT-F1-PLAYER-FISICHELLA_GIANCARLO
+    contestant: MOT-F1-SEASON_1997-ROUND_01-RACE-TEAM-ASTON_MARTIN
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_01-RACE-PLAYER-VERSTAPPEN_JOS
+  attributes:
+    jersey_number: '18'
+    statistics:
+      finish_position: 17
+      position_text: R
+      grid: 21
+      laps: 2
+      points: 0
+      status: Spun off
+  references:
+    player: MOT-F1-PLAYER-VERSTAPPEN_JOS
+    contestant: MOT-F1-SEASON_1997-ROUND_01-RACE-TEAM-TYRRELL
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_01-RACE-PLAYER-SCHUMACHER_RALF
+  attributes:
+    jersey_number: '11'
+    statistics:
+      finish_position: 18
+      position_text: R
+      grid: 12
+      laps: 1
+      points: 0
+      status: Gearbox
+  references:
+    player: MOT-F1-PLAYER-SCHUMACHER_RALF
+    contestant: MOT-F1-SEASON_1997-ROUND_01-RACE-TEAM-ASTON_MARTIN
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_01-RACE-PLAYER-VILLENEUVE_JACQUES
+  attributes:
+    jersey_number: '3'
+    statistics:
+      finish_position: 19
+      position_text: R
+      grid: 1
+      laps: 0
+      points: 0
+      status: Collision
+  references:
+    player: MOT-F1-PLAYER-VILLENEUVE_JACQUES
+    contestant: MOT-F1-SEASON_1997-ROUND_01-RACE-TEAM-WILLIAMS
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_01-RACE-PLAYER-IRVINE_EDDIE
+  attributes:
+    jersey_number: '6'
+    statistics:
+      finish_position: 20
+      position_text: R
+      grid: 5
+      laps: 0
+      points: 0
+      status: Collision
+  references:
+    player: MOT-F1-PLAYER-IRVINE_EDDIE
+    contestant: MOT-F1-SEASON_1997-ROUND_01-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_01-RACE-PLAYER-HERBERT_JOHNNY
+  attributes:
+    jersey_number: '16'
+    statistics:
+      finish_position: 21
+      position_text: R
+      grid: 7
+      laps: 0
+      points: 0
+      status: Collision
+  references:
+    player: MOT-F1-PLAYER-HERBERT_JOHNNY
+    contestant: MOT-F1-SEASON_1997-ROUND_01-RACE-TEAM-AUDI
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_01-RACE-PLAYER-HILL_DAMON
+  attributes:
+    jersey_number: '1'
+    statistics:
+      finish_position: 22
+      position_text: W
+      grid: 20
+      laps: 0
+      points: 0
+      status: Throttle
+  references:
+    player: MOT-F1-PLAYER-HILL_DAMON
+    contestant: MOT-F1-SEASON_1997-ROUND_01-RACE-TEAM-ARROWS
+- type: Game
+  code: MOT-F1-SEASON_1997-ROUND_02-RACE
+  attributes:
+    name: Brazilian Grand Prix
+    begin_date: '1997-03-30'
+    end_date: '1997-03-30'
+    details:
+      provider: jolpica
+      round: 2
+      session: race
+  references:
+    context: MOT-LEAGUE-F1
+    season: MOT-F1-SEASON_1997
+    stadium: STADIUM-BR-SP-SAO_PAULO-AUTODROMO_JOSE_CARLOS_PACE
+  source:
+    url: https://en.wikipedia.org/wiki/1997_Brazilian_Grand_Prix
+    captured_on: '2026-12-14'
+- type: ContestGame
+  code: MOT-F1-SEASON_1997-ROUND_02-RACE-CHAMPIONSHIP
+  attributes:
+    metadata:
+      round: round_2
+  references:
+    contest: MOT-F1-SEASON_1997-CHAMPIONSHIP
+    game: MOT-F1-SEASON_1997-ROUND_02-RACE
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_02-RACE-TEAM-ALPINE
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_02-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-ALPINE
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_02-RACE-TEAM-ARROWS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_02-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-ARROWS
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_02-RACE-TEAM-ASTON_MARTIN
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_02-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-ASTON_MARTIN
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_02-RACE-TEAM-AUDI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_02-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-AUDI
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_02-RACE-TEAM-FERRARI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_02-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-FERRARI
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_02-RACE-TEAM-MCLAREN
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_02-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-MCLAREN
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_02-RACE-TEAM-PROST
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_02-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-PROST
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_02-RACE-TEAM-RB
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_02-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-RB
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_02-RACE-TEAM-RED_BULL
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_02-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-RED_BULL
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_02-RACE-TEAM-TYRRELL
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_02-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-TYRRELL
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_02-RACE-TEAM-WILLIAMS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_02-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-WILLIAMS
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_02-RACE-PLAYER-VILLENEUVE_JACQUES
+  attributes:
+    jersey_number: '3'
+    statistics:
+      finish_position: 1
+      position_text: '1'
+      grid: 1
+      laps: 72
+      points: 10
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-VILLENEUVE_JACQUES
+    contestant: MOT-F1-SEASON_1997-ROUND_02-RACE-TEAM-WILLIAMS
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_02-RACE-PLAYER-BERGER_GERHARD
+  attributes:
+    jersey_number: '8'
+    statistics:
+      finish_position: 2
+      position_text: '2'
+      grid: 3
+      laps: 72
+      points: 6
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-BERGER_GERHARD
+    contestant: MOT-F1-SEASON_1997-ROUND_02-RACE-TEAM-ALPINE
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_02-RACE-PLAYER-PANIS_OLIVIER
+  attributes:
+    jersey_number: '14'
+    statistics:
+      finish_position: 3
+      position_text: '3'
+      grid: 5
+      laps: 72
+      points: 4
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-PANIS_OLIVIER
+    contestant: MOT-F1-SEASON_1997-ROUND_02-RACE-TEAM-PROST
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_02-RACE-PLAYER-HAKKINEN_MIKA
+  attributes:
+    jersey_number: '9'
+    statistics:
+      finish_position: 4
+      position_text: '4'
+      grid: 4
+      laps: 72
+      points: 3
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-HAKKINEN_MIKA
+    contestant: MOT-F1-SEASON_1997-ROUND_02-RACE-TEAM-MCLAREN
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_02-RACE-PLAYER-SCHUMACHER_MICHAEL
+  attributes:
+    jersey_number: '5'
+    statistics:
+      finish_position: 5
+      position_text: '5'
+      grid: 2
+      laps: 72
+      points: 2
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-SCHUMACHER_MICHAEL
+    contestant: MOT-F1-SEASON_1997-ROUND_02-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_02-RACE-PLAYER-ALESI_JEAN
+  attributes:
+    jersey_number: '7'
+    statistics:
+      finish_position: 6
+      position_text: '6'
+      grid: 6
+      laps: 72
+      points: 1
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-ALESI_JEAN
+    contestant: MOT-F1-SEASON_1997-ROUND_02-RACE-TEAM-ALPINE
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_02-RACE-PLAYER-HERBERT_JOHNNY
+  attributes:
+    jersey_number: '16'
+    statistics:
+      finish_position: 7
+      position_text: '7'
+      grid: 13
+      laps: 72
+      points: 0
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-HERBERT_JOHNNY
+    contestant: MOT-F1-SEASON_1997-ROUND_02-RACE-TEAM-AUDI
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_02-RACE-PLAYER-FISICHELLA_GIANCARLO
+  attributes:
+    jersey_number: '12'
+    statistics:
+      finish_position: 8
+      position_text: '8'
+      grid: 7
+      laps: 72
+      points: 0
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-FISICHELLA_GIANCARLO
+    contestant: MOT-F1-SEASON_1997-ROUND_02-RACE-TEAM-ASTON_MARTIN
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_02-RACE-PLAYER-FRENTZEN_HEINZ_HARALD
+  attributes:
+    jersey_number: '4'
+    statistics:
+      finish_position: 9
+      position_text: '9'
+      grid: 8
+      laps: 72
+      points: 0
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-FRENTZEN_HEINZ_HARALD
+    contestant: MOT-F1-SEASON_1997-ROUND_02-RACE-TEAM-WILLIAMS
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_02-RACE-PLAYER-COULTHARD_DAVID
+  attributes:
+    jersey_number: '10'
+    statistics:
+      finish_position: 10
+      position_text: '10'
+      grid: 12
+      laps: 71
+      points: 0
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-COULTHARD_DAVID
+    contestant: MOT-F1-SEASON_1997-ROUND_02-RACE-TEAM-MCLAREN
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_02-RACE-PLAYER-LARINI_NICOLA
+  attributes:
+    jersey_number: '17'
+    statistics:
+      finish_position: 11
+      position_text: '11'
+      grid: 19
+      laps: 71
+      points: 0
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-LARINI_NICOLA
+    contestant: MOT-F1-SEASON_1997-ROUND_02-RACE-TEAM-AUDI
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_02-RACE-PLAYER-TRULLI_JARNO
+  attributes:
+    jersey_number: '21'
+    statistics:
+      finish_position: 12
+      position_text: '12'
+      grid: 17
+      laps: 71
+      points: 0
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-TRULLI_JARNO
+    contestant: MOT-F1-SEASON_1997-ROUND_02-RACE-TEAM-RB
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_02-RACE-PLAYER-SALO_MIKA
+  attributes:
+    jersey_number: '19'
+    statistics:
+      finish_position: 13
+      position_text: '13'
+      grid: 22
+      laps: 71
+      points: 0
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-SALO_MIKA
+    contestant: MOT-F1-SEASON_1997-ROUND_02-RACE-TEAM-TYRRELL
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_02-RACE-PLAYER-NAKANO_SHINJI
+  attributes:
+    jersey_number: '15'
+    statistics:
+      finish_position: 14
+      position_text: '14'
+      grid: 15
+      laps: 71
+      points: 0
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-NAKANO_SHINJI
+    contestant: MOT-F1-SEASON_1997-ROUND_02-RACE-TEAM-PROST
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_02-RACE-PLAYER-VERSTAPPEN_JOS
+  attributes:
+    jersey_number: '18'
+    statistics:
+      finish_position: 15
+      position_text: '15'
+      grid: 21
+      laps: 70
+      points: 0
+      status: "+2 Laps"
+  references:
+    player: MOT-F1-PLAYER-VERSTAPPEN_JOS
+    contestant: MOT-F1-SEASON_1997-ROUND_02-RACE-TEAM-TYRRELL
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_02-RACE-PLAYER-IRVINE_EDDIE
+  attributes:
+    jersey_number: '6'
+    statistics:
+      finish_position: 16
+      position_text: '16'
+      grid: 14
+      laps: 70
+      points: 0
+      status: "+2 Laps"
+  references:
+    player: MOT-F1-PLAYER-IRVINE_EDDIE
+    contestant: MOT-F1-SEASON_1997-ROUND_02-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_02-RACE-PLAYER-HILL_DAMON
+  attributes:
+    jersey_number: '1'
+    statistics:
+      finish_position: 17
+      position_text: '17'
+      grid: 9
+      laps: 68
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-HILL_DAMON
+    contestant: MOT-F1-SEASON_1997-ROUND_02-RACE-TEAM-ARROWS
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_02-RACE-PLAYER-KATAYAMA_UKYO
+  attributes:
+    jersey_number: '20'
+    statistics:
+      finish_position: 18
+      position_text: '18'
+      grid: 18
+      laps: 67
+      points: 0
+      status: "+5 Laps"
+  references:
+    player: MOT-F1-PLAYER-KATAYAMA_UKYO
+    contestant: MOT-F1-SEASON_1997-ROUND_02-RACE-TEAM-RB
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_02-RACE-PLAYER-SCHUMACHER_RALF
+  attributes:
+    jersey_number: '11'
+    statistics:
+      finish_position: 19
+      position_text: R
+      grid: 10
+      laps: 52
+      points: 0
+      status: Electrical
+  references:
+    player: MOT-F1-PLAYER-SCHUMACHER_RALF
+    contestant: MOT-F1-SEASON_1997-ROUND_02-RACE-TEAM-ASTON_MARTIN
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_02-RACE-PLAYER-BARRICHELLO_RUBENS
+  attributes:
+    jersey_number: '22'
+    statistics:
+      finish_position: 20
+      position_text: R
+      grid: 11
+      laps: 16
+      points: 0
+      status: Suspension
+  references:
+    player: MOT-F1-PLAYER-BARRICHELLO_RUBENS
+    contestant: MOT-F1-SEASON_1997-ROUND_02-RACE-TEAM-RED_BULL
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_02-RACE-PLAYER-DINIZ_PEDRO
+  attributes:
+    jersey_number: '2'
+    statistics:
+      finish_position: 21
+      position_text: R
+      grid: 16
+      laps: 15
+      points: 0
+      status: Suspension
+  references:
+    player: MOT-F1-PLAYER-DINIZ_PEDRO
+    contestant: MOT-F1-SEASON_1997-ROUND_02-RACE-TEAM-ARROWS
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_02-RACE-PLAYER-MAGNUSSEN_JAN
+  attributes:
+    jersey_number: '23'
+    statistics:
+      finish_position: 22
+      position_text: R
+      grid: 20
+      laps: 0
+      points: 0
+      status: Accident
+  references:
+    player: MOT-F1-PLAYER-MAGNUSSEN_JAN
+    contestant: MOT-F1-SEASON_1997-ROUND_02-RACE-TEAM-RED_BULL
+- type: Game
+  code: MOT-F1-SEASON_1997-ROUND_03-RACE
+  attributes:
+    name: Argentine Grand Prix
+    begin_date: '1997-04-13'
+    end_date: '1997-04-13'
+    details:
+      provider: jolpica
+      round: 3
+      session: race
+  references:
+    context: MOT-LEAGUE-F1
+    season: MOT-F1-SEASON_1997
+    stadium: STADIUM-AR-C-BUENOS_AIRES-AUTODROMO_JUAN_Y_OSCAR_GALVEZ
+  source:
+    url: https://en.wikipedia.org/wiki/1997_Argentine_Grand_Prix
+    captured_on: '2026-12-14'
+- type: ContestGame
+  code: MOT-F1-SEASON_1997-ROUND_03-RACE-CHAMPIONSHIP
+  attributes:
+    metadata:
+      round: round_3
+  references:
+    contest: MOT-F1-SEASON_1997-CHAMPIONSHIP
+    game: MOT-F1-SEASON_1997-ROUND_03-RACE
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_03-RACE-TEAM-ALPINE
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_03-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-ALPINE
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_03-RACE-TEAM-ARROWS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_03-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-ARROWS
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_03-RACE-TEAM-ASTON_MARTIN
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_03-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-ASTON_MARTIN
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_03-RACE-TEAM-AUDI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_03-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-AUDI
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_03-RACE-TEAM-FERRARI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_03-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-FERRARI
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_03-RACE-TEAM-MCLAREN
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_03-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-MCLAREN
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_03-RACE-TEAM-PROST
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_03-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-PROST
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_03-RACE-TEAM-RB
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_03-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-RB
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_03-RACE-TEAM-RED_BULL
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_03-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-RED_BULL
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_03-RACE-TEAM-TYRRELL
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_03-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-TYRRELL
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_03-RACE-TEAM-WILLIAMS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_03-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-WILLIAMS
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_03-RACE-PLAYER-VILLENEUVE_JACQUES
+  attributes:
+    jersey_number: '3'
+    statistics:
+      finish_position: 1
+      position_text: '1'
+      grid: 1
+      laps: 72
+      points: 10
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-VILLENEUVE_JACQUES
+    contestant: MOT-F1-SEASON_1997-ROUND_03-RACE-TEAM-WILLIAMS
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_03-RACE-PLAYER-IRVINE_EDDIE
+  attributes:
+    jersey_number: '6'
+    statistics:
+      finish_position: 2
+      position_text: '2'
+      grid: 7
+      laps: 72
+      points: 6
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-IRVINE_EDDIE
+    contestant: MOT-F1-SEASON_1997-ROUND_03-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_03-RACE-PLAYER-SCHUMACHER_RALF
+  attributes:
+    jersey_number: '11'
+    statistics:
+      finish_position: 3
+      position_text: '3'
+      grid: 6
+      laps: 72
+      points: 4
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-SCHUMACHER_RALF
+    contestant: MOT-F1-SEASON_1997-ROUND_03-RACE-TEAM-ASTON_MARTIN
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_03-RACE-PLAYER-HERBERT_JOHNNY
+  attributes:
+    jersey_number: '16'
+    statistics:
+      finish_position: 4
+      position_text: '4'
+      grid: 8
+      laps: 72
+      points: 3
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-HERBERT_JOHNNY
+    contestant: MOT-F1-SEASON_1997-ROUND_03-RACE-TEAM-AUDI
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_03-RACE-PLAYER-HAKKINEN_MIKA
+  attributes:
+    jersey_number: '9'
+    statistics:
+      finish_position: 5
+      position_text: '5'
+      grid: 17
+      laps: 72
+      points: 2
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-HAKKINEN_MIKA
+    contestant: MOT-F1-SEASON_1997-ROUND_03-RACE-TEAM-MCLAREN
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_03-RACE-PLAYER-BERGER_GERHARD
+  attributes:
+    jersey_number: '8'
+    statistics:
+      finish_position: 6
+      position_text: '6'
+      grid: 12
+      laps: 72
+      points: 1
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-BERGER_GERHARD
+    contestant: MOT-F1-SEASON_1997-ROUND_03-RACE-TEAM-ALPINE
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_03-RACE-PLAYER-ALESI_JEAN
+  attributes:
+    jersey_number: '7'
+    statistics:
+      finish_position: 7
+      position_text: '7'
+      grid: 11
+      laps: 72
+      points: 0
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-ALESI_JEAN
+    contestant: MOT-F1-SEASON_1997-ROUND_03-RACE-TEAM-ALPINE
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_03-RACE-PLAYER-SALO_MIKA
+  attributes:
+    jersey_number: '19'
+    statistics:
+      finish_position: 8
+      position_text: '8'
+      grid: 19
+      laps: 71
+      points: 0
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-SALO_MIKA
+    contestant: MOT-F1-SEASON_1997-ROUND_03-RACE-TEAM-TYRRELL
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_03-RACE-PLAYER-TRULLI_JARNO
+  attributes:
+    jersey_number: '21'
+    statistics:
+      finish_position: 9
+      position_text: '9'
+      grid: 18
+      laps: 71
+      points: 0
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-TRULLI_JARNO
+    contestant: MOT-F1-SEASON_1997-ROUND_03-RACE-TEAM-RB
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_03-RACE-PLAYER-MAGNUSSEN_JAN
+  attributes:
+    jersey_number: '23'
+    statistics:
+      finish_position: 10
+      position_text: '10'
+      grid: 15
+      laps: 66
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-MAGNUSSEN_JAN
+    contestant: MOT-F1-SEASON_1997-ROUND_03-RACE-TEAM-RED_BULL
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_03-RACE-PLAYER-LARINI_NICOLA
+  attributes:
+    jersey_number: '17'
+    statistics:
+      finish_position: 11
+      position_text: R
+      grid: 14
+      laps: 63
+      points: 0
+      status: Spun off
+  references:
+    player: MOT-F1-PLAYER-LARINI_NICOLA
+    contestant: MOT-F1-SEASON_1997-ROUND_03-RACE-TEAM-AUDI
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_03-RACE-PLAYER-DINIZ_PEDRO
+  attributes:
+    jersey_number: '2'
+    statistics:
+      finish_position: 12
+      position_text: R
+      grid: 22
+      laps: 50
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-DINIZ_PEDRO
+    contestant: MOT-F1-SEASON_1997-ROUND_03-RACE-TEAM-ARROWS
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_03-RACE-PLAYER-NAKANO_SHINJI
+  attributes:
+    jersey_number: '15'
+    statistics:
+      finish_position: 13
+      position_text: R
+      grid: 20
+      laps: 49
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-NAKANO_SHINJI
+    contestant: MOT-F1-SEASON_1997-ROUND_03-RACE-TEAM-PROST
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_03-RACE-PLAYER-VERSTAPPEN_JOS
+  attributes:
+    jersey_number: '18'
+    statistics:
+      finish_position: 14
+      position_text: R
+      grid: 16
+      laps: 43
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-VERSTAPPEN_JOS
+    contestant: MOT-F1-SEASON_1997-ROUND_03-RACE-TEAM-TYRRELL
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_03-RACE-PLAYER-KATAYAMA_UKYO
+  attributes:
+    jersey_number: '20'
+    statistics:
+      finish_position: 15
+      position_text: R
+      grid: 21
+      laps: 37
+      points: 0
+      status: Spun off
+  references:
+    player: MOT-F1-PLAYER-KATAYAMA_UKYO
+    contestant: MOT-F1-SEASON_1997-ROUND_03-RACE-TEAM-RB
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_03-RACE-PLAYER-HILL_DAMON
+  attributes:
+    jersey_number: '1'
+    statistics:
+      finish_position: 16
+      position_text: R
+      grid: 13
+      laps: 33
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-HILL_DAMON
+    contestant: MOT-F1-SEASON_1997-ROUND_03-RACE-TEAM-ARROWS
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_03-RACE-PLAYER-FISICHELLA_GIANCARLO
+  attributes:
+    jersey_number: '12'
+    statistics:
+      finish_position: 17
+      position_text: R
+      grid: 9
+      laps: 24
+      points: 0
+      status: Collision
+  references:
+    player: MOT-F1-PLAYER-FISICHELLA_GIANCARLO
+    contestant: MOT-F1-SEASON_1997-ROUND_03-RACE-TEAM-ASTON_MARTIN
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_03-RACE-PLAYER-BARRICHELLO_RUBENS
+  attributes:
+    jersey_number: '22'
+    statistics:
+      finish_position: 18
+      position_text: R
+      grid: 5
+      laps: 24
+      points: 0
+      status: Hydraulics
+  references:
+    player: MOT-F1-PLAYER-BARRICHELLO_RUBENS
+    contestant: MOT-F1-SEASON_1997-ROUND_03-RACE-TEAM-RED_BULL
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_03-RACE-PLAYER-PANIS_OLIVIER
+  attributes:
+    jersey_number: '14'
+    statistics:
+      finish_position: 19
+      position_text: R
+      grid: 3
+      laps: 18
+      points: 0
+      status: Electrical
+  references:
+    player: MOT-F1-PLAYER-PANIS_OLIVIER
+    contestant: MOT-F1-SEASON_1997-ROUND_03-RACE-TEAM-PROST
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_03-RACE-PLAYER-FRENTZEN_HEINZ_HARALD
+  attributes:
+    jersey_number: '4'
+    statistics:
+      finish_position: 20
+      position_text: R
+      grid: 2
+      laps: 5
+      points: 0
+      status: Clutch
+  references:
+    player: MOT-F1-PLAYER-FRENTZEN_HEINZ_HARALD
+    contestant: MOT-F1-SEASON_1997-ROUND_03-RACE-TEAM-WILLIAMS
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_03-RACE-PLAYER-SCHUMACHER_MICHAEL
+  attributes:
+    jersey_number: '5'
+    statistics:
+      finish_position: 21
+      position_text: R
+      grid: 4
+      laps: 0
+      points: 0
+      status: Collision
+  references:
+    player: MOT-F1-PLAYER-SCHUMACHER_MICHAEL
+    contestant: MOT-F1-SEASON_1997-ROUND_03-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_03-RACE-PLAYER-COULTHARD_DAVID
+  attributes:
+    jersey_number: '10'
+    statistics:
+      finish_position: 22
+      position_text: R
+      grid: 10
+      laps: 0
+      points: 0
+      status: Collision
+  references:
+    player: MOT-F1-PLAYER-COULTHARD_DAVID
+    contestant: MOT-F1-SEASON_1997-ROUND_03-RACE-TEAM-MCLAREN
+- type: Game
+  code: MOT-F1-SEASON_1997-ROUND_04-RACE
+  attributes:
+    name: San Marino Grand Prix
+    begin_date: '1997-04-27'
+    end_date: '1997-04-27'
+    details:
+      provider: jolpica
+      round: 4
+      session: race
+  references:
+    context: MOT-LEAGUE-F1
+    season: MOT-F1-SEASON_1997
+    stadium: STADIUM-IT-45-IMOLA-AUTODROMO_ENZO_E_DINO_FERRARI
+  source:
+    url: https://en.wikipedia.org/wiki/1997_San_Marino_Grand_Prix
+    captured_on: '2026-12-14'
+- type: ContestGame
+  code: MOT-F1-SEASON_1997-ROUND_04-RACE-CHAMPIONSHIP
+  attributes:
+    metadata:
+      round: round_4
+  references:
+    contest: MOT-F1-SEASON_1997-CHAMPIONSHIP
+    game: MOT-F1-SEASON_1997-ROUND_04-RACE
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_04-RACE-TEAM-ALPINE
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_04-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-ALPINE
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_04-RACE-TEAM-ARROWS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_04-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-ARROWS
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_04-RACE-TEAM-ASTON_MARTIN
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_04-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-ASTON_MARTIN
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_04-RACE-TEAM-AUDI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_04-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-AUDI
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_04-RACE-TEAM-FERRARI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_04-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-FERRARI
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_04-RACE-TEAM-MCLAREN
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_04-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-MCLAREN
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_04-RACE-TEAM-PROST
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_04-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-PROST
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_04-RACE-TEAM-RB
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_04-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-RB
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_04-RACE-TEAM-RED_BULL
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_04-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-RED_BULL
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_04-RACE-TEAM-TYRRELL
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_04-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-TYRRELL
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_04-RACE-TEAM-WILLIAMS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_04-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-WILLIAMS
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_04-RACE-PLAYER-FRENTZEN_HEINZ_HARALD
+  attributes:
+    jersey_number: '4'
+    statistics:
+      finish_position: 1
+      position_text: '1'
+      grid: 2
+      laps: 62
+      points: 10
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-FRENTZEN_HEINZ_HARALD
+    contestant: MOT-F1-SEASON_1997-ROUND_04-RACE-TEAM-WILLIAMS
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_04-RACE-PLAYER-SCHUMACHER_MICHAEL
+  attributes:
+    jersey_number: '5'
+    statistics:
+      finish_position: 2
+      position_text: '2'
+      grid: 3
+      laps: 62
+      points: 6
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-SCHUMACHER_MICHAEL
+    contestant: MOT-F1-SEASON_1997-ROUND_04-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_04-RACE-PLAYER-IRVINE_EDDIE
+  attributes:
+    jersey_number: '6'
+    statistics:
+      finish_position: 3
+      position_text: '3'
+      grid: 9
+      laps: 62
+      points: 4
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-IRVINE_EDDIE
+    contestant: MOT-F1-SEASON_1997-ROUND_04-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_04-RACE-PLAYER-FISICHELLA_GIANCARLO
+  attributes:
+    jersey_number: '12'
+    statistics:
+      finish_position: 4
+      position_text: '4'
+      grid: 6
+      laps: 62
+      points: 3
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-FISICHELLA_GIANCARLO
+    contestant: MOT-F1-SEASON_1997-ROUND_04-RACE-TEAM-ASTON_MARTIN
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_04-RACE-PLAYER-ALESI_JEAN
+  attributes:
+    jersey_number: '7'
+    statistics:
+      finish_position: 5
+      position_text: '5'
+      grid: 14
+      laps: 61
+      points: 2
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-ALESI_JEAN
+    contestant: MOT-F1-SEASON_1997-ROUND_04-RACE-TEAM-ALPINE
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_04-RACE-PLAYER-HAKKINEN_MIKA
+  attributes:
+    jersey_number: '9'
+    statistics:
+      finish_position: 6
+      position_text: '6'
+      grid: 8
+      laps: 61
+      points: 1
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-HAKKINEN_MIKA
+    contestant: MOT-F1-SEASON_1997-ROUND_04-RACE-TEAM-MCLAREN
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_04-RACE-PLAYER-LARINI_NICOLA
+  attributes:
+    jersey_number: '17'
+    statistics:
+      finish_position: 7
+      position_text: '7'
+      grid: 12
+      laps: 61
+      points: 0
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-LARINI_NICOLA
+    contestant: MOT-F1-SEASON_1997-ROUND_04-RACE-TEAM-AUDI
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_04-RACE-PLAYER-PANIS_OLIVIER
+  attributes:
+    jersey_number: '14'
+    statistics:
+      finish_position: 8
+      position_text: '8'
+      grid: 4
+      laps: 61
+      points: 0
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-PANIS_OLIVIER
+    contestant: MOT-F1-SEASON_1997-ROUND_04-RACE-TEAM-PROST
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_04-RACE-PLAYER-SALO_MIKA
+  attributes:
+    jersey_number: '19'
+    statistics:
+      finish_position: 9
+      position_text: '9'
+      grid: 19
+      laps: 60
+      points: 0
+      status: "+2 Laps"
+  references:
+    player: MOT-F1-PLAYER-SALO_MIKA
+    contestant: MOT-F1-SEASON_1997-ROUND_04-RACE-TEAM-TYRRELL
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_04-RACE-PLAYER-VERSTAPPEN_JOS
+  attributes:
+    jersey_number: '18'
+    statistics:
+      finish_position: 10
+      position_text: '10'
+      grid: 21
+      laps: 60
+      points: 0
+      status: "+2 Laps"
+  references:
+    player: MOT-F1-PLAYER-VERSTAPPEN_JOS
+    contestant: MOT-F1-SEASON_1997-ROUND_04-RACE-TEAM-TYRRELL
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_04-RACE-PLAYER-KATAYAMA_UKYO
+  attributes:
+    jersey_number: '20'
+    statistics:
+      finish_position: 11
+      position_text: '11'
+      grid: 22
+      laps: 59
+      points: 0
+      status: "+3 Laps"
+  references:
+    player: MOT-F1-PLAYER-KATAYAMA_UKYO
+    contestant: MOT-F1-SEASON_1997-ROUND_04-RACE-TEAM-RB
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_04-RACE-PLAYER-DINIZ_PEDRO
+  attributes:
+    jersey_number: '2'
+    statistics:
+      finish_position: 12
+      position_text: R
+      grid: 17
+      laps: 53
+      points: 0
+      status: Gearbox
+  references:
+    player: MOT-F1-PLAYER-DINIZ_PEDRO
+    contestant: MOT-F1-SEASON_1997-ROUND_04-RACE-TEAM-ARROWS
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_04-RACE-PLAYER-VILLENEUVE_JACQUES
+  attributes:
+    jersey_number: '3'
+    statistics:
+      finish_position: 13
+      position_text: R
+      grid: 1
+      laps: 40
+      points: 0
+      status: Gearbox
+  references:
+    player: MOT-F1-PLAYER-VILLENEUVE_JACQUES
+    contestant: MOT-F1-SEASON_1997-ROUND_04-RACE-TEAM-WILLIAMS
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_04-RACE-PLAYER-COULTHARD_DAVID
+  attributes:
+    jersey_number: '10'
+    statistics:
+      finish_position: 14
+      position_text: R
+      grid: 10
+      laps: 38
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-COULTHARD_DAVID
+    contestant: MOT-F1-SEASON_1997-ROUND_04-RACE-TEAM-MCLAREN
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_04-RACE-PLAYER-BARRICHELLO_RUBENS
+  attributes:
+    jersey_number: '22'
+    statistics:
+      finish_position: 15
+      position_text: R
+      grid: 13
+      laps: 32
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-BARRICHELLO_RUBENS
+    contestant: MOT-F1-SEASON_1997-ROUND_04-RACE-TEAM-RED_BULL
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_04-RACE-PLAYER-HERBERT_JOHNNY
+  attributes:
+    jersey_number: '16'
+    statistics:
+      finish_position: 16
+      position_text: R
+      grid: 7
+      laps: 18
+      points: 0
+      status: Electrical
+  references:
+    player: MOT-F1-PLAYER-HERBERT_JOHNNY
+    contestant: MOT-F1-SEASON_1997-ROUND_04-RACE-TEAM-AUDI
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_04-RACE-PLAYER-SCHUMACHER_RALF
+  attributes:
+    jersey_number: '11'
+    statistics:
+      finish_position: 17
+      position_text: R
+      grid: 5
+      laps: 17
+      points: 0
+      status: Transmission
+  references:
+    player: MOT-F1-PLAYER-SCHUMACHER_RALF
+    contestant: MOT-F1-SEASON_1997-ROUND_04-RACE-TEAM-ASTON_MARTIN
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_04-RACE-PLAYER-NAKANO_SHINJI
+  attributes:
+    jersey_number: '15'
+    statistics:
+      finish_position: 18
+      position_text: R
+      grid: 18
+      laps: 11
+      points: 0
+      status: Collision
+  references:
+    player: MOT-F1-PLAYER-NAKANO_SHINJI
+    contestant: MOT-F1-SEASON_1997-ROUND_04-RACE-TEAM-PROST
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_04-RACE-PLAYER-HILL_DAMON
+  attributes:
+    jersey_number: '1'
+    statistics:
+      finish_position: 19
+      position_text: R
+      grid: 15
+      laps: 11
+      points: 0
+      status: Collision
+  references:
+    player: MOT-F1-PLAYER-HILL_DAMON
+    contestant: MOT-F1-SEASON_1997-ROUND_04-RACE-TEAM-ARROWS
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_04-RACE-PLAYER-BERGER_GERHARD
+  attributes:
+    jersey_number: '8'
+    statistics:
+      finish_position: 20
+      position_text: R
+      grid: 11
+      laps: 4
+      points: 0
+      status: Spun off
+  references:
+    player: MOT-F1-PLAYER-BERGER_GERHARD
+    contestant: MOT-F1-SEASON_1997-ROUND_04-RACE-TEAM-ALPINE
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_04-RACE-PLAYER-MAGNUSSEN_JAN
+  attributes:
+    jersey_number: '23'
+    statistics:
+      finish_position: 21
+      position_text: R
+      grid: 16
+      laps: 2
+      points: 0
+      status: Spun off
+  references:
+    player: MOT-F1-PLAYER-MAGNUSSEN_JAN
+    contestant: MOT-F1-SEASON_1997-ROUND_04-RACE-TEAM-RED_BULL
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_04-RACE-PLAYER-TRULLI_JARNO
+  attributes:
+    jersey_number: '21'
+    statistics:
+      finish_position: 22
+      position_text: W
+      grid: 20
+      laps: 0
+      points: 0
+      status: Gearbox
+  references:
+    player: MOT-F1-PLAYER-TRULLI_JARNO
+    contestant: MOT-F1-SEASON_1997-ROUND_04-RACE-TEAM-RB
+- type: Game
+  code: MOT-F1-SEASON_1997-ROUND_05-RACE
+  attributes:
+    name: Monaco Grand Prix
+    begin_date: '1997-05-11'
+    end_date: '1997-05-11'
+    details:
+      provider: jolpica
+      round: 5
+      session: race
+  references:
+    context: MOT-LEAGUE-F1
+    season: MOT-F1-SEASON_1997
+    stadium: STADIUM-MC-MC-MONTE_CARLO-CIRCUIT_DE_MONACO
+  source:
+    url: https://en.wikipedia.org/wiki/1997_Monaco_Grand_Prix
+    captured_on: '2026-12-14'
+- type: ContestGame
+  code: MOT-F1-SEASON_1997-ROUND_05-RACE-CHAMPIONSHIP
+  attributes:
+    metadata:
+      round: round_5
+  references:
+    contest: MOT-F1-SEASON_1997-CHAMPIONSHIP
+    game: MOT-F1-SEASON_1997-ROUND_05-RACE
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_05-RACE-TEAM-ALPINE
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_05-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-ALPINE
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_05-RACE-TEAM-ARROWS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_05-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-ARROWS
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_05-RACE-TEAM-ASTON_MARTIN
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_05-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-ASTON_MARTIN
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_05-RACE-TEAM-AUDI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_05-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-AUDI
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_05-RACE-TEAM-FERRARI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_05-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-FERRARI
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_05-RACE-TEAM-MCLAREN
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_05-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-MCLAREN
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_05-RACE-TEAM-PROST
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_05-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-PROST
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_05-RACE-TEAM-RB
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_05-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-RB
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_05-RACE-TEAM-RED_BULL
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_05-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-RED_BULL
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_05-RACE-TEAM-TYRRELL
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_05-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-TYRRELL
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_05-RACE-TEAM-WILLIAMS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_05-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-WILLIAMS
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_05-RACE-PLAYER-SCHUMACHER_MICHAEL
+  attributes:
+    jersey_number: '5'
+    statistics:
+      finish_position: 1
+      position_text: '1'
+      grid: 2
+      laps: 62
+      points: 10
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-SCHUMACHER_MICHAEL
+    contestant: MOT-F1-SEASON_1997-ROUND_05-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_05-RACE-PLAYER-BARRICHELLO_RUBENS
+  attributes:
+    jersey_number: '22'
+    statistics:
+      finish_position: 2
+      position_text: '2'
+      grid: 10
+      laps: 62
+      points: 6
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-BARRICHELLO_RUBENS
+    contestant: MOT-F1-SEASON_1997-ROUND_05-RACE-TEAM-RED_BULL
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_05-RACE-PLAYER-IRVINE_EDDIE
+  attributes:
+    jersey_number: '6'
+    statistics:
+      finish_position: 3
+      position_text: '3'
+      grid: 15
+      laps: 62
+      points: 4
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-IRVINE_EDDIE
+    contestant: MOT-F1-SEASON_1997-ROUND_05-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_05-RACE-PLAYER-PANIS_OLIVIER
+  attributes:
+    jersey_number: '14'
+    statistics:
+      finish_position: 4
+      position_text: '4'
+      grid: 12
+      laps: 62
+      points: 3
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-PANIS_OLIVIER
+    contestant: MOT-F1-SEASON_1997-ROUND_05-RACE-TEAM-PROST
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_05-RACE-PLAYER-SALO_MIKA
+  attributes:
+    jersey_number: '19'
+    statistics:
+      finish_position: 5
+      position_text: '5'
+      grid: 14
+      laps: 61
+      points: 2
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-SALO_MIKA
+    contestant: MOT-F1-SEASON_1997-ROUND_05-RACE-TEAM-TYRRELL
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_05-RACE-PLAYER-FISICHELLA_GIANCARLO
+  attributes:
+    jersey_number: '12'
+    statistics:
+      finish_position: 6
+      position_text: '6'
+      grid: 4
+      laps: 61
+      points: 1
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-FISICHELLA_GIANCARLO
+    contestant: MOT-F1-SEASON_1997-ROUND_05-RACE-TEAM-ASTON_MARTIN
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_05-RACE-PLAYER-MAGNUSSEN_JAN
+  attributes:
+    jersey_number: '23'
+    statistics:
+      finish_position: 7
+      position_text: '7'
+      grid: 19
+      laps: 61
+      points: 0
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-MAGNUSSEN_JAN
+    contestant: MOT-F1-SEASON_1997-ROUND_05-RACE-TEAM-RED_BULL
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_05-RACE-PLAYER-VERSTAPPEN_JOS
+  attributes:
+    jersey_number: '18'
+    statistics:
+      finish_position: 8
+      position_text: '8'
+      grid: 22
+      laps: 60
+      points: 0
+      status: "+2 Laps"
+  references:
+    player: MOT-F1-PLAYER-VERSTAPPEN_JOS
+    contestant: MOT-F1-SEASON_1997-ROUND_05-RACE-TEAM-TYRRELL
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_05-RACE-PLAYER-BERGER_GERHARD
+  attributes:
+    jersey_number: '8'
+    statistics:
+      finish_position: 9
+      position_text: '9'
+      grid: 17
+      laps: 60
+      points: 0
+      status: "+2 Laps"
+  references:
+    player: MOT-F1-PLAYER-BERGER_GERHARD
+    contestant: MOT-F1-SEASON_1997-ROUND_05-RACE-TEAM-ALPINE
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_05-RACE-PLAYER-KATAYAMA_UKYO
+  attributes:
+    jersey_number: '20'
+    statistics:
+      finish_position: 10
+      position_text: '10'
+      grid: 20
+      laps: 60
+      points: 0
+      status: "+2 Laps"
+  references:
+    player: MOT-F1-PLAYER-KATAYAMA_UKYO
+    contestant: MOT-F1-SEASON_1997-ROUND_05-RACE-TEAM-RB
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_05-RACE-PLAYER-FRENTZEN_HEINZ_HARALD
+  attributes:
+    jersey_number: '4'
+    statistics:
+      finish_position: 11
+      position_text: R
+      grid: 1
+      laps: 39
+      points: 0
+      status: Spun off
+  references:
+    player: MOT-F1-PLAYER-FRENTZEN_HEINZ_HARALD
+    contestant: MOT-F1-SEASON_1997-ROUND_05-RACE-TEAM-WILLIAMS
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_05-RACE-PLAYER-NAKANO_SHINJI
+  attributes:
+    jersey_number: '15'
+    statistics:
+      finish_position: 12
+      position_text: R
+      grid: 21
+      laps: 36
+      points: 0
+      status: Spun off
+  references:
+    player: MOT-F1-PLAYER-NAKANO_SHINJI
+    contestant: MOT-F1-SEASON_1997-ROUND_05-RACE-TEAM-PROST
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_05-RACE-PLAYER-LARINI_NICOLA
+  attributes:
+    jersey_number: '17'
+    statistics:
+      finish_position: 13
+      position_text: R
+      grid: 11
+      laps: 24
+      points: 0
+      status: Spun off
+  references:
+    player: MOT-F1-PLAYER-LARINI_NICOLA
+    contestant: MOT-F1-SEASON_1997-ROUND_05-RACE-TEAM-AUDI
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_05-RACE-PLAYER-ALESI_JEAN
+  attributes:
+    jersey_number: '7'
+    statistics:
+      finish_position: 14
+      position_text: R
+      grid: 9
+      laps: 16
+      points: 0
+      status: Spun off
+  references:
+    player: MOT-F1-PLAYER-ALESI_JEAN
+    contestant: MOT-F1-SEASON_1997-ROUND_05-RACE-TEAM-ALPINE
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_05-RACE-PLAYER-VILLENEUVE_JACQUES
+  attributes:
+    jersey_number: '3'
+    statistics:
+      finish_position: 15
+      position_text: R
+      grid: 3
+      laps: 16
+      points: 0
+      status: Spun off
+  references:
+    player: MOT-F1-PLAYER-VILLENEUVE_JACQUES
+    contestant: MOT-F1-SEASON_1997-ROUND_05-RACE-TEAM-WILLIAMS
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_05-RACE-PLAYER-SCHUMACHER_RALF
+  attributes:
+    jersey_number: '11'
+    statistics:
+      finish_position: 16
+      position_text: R
+      grid: 6
+      laps: 10
+      points: 0
+      status: Spun off
+  references:
+    player: MOT-F1-PLAYER-SCHUMACHER_RALF
+    contestant: MOT-F1-SEASON_1997-ROUND_05-RACE-TEAM-ASTON_MARTIN
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_05-RACE-PLAYER-HERBERT_JOHNNY
+  attributes:
+    jersey_number: '16'
+    statistics:
+      finish_position: 17
+      position_text: R
+      grid: 7
+      laps: 9
+      points: 0
+      status: Spun off
+  references:
+    player: MOT-F1-PLAYER-HERBERT_JOHNNY
+    contestant: MOT-F1-SEASON_1997-ROUND_05-RACE-TEAM-AUDI
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_05-RACE-PLAYER-TRULLI_JARNO
+  attributes:
+    jersey_number: '21'
+    statistics:
+      finish_position: 18
+      position_text: R
+      grid: 18
+      laps: 7
+      points: 0
+      status: Spun off
+  references:
+    player: MOT-F1-PLAYER-TRULLI_JARNO
+    contestant: MOT-F1-SEASON_1997-ROUND_05-RACE-TEAM-RB
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_05-RACE-PLAYER-COULTHARD_DAVID
+  attributes:
+    jersey_number: '10'
+    statistics:
+      finish_position: 19
+      position_text: R
+      grid: 5
+      laps: 1
+      points: 0
+      status: Spun off
+  references:
+    player: MOT-F1-PLAYER-COULTHARD_DAVID
+    contestant: MOT-F1-SEASON_1997-ROUND_05-RACE-TEAM-MCLAREN
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_05-RACE-PLAYER-HAKKINEN_MIKA
+  attributes:
+    jersey_number: '9'
+    statistics:
+      finish_position: 20
+      position_text: R
+      grid: 8
+      laps: 1
+      points: 0
+      status: Collision
+  references:
+    player: MOT-F1-PLAYER-HAKKINEN_MIKA
+    contestant: MOT-F1-SEASON_1997-ROUND_05-RACE-TEAM-MCLAREN
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_05-RACE-PLAYER-HILL_DAMON
+  attributes:
+    jersey_number: '1'
+    statistics:
+      finish_position: 21
+      position_text: R
+      grid: 13
+      laps: 1
+      points: 0
+      status: Collision
+  references:
+    player: MOT-F1-PLAYER-HILL_DAMON
+    contestant: MOT-F1-SEASON_1997-ROUND_05-RACE-TEAM-ARROWS
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_05-RACE-PLAYER-DINIZ_PEDRO
+  attributes:
+    jersey_number: '2'
+    statistics:
+      finish_position: 22
+      position_text: R
+      grid: 16
+      laps: 0
+      points: 0
+      status: Spun off
+  references:
+    player: MOT-F1-PLAYER-DINIZ_PEDRO
+    contestant: MOT-F1-SEASON_1997-ROUND_05-RACE-TEAM-ARROWS
+- type: Game
+  code: MOT-F1-SEASON_1997-ROUND_06-RACE
+  attributes:
+    name: Spanish Grand Prix
+    begin_date: '1997-05-25'
+    end_date: '1997-05-25'
+    details:
+      provider: jolpica
+      round: 6
+      session: race
+  references:
+    context: MOT-LEAGUE-F1
+    season: MOT-F1-SEASON_1997
+    stadium: STADIUM-ES-CT-BARCELONA-CIRCUIT_DE_BARCELONA_CATALUNYA
+  source:
+    url: https://en.wikipedia.org/wiki/1997_Spanish_Grand_Prix
+    captured_on: '2026-12-14'
+- type: ContestGame
+  code: MOT-F1-SEASON_1997-ROUND_06-RACE-CHAMPIONSHIP
+  attributes:
+    metadata:
+      round: round_6
+  references:
+    contest: MOT-F1-SEASON_1997-CHAMPIONSHIP
+    game: MOT-F1-SEASON_1997-ROUND_06-RACE
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_06-RACE-TEAM-ALPINE
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_06-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-ALPINE
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_06-RACE-TEAM-ARROWS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_06-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-ARROWS
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_06-RACE-TEAM-ASTON_MARTIN
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_06-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-ASTON_MARTIN
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_06-RACE-TEAM-AUDI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_06-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-AUDI
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_06-RACE-TEAM-FERRARI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_06-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-FERRARI
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_06-RACE-TEAM-MCLAREN
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_06-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-MCLAREN
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_06-RACE-TEAM-PROST
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_06-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-PROST
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_06-RACE-TEAM-RB
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_06-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-RB
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_06-RACE-TEAM-RED_BULL
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_06-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-RED_BULL
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_06-RACE-TEAM-TYRRELL
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_06-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-TYRRELL
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_06-RACE-TEAM-WILLIAMS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_06-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-WILLIAMS
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_06-RACE-PLAYER-VILLENEUVE_JACQUES
+  attributes:
+    jersey_number: '3'
+    statistics:
+      finish_position: 1
+      position_text: '1'
+      grid: 1
+      laps: 64
+      points: 10
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-VILLENEUVE_JACQUES
+    contestant: MOT-F1-SEASON_1997-ROUND_06-RACE-TEAM-WILLIAMS
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_06-RACE-PLAYER-PANIS_OLIVIER
+  attributes:
+    jersey_number: '14'
+    statistics:
+      finish_position: 2
+      position_text: '2'
+      grid: 12
+      laps: 64
+      points: 6
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-PANIS_OLIVIER
+    contestant: MOT-F1-SEASON_1997-ROUND_06-RACE-TEAM-PROST
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_06-RACE-PLAYER-ALESI_JEAN
+  attributes:
+    jersey_number: '7'
+    statistics:
+      finish_position: 3
+      position_text: '3'
+      grid: 4
+      laps: 64
+      points: 4
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-ALESI_JEAN
+    contestant: MOT-F1-SEASON_1997-ROUND_06-RACE-TEAM-ALPINE
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_06-RACE-PLAYER-SCHUMACHER_MICHAEL
+  attributes:
+    jersey_number: '5'
+    statistics:
+      finish_position: 4
+      position_text: '4'
+      grid: 7
+      laps: 64
+      points: 3
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-SCHUMACHER_MICHAEL
+    contestant: MOT-F1-SEASON_1997-ROUND_06-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_06-RACE-PLAYER-HERBERT_JOHNNY
+  attributes:
+    jersey_number: '16'
+    statistics:
+      finish_position: 5
+      position_text: '5'
+      grid: 10
+      laps: 64
+      points: 2
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-HERBERT_JOHNNY
+    contestant: MOT-F1-SEASON_1997-ROUND_06-RACE-TEAM-AUDI
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_06-RACE-PLAYER-COULTHARD_DAVID
+  attributes:
+    jersey_number: '10'
+    statistics:
+      finish_position: 6
+      position_text: '6'
+      grid: 3
+      laps: 64
+      points: 1
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-COULTHARD_DAVID
+    contestant: MOT-F1-SEASON_1997-ROUND_06-RACE-TEAM-MCLAREN
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_06-RACE-PLAYER-HAKKINEN_MIKA
+  attributes:
+    jersey_number: '9'
+    statistics:
+      finish_position: 7
+      position_text: '7'
+      grid: 5
+      laps: 64
+      points: 0
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-HAKKINEN_MIKA
+    contestant: MOT-F1-SEASON_1997-ROUND_06-RACE-TEAM-MCLAREN
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_06-RACE-PLAYER-FRENTZEN_HEINZ_HARALD
+  attributes:
+    jersey_number: '4'
+    statistics:
+      finish_position: 8
+      position_text: '8'
+      grid: 2
+      laps: 64
+      points: 0
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-FRENTZEN_HEINZ_HARALD
+    contestant: MOT-F1-SEASON_1997-ROUND_06-RACE-TEAM-WILLIAMS
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_06-RACE-PLAYER-FISICHELLA_GIANCARLO
+  attributes:
+    jersey_number: '12'
+    statistics:
+      finish_position: 9
+      position_text: '9'
+      grid: 8
+      laps: 64
+      points: 0
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-FISICHELLA_GIANCARLO
+    contestant: MOT-F1-SEASON_1997-ROUND_06-RACE-TEAM-ASTON_MARTIN
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_06-RACE-PLAYER-BERGER_GERHARD
+  attributes:
+    jersey_number: '8'
+    statistics:
+      finish_position: 10
+      position_text: '10'
+      grid: 6
+      laps: 64
+      points: 0
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-BERGER_GERHARD
+    contestant: MOT-F1-SEASON_1997-ROUND_06-RACE-TEAM-ALPINE
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_06-RACE-PLAYER-VERSTAPPEN_JOS
+  attributes:
+    jersey_number: '18'
+    statistics:
+      finish_position: 11
+      position_text: '11'
+      grid: 19
+      laps: 63
+      points: 0
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-VERSTAPPEN_JOS
+    contestant: MOT-F1-SEASON_1997-ROUND_06-RACE-TEAM-TYRRELL
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_06-RACE-PLAYER-IRVINE_EDDIE
+  attributes:
+    jersey_number: '6'
+    statistics:
+      finish_position: 12
+      position_text: '12'
+      grid: 11
+      laps: 63
+      points: 0
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-IRVINE_EDDIE
+    contestant: MOT-F1-SEASON_1997-ROUND_06-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_06-RACE-PLAYER-MAGNUSSEN_JAN
+  attributes:
+    jersey_number: '23'
+    statistics:
+      finish_position: 13
+      position_text: '13'
+      grid: 22
+      laps: 63
+      points: 0
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-MAGNUSSEN_JAN
+    contestant: MOT-F1-SEASON_1997-ROUND_06-RACE-TEAM-RED_BULL
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_06-RACE-PLAYER-MORBIDELLI_GIANNI
+  attributes:
+    jersey_number: '17'
+    statistics:
+      finish_position: 14
+      position_text: '14'
+      grid: 13
+      laps: 62
+      points: 0
+      status: "+2 Laps"
+  references:
+    player: MOT-F1-PLAYER-MORBIDELLI_GIANNI
+    contestant: MOT-F1-SEASON_1997-ROUND_06-RACE-TEAM-AUDI
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_06-RACE-PLAYER-TRULLI_JARNO
+  attributes:
+    jersey_number: '21'
+    statistics:
+      finish_position: 15
+      position_text: '15'
+      grid: 18
+      laps: 62
+      points: 0
+      status: "+2 Laps"
+  references:
+    player: MOT-F1-PLAYER-TRULLI_JARNO
+    contestant: MOT-F1-SEASON_1997-ROUND_06-RACE-TEAM-RB
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_06-RACE-PLAYER-DINIZ_PEDRO
+  attributes:
+    jersey_number: '2'
+    statistics:
+      finish_position: 16
+      position_text: R
+      grid: 21
+      laps: 53
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-DINIZ_PEDRO
+    contestant: MOT-F1-SEASON_1997-ROUND_06-RACE-TEAM-ARROWS
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_06-RACE-PLAYER-SCHUMACHER_RALF
+  attributes:
+    jersey_number: '11'
+    statistics:
+      finish_position: 17
+      position_text: R
+      grid: 9
+      laps: 50
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-SCHUMACHER_RALF
+    contestant: MOT-F1-SEASON_1997-ROUND_06-RACE-TEAM-ASTON_MARTIN
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_06-RACE-PLAYER-BARRICHELLO_RUBENS
+  attributes:
+    jersey_number: '22'
+    statistics:
+      finish_position: 18
+      position_text: R
+      grid: 17
+      laps: 37
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-BARRICHELLO_RUBENS
+    contestant: MOT-F1-SEASON_1997-ROUND_06-RACE-TEAM-RED_BULL
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_06-RACE-PLAYER-SALO_MIKA
+  attributes:
+    jersey_number: '19'
+    statistics:
+      finish_position: 19
+      position_text: R
+      grid: 14
+      laps: 35
+      points: 0
+      status: Puncture
+  references:
+    player: MOT-F1-PLAYER-SALO_MIKA
+    contestant: MOT-F1-SEASON_1997-ROUND_06-RACE-TEAM-TYRRELL
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_06-RACE-PLAYER-NAKANO_SHINJI
+  attributes:
+    jersey_number: '15'
+    statistics:
+      finish_position: 20
+      position_text: R
+      grid: 16
+      laps: 34
+      points: 0
+      status: Gearbox
+  references:
+    player: MOT-F1-PLAYER-NAKANO_SHINJI
+    contestant: MOT-F1-SEASON_1997-ROUND_06-RACE-TEAM-PROST
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_06-RACE-PLAYER-HILL_DAMON
+  attributes:
+    jersey_number: '1'
+    statistics:
+      finish_position: 21
+      position_text: R
+      grid: 15
+      laps: 17
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-HILL_DAMON
+    contestant: MOT-F1-SEASON_1997-ROUND_06-RACE-TEAM-ARROWS
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_06-RACE-PLAYER-KATAYAMA_UKYO
+  attributes:
+    jersey_number: '20'
+    statistics:
+      finish_position: 22
+      position_text: R
+      grid: 20
+      laps: 11
+      points: 0
+      status: Gearbox
+  references:
+    player: MOT-F1-PLAYER-KATAYAMA_UKYO
+    contestant: MOT-F1-SEASON_1997-ROUND_06-RACE-TEAM-RB
+- type: Game
+  code: MOT-F1-SEASON_1997-ROUND_07-RACE
+  attributes:
+    name: Canadian Grand Prix
+    begin_date: '1997-06-15'
+    end_date: '1997-06-15'
+    details:
+      provider: jolpica
+      round: 7
+      session: race
+  references:
+    context: MOT-LEAGUE-F1
+    season: MOT-F1-SEASON_1997
+    stadium: STADIUM-CA-QC-MONTREAL-CIRCUIT_GILLES_VILLENEUVE
+  source:
+    url: https://en.wikipedia.org/wiki/1997_Canadian_Grand_Prix
+    captured_on: '2026-12-14'
+- type: ContestGame
+  code: MOT-F1-SEASON_1997-ROUND_07-RACE-CHAMPIONSHIP
+  attributes:
+    metadata:
+      round: round_7
+  references:
+    contest: MOT-F1-SEASON_1997-CHAMPIONSHIP
+    game: MOT-F1-SEASON_1997-ROUND_07-RACE
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_07-RACE-TEAM-ALPINE
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_07-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-ALPINE
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_07-RACE-TEAM-ARROWS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_07-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-ARROWS
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_07-RACE-TEAM-ASTON_MARTIN
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_07-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-ASTON_MARTIN
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_07-RACE-TEAM-AUDI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_07-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-AUDI
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_07-RACE-TEAM-FERRARI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_07-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-FERRARI
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_07-RACE-TEAM-MCLAREN
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_07-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-MCLAREN
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_07-RACE-TEAM-PROST
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_07-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-PROST
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_07-RACE-TEAM-RB
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_07-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-RB
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_07-RACE-TEAM-RED_BULL
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_07-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-RED_BULL
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_07-RACE-TEAM-TYRRELL
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_07-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-TYRRELL
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_07-RACE-TEAM-WILLIAMS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_07-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-WILLIAMS
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_07-RACE-PLAYER-SCHUMACHER_MICHAEL
+  attributes:
+    jersey_number: '5'
+    statistics:
+      finish_position: 1
+      position_text: '1'
+      grid: 1
+      laps: 54
+      points: 10
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-SCHUMACHER_MICHAEL
+    contestant: MOT-F1-SEASON_1997-ROUND_07-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_07-RACE-PLAYER-ALESI_JEAN
+  attributes:
+    jersey_number: '7'
+    statistics:
+      finish_position: 2
+      position_text: '2'
+      grid: 8
+      laps: 54
+      points: 6
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-ALESI_JEAN
+    contestant: MOT-F1-SEASON_1997-ROUND_07-RACE-TEAM-ALPINE
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_07-RACE-PLAYER-FISICHELLA_GIANCARLO
+  attributes:
+    jersey_number: '12'
+    statistics:
+      finish_position: 3
+      position_text: '3'
+      grid: 6
+      laps: 54
+      points: 4
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-FISICHELLA_GIANCARLO
+    contestant: MOT-F1-SEASON_1997-ROUND_07-RACE-TEAM-ASTON_MARTIN
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_07-RACE-PLAYER-FRENTZEN_HEINZ_HARALD
+  attributes:
+    jersey_number: '4'
+    statistics:
+      finish_position: 4
+      position_text: '4'
+      grid: 4
+      laps: 54
+      points: 3
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-FRENTZEN_HEINZ_HARALD
+    contestant: MOT-F1-SEASON_1997-ROUND_07-RACE-TEAM-WILLIAMS
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_07-RACE-PLAYER-HERBERT_JOHNNY
+  attributes:
+    jersey_number: '16'
+    statistics:
+      finish_position: 5
+      position_text: '5'
+      grid: 13
+      laps: 54
+      points: 2
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-HERBERT_JOHNNY
+    contestant: MOT-F1-SEASON_1997-ROUND_07-RACE-TEAM-AUDI
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_07-RACE-PLAYER-NAKANO_SHINJI
+  attributes:
+    jersey_number: '15'
+    statistics:
+      finish_position: 6
+      position_text: '6'
+      grid: 19
+      laps: 54
+      points: 1
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-NAKANO_SHINJI
+    contestant: MOT-F1-SEASON_1997-ROUND_07-RACE-TEAM-PROST
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_07-RACE-PLAYER-COULTHARD_DAVID
+  attributes:
+    jersey_number: '10'
+    statistics:
+      finish_position: 7
+      position_text: '7'
+      grid: 5
+      laps: 54
+      points: 0
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-COULTHARD_DAVID
+    contestant: MOT-F1-SEASON_1997-ROUND_07-RACE-TEAM-MCLAREN
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_07-RACE-PLAYER-DINIZ_PEDRO
+  attributes:
+    jersey_number: '2'
+    statistics:
+      finish_position: 8
+      position_text: '8'
+      grid: 16
+      laps: 53
+      points: 0
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-DINIZ_PEDRO
+    contestant: MOT-F1-SEASON_1997-ROUND_07-RACE-TEAM-ARROWS
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_07-RACE-PLAYER-HILL_DAMON
+  attributes:
+    jersey_number: '1'
+    statistics:
+      finish_position: 9
+      position_text: '9'
+      grid: 15
+      laps: 53
+      points: 0
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-HILL_DAMON
+    contestant: MOT-F1-SEASON_1997-ROUND_07-RACE-TEAM-ARROWS
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_07-RACE-PLAYER-MORBIDELLI_GIANNI
+  attributes:
+    jersey_number: '17'
+    statistics:
+      finish_position: 10
+      position_text: '10'
+      grid: 18
+      laps: 53
+      points: 0
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-MORBIDELLI_GIANNI
+    contestant: MOT-F1-SEASON_1997-ROUND_07-RACE-TEAM-AUDI
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_07-RACE-PLAYER-PANIS_OLIVIER
+  attributes:
+    jersey_number: '14'
+    statistics:
+      finish_position: 11
+      position_text: '11'
+      grid: 10
+      laps: 51
+      points: 0
+      status: Spun off
+  references:
+    player: MOT-F1-PLAYER-PANIS_OLIVIER
+    contestant: MOT-F1-SEASON_1997-ROUND_07-RACE-TEAM-PROST
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_07-RACE-PLAYER-SALO_MIKA
+  attributes:
+    jersey_number: '19'
+    statistics:
+      finish_position: 12
+      position_text: R
+      grid: 17
+      laps: 46
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-SALO_MIKA
+    contestant: MOT-F1-SEASON_1997-ROUND_07-RACE-TEAM-TYRRELL
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_07-RACE-PLAYER-VERSTAPPEN_JOS
+  attributes:
+    jersey_number: '18'
+    statistics:
+      finish_position: 13
+      position_text: R
+      grid: 14
+      laps: 42
+      points: 0
+      status: Gearbox
+  references:
+    player: MOT-F1-PLAYER-VERSTAPPEN_JOS
+    contestant: MOT-F1-SEASON_1997-ROUND_07-RACE-TEAM-TYRRELL
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_07-RACE-PLAYER-WURZ_ALEXANDER
+  attributes:
+    jersey_number: '8'
+    statistics:
+      finish_position: 14
+      position_text: R
+      grid: 11
+      laps: 35
+      points: 0
+      status: Transmission
+  references:
+    player: MOT-F1-PLAYER-WURZ_ALEXANDER
+    contestant: MOT-F1-SEASON_1997-ROUND_07-RACE-TEAM-ALPINE
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_07-RACE-PLAYER-BARRICHELLO_RUBENS
+  attributes:
+    jersey_number: '22'
+    statistics:
+      finish_position: 15
+      position_text: R
+      grid: 3
+      laps: 33
+      points: 0
+      status: Gearbox
+  references:
+    player: MOT-F1-PLAYER-BARRICHELLO_RUBENS
+    contestant: MOT-F1-SEASON_1997-ROUND_07-RACE-TEAM-RED_BULL
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_07-RACE-PLAYER-TRULLI_JARNO
+  attributes:
+    jersey_number: '21'
+    statistics:
+      finish_position: 16
+      position_text: R
+      grid: 20
+      laps: 32
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-TRULLI_JARNO
+    contestant: MOT-F1-SEASON_1997-ROUND_07-RACE-TEAM-RB
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_07-RACE-PLAYER-SCHUMACHER_RALF
+  attributes:
+    jersey_number: '11'
+    statistics:
+      finish_position: 17
+      position_text: R
+      grid: 7
+      laps: 14
+      points: 0
+      status: Accident
+  references:
+    player: MOT-F1-PLAYER-SCHUMACHER_RALF
+    contestant: MOT-F1-SEASON_1997-ROUND_07-RACE-TEAM-ASTON_MARTIN
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_07-RACE-PLAYER-KATAYAMA_UKYO
+  attributes:
+    jersey_number: '20'
+    statistics:
+      finish_position: 18
+      position_text: R
+      grid: 22
+      laps: 5
+      points: 0
+      status: Spun off
+  references:
+    player: MOT-F1-PLAYER-KATAYAMA_UKYO
+    contestant: MOT-F1-SEASON_1997-ROUND_07-RACE-TEAM-RB
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_07-RACE-PLAYER-VILLENEUVE_JACQUES
+  attributes:
+    jersey_number: '3'
+    statistics:
+      finish_position: 19
+      position_text: R
+      grid: 2
+      laps: 1
+      points: 0
+      status: Accident
+  references:
+    player: MOT-F1-PLAYER-VILLENEUVE_JACQUES
+    contestant: MOT-F1-SEASON_1997-ROUND_07-RACE-TEAM-WILLIAMS
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_07-RACE-PLAYER-HAKKINEN_MIKA
+  attributes:
+    jersey_number: '9'
+    statistics:
+      finish_position: 20
+      position_text: R
+      grid: 9
+      laps: 0
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-HAKKINEN_MIKA
+    contestant: MOT-F1-SEASON_1997-ROUND_07-RACE-TEAM-MCLAREN
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_07-RACE-PLAYER-IRVINE_EDDIE
+  attributes:
+    jersey_number: '6'
+    statistics:
+      finish_position: 21
+      position_text: R
+      grid: 12
+      laps: 0
+      points: 0
+      status: Accident
+  references:
+    player: MOT-F1-PLAYER-IRVINE_EDDIE
+    contestant: MOT-F1-SEASON_1997-ROUND_07-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_07-RACE-PLAYER-MAGNUSSEN_JAN
+  attributes:
+    jersey_number: '23'
+    statistics:
+      finish_position: 22
+      position_text: R
+      grid: 21
+      laps: 0
+      points: 0
+      status: Spun off
+  references:
+    player: MOT-F1-PLAYER-MAGNUSSEN_JAN
+    contestant: MOT-F1-SEASON_1997-ROUND_07-RACE-TEAM-RED_BULL
+- type: Game
+  code: MOT-F1-SEASON_1997-ROUND_08-RACE
+  attributes:
+    name: French Grand Prix
+    begin_date: '1997-06-29'
+    end_date: '1997-06-29'
+    details:
+      provider: jolpica
+      round: 8
+      session: race
+  references:
+    context: MOT-LEAGUE-F1
+    season: MOT-F1-SEASON_1997
+    stadium: STADIUM-FR-BFC-MAGNY_COURS-CIRCUIT_DE_NEVERS_MAGNY_COURS
+  source:
+    url: https://en.wikipedia.org/wiki/1997_French_Grand_Prix
+    captured_on: '2026-12-14'
+- type: ContestGame
+  code: MOT-F1-SEASON_1997-ROUND_08-RACE-CHAMPIONSHIP
+  attributes:
+    metadata:
+      round: round_8
+  references:
+    contest: MOT-F1-SEASON_1997-CHAMPIONSHIP
+    game: MOT-F1-SEASON_1997-ROUND_08-RACE
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_08-RACE-TEAM-ALPINE
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_08-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-ALPINE
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_08-RACE-TEAM-ARROWS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_08-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-ARROWS
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_08-RACE-TEAM-ASTON_MARTIN
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_08-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-ASTON_MARTIN
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_08-RACE-TEAM-AUDI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_08-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-AUDI
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_08-RACE-TEAM-FERRARI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_08-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-FERRARI
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_08-RACE-TEAM-MCLAREN
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_08-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-MCLAREN
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_08-RACE-TEAM-PROST
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_08-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-PROST
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_08-RACE-TEAM-RB
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_08-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-RB
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_08-RACE-TEAM-RED_BULL
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_08-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-RED_BULL
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_08-RACE-TEAM-TYRRELL
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_08-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-TYRRELL
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_08-RACE-TEAM-WILLIAMS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_08-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-WILLIAMS
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_08-RACE-PLAYER-SCHUMACHER_MICHAEL
+  attributes:
+    jersey_number: '5'
+    statistics:
+      finish_position: 1
+      position_text: '1'
+      grid: 1
+      laps: 72
+      points: 10
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-SCHUMACHER_MICHAEL
+    contestant: MOT-F1-SEASON_1997-ROUND_08-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_08-RACE-PLAYER-FRENTZEN_HEINZ_HARALD
+  attributes:
+    jersey_number: '4'
+    statistics:
+      finish_position: 2
+      position_text: '2'
+      grid: 2
+      laps: 72
+      points: 6
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-FRENTZEN_HEINZ_HARALD
+    contestant: MOT-F1-SEASON_1997-ROUND_08-RACE-TEAM-WILLIAMS
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_08-RACE-PLAYER-IRVINE_EDDIE
+  attributes:
+    jersey_number: '6'
+    statistics:
+      finish_position: 3
+      position_text: '3'
+      grid: 5
+      laps: 72
+      points: 4
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-IRVINE_EDDIE
+    contestant: MOT-F1-SEASON_1997-ROUND_08-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_08-RACE-PLAYER-VILLENEUVE_JACQUES
+  attributes:
+    jersey_number: '3'
+    statistics:
+      finish_position: 4
+      position_text: '4'
+      grid: 4
+      laps: 72
+      points: 3
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-VILLENEUVE_JACQUES
+    contestant: MOT-F1-SEASON_1997-ROUND_08-RACE-TEAM-WILLIAMS
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_08-RACE-PLAYER-ALESI_JEAN
+  attributes:
+    jersey_number: '7'
+    statistics:
+      finish_position: 5
+      position_text: '5'
+      grid: 8
+      laps: 72
+      points: 2
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-ALESI_JEAN
+    contestant: MOT-F1-SEASON_1997-ROUND_08-RACE-TEAM-ALPINE
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_08-RACE-PLAYER-SCHUMACHER_RALF
+  attributes:
+    jersey_number: '11'
+    statistics:
+      finish_position: 6
+      position_text: '6'
+      grid: 3
+      laps: 72
+      points: 1
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-SCHUMACHER_RALF
+    contestant: MOT-F1-SEASON_1997-ROUND_08-RACE-TEAM-ASTON_MARTIN
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_08-RACE-PLAYER-COULTHARD_DAVID
+  attributes:
+    jersey_number: '10'
+    statistics:
+      finish_position: 7
+      position_text: '7'
+      grid: 9
+      laps: 71
+      points: 0
+      status: Collision
+  references:
+    player: MOT-F1-PLAYER-COULTHARD_DAVID
+    contestant: MOT-F1-SEASON_1997-ROUND_08-RACE-TEAM-MCLAREN
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_08-RACE-PLAYER-HERBERT_JOHNNY
+  attributes:
+    jersey_number: '16'
+    statistics:
+      finish_position: 8
+      position_text: '8'
+      grid: 14
+      laps: 71
+      points: 0
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-HERBERT_JOHNNY
+    contestant: MOT-F1-SEASON_1997-ROUND_08-RACE-TEAM-AUDI
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_08-RACE-PLAYER-FISICHELLA_GIANCARLO
+  attributes:
+    jersey_number: '12'
+    statistics:
+      finish_position: 9
+      position_text: '9'
+      grid: 11
+      laps: 71
+      points: 0
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-FISICHELLA_GIANCARLO
+    contestant: MOT-F1-SEASON_1997-ROUND_08-RACE-TEAM-ASTON_MARTIN
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_08-RACE-PLAYER-TRULLI_JARNO
+  attributes:
+    jersey_number: '14'
+    statistics:
+      finish_position: 10
+      position_text: '10'
+      grid: 6
+      laps: 70
+      points: 0
+      status: "+2 Laps"
+  references:
+    player: MOT-F1-PLAYER-TRULLI_JARNO
+    contestant: MOT-F1-SEASON_1997-ROUND_08-RACE-TEAM-PROST
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_08-RACE-PLAYER-KATAYAMA_UKYO
+  attributes:
+    jersey_number: '20'
+    statistics:
+      finish_position: 11
+      position_text: '11'
+      grid: 21
+      laps: 70
+      points: 0
+      status: "+2 Laps"
+  references:
+    player: MOT-F1-PLAYER-KATAYAMA_UKYO
+    contestant: MOT-F1-SEASON_1997-ROUND_08-RACE-TEAM-RB
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_08-RACE-PLAYER-HILL_DAMON
+  attributes:
+    jersey_number: '1'
+    statistics:
+      finish_position: 12
+      position_text: '12'
+      grid: 17
+      laps: 69
+      points: 0
+      status: "+3 Laps"
+  references:
+    player: MOT-F1-PLAYER-HILL_DAMON
+    contestant: MOT-F1-SEASON_1997-ROUND_08-RACE-TEAM-ARROWS
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_08-RACE-PLAYER-SALO_MIKA
+  attributes:
+    jersey_number: '19'
+    statistics:
+      finish_position: 13
+      position_text: R
+      grid: 19
+      laps: 61
+      points: 0
+      status: Electrical
+  references:
+    player: MOT-F1-PLAYER-SALO_MIKA
+    contestant: MOT-F1-SEASON_1997-ROUND_08-RACE-TEAM-TYRRELL
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_08-RACE-PLAYER-WURZ_ALEXANDER
+  attributes:
+    jersey_number: '8'
+    statistics:
+      finish_position: 14
+      position_text: R
+      grid: 7
+      laps: 60
+      points: 0
+      status: Spun off
+  references:
+    player: MOT-F1-PLAYER-WURZ_ALEXANDER
+    contestant: MOT-F1-SEASON_1997-ROUND_08-RACE-TEAM-ALPINE
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_08-RACE-PLAYER-DINIZ_PEDRO
+  attributes:
+    jersey_number: '2'
+    statistics:
+      finish_position: 15
+      position_text: R
+      grid: 16
+      laps: 58
+      points: 0
+      status: Spun off
+  references:
+    player: MOT-F1-PLAYER-DINIZ_PEDRO
+    contestant: MOT-F1-SEASON_1997-ROUND_08-RACE-TEAM-ARROWS
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_08-RACE-PLAYER-FONTANA_NORBERTO
+  attributes:
+    jersey_number: '17'
+    statistics:
+      finish_position: 16
+      position_text: R
+      grid: 20
+      laps: 40
+      points: 0
+      status: Spun off
+  references:
+    player: MOT-F1-PLAYER-FONTANA_NORBERTO
+    contestant: MOT-F1-SEASON_1997-ROUND_08-RACE-TEAM-AUDI
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_08-RACE-PLAYER-BARRICHELLO_RUBENS
+  attributes:
+    jersey_number: '22'
+    statistics:
+      finish_position: 17
+      position_text: R
+      grid: 13
+      laps: 36
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-BARRICHELLO_RUBENS
+    contestant: MOT-F1-SEASON_1997-ROUND_08-RACE-TEAM-RED_BULL
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_08-RACE-PLAYER-MAGNUSSEN_JAN
+  attributes:
+    jersey_number: '23'
+    statistics:
+      finish_position: 18
+      position_text: R
+      grid: 15
+      laps: 33
+      points: 0
+      status: Brakes
+  references:
+    player: MOT-F1-PLAYER-MAGNUSSEN_JAN
+    contestant: MOT-F1-SEASON_1997-ROUND_08-RACE-TEAM-RED_BULL
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_08-RACE-PLAYER-HAKKINEN_MIKA
+  attributes:
+    jersey_number: '9'
+    statistics:
+      finish_position: 19
+      position_text: R
+      grid: 10
+      laps: 18
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-HAKKINEN_MIKA
+    contestant: MOT-F1-SEASON_1997-ROUND_08-RACE-TEAM-MCLAREN
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_08-RACE-PLAYER-VERSTAPPEN_JOS
+  attributes:
+    jersey_number: '18'
+    statistics:
+      finish_position: 20
+      position_text: R
+      grid: 18
+      laps: 15
+      points: 0
+      status: Spun off
+  references:
+    player: MOT-F1-PLAYER-VERSTAPPEN_JOS
+    contestant: MOT-F1-SEASON_1997-ROUND_08-RACE-TEAM-TYRRELL
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_08-RACE-PLAYER-NAKANO_SHINJI
+  attributes:
+    jersey_number: '15'
+    statistics:
+      finish_position: 21
+      position_text: R
+      grid: 12
+      laps: 7
+      points: 0
+      status: Spun off
+  references:
+    player: MOT-F1-PLAYER-NAKANO_SHINJI
+    contestant: MOT-F1-SEASON_1997-ROUND_08-RACE-TEAM-PROST
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_08-RACE-PLAYER-MARQUES_TARSO
+  attributes:
+    jersey_number: '21'
+    statistics:
+      finish_position: 22
+      position_text: R
+      grid: 22
+      laps: 5
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-MARQUES_TARSO
+    contestant: MOT-F1-SEASON_1997-ROUND_08-RACE-TEAM-RB
+- type: Game
+  code: MOT-F1-SEASON_1997-ROUND_09-RACE
+  attributes:
+    name: British Grand Prix
+    begin_date: '1997-07-13'
+    end_date: '1997-07-13'
+    details:
+      provider: jolpica
+      round: 9
+      session: race
+  references:
+    context: MOT-LEAGUE-F1
+    season: MOT-F1-SEASON_1997
+    stadium: STADIUM-GB-ENG-SILVERSTONE-SILVERSTONE_CIRCUIT
+  source:
+    url: https://en.wikipedia.org/wiki/1997_British_Grand_Prix
+    captured_on: '2026-12-14'
+- type: ContestGame
+  code: MOT-F1-SEASON_1997-ROUND_09-RACE-CHAMPIONSHIP
+  attributes:
+    metadata:
+      round: round_9
+  references:
+    contest: MOT-F1-SEASON_1997-CHAMPIONSHIP
+    game: MOT-F1-SEASON_1997-ROUND_09-RACE
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_09-RACE-TEAM-ALPINE
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_09-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-ALPINE
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_09-RACE-TEAM-ARROWS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_09-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-ARROWS
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_09-RACE-TEAM-ASTON_MARTIN
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_09-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-ASTON_MARTIN
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_09-RACE-TEAM-AUDI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_09-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-AUDI
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_09-RACE-TEAM-FERRARI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_09-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-FERRARI
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_09-RACE-TEAM-MCLAREN
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_09-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-MCLAREN
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_09-RACE-TEAM-PROST
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_09-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-PROST
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_09-RACE-TEAM-RB
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_09-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-RB
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_09-RACE-TEAM-RED_BULL
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_09-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-RED_BULL
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_09-RACE-TEAM-TYRRELL
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_09-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-TYRRELL
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_09-RACE-TEAM-WILLIAMS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_09-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-WILLIAMS
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_09-RACE-PLAYER-VILLENEUVE_JACQUES
+  attributes:
+    jersey_number: '3'
+    statistics:
+      finish_position: 1
+      position_text: '1'
+      grid: 1
+      laps: 59
+      points: 10
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-VILLENEUVE_JACQUES
+    contestant: MOT-F1-SEASON_1997-ROUND_09-RACE-TEAM-WILLIAMS
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_09-RACE-PLAYER-ALESI_JEAN
+  attributes:
+    jersey_number: '7'
+    statistics:
+      finish_position: 2
+      position_text: '2'
+      grid: 11
+      laps: 59
+      points: 6
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-ALESI_JEAN
+    contestant: MOT-F1-SEASON_1997-ROUND_09-RACE-TEAM-ALPINE
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_09-RACE-PLAYER-WURZ_ALEXANDER
+  attributes:
+    jersey_number: '8'
+    statistics:
+      finish_position: 3
+      position_text: '3'
+      grid: 8
+      laps: 59
+      points: 4
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-WURZ_ALEXANDER
+    contestant: MOT-F1-SEASON_1997-ROUND_09-RACE-TEAM-ALPINE
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_09-RACE-PLAYER-COULTHARD_DAVID
+  attributes:
+    jersey_number: '10'
+    statistics:
+      finish_position: 4
+      position_text: '4'
+      grid: 6
+      laps: 59
+      points: 3
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-COULTHARD_DAVID
+    contestant: MOT-F1-SEASON_1997-ROUND_09-RACE-TEAM-MCLAREN
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_09-RACE-PLAYER-SCHUMACHER_RALF
+  attributes:
+    jersey_number: '11'
+    statistics:
+      finish_position: 5
+      position_text: '5'
+      grid: 5
+      laps: 59
+      points: 2
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-SCHUMACHER_RALF
+    contestant: MOT-F1-SEASON_1997-ROUND_09-RACE-TEAM-ASTON_MARTIN
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_09-RACE-PLAYER-HILL_DAMON
+  attributes:
+    jersey_number: '1'
+    statistics:
+      finish_position: 6
+      position_text: '6'
+      grid: 12
+      laps: 59
+      points: 1
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-HILL_DAMON
+    contestant: MOT-F1-SEASON_1997-ROUND_09-RACE-TEAM-ARROWS
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_09-RACE-PLAYER-FISICHELLA_GIANCARLO
+  attributes:
+    jersey_number: '12'
+    statistics:
+      finish_position: 7
+      position_text: '7'
+      grid: 10
+      laps: 58
+      points: 0
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-FISICHELLA_GIANCARLO
+    contestant: MOT-F1-SEASON_1997-ROUND_09-RACE-TEAM-ASTON_MARTIN
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_09-RACE-PLAYER-TRULLI_JARNO
+  attributes:
+    jersey_number: '14'
+    statistics:
+      finish_position: 8
+      position_text: '8'
+      grid: 13
+      laps: 58
+      points: 0
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-TRULLI_JARNO
+    contestant: MOT-F1-SEASON_1997-ROUND_09-RACE-TEAM-PROST
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_09-RACE-PLAYER-FONTANA_NORBERTO
+  attributes:
+    jersey_number: '17'
+    statistics:
+      finish_position: 9
+      position_text: '9'
+      grid: 14
+      laps: 58
+      points: 0
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-FONTANA_NORBERTO
+    contestant: MOT-F1-SEASON_1997-ROUND_09-RACE-TEAM-AUDI
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_09-RACE-PLAYER-MARQUES_TARSO
+  attributes:
+    jersey_number: '21'
+    statistics:
+      finish_position: 10
+      position_text: '10'
+      grid: 21
+      laps: 58
+      points: 0
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-MARQUES_TARSO
+    contestant: MOT-F1-SEASON_1997-ROUND_09-RACE-TEAM-RB
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_09-RACE-PLAYER-NAKANO_SHINJI
+  attributes:
+    jersey_number: '15'
+    statistics:
+      finish_position: 11
+      position_text: '11'
+      grid: 15
+      laps: 57
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-NAKANO_SHINJI
+    contestant: MOT-F1-SEASON_1997-ROUND_09-RACE-TEAM-PROST
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_09-RACE-PLAYER-HAKKINEN_MIKA
+  attributes:
+    jersey_number: '9'
+    statistics:
+      finish_position: 12
+      position_text: R
+      grid: 3
+      laps: 52
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-HAKKINEN_MIKA
+    contestant: MOT-F1-SEASON_1997-ROUND_09-RACE-TEAM-MCLAREN
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_09-RACE-PLAYER-MAGNUSSEN_JAN
+  attributes:
+    jersey_number: '23'
+    statistics:
+      finish_position: 13
+      position_text: R
+      grid: 16
+      laps: 50
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-MAGNUSSEN_JAN
+    contestant: MOT-F1-SEASON_1997-ROUND_09-RACE-TEAM-RED_BULL
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_09-RACE-PLAYER-VERSTAPPEN_JOS
+  attributes:
+    jersey_number: '18'
+    statistics:
+      finish_position: 14
+      position_text: R
+      grid: 20
+      laps: 45
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-VERSTAPPEN_JOS
+    contestant: MOT-F1-SEASON_1997-ROUND_09-RACE-TEAM-TYRRELL
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_09-RACE-PLAYER-IRVINE_EDDIE
+  attributes:
+    jersey_number: '6'
+    statistics:
+      finish_position: 15
+      position_text: R
+      grid: 7
+      laps: 44
+      points: 0
+      status: Halfshaft
+  references:
+    player: MOT-F1-PLAYER-IRVINE_EDDIE
+    contestant: MOT-F1-SEASON_1997-ROUND_09-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_09-RACE-PLAYER-SALO_MIKA
+  attributes:
+    jersey_number: '19'
+    statistics:
+      finish_position: 16
+      position_text: R
+      grid: 18
+      laps: 44
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-SALO_MIKA
+    contestant: MOT-F1-SEASON_1997-ROUND_09-RACE-TEAM-TYRRELL
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_09-RACE-PLAYER-HERBERT_JOHNNY
+  attributes:
+    jersey_number: '16'
+    statistics:
+      finish_position: 17
+      position_text: R
+      grid: 9
+      laps: 42
+      points: 0
+      status: Electrical
+  references:
+    player: MOT-F1-PLAYER-HERBERT_JOHNNY
+    contestant: MOT-F1-SEASON_1997-ROUND_09-RACE-TEAM-AUDI
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_09-RACE-PLAYER-SCHUMACHER_MICHAEL
+  attributes:
+    jersey_number: '5'
+    statistics:
+      finish_position: 18
+      position_text: R
+      grid: 4
+      laps: 38
+      points: 0
+      status: Wheel
+  references:
+    player: MOT-F1-PLAYER-SCHUMACHER_MICHAEL
+    contestant: MOT-F1-SEASON_1997-ROUND_09-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_09-RACE-PLAYER-BARRICHELLO_RUBENS
+  attributes:
+    jersey_number: '22'
+    statistics:
+      finish_position: 19
+      position_text: R
+      grid: 22
+      laps: 37
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-BARRICHELLO_RUBENS
+    contestant: MOT-F1-SEASON_1997-ROUND_09-RACE-TEAM-RED_BULL
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_09-RACE-PLAYER-DINIZ_PEDRO
+  attributes:
+    jersey_number: '2'
+    statistics:
+      finish_position: 20
+      position_text: R
+      grid: 17
+      laps: 29
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-DINIZ_PEDRO
+    contestant: MOT-F1-SEASON_1997-ROUND_09-RACE-TEAM-ARROWS
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_09-RACE-PLAYER-FRENTZEN_HEINZ_HARALD
+  attributes:
+    jersey_number: '4'
+    statistics:
+      finish_position: 21
+      position_text: R
+      grid: 2
+      laps: 0
+      points: 0
+      status: Collision
+  references:
+    player: MOT-F1-PLAYER-FRENTZEN_HEINZ_HARALD
+    contestant: MOT-F1-SEASON_1997-ROUND_09-RACE-TEAM-WILLIAMS
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_09-RACE-PLAYER-KATAYAMA_UKYO
+  attributes:
+    jersey_number: '20'
+    statistics:
+      finish_position: 22
+      position_text: R
+      grid: 19
+      laps: 0
+      points: 0
+      status: Spun off
+  references:
+    player: MOT-F1-PLAYER-KATAYAMA_UKYO
+    contestant: MOT-F1-SEASON_1997-ROUND_09-RACE-TEAM-RB
+- type: Game
+  code: MOT-F1-SEASON_1997-ROUND_10-RACE
+  attributes:
+    name: German Grand Prix
+    begin_date: '1997-07-27'
+    end_date: '1997-07-27'
+    details:
+      provider: jolpica
+      round: 10
+      session: race
+  references:
+    context: MOT-LEAGUE-F1
+    season: MOT-F1-SEASON_1997
+    stadium: STADIUM-DE-BW-HOCKENHEIM-HOCKENHEIMRING
+  source:
+    url: https://en.wikipedia.org/wiki/1997_German_Grand_Prix
+    captured_on: '2026-12-14'
+- type: ContestGame
+  code: MOT-F1-SEASON_1997-ROUND_10-RACE-CHAMPIONSHIP
+  attributes:
+    metadata:
+      round: round_10
+  references:
+    contest: MOT-F1-SEASON_1997-CHAMPIONSHIP
+    game: MOT-F1-SEASON_1997-ROUND_10-RACE
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_10-RACE-TEAM-ALPINE
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_10-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-ALPINE
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_10-RACE-TEAM-ARROWS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_10-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-ARROWS
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_10-RACE-TEAM-ASTON_MARTIN
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_10-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-ASTON_MARTIN
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_10-RACE-TEAM-AUDI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_10-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-AUDI
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_10-RACE-TEAM-FERRARI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_10-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-FERRARI
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_10-RACE-TEAM-MCLAREN
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_10-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-MCLAREN
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_10-RACE-TEAM-PROST
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_10-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-PROST
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_10-RACE-TEAM-RB
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_10-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-RB
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_10-RACE-TEAM-RED_BULL
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_10-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-RED_BULL
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_10-RACE-TEAM-TYRRELL
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_10-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-TYRRELL
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_10-RACE-TEAM-WILLIAMS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_10-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-WILLIAMS
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_10-RACE-PLAYER-BERGER_GERHARD
+  attributes:
+    jersey_number: '8'
+    statistics:
+      finish_position: 1
+      position_text: '1'
+      grid: 1
+      laps: 45
+      points: 10
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-BERGER_GERHARD
+    contestant: MOT-F1-SEASON_1997-ROUND_10-RACE-TEAM-ALPINE
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_10-RACE-PLAYER-SCHUMACHER_MICHAEL
+  attributes:
+    jersey_number: '5'
+    statistics:
+      finish_position: 2
+      position_text: '2'
+      grid: 4
+      laps: 45
+      points: 6
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-SCHUMACHER_MICHAEL
+    contestant: MOT-F1-SEASON_1997-ROUND_10-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_10-RACE-PLAYER-HAKKINEN_MIKA
+  attributes:
+    jersey_number: '9'
+    statistics:
+      finish_position: 3
+      position_text: '3'
+      grid: 3
+      laps: 45
+      points: 4
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-HAKKINEN_MIKA
+    contestant: MOT-F1-SEASON_1997-ROUND_10-RACE-TEAM-MCLAREN
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_10-RACE-PLAYER-TRULLI_JARNO
+  attributes:
+    jersey_number: '14'
+    statistics:
+      finish_position: 4
+      position_text: '4'
+      grid: 11
+      laps: 45
+      points: 3
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-TRULLI_JARNO
+    contestant: MOT-F1-SEASON_1997-ROUND_10-RACE-TEAM-PROST
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_10-RACE-PLAYER-SCHUMACHER_RALF
+  attributes:
+    jersey_number: '11'
+    statistics:
+      finish_position: 5
+      position_text: '5'
+      grid: 7
+      laps: 45
+      points: 2
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-SCHUMACHER_RALF
+    contestant: MOT-F1-SEASON_1997-ROUND_10-RACE-TEAM-ASTON_MARTIN
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_10-RACE-PLAYER-ALESI_JEAN
+  attributes:
+    jersey_number: '7'
+    statistics:
+      finish_position: 6
+      position_text: '6'
+      grid: 6
+      laps: 45
+      points: 1
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-ALESI_JEAN
+    contestant: MOT-F1-SEASON_1997-ROUND_10-RACE-TEAM-ALPINE
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_10-RACE-PLAYER-NAKANO_SHINJI
+  attributes:
+    jersey_number: '15'
+    statistics:
+      finish_position: 7
+      position_text: '7'
+      grid: 17
+      laps: 45
+      points: 0
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-NAKANO_SHINJI
+    contestant: MOT-F1-SEASON_1997-ROUND_10-RACE-TEAM-PROST
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_10-RACE-PLAYER-HILL_DAMON
+  attributes:
+    jersey_number: '1'
+    statistics:
+      finish_position: 8
+      position_text: '8'
+      grid: 13
+      laps: 44
+      points: 0
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-HILL_DAMON
+    contestant: MOT-F1-SEASON_1997-ROUND_10-RACE-TEAM-ARROWS
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_10-RACE-PLAYER-FONTANA_NORBERTO
+  attributes:
+    jersey_number: '17'
+    statistics:
+      finish_position: 9
+      position_text: '9'
+      grid: 18
+      laps: 44
+      points: 0
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-FONTANA_NORBERTO
+    contestant: MOT-F1-SEASON_1997-ROUND_10-RACE-TEAM-AUDI
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_10-RACE-PLAYER-VERSTAPPEN_JOS
+  attributes:
+    jersey_number: '18'
+    statistics:
+      finish_position: 10
+      position_text: '10'
+      grid: 20
+      laps: 44
+      points: 0
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-VERSTAPPEN_JOS
+    contestant: MOT-F1-SEASON_1997-ROUND_10-RACE-TEAM-TYRRELL
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_10-RACE-PLAYER-FISICHELLA_GIANCARLO
+  attributes:
+    jersey_number: '12'
+    statistics:
+      finish_position: 11
+      position_text: '11'
+      grid: 2
+      laps: 40
+      points: 0
+      status: "+5 Laps"
+  references:
+    player: MOT-F1-PLAYER-FISICHELLA_GIANCARLO
+    contestant: MOT-F1-SEASON_1997-ROUND_10-RACE-TEAM-ASTON_MARTIN
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_10-RACE-PLAYER-BARRICHELLO_RUBENS
+  attributes:
+    jersey_number: '22'
+    statistics:
+      finish_position: 12
+      position_text: R
+      grid: 12
+      laps: 33
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-BARRICHELLO_RUBENS
+    contestant: MOT-F1-SEASON_1997-ROUND_10-RACE-TEAM-RED_BULL
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_10-RACE-PLAYER-SALO_MIKA
+  attributes:
+    jersey_number: '19'
+    statistics:
+      finish_position: 13
+      position_text: R
+      grid: 19
+      laps: 33
+      points: 0
+      status: Clutch
+  references:
+    player: MOT-F1-PLAYER-SALO_MIKA
+    contestant: MOT-F1-SEASON_1997-ROUND_10-RACE-TEAM-TYRRELL
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_10-RACE-PLAYER-VILLENEUVE_JACQUES
+  attributes:
+    jersey_number: '3'
+    statistics:
+      finish_position: 14
+      position_text: R
+      grid: 9
+      laps: 33
+      points: 0
+      status: Spun off
+  references:
+    player: MOT-F1-PLAYER-VILLENEUVE_JACQUES
+    contestant: MOT-F1-SEASON_1997-ROUND_10-RACE-TEAM-WILLIAMS
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_10-RACE-PLAYER-MAGNUSSEN_JAN
+  attributes:
+    jersey_number: '23'
+    statistics:
+      finish_position: 15
+      position_text: R
+      grid: 15
+      laps: 27
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-MAGNUSSEN_JAN
+    contestant: MOT-F1-SEASON_1997-ROUND_10-RACE-TEAM-RED_BULL
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_10-RACE-PLAYER-KATAYAMA_UKYO
+  attributes:
+    jersey_number: '20'
+    statistics:
+      finish_position: 16
+      position_text: R
+      grid: 22
+      laps: 23
+      points: 0
+      status: Out of fuel
+  references:
+    player: MOT-F1-PLAYER-KATAYAMA_UKYO
+    contestant: MOT-F1-SEASON_1997-ROUND_10-RACE-TEAM-RB
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_10-RACE-PLAYER-HERBERT_JOHNNY
+  attributes:
+    jersey_number: '16'
+    statistics:
+      finish_position: 17
+      position_text: R
+      grid: 14
+      laps: 8
+      points: 0
+      status: Accident
+  references:
+    player: MOT-F1-PLAYER-HERBERT_JOHNNY
+    contestant: MOT-F1-SEASON_1997-ROUND_10-RACE-TEAM-AUDI
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_10-RACE-PLAYER-DINIZ_PEDRO
+  attributes:
+    jersey_number: '2'
+    statistics:
+      finish_position: 18
+      position_text: R
+      grid: 16
+      laps: 8
+      points: 0
+      status: Accident
+  references:
+    player: MOT-F1-PLAYER-DINIZ_PEDRO
+    contestant: MOT-F1-SEASON_1997-ROUND_10-RACE-TEAM-ARROWS
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_10-RACE-PLAYER-COULTHARD_DAVID
+  attributes:
+    jersey_number: '10'
+    statistics:
+      finish_position: 19
+      position_text: R
+      grid: 8
+      laps: 1
+      points: 0
+      status: Transmission
+  references:
+    player: MOT-F1-PLAYER-COULTHARD_DAVID
+    contestant: MOT-F1-SEASON_1997-ROUND_10-RACE-TEAM-MCLAREN
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_10-RACE-PLAYER-FRENTZEN_HEINZ_HARALD
+  attributes:
+    jersey_number: '4'
+    statistics:
+      finish_position: 20
+      position_text: R
+      grid: 5
+      laps: 1
+      points: 0
+      status: Collision
+  references:
+    player: MOT-F1-PLAYER-FRENTZEN_HEINZ_HARALD
+    contestant: MOT-F1-SEASON_1997-ROUND_10-RACE-TEAM-WILLIAMS
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_10-RACE-PLAYER-IRVINE_EDDIE
+  attributes:
+    jersey_number: '6'
+    statistics:
+      finish_position: 21
+      position_text: R
+      grid: 10
+      laps: 1
+      points: 0
+      status: Collision
+  references:
+    player: MOT-F1-PLAYER-IRVINE_EDDIE
+    contestant: MOT-F1-SEASON_1997-ROUND_10-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_10-RACE-PLAYER-MARQUES_TARSO
+  attributes:
+    jersey_number: '21'
+    statistics:
+      finish_position: 22
+      position_text: R
+      grid: 21
+      laps: 0
+      points: 0
+      status: Gearbox
+  references:
+    player: MOT-F1-PLAYER-MARQUES_TARSO
+    contestant: MOT-F1-SEASON_1997-ROUND_10-RACE-TEAM-RB
+- type: Game
+  code: MOT-F1-SEASON_1997-ROUND_11-RACE
+  attributes:
+    name: Hungarian Grand Prix
+    begin_date: '1997-08-10'
+    end_date: '1997-08-10'
+    details:
+      provider: jolpica
+      round: 11
+      session: race
+  references:
+    context: MOT-LEAGUE-F1
+    season: MOT-F1-SEASON_1997
+    stadium: STADIUM-HU-BU-BUDAPEST-HUNGARORING
+  source:
+    url: https://en.wikipedia.org/wiki/1997_Hungarian_Grand_Prix
+    captured_on: '2026-12-14'
+- type: ContestGame
+  code: MOT-F1-SEASON_1997-ROUND_11-RACE-CHAMPIONSHIP
+  attributes:
+    metadata:
+      round: round_11
+  references:
+    contest: MOT-F1-SEASON_1997-CHAMPIONSHIP
+    game: MOT-F1-SEASON_1997-ROUND_11-RACE
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_11-RACE-TEAM-ALPINE
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_11-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-ALPINE
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_11-RACE-TEAM-ARROWS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_11-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-ARROWS
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_11-RACE-TEAM-ASTON_MARTIN
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_11-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-ASTON_MARTIN
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_11-RACE-TEAM-AUDI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_11-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-AUDI
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_11-RACE-TEAM-FERRARI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_11-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-FERRARI
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_11-RACE-TEAM-MCLAREN
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_11-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-MCLAREN
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_11-RACE-TEAM-PROST
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_11-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-PROST
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_11-RACE-TEAM-RB
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_11-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-RB
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_11-RACE-TEAM-RED_BULL
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_11-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-RED_BULL
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_11-RACE-TEAM-TYRRELL
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_11-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-TYRRELL
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_11-RACE-TEAM-WILLIAMS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_11-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-WILLIAMS
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_11-RACE-PLAYER-VILLENEUVE_JACQUES
+  attributes:
+    jersey_number: '3'
+    statistics:
+      finish_position: 1
+      position_text: '1'
+      grid: 2
+      laps: 77
+      points: 10
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-VILLENEUVE_JACQUES
+    contestant: MOT-F1-SEASON_1997-ROUND_11-RACE-TEAM-WILLIAMS
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_11-RACE-PLAYER-HILL_DAMON
+  attributes:
+    jersey_number: '1'
+    statistics:
+      finish_position: 2
+      position_text: '2'
+      grid: 3
+      laps: 77
+      points: 6
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-HILL_DAMON
+    contestant: MOT-F1-SEASON_1997-ROUND_11-RACE-TEAM-ARROWS
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_11-RACE-PLAYER-HERBERT_JOHNNY
+  attributes:
+    jersey_number: '16'
+    statistics:
+      finish_position: 3
+      position_text: '3'
+      grid: 10
+      laps: 77
+      points: 4
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-HERBERT_JOHNNY
+    contestant: MOT-F1-SEASON_1997-ROUND_11-RACE-TEAM-AUDI
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_11-RACE-PLAYER-SCHUMACHER_MICHAEL
+  attributes:
+    jersey_number: '5'
+    statistics:
+      finish_position: 4
+      position_text: '4'
+      grid: 1
+      laps: 77
+      points: 3
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-SCHUMACHER_MICHAEL
+    contestant: MOT-F1-SEASON_1997-ROUND_11-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_11-RACE-PLAYER-SCHUMACHER_RALF
+  attributes:
+    jersey_number: '11'
+    statistics:
+      finish_position: 5
+      position_text: '5'
+      grid: 14
+      laps: 77
+      points: 2
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-SCHUMACHER_RALF
+    contestant: MOT-F1-SEASON_1997-ROUND_11-RACE-TEAM-ASTON_MARTIN
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_11-RACE-PLAYER-NAKANO_SHINJI
+  attributes:
+    jersey_number: '15'
+    statistics:
+      finish_position: 6
+      position_text: '6'
+      grid: 16
+      laps: 77
+      points: 1
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-NAKANO_SHINJI
+    contestant: MOT-F1-SEASON_1997-ROUND_11-RACE-TEAM-PROST
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_11-RACE-PLAYER-TRULLI_JARNO
+  attributes:
+    jersey_number: '14'
+    statistics:
+      finish_position: 7
+      position_text: '7'
+      grid: 12
+      laps: 77
+      points: 0
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-TRULLI_JARNO
+    contestant: MOT-F1-SEASON_1997-ROUND_11-RACE-TEAM-PROST
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_11-RACE-PLAYER-BERGER_GERHARD
+  attributes:
+    jersey_number: '8'
+    statistics:
+      finish_position: 8
+      position_text: '8'
+      grid: 7
+      laps: 77
+      points: 0
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-BERGER_GERHARD
+    contestant: MOT-F1-SEASON_1997-ROUND_11-RACE-TEAM-ALPINE
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_11-RACE-PLAYER-IRVINE_EDDIE
+  attributes:
+    jersey_number: '6'
+    statistics:
+      finish_position: 9
+      position_text: '9'
+      grid: 5
+      laps: 76
+      points: 0
+      status: Spun off
+  references:
+    player: MOT-F1-PLAYER-IRVINE_EDDIE
+    contestant: MOT-F1-SEASON_1997-ROUND_11-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_11-RACE-PLAYER-KATAYAMA_UKYO
+  attributes:
+    jersey_number: '20'
+    statistics:
+      finish_position: 10
+      position_text: '10'
+      grid: 20
+      laps: 76
+      points: 0
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-KATAYAMA_UKYO
+    contestant: MOT-F1-SEASON_1997-ROUND_11-RACE-TEAM-RB
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_11-RACE-PLAYER-ALESI_JEAN
+  attributes:
+    jersey_number: '7'
+    statistics:
+      finish_position: 11
+      position_text: '11'
+      grid: 9
+      laps: 76
+      points: 0
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-ALESI_JEAN
+    contestant: MOT-F1-SEASON_1997-ROUND_11-RACE-TEAM-ALPINE
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_11-RACE-PLAYER-MARQUES_TARSO
+  attributes:
+    jersey_number: '21'
+    statistics:
+      finish_position: 12
+      position_text: '12'
+      grid: 22
+      laps: 75
+      points: 0
+      status: "+2 Laps"
+  references:
+    player: MOT-F1-PLAYER-MARQUES_TARSO
+    contestant: MOT-F1-SEASON_1997-ROUND_11-RACE-TEAM-RB
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_11-RACE-PLAYER-SALO_MIKA
+  attributes:
+    jersey_number: '19'
+    statistics:
+      finish_position: 13
+      position_text: '13'
+      grid: 21
+      laps: 75
+      points: 0
+      status: "+2 Laps"
+  references:
+    player: MOT-F1-PLAYER-SALO_MIKA
+    contestant: MOT-F1-SEASON_1997-ROUND_11-RACE-TEAM-TYRRELL
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_11-RACE-PLAYER-COULTHARD_DAVID
+  attributes:
+    jersey_number: '10'
+    statistics:
+      finish_position: 14
+      position_text: R
+      grid: 8
+      laps: 65
+      points: 0
+      status: Electrical
+  references:
+    player: MOT-F1-PLAYER-COULTHARD_DAVID
+    contestant: MOT-F1-SEASON_1997-ROUND_11-RACE-TEAM-MCLAREN
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_11-RACE-PLAYER-VERSTAPPEN_JOS
+  attributes:
+    jersey_number: '18'
+    statistics:
+      finish_position: 15
+      position_text: R
+      grid: 18
+      laps: 61
+      points: 0
+      status: Gearbox
+  references:
+    player: MOT-F1-PLAYER-VERSTAPPEN_JOS
+    contestant: MOT-F1-SEASON_1997-ROUND_11-RACE-TEAM-TYRRELL
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_11-RACE-PLAYER-DINIZ_PEDRO
+  attributes:
+    jersey_number: '2'
+    statistics:
+      finish_position: 16
+      position_text: R
+      grid: 19
+      laps: 53
+      points: 0
+      status: Electrical
+  references:
+    player: MOT-F1-PLAYER-DINIZ_PEDRO
+    contestant: MOT-F1-SEASON_1997-ROUND_11-RACE-TEAM-ARROWS
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_11-RACE-PLAYER-FISICHELLA_GIANCARLO
+  attributes:
+    jersey_number: '12'
+    statistics:
+      finish_position: 17
+      position_text: R
+      grid: 13
+      laps: 42
+      points: 0
+      status: Spun off
+  references:
+    player: MOT-F1-PLAYER-FISICHELLA_GIANCARLO
+    contestant: MOT-F1-SEASON_1997-ROUND_11-RACE-TEAM-ASTON_MARTIN
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_11-RACE-PLAYER-FRENTZEN_HEINZ_HARALD
+  attributes:
+    jersey_number: '4'
+    statistics:
+      finish_position: 18
+      position_text: R
+      grid: 6
+      laps: 29
+      points: 0
+      status: Fuel
+  references:
+    player: MOT-F1-PLAYER-FRENTZEN_HEINZ_HARALD
+    contestant: MOT-F1-SEASON_1997-ROUND_11-RACE-TEAM-WILLIAMS
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_11-RACE-PLAYER-BARRICHELLO_RUBENS
+  attributes:
+    jersey_number: '22'
+    statistics:
+      finish_position: 19
+      position_text: R
+      grid: 11
+      laps: 29
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-BARRICHELLO_RUBENS
+    contestant: MOT-F1-SEASON_1997-ROUND_11-RACE-TEAM-RED_BULL
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_11-RACE-PLAYER-HAKKINEN_MIKA
+  attributes:
+    jersey_number: '9'
+    statistics:
+      finish_position: 20
+      position_text: R
+      grid: 4
+      laps: 12
+      points: 0
+      status: Hydraulics
+  references:
+    player: MOT-F1-PLAYER-HAKKINEN_MIKA
+    contestant: MOT-F1-SEASON_1997-ROUND_11-RACE-TEAM-MCLAREN
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_11-RACE-PLAYER-MORBIDELLI_GIANNI
+  attributes:
+    jersey_number: '17'
+    statistics:
+      finish_position: 21
+      position_text: R
+      grid: 15
+      laps: 7
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-MORBIDELLI_GIANNI
+    contestant: MOT-F1-SEASON_1997-ROUND_11-RACE-TEAM-AUDI
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_11-RACE-PLAYER-MAGNUSSEN_JAN
+  attributes:
+    jersey_number: '23'
+    statistics:
+      finish_position: 22
+      position_text: R
+      grid: 17
+      laps: 5
+      points: 0
+      status: Accident
+  references:
+    player: MOT-F1-PLAYER-MAGNUSSEN_JAN
+    contestant: MOT-F1-SEASON_1997-ROUND_11-RACE-TEAM-RED_BULL
+- type: Game
+  code: MOT-F1-SEASON_1997-ROUND_12-RACE
+  attributes:
+    name: Belgian Grand Prix
+    begin_date: '1997-08-24'
+    end_date: '1997-08-24'
+    details:
+      provider: jolpica
+      round: 12
+      session: race
+  references:
+    context: MOT-LEAGUE-F1
+    season: MOT-F1-SEASON_1997
+    stadium: STADIUM-BE-WAL-SPA-CIRCUIT_DE_SPA_FRANCORCHAMPS
+  source:
+    url: https://en.wikipedia.org/wiki/1997_Belgian_Grand_Prix
+    captured_on: '2026-12-14'
+- type: ContestGame
+  code: MOT-F1-SEASON_1997-ROUND_12-RACE-CHAMPIONSHIP
+  attributes:
+    metadata:
+      round: round_12
+  references:
+    contest: MOT-F1-SEASON_1997-CHAMPIONSHIP
+    game: MOT-F1-SEASON_1997-ROUND_12-RACE
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_12-RACE-TEAM-ALPINE
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_12-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-ALPINE
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_12-RACE-TEAM-ARROWS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_12-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-ARROWS
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_12-RACE-TEAM-ASTON_MARTIN
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_12-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-ASTON_MARTIN
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_12-RACE-TEAM-AUDI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_12-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-AUDI
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_12-RACE-TEAM-FERRARI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_12-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-FERRARI
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_12-RACE-TEAM-MCLAREN
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_12-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-MCLAREN
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_12-RACE-TEAM-PROST
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_12-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-PROST
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_12-RACE-TEAM-RB
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_12-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-RB
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_12-RACE-TEAM-RED_BULL
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_12-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-RED_BULL
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_12-RACE-TEAM-TYRRELL
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_12-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-TYRRELL
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_12-RACE-TEAM-WILLIAMS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_12-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-WILLIAMS
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_12-RACE-PLAYER-SCHUMACHER_MICHAEL
+  attributes:
+    jersey_number: '5'
+    statistics:
+      finish_position: 1
+      position_text: '1'
+      grid: 3
+      laps: 44
+      points: 10
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-SCHUMACHER_MICHAEL
+    contestant: MOT-F1-SEASON_1997-ROUND_12-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_12-RACE-PLAYER-FISICHELLA_GIANCARLO
+  attributes:
+    jersey_number: '12'
+    statistics:
+      finish_position: 2
+      position_text: '2'
+      grid: 4
+      laps: 44
+      points: 6
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-FISICHELLA_GIANCARLO
+    contestant: MOT-F1-SEASON_1997-ROUND_12-RACE-TEAM-ASTON_MARTIN
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_12-RACE-PLAYER-FRENTZEN_HEINZ_HARALD
+  attributes:
+    jersey_number: '4'
+    statistics:
+      finish_position: 3
+      position_text: '3'
+      grid: 7
+      laps: 44
+      points: 4
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-FRENTZEN_HEINZ_HARALD
+    contestant: MOT-F1-SEASON_1997-ROUND_12-RACE-TEAM-WILLIAMS
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_12-RACE-PLAYER-HERBERT_JOHNNY
+  attributes:
+    jersey_number: '16'
+    statistics:
+      finish_position: 4
+      position_text: '4'
+      grid: 11
+      laps: 44
+      points: 3
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-HERBERT_JOHNNY
+    contestant: MOT-F1-SEASON_1997-ROUND_12-RACE-TEAM-AUDI
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_12-RACE-PLAYER-VILLENEUVE_JACQUES
+  attributes:
+    jersey_number: '3'
+    statistics:
+      finish_position: 5
+      position_text: '5'
+      grid: 1
+      laps: 44
+      points: 2
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-VILLENEUVE_JACQUES
+    contestant: MOT-F1-SEASON_1997-ROUND_12-RACE-TEAM-WILLIAMS
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_12-RACE-PLAYER-BERGER_GERHARD
+  attributes:
+    jersey_number: '8'
+    statistics:
+      finish_position: 6
+      position_text: '6'
+      grid: 15
+      laps: 44
+      points: 1
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-BERGER_GERHARD
+    contestant: MOT-F1-SEASON_1997-ROUND_12-RACE-TEAM-ALPINE
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_12-RACE-PLAYER-DINIZ_PEDRO
+  attributes:
+    jersey_number: '2'
+    statistics:
+      finish_position: 7
+      position_text: '7'
+      grid: 8
+      laps: 44
+      points: 0
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-DINIZ_PEDRO
+    contestant: MOT-F1-SEASON_1997-ROUND_12-RACE-TEAM-ARROWS
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_12-RACE-PLAYER-ALESI_JEAN
+  attributes:
+    jersey_number: '7'
+    statistics:
+      finish_position: 8
+      position_text: '8'
+      grid: 2
+      laps: 44
+      points: 0
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-ALESI_JEAN
+    contestant: MOT-F1-SEASON_1997-ROUND_12-RACE-TEAM-ALPINE
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_12-RACE-PLAYER-MORBIDELLI_GIANNI
+  attributes:
+    jersey_number: '17'
+    statistics:
+      finish_position: 9
+      position_text: '9'
+      grid: 13
+      laps: 44
+      points: 0
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-MORBIDELLI_GIANNI
+    contestant: MOT-F1-SEASON_1997-ROUND_12-RACE-TEAM-AUDI
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_12-RACE-PLAYER-IRVINE_EDDIE
+  attributes:
+    jersey_number: '6'
+    statistics:
+      finish_position: 10
+      position_text: '10'
+      grid: 17
+      laps: 43
+      points: 0
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-IRVINE_EDDIE
+    contestant: MOT-F1-SEASON_1997-ROUND_12-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_12-RACE-PLAYER-SALO_MIKA
+  attributes:
+    jersey_number: '19'
+    statistics:
+      finish_position: 11
+      position_text: '11'
+      grid: 19
+      laps: 43
+      points: 0
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-SALO_MIKA
+    contestant: MOT-F1-SEASON_1997-ROUND_12-RACE-TEAM-TYRRELL
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_12-RACE-PLAYER-MAGNUSSEN_JAN
+  attributes:
+    jersey_number: '23'
+    statistics:
+      finish_position: 12
+      position_text: '12'
+      grid: 18
+      laps: 43
+      points: 0
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-MAGNUSSEN_JAN
+    contestant: MOT-F1-SEASON_1997-ROUND_12-RACE-TEAM-RED_BULL
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_12-RACE-PLAYER-HILL_DAMON
+  attributes:
+    jersey_number: '1'
+    statistics:
+      finish_position: 13
+      position_text: '13'
+      grid: 9
+      laps: 42
+      points: 0
+      status: "+2 Laps"
+  references:
+    player: MOT-F1-PLAYER-HILL_DAMON
+    contestant: MOT-F1-SEASON_1997-ROUND_12-RACE-TEAM-ARROWS
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_12-RACE-PLAYER-KATAYAMA_UKYO
+  attributes:
+    jersey_number: '20'
+    statistics:
+      finish_position: 14
+      position_text: '14'
+      grid: 20
+      laps: 42
+      points: 0
+      status: "+2 Laps"
+  references:
+    player: MOT-F1-PLAYER-KATAYAMA_UKYO
+    contestant: MOT-F1-SEASON_1997-ROUND_12-RACE-TEAM-RB
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_12-RACE-PLAYER-TRULLI_JARNO
+  attributes:
+    jersey_number: '14'
+    statistics:
+      finish_position: 15
+      position_text: '15'
+      grid: 14
+      laps: 42
+      points: 0
+      status: "+2 Laps"
+  references:
+    player: MOT-F1-PLAYER-TRULLI_JARNO
+    contestant: MOT-F1-SEASON_1997-ROUND_12-RACE-TEAM-PROST
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_12-RACE-PLAYER-HAKKINEN_MIKA
+  attributes:
+    jersey_number: '9'
+    statistics:
+      finish_position: 16
+      position_text: D
+      grid: 5
+      laps: 44
+      points: 0
+      status: Disqualified
+  references:
+    player: MOT-F1-PLAYER-HAKKINEN_MIKA
+    contestant: MOT-F1-SEASON_1997-ROUND_12-RACE-TEAM-MCLAREN
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_12-RACE-PLAYER-VERSTAPPEN_JOS
+  attributes:
+    jersey_number: '18'
+    statistics:
+      finish_position: 17
+      position_text: R
+      grid: 21
+      laps: 25
+      points: 0
+      status: Spun off
+  references:
+    player: MOT-F1-PLAYER-VERSTAPPEN_JOS
+    contestant: MOT-F1-SEASON_1997-ROUND_12-RACE-TEAM-TYRRELL
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_12-RACE-PLAYER-SCHUMACHER_RALF
+  attributes:
+    jersey_number: '11'
+    statistics:
+      finish_position: 18
+      position_text: R
+      grid: 6
+      laps: 21
+      points: 0
+      status: Spun off
+  references:
+    player: MOT-F1-PLAYER-SCHUMACHER_RALF
+    contestant: MOT-F1-SEASON_1997-ROUND_12-RACE-TEAM-ASTON_MARTIN
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_12-RACE-PLAYER-COULTHARD_DAVID
+  attributes:
+    jersey_number: '10'
+    statistics:
+      finish_position: 19
+      position_text: R
+      grid: 10
+      laps: 19
+      points: 0
+      status: Spun off
+  references:
+    player: MOT-F1-PLAYER-COULTHARD_DAVID
+    contestant: MOT-F1-SEASON_1997-ROUND_12-RACE-TEAM-MCLAREN
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_12-RACE-PLAYER-MARQUES_TARSO
+  attributes:
+    jersey_number: '21'
+    statistics:
+      finish_position: 20
+      position_text: R
+      grid: 22
+      laps: 18
+      points: 0
+      status: Spun off
+  references:
+    player: MOT-F1-PLAYER-MARQUES_TARSO
+    contestant: MOT-F1-SEASON_1997-ROUND_12-RACE-TEAM-RB
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_12-RACE-PLAYER-BARRICHELLO_RUBENS
+  attributes:
+    jersey_number: '22'
+    statistics:
+      finish_position: 21
+      position_text: R
+      grid: 12
+      laps: 8
+      points: 0
+      status: Steering
+  references:
+    player: MOT-F1-PLAYER-BARRICHELLO_RUBENS
+    contestant: MOT-F1-SEASON_1997-ROUND_12-RACE-TEAM-RED_BULL
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_12-RACE-PLAYER-NAKANO_SHINJI
+  attributes:
+    jersey_number: '15'
+    statistics:
+      finish_position: 22
+      position_text: R
+      grid: 16
+      laps: 5
+      points: 0
+      status: Electrical
+  references:
+    player: MOT-F1-PLAYER-NAKANO_SHINJI
+    contestant: MOT-F1-SEASON_1997-ROUND_12-RACE-TEAM-PROST
+- type: Game
+  code: MOT-F1-SEASON_1997-ROUND_13-RACE
+  attributes:
+    name: Italian Grand Prix
+    begin_date: '1997-09-07'
+    end_date: '1997-09-07'
+    details:
+      provider: jolpica
+      round: 13
+      session: race
+  references:
+    context: MOT-LEAGUE-F1
+    season: MOT-F1-SEASON_1997
+    stadium: STADIUM-IT-25-MONZA-AUTODROMO_NAZIONALE_DI_MONZA
+  source:
+    url: https://en.wikipedia.org/wiki/1997_Italian_Grand_Prix
+    captured_on: '2026-12-14'
+- type: ContestGame
+  code: MOT-F1-SEASON_1997-ROUND_13-RACE-CHAMPIONSHIP
+  attributes:
+    metadata:
+      round: round_13
+  references:
+    contest: MOT-F1-SEASON_1997-CHAMPIONSHIP
+    game: MOT-F1-SEASON_1997-ROUND_13-RACE
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_13-RACE-TEAM-ALPINE
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_13-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-ALPINE
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_13-RACE-TEAM-ARROWS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_13-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-ARROWS
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_13-RACE-TEAM-ASTON_MARTIN
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_13-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-ASTON_MARTIN
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_13-RACE-TEAM-AUDI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_13-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-AUDI
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_13-RACE-TEAM-FERRARI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_13-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-FERRARI
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_13-RACE-TEAM-MCLAREN
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_13-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-MCLAREN
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_13-RACE-TEAM-PROST
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_13-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-PROST
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_13-RACE-TEAM-RB
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_13-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-RB
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_13-RACE-TEAM-RED_BULL
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_13-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-RED_BULL
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_13-RACE-TEAM-TYRRELL
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_13-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-TYRRELL
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_13-RACE-TEAM-WILLIAMS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_13-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-WILLIAMS
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_13-RACE-PLAYER-COULTHARD_DAVID
+  attributes:
+    jersey_number: '10'
+    statistics:
+      finish_position: 1
+      position_text: '1'
+      grid: 6
+      laps: 53
+      points: 10
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-COULTHARD_DAVID
+    contestant: MOT-F1-SEASON_1997-ROUND_13-RACE-TEAM-MCLAREN
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_13-RACE-PLAYER-ALESI_JEAN
+  attributes:
+    jersey_number: '7'
+    statistics:
+      finish_position: 2
+      position_text: '2'
+      grid: 1
+      laps: 53
+      points: 6
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-ALESI_JEAN
+    contestant: MOT-F1-SEASON_1997-ROUND_13-RACE-TEAM-ALPINE
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_13-RACE-PLAYER-FRENTZEN_HEINZ_HARALD
+  attributes:
+    jersey_number: '4'
+    statistics:
+      finish_position: 3
+      position_text: '3'
+      grid: 2
+      laps: 53
+      points: 4
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-FRENTZEN_HEINZ_HARALD
+    contestant: MOT-F1-SEASON_1997-ROUND_13-RACE-TEAM-WILLIAMS
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_13-RACE-PLAYER-FISICHELLA_GIANCARLO
+  attributes:
+    jersey_number: '12'
+    statistics:
+      finish_position: 4
+      position_text: '4'
+      grid: 3
+      laps: 53
+      points: 3
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-FISICHELLA_GIANCARLO
+    contestant: MOT-F1-SEASON_1997-ROUND_13-RACE-TEAM-ASTON_MARTIN
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_13-RACE-PLAYER-VILLENEUVE_JACQUES
+  attributes:
+    jersey_number: '3'
+    statistics:
+      finish_position: 5
+      position_text: '5'
+      grid: 4
+      laps: 53
+      points: 2
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-VILLENEUVE_JACQUES
+    contestant: MOT-F1-SEASON_1997-ROUND_13-RACE-TEAM-WILLIAMS
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_13-RACE-PLAYER-SCHUMACHER_MICHAEL
+  attributes:
+    jersey_number: '5'
+    statistics:
+      finish_position: 6
+      position_text: '6'
+      grid: 9
+      laps: 53
+      points: 1
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-SCHUMACHER_MICHAEL
+    contestant: MOT-F1-SEASON_1997-ROUND_13-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_13-RACE-PLAYER-BERGER_GERHARD
+  attributes:
+    jersey_number: '8'
+    statistics:
+      finish_position: 7
+      position_text: '7'
+      grid: 7
+      laps: 53
+      points: 0
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-BERGER_GERHARD
+    contestant: MOT-F1-SEASON_1997-ROUND_13-RACE-TEAM-ALPINE
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_13-RACE-PLAYER-IRVINE_EDDIE
+  attributes:
+    jersey_number: '6'
+    statistics:
+      finish_position: 8
+      position_text: '8'
+      grid: 10
+      laps: 53
+      points: 0
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-IRVINE_EDDIE
+    contestant: MOT-F1-SEASON_1997-ROUND_13-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_13-RACE-PLAYER-HAKKINEN_MIKA
+  attributes:
+    jersey_number: '9'
+    statistics:
+      finish_position: 9
+      position_text: '9'
+      grid: 5
+      laps: 53
+      points: 0
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-HAKKINEN_MIKA
+    contestant: MOT-F1-SEASON_1997-ROUND_13-RACE-TEAM-MCLAREN
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_13-RACE-PLAYER-TRULLI_JARNO
+  attributes:
+    jersey_number: '14'
+    statistics:
+      finish_position: 10
+      position_text: '10'
+      grid: 16
+      laps: 53
+      points: 0
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-TRULLI_JARNO
+    contestant: MOT-F1-SEASON_1997-ROUND_13-RACE-TEAM-PROST
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_13-RACE-PLAYER-NAKANO_SHINJI
+  attributes:
+    jersey_number: '15'
+    statistics:
+      finish_position: 11
+      position_text: '11'
+      grid: 15
+      laps: 53
+      points: 0
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-NAKANO_SHINJI
+    contestant: MOT-F1-SEASON_1997-ROUND_13-RACE-TEAM-PROST
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_13-RACE-PLAYER-MORBIDELLI_GIANNI
+  attributes:
+    jersey_number: '17'
+    statistics:
+      finish_position: 12
+      position_text: '12'
+      grid: 18
+      laps: 52
+      points: 0
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-MORBIDELLI_GIANNI
+    contestant: MOT-F1-SEASON_1997-ROUND_13-RACE-TEAM-AUDI
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_13-RACE-PLAYER-BARRICHELLO_RUBENS
+  attributes:
+    jersey_number: '22'
+    statistics:
+      finish_position: 13
+      position_text: '13'
+      grid: 11
+      laps: 52
+      points: 0
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-BARRICHELLO_RUBENS
+    contestant: MOT-F1-SEASON_1997-ROUND_13-RACE-TEAM-RED_BULL
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_13-RACE-PLAYER-MARQUES_TARSO
+  attributes:
+    jersey_number: '21'
+    statistics:
+      finish_position: 14
+      position_text: '14'
+      grid: 22
+      laps: 50
+      points: 0
+      status: "+3 Laps"
+  references:
+    player: MOT-F1-PLAYER-MARQUES_TARSO
+    contestant: MOT-F1-SEASON_1997-ROUND_13-RACE-TEAM-RB
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_13-RACE-PLAYER-HILL_DAMON
+  attributes:
+    jersey_number: '1'
+    statistics:
+      finish_position: 15
+      position_text: R
+      grid: 14
+      laps: 46
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-HILL_DAMON
+    contestant: MOT-F1-SEASON_1997-ROUND_13-RACE-TEAM-ARROWS
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_13-RACE-PLAYER-SCHUMACHER_RALF
+  attributes:
+    jersey_number: '11'
+    statistics:
+      finish_position: 16
+      position_text: R
+      grid: 8
+      laps: 39
+      points: 0
+      status: Collision
+  references:
+    player: MOT-F1-PLAYER-SCHUMACHER_RALF
+    contestant: MOT-F1-SEASON_1997-ROUND_13-RACE-TEAM-ASTON_MARTIN
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_13-RACE-PLAYER-HERBERT_JOHNNY
+  attributes:
+    jersey_number: '16'
+    statistics:
+      finish_position: 17
+      position_text: R
+      grid: 12
+      laps: 38
+      points: 0
+      status: Collision
+  references:
+    player: MOT-F1-PLAYER-HERBERT_JOHNNY
+    contestant: MOT-F1-SEASON_1997-ROUND_13-RACE-TEAM-AUDI
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_13-RACE-PLAYER-SALO_MIKA
+  attributes:
+    jersey_number: '19'
+    statistics:
+      finish_position: 18
+      position_text: R
+      grid: 19
+      laps: 33
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-SALO_MIKA
+    contestant: MOT-F1-SEASON_1997-ROUND_13-RACE-TEAM-TYRRELL
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_13-RACE-PLAYER-MAGNUSSEN_JAN
+  attributes:
+    jersey_number: '23'
+    statistics:
+      finish_position: 19
+      position_text: R
+      grid: 13
+      laps: 31
+      points: 0
+      status: Transmission
+  references:
+    player: MOT-F1-PLAYER-MAGNUSSEN_JAN
+    contestant: MOT-F1-SEASON_1997-ROUND_13-RACE-TEAM-RED_BULL
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_13-RACE-PLAYER-VERSTAPPEN_JOS
+  attributes:
+    jersey_number: '18'
+    statistics:
+      finish_position: 20
+      position_text: R
+      grid: 20
+      laps: 12
+      points: 0
+      status: Gearbox
+  references:
+    player: MOT-F1-PLAYER-VERSTAPPEN_JOS
+    contestant: MOT-F1-SEASON_1997-ROUND_13-RACE-TEAM-TYRRELL
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_13-RACE-PLAYER-KATAYAMA_UKYO
+  attributes:
+    jersey_number: '20'
+    statistics:
+      finish_position: 21
+      position_text: R
+      grid: 21
+      laps: 8
+      points: 0
+      status: Spun off
+  references:
+    player: MOT-F1-PLAYER-KATAYAMA_UKYO
+    contestant: MOT-F1-SEASON_1997-ROUND_13-RACE-TEAM-RB
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_13-RACE-PLAYER-DINIZ_PEDRO
+  attributes:
+    jersey_number: '2'
+    statistics:
+      finish_position: 22
+      position_text: R
+      grid: 17
+      laps: 4
+      points: 0
+      status: Suspension
+  references:
+    player: MOT-F1-PLAYER-DINIZ_PEDRO
+    contestant: MOT-F1-SEASON_1997-ROUND_13-RACE-TEAM-ARROWS
+- type: Game
+  code: MOT-F1-SEASON_1997-ROUND_14-RACE
+  attributes:
+    name: Austrian Grand Prix
+    begin_date: '1997-09-21'
+    end_date: '1997-09-21'
+    details:
+      provider: jolpica
+      round: 14
+      session: race
+  references:
+    context: MOT-LEAGUE-F1
+    season: MOT-F1-SEASON_1997
+    stadium: STADIUM-AT-6-SPIELBERG-RED_BULL_RING
+  source:
+    url: https://en.wikipedia.org/wiki/1997_Austrian_Grand_Prix
+    captured_on: '2026-12-14'
+- type: ContestGame
+  code: MOT-F1-SEASON_1997-ROUND_14-RACE-CHAMPIONSHIP
+  attributes:
+    metadata:
+      round: round_14
+  references:
+    contest: MOT-F1-SEASON_1997-CHAMPIONSHIP
+    game: MOT-F1-SEASON_1997-ROUND_14-RACE
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_14-RACE-TEAM-ALPINE
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_14-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-ALPINE
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_14-RACE-TEAM-ARROWS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_14-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-ARROWS
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_14-RACE-TEAM-ASTON_MARTIN
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_14-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-ASTON_MARTIN
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_14-RACE-TEAM-AUDI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_14-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-AUDI
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_14-RACE-TEAM-FERRARI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_14-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-FERRARI
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_14-RACE-TEAM-MCLAREN
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_14-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-MCLAREN
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_14-RACE-TEAM-PROST
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_14-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-PROST
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_14-RACE-TEAM-RB
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_14-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-RB
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_14-RACE-TEAM-RED_BULL
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_14-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-RED_BULL
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_14-RACE-TEAM-TYRRELL
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_14-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-TYRRELL
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_14-RACE-TEAM-WILLIAMS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_14-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-WILLIAMS
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_14-RACE-PLAYER-VILLENEUVE_JACQUES
+  attributes:
+    jersey_number: '3'
+    statistics:
+      finish_position: 1
+      position_text: '1'
+      grid: 1
+      laps: 71
+      points: 10
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-VILLENEUVE_JACQUES
+    contestant: MOT-F1-SEASON_1997-ROUND_14-RACE-TEAM-WILLIAMS
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_14-RACE-PLAYER-COULTHARD_DAVID
+  attributes:
+    jersey_number: '10'
+    statistics:
+      finish_position: 2
+      position_text: '2'
+      grid: 10
+      laps: 71
+      points: 6
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-COULTHARD_DAVID
+    contestant: MOT-F1-SEASON_1997-ROUND_14-RACE-TEAM-MCLAREN
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_14-RACE-PLAYER-FRENTZEN_HEINZ_HARALD
+  attributes:
+    jersey_number: '4'
+    statistics:
+      finish_position: 3
+      position_text: '3'
+      grid: 4
+      laps: 71
+      points: 4
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-FRENTZEN_HEINZ_HARALD
+    contestant: MOT-F1-SEASON_1997-ROUND_14-RACE-TEAM-WILLIAMS
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_14-RACE-PLAYER-FISICHELLA_GIANCARLO
+  attributes:
+    jersey_number: '12'
+    statistics:
+      finish_position: 4
+      position_text: '4'
+      grid: 14
+      laps: 71
+      points: 3
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-FISICHELLA_GIANCARLO
+    contestant: MOT-F1-SEASON_1997-ROUND_14-RACE-TEAM-ASTON_MARTIN
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_14-RACE-PLAYER-SCHUMACHER_RALF
+  attributes:
+    jersey_number: '11'
+    statistics:
+      finish_position: 5
+      position_text: '5'
+      grid: 11
+      laps: 71
+      points: 2
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-SCHUMACHER_RALF
+    contestant: MOT-F1-SEASON_1997-ROUND_14-RACE-TEAM-ASTON_MARTIN
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_14-RACE-PLAYER-SCHUMACHER_MICHAEL
+  attributes:
+    jersey_number: '5'
+    statistics:
+      finish_position: 6
+      position_text: '6'
+      grid: 9
+      laps: 71
+      points: 1
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-SCHUMACHER_MICHAEL
+    contestant: MOT-F1-SEASON_1997-ROUND_14-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_14-RACE-PLAYER-HILL_DAMON
+  attributes:
+    jersey_number: '1'
+    statistics:
+      finish_position: 7
+      position_text: '7'
+      grid: 7
+      laps: 71
+      points: 0
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-HILL_DAMON
+    contestant: MOT-F1-SEASON_1997-ROUND_14-RACE-TEAM-ARROWS
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_14-RACE-PLAYER-HERBERT_JOHNNY
+  attributes:
+    jersey_number: '16'
+    statistics:
+      finish_position: 8
+      position_text: '8'
+      grid: 12
+      laps: 71
+      points: 0
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-HERBERT_JOHNNY
+    contestant: MOT-F1-SEASON_1997-ROUND_14-RACE-TEAM-AUDI
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_14-RACE-PLAYER-MORBIDELLI_GIANNI
+  attributes:
+    jersey_number: '17'
+    statistics:
+      finish_position: 9
+      position_text: '9'
+      grid: 13
+      laps: 71
+      points: 0
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-MORBIDELLI_GIANNI
+    contestant: MOT-F1-SEASON_1997-ROUND_14-RACE-TEAM-AUDI
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_14-RACE-PLAYER-BERGER_GERHARD
+  attributes:
+    jersey_number: '8'
+    statistics:
+      finish_position: 10
+      position_text: '10'
+      grid: 18
+      laps: 70
+      points: 0
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-BERGER_GERHARD
+    contestant: MOT-F1-SEASON_1997-ROUND_14-RACE-TEAM-ALPINE
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_14-RACE-PLAYER-KATAYAMA_UKYO
+  attributes:
+    jersey_number: '20'
+    statistics:
+      finish_position: 11
+      position_text: '11'
+      grid: 19
+      laps: 69
+      points: 0
+      status: "+2 Laps"
+  references:
+    player: MOT-F1-PLAYER-KATAYAMA_UKYO
+    contestant: MOT-F1-SEASON_1997-ROUND_14-RACE-TEAM-RB
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_14-RACE-PLAYER-VERSTAPPEN_JOS
+  attributes:
+    jersey_number: '18'
+    statistics:
+      finish_position: 12
+      position_text: '12'
+      grid: 20
+      laps: 69
+      points: 0
+      status: "+2 Laps"
+  references:
+    player: MOT-F1-PLAYER-VERSTAPPEN_JOS
+    contestant: MOT-F1-SEASON_1997-ROUND_14-RACE-TEAM-TYRRELL
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_14-RACE-PLAYER-DINIZ_PEDRO
+  attributes:
+    jersey_number: '2'
+    statistics:
+      finish_position: 13
+      position_text: '13'
+      grid: 17
+      laps: 67
+      points: 0
+      status: "+4 Laps"
+  references:
+    player: MOT-F1-PLAYER-DINIZ_PEDRO
+    contestant: MOT-F1-SEASON_1997-ROUND_14-RACE-TEAM-ARROWS
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_14-RACE-PLAYER-BARRICHELLO_RUBENS
+  attributes:
+    jersey_number: '22'
+    statistics:
+      finish_position: 14
+      position_text: '14'
+      grid: 5
+      laps: 64
+      points: 0
+      status: Spun off
+  references:
+    player: MOT-F1-PLAYER-BARRICHELLO_RUBENS
+    contestant: MOT-F1-SEASON_1997-ROUND_14-RACE-TEAM-RED_BULL
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_14-RACE-PLAYER-TRULLI_JARNO
+  attributes:
+    jersey_number: '14'
+    statistics:
+      finish_position: 15
+      position_text: R
+      grid: 3
+      laps: 58
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-TRULLI_JARNO
+    contestant: MOT-F1-SEASON_1997-ROUND_14-RACE-TEAM-PROST
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_14-RACE-PLAYER-MAGNUSSEN_JAN
+  attributes:
+    jersey_number: '23'
+    statistics:
+      finish_position: 16
+      position_text: R
+      grid: 6
+      laps: 58
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-MAGNUSSEN_JAN
+    contestant: MOT-F1-SEASON_1997-ROUND_14-RACE-TEAM-RED_BULL
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_14-RACE-PLAYER-NAKANO_SHINJI
+  attributes:
+    jersey_number: '15'
+    statistics:
+      finish_position: 17
+      position_text: R
+      grid: 16
+      laps: 57
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-NAKANO_SHINJI
+    contestant: MOT-F1-SEASON_1997-ROUND_14-RACE-TEAM-PROST
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_14-RACE-PLAYER-SALO_MIKA
+  attributes:
+    jersey_number: '19'
+    statistics:
+      finish_position: 18
+      position_text: R
+      grid: 21
+      laps: 48
+      points: 0
+      status: Gearbox
+  references:
+    player: MOT-F1-PLAYER-SALO_MIKA
+    contestant: MOT-F1-SEASON_1997-ROUND_14-RACE-TEAM-TYRRELL
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_14-RACE-PLAYER-IRVINE_EDDIE
+  attributes:
+    jersey_number: '6'
+    statistics:
+      finish_position: 19
+      position_text: R
+      grid: 8
+      laps: 38
+      points: 0
+      status: Collision
+  references:
+    player: MOT-F1-PLAYER-IRVINE_EDDIE
+    contestant: MOT-F1-SEASON_1997-ROUND_14-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_14-RACE-PLAYER-ALESI_JEAN
+  attributes:
+    jersey_number: '7'
+    statistics:
+      finish_position: 20
+      position_text: R
+      grid: 15
+      laps: 37
+      points: 0
+      status: Collision
+  references:
+    player: MOT-F1-PLAYER-ALESI_JEAN
+    contestant: MOT-F1-SEASON_1997-ROUND_14-RACE-TEAM-ALPINE
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_14-RACE-PLAYER-HAKKINEN_MIKA
+  attributes:
+    jersey_number: '9'
+    statistics:
+      finish_position: 21
+      position_text: R
+      grid: 2
+      laps: 1
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-HAKKINEN_MIKA
+    contestant: MOT-F1-SEASON_1997-ROUND_14-RACE-TEAM-MCLAREN
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_14-RACE-PLAYER-MARQUES_TARSO
+  attributes:
+    jersey_number: '21'
+    statistics:
+      finish_position: 22
+      position_text: D
+      grid: 0
+      laps: 0
+      points: 0
+      status: Underweight
+  references:
+    player: MOT-F1-PLAYER-MARQUES_TARSO
+    contestant: MOT-F1-SEASON_1997-ROUND_14-RACE-TEAM-RB
+- type: Game
+  code: MOT-F1-SEASON_1997-ROUND_15-RACE
+  attributes:
+    name: Luxembourg Grand Prix
+    begin_date: '1997-09-28'
+    end_date: '1997-09-28'
+    details:
+      provider: jolpica
+      round: 15
+      session: race
+  references:
+    context: MOT-LEAGUE-F1
+    season: MOT-F1-SEASON_1997
+    stadium: STADIUM-DE-RP-NURBURG-NURBURGRING
+  source:
+    url: https://en.wikipedia.org/wiki/1997_Luxembourg_Grand_Prix
+    captured_on: '2026-12-14'
+- type: ContestGame
+  code: MOT-F1-SEASON_1997-ROUND_15-RACE-CHAMPIONSHIP
+  attributes:
+    metadata:
+      round: round_15
+  references:
+    contest: MOT-F1-SEASON_1997-CHAMPIONSHIP
+    game: MOT-F1-SEASON_1997-ROUND_15-RACE
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_15-RACE-TEAM-ALPINE
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_15-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-ALPINE
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_15-RACE-TEAM-ARROWS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_15-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-ARROWS
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_15-RACE-TEAM-ASTON_MARTIN
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_15-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-ASTON_MARTIN
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_15-RACE-TEAM-AUDI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_15-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-AUDI
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_15-RACE-TEAM-FERRARI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_15-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-FERRARI
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_15-RACE-TEAM-MCLAREN
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_15-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-MCLAREN
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_15-RACE-TEAM-PROST
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_15-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-PROST
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_15-RACE-TEAM-RB
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_15-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-RB
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_15-RACE-TEAM-RED_BULL
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_15-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-RED_BULL
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_15-RACE-TEAM-TYRRELL
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_15-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-TYRRELL
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_15-RACE-TEAM-WILLIAMS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_15-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-WILLIAMS
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_15-RACE-PLAYER-VILLENEUVE_JACQUES
+  attributes:
+    jersey_number: '3'
+    statistics:
+      finish_position: 1
+      position_text: '1'
+      grid: 2
+      laps: 67
+      points: 10
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-VILLENEUVE_JACQUES
+    contestant: MOT-F1-SEASON_1997-ROUND_15-RACE-TEAM-WILLIAMS
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_15-RACE-PLAYER-ALESI_JEAN
+  attributes:
+    jersey_number: '7'
+    statistics:
+      finish_position: 2
+      position_text: '2'
+      grid: 10
+      laps: 67
+      points: 6
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-ALESI_JEAN
+    contestant: MOT-F1-SEASON_1997-ROUND_15-RACE-TEAM-ALPINE
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_15-RACE-PLAYER-FRENTZEN_HEINZ_HARALD
+  attributes:
+    jersey_number: '4'
+    statistics:
+      finish_position: 3
+      position_text: '3'
+      grid: 3
+      laps: 67
+      points: 4
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-FRENTZEN_HEINZ_HARALD
+    contestant: MOT-F1-SEASON_1997-ROUND_15-RACE-TEAM-WILLIAMS
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_15-RACE-PLAYER-BERGER_GERHARD
+  attributes:
+    jersey_number: '8'
+    statistics:
+      finish_position: 4
+      position_text: '4'
+      grid: 7
+      laps: 67
+      points: 3
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-BERGER_GERHARD
+    contestant: MOT-F1-SEASON_1997-ROUND_15-RACE-TEAM-ALPINE
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_15-RACE-PLAYER-DINIZ_PEDRO
+  attributes:
+    jersey_number: '2'
+    statistics:
+      finish_position: 5
+      position_text: '5'
+      grid: 15
+      laps: 67
+      points: 2
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-DINIZ_PEDRO
+    contestant: MOT-F1-SEASON_1997-ROUND_15-RACE-TEAM-ARROWS
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_15-RACE-PLAYER-PANIS_OLIVIER
+  attributes:
+    jersey_number: '14'
+    statistics:
+      finish_position: 6
+      position_text: '6'
+      grid: 11
+      laps: 67
+      points: 1
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-PANIS_OLIVIER
+    contestant: MOT-F1-SEASON_1997-ROUND_15-RACE-TEAM-PROST
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_15-RACE-PLAYER-HERBERT_JOHNNY
+  attributes:
+    jersey_number: '16'
+    statistics:
+      finish_position: 7
+      position_text: '7'
+      grid: 16
+      laps: 67
+      points: 0
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-HERBERT_JOHNNY
+    contestant: MOT-F1-SEASON_1997-ROUND_15-RACE-TEAM-AUDI
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_15-RACE-PLAYER-HILL_DAMON
+  attributes:
+    jersey_number: '1'
+    statistics:
+      finish_position: 8
+      position_text: '8'
+      grid: 13
+      laps: 67
+      points: 0
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-HILL_DAMON
+    contestant: MOT-F1-SEASON_1997-ROUND_15-RACE-TEAM-ARROWS
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_15-RACE-PLAYER-MORBIDELLI_GIANNI
+  attributes:
+    jersey_number: '17'
+    statistics:
+      finish_position: 9
+      position_text: '9'
+      grid: 19
+      laps: 66
+      points: 0
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-MORBIDELLI_GIANNI
+    contestant: MOT-F1-SEASON_1997-ROUND_15-RACE-TEAM-AUDI
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_15-RACE-PLAYER-SALO_MIKA
+  attributes:
+    jersey_number: '19'
+    statistics:
+      finish_position: 10
+      position_text: '10'
+      grid: 20
+      laps: 66
+      points: 0
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-SALO_MIKA
+    contestant: MOT-F1-SEASON_1997-ROUND_15-RACE-TEAM-TYRRELL
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_15-RACE-PLAYER-VERSTAPPEN_JOS
+  attributes:
+    jersey_number: '18'
+    statistics:
+      finish_position: 11
+      position_text: R
+      grid: 21
+      laps: 50
+      points: 0
+      status: Spun off
+  references:
+    player: MOT-F1-PLAYER-VERSTAPPEN_JOS
+    contestant: MOT-F1-SEASON_1997-ROUND_15-RACE-TEAM-TYRRELL
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_15-RACE-PLAYER-HAKKINEN_MIKA
+  attributes:
+    jersey_number: '9'
+    statistics:
+      finish_position: 12
+      position_text: R
+      grid: 1
+      laps: 43
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-HAKKINEN_MIKA
+    contestant: MOT-F1-SEASON_1997-ROUND_15-RACE-TEAM-MCLAREN
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_15-RACE-PLAYER-BARRICHELLO_RUBENS
+  attributes:
+    jersey_number: '22'
+    statistics:
+      finish_position: 13
+      position_text: R
+      grid: 9
+      laps: 43
+      points: 0
+      status: Gearbox
+  references:
+    player: MOT-F1-PLAYER-BARRICHELLO_RUBENS
+    contestant: MOT-F1-SEASON_1997-ROUND_15-RACE-TEAM-RED_BULL
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_15-RACE-PLAYER-COULTHARD_DAVID
+  attributes:
+    jersey_number: '10'
+    statistics:
+      finish_position: 14
+      position_text: R
+      grid: 6
+      laps: 42
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-COULTHARD_DAVID
+    contestant: MOT-F1-SEASON_1997-ROUND_15-RACE-TEAM-MCLAREN
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_15-RACE-PLAYER-MAGNUSSEN_JAN
+  attributes:
+    jersey_number: '23'
+    statistics:
+      finish_position: 15
+      position_text: R
+      grid: 12
+      laps: 40
+      points: 0
+      status: Halfshaft
+  references:
+    player: MOT-F1-PLAYER-MAGNUSSEN_JAN
+    contestant: MOT-F1-SEASON_1997-ROUND_15-RACE-TEAM-RED_BULL
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_15-RACE-PLAYER-IRVINE_EDDIE
+  attributes:
+    jersey_number: '6'
+    statistics:
+      finish_position: 16
+      position_text: R
+      grid: 14
+      laps: 22
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-IRVINE_EDDIE
+    contestant: MOT-F1-SEASON_1997-ROUND_15-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_15-RACE-PLAYER-NAKANO_SHINJI
+  attributes:
+    jersey_number: '15'
+    statistics:
+      finish_position: 17
+      position_text: R
+      grid: 17
+      laps: 16
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-NAKANO_SHINJI
+    contestant: MOT-F1-SEASON_1997-ROUND_15-RACE-TEAM-PROST
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_15-RACE-PLAYER-SCHUMACHER_MICHAEL
+  attributes:
+    jersey_number: '5'
+    statistics:
+      finish_position: 18
+      position_text: R
+      grid: 5
+      laps: 2
+      points: 0
+      status: Suspension
+  references:
+    player: MOT-F1-PLAYER-SCHUMACHER_MICHAEL
+    contestant: MOT-F1-SEASON_1997-ROUND_15-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_15-RACE-PLAYER-MARQUES_TARSO
+  attributes:
+    jersey_number: '21'
+    statistics:
+      finish_position: 19
+      position_text: R
+      grid: 18
+      laps: 1
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-MARQUES_TARSO
+    contestant: MOT-F1-SEASON_1997-ROUND_15-RACE-TEAM-RB
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_15-RACE-PLAYER-KATAYAMA_UKYO
+  attributes:
+    jersey_number: '20'
+    statistics:
+      finish_position: 20
+      position_text: R
+      grid: 22
+      laps: 1
+      points: 0
+      status: Collision
+  references:
+    player: MOT-F1-PLAYER-KATAYAMA_UKYO
+    contestant: MOT-F1-SEASON_1997-ROUND_15-RACE-TEAM-RB
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_15-RACE-PLAYER-FISICHELLA_GIANCARLO
+  attributes:
+    jersey_number: '12'
+    statistics:
+      finish_position: 21
+      position_text: R
+      grid: 4
+      laps: 0
+      points: 0
+      status: Collision
+  references:
+    player: MOT-F1-PLAYER-FISICHELLA_GIANCARLO
+    contestant: MOT-F1-SEASON_1997-ROUND_15-RACE-TEAM-ASTON_MARTIN
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_15-RACE-PLAYER-SCHUMACHER_RALF
+  attributes:
+    jersey_number: '11'
+    statistics:
+      finish_position: 22
+      position_text: R
+      grid: 8
+      laps: 0
+      points: 0
+      status: Collision
+  references:
+    player: MOT-F1-PLAYER-SCHUMACHER_RALF
+    contestant: MOT-F1-SEASON_1997-ROUND_15-RACE-TEAM-ASTON_MARTIN
+- type: Game
+  code: MOT-F1-SEASON_1997-ROUND_16-RACE
+  attributes:
+    name: Japanese Grand Prix
+    begin_date: '1997-10-12'
+    end_date: '1997-10-12'
+    details:
+      provider: jolpica
+      round: 16
+      session: race
+  references:
+    context: MOT-LEAGUE-F1
+    season: MOT-F1-SEASON_1997
+    stadium: STADIUM-JP-24-SUZUKA-SUZUKA_CIRCUIT
+  source:
+    url: https://en.wikipedia.org/wiki/1997_Japanese_Grand_Prix
+    captured_on: '2026-12-14'
+- type: ContestGame
+  code: MOT-F1-SEASON_1997-ROUND_16-RACE-CHAMPIONSHIP
+  attributes:
+    metadata:
+      round: round_16
+  references:
+    contest: MOT-F1-SEASON_1997-CHAMPIONSHIP
+    game: MOT-F1-SEASON_1997-ROUND_16-RACE
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_16-RACE-TEAM-ALPINE
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_16-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-ALPINE
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_16-RACE-TEAM-ARROWS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_16-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-ARROWS
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_16-RACE-TEAM-ASTON_MARTIN
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_16-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-ASTON_MARTIN
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_16-RACE-TEAM-AUDI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_16-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-AUDI
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_16-RACE-TEAM-FERRARI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_16-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-FERRARI
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_16-RACE-TEAM-MCLAREN
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_16-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-MCLAREN
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_16-RACE-TEAM-PROST
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_16-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-PROST
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_16-RACE-TEAM-RB
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_16-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-RB
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_16-RACE-TEAM-RED_BULL
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_16-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-RED_BULL
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_16-RACE-TEAM-TYRRELL
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_16-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-TYRRELL
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_16-RACE-TEAM-WILLIAMS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_16-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-WILLIAMS
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_16-RACE-PLAYER-SCHUMACHER_MICHAEL
+  attributes:
+    jersey_number: '5'
+    statistics:
+      finish_position: 1
+      position_text: '1'
+      grid: 2
+      laps: 53
+      points: 10
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-SCHUMACHER_MICHAEL
+    contestant: MOT-F1-SEASON_1997-ROUND_16-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_16-RACE-PLAYER-FRENTZEN_HEINZ_HARALD
+  attributes:
+    jersey_number: '4'
+    statistics:
+      finish_position: 2
+      position_text: '2'
+      grid: 6
+      laps: 53
+      points: 6
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-FRENTZEN_HEINZ_HARALD
+    contestant: MOT-F1-SEASON_1997-ROUND_16-RACE-TEAM-WILLIAMS
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_16-RACE-PLAYER-IRVINE_EDDIE
+  attributes:
+    jersey_number: '6'
+    statistics:
+      finish_position: 3
+      position_text: '3'
+      grid: 3
+      laps: 53
+      points: 4
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-IRVINE_EDDIE
+    contestant: MOT-F1-SEASON_1997-ROUND_16-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_16-RACE-PLAYER-HAKKINEN_MIKA
+  attributes:
+    jersey_number: '9'
+    statistics:
+      finish_position: 4
+      position_text: '4'
+      grid: 4
+      laps: 53
+      points: 3
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-HAKKINEN_MIKA
+    contestant: MOT-F1-SEASON_1997-ROUND_16-RACE-TEAM-MCLAREN
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_16-RACE-PLAYER-ALESI_JEAN
+  attributes:
+    jersey_number: '7'
+    statistics:
+      finish_position: 5
+      position_text: '5'
+      grid: 7
+      laps: 53
+      points: 2
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-ALESI_JEAN
+    contestant: MOT-F1-SEASON_1997-ROUND_16-RACE-TEAM-ALPINE
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_16-RACE-PLAYER-HERBERT_JOHNNY
+  attributes:
+    jersey_number: '16'
+    statistics:
+      finish_position: 6
+      position_text: '6'
+      grid: 8
+      laps: 53
+      points: 1
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-HERBERT_JOHNNY
+    contestant: MOT-F1-SEASON_1997-ROUND_16-RACE-TEAM-AUDI
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_16-RACE-PLAYER-FISICHELLA_GIANCARLO
+  attributes:
+    jersey_number: '12'
+    statistics:
+      finish_position: 7
+      position_text: '7'
+      grid: 9
+      laps: 53
+      points: 0
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-FISICHELLA_GIANCARLO
+    contestant: MOT-F1-SEASON_1997-ROUND_16-RACE-TEAM-ASTON_MARTIN
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_16-RACE-PLAYER-BERGER_GERHARD
+  attributes:
+    jersey_number: '8'
+    statistics:
+      finish_position: 8
+      position_text: '8'
+      grid: 5
+      laps: 53
+      points: 0
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-BERGER_GERHARD
+    contestant: MOT-F1-SEASON_1997-ROUND_16-RACE-TEAM-ALPINE
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_16-RACE-PLAYER-SCHUMACHER_RALF
+  attributes:
+    jersey_number: '11'
+    statistics:
+      finish_position: 9
+      position_text: '9'
+      grid: 13
+      laps: 53
+      points: 0
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-SCHUMACHER_RALF
+    contestant: MOT-F1-SEASON_1997-ROUND_16-RACE-TEAM-ASTON_MARTIN
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_16-RACE-PLAYER-COULTHARD_DAVID
+  attributes:
+    jersey_number: '10'
+    statistics:
+      finish_position: 10
+      position_text: '10'
+      grid: 11
+      laps: 52
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-COULTHARD_DAVID
+    contestant: MOT-F1-SEASON_1997-ROUND_16-RACE-TEAM-MCLAREN
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_16-RACE-PLAYER-HILL_DAMON
+  attributes:
+    jersey_number: '1'
+    statistics:
+      finish_position: 11
+      position_text: '11'
+      grid: 17
+      laps: 52
+      points: 0
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-HILL_DAMON
+    contestant: MOT-F1-SEASON_1997-ROUND_16-RACE-TEAM-ARROWS
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_16-RACE-PLAYER-DINIZ_PEDRO
+  attributes:
+    jersey_number: '2'
+    statistics:
+      finish_position: 12
+      position_text: '12'
+      grid: 16
+      laps: 52
+      points: 0
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-DINIZ_PEDRO
+    contestant: MOT-F1-SEASON_1997-ROUND_16-RACE-TEAM-ARROWS
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_16-RACE-PLAYER-VERSTAPPEN_JOS
+  attributes:
+    jersey_number: '18'
+    statistics:
+      finish_position: 13
+      position_text: '13'
+      grid: 21
+      laps: 52
+      points: 0
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-VERSTAPPEN_JOS
+    contestant: MOT-F1-SEASON_1997-ROUND_16-RACE-TEAM-TYRRELL
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_16-RACE-PLAYER-VILLENEUVE_JACQUES
+  attributes:
+    jersey_number: '3'
+    statistics:
+      finish_position: 14
+      position_text: D
+      grid: 1
+      laps: 53
+      points: 0
+      status: Disqualified
+  references:
+    player: MOT-F1-PLAYER-VILLENEUVE_JACQUES
+    contestant: MOT-F1-SEASON_1997-ROUND_16-RACE-TEAM-WILLIAMS
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_16-RACE-PLAYER-MARQUES_TARSO
+  attributes:
+    jersey_number: '21'
+    statistics:
+      finish_position: 15
+      position_text: R
+      grid: 20
+      laps: 46
+      points: 0
+      status: Gearbox
+  references:
+    player: MOT-F1-PLAYER-MARQUES_TARSO
+    contestant: MOT-F1-SEASON_1997-ROUND_16-RACE-TEAM-RB
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_16-RACE-PLAYER-SALO_MIKA
+  attributes:
+    jersey_number: '19'
+    statistics:
+      finish_position: 16
+      position_text: R
+      grid: 22
+      laps: 46
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-SALO_MIKA
+    contestant: MOT-F1-SEASON_1997-ROUND_16-RACE-TEAM-TYRRELL
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_16-RACE-PLAYER-PANIS_OLIVIER
+  attributes:
+    jersey_number: '14'
+    statistics:
+      finish_position: 17
+      position_text: R
+      grid: 10
+      laps: 36
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-PANIS_OLIVIER
+    contestant: MOT-F1-SEASON_1997-ROUND_16-RACE-TEAM-PROST
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_16-RACE-PLAYER-NAKANO_SHINJI
+  attributes:
+    jersey_number: '15'
+    statistics:
+      finish_position: 18
+      position_text: R
+      grid: 15
+      laps: 22
+      points: 0
+      status: Wheel bearing
+  references:
+    player: MOT-F1-PLAYER-NAKANO_SHINJI
+    contestant: MOT-F1-SEASON_1997-ROUND_16-RACE-TEAM-PROST
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_16-RACE-PLAYER-KATAYAMA_UKYO
+  attributes:
+    jersey_number: '20'
+    statistics:
+      finish_position: 19
+      position_text: R
+      grid: 19
+      laps: 8
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-KATAYAMA_UKYO
+    contestant: MOT-F1-SEASON_1997-ROUND_16-RACE-TEAM-RB
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_16-RACE-PLAYER-BARRICHELLO_RUBENS
+  attributes:
+    jersey_number: '22'
+    statistics:
+      finish_position: 20
+      position_text: R
+      grid: 12
+      laps: 6
+      points: 0
+      status: Spun off
+  references:
+    player: MOT-F1-PLAYER-BARRICHELLO_RUBENS
+    contestant: MOT-F1-SEASON_1997-ROUND_16-RACE-TEAM-RED_BULL
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_16-RACE-PLAYER-MAGNUSSEN_JAN
+  attributes:
+    jersey_number: '23'
+    statistics:
+      finish_position: 21
+      position_text: R
+      grid: 14
+      laps: 3
+      points: 0
+      status: Spun off
+  references:
+    player: MOT-F1-PLAYER-MAGNUSSEN_JAN
+    contestant: MOT-F1-SEASON_1997-ROUND_16-RACE-TEAM-RED_BULL
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_16-RACE-PLAYER-MORBIDELLI_GIANNI
+  attributes:
+    jersey_number: '17'
+    statistics:
+      finish_position: 22
+      position_text: W
+      grid: 0
+      laps: 0
+      points: 0
+      status: Injury
+  references:
+    player: MOT-F1-PLAYER-MORBIDELLI_GIANNI
+    contestant: MOT-F1-SEASON_1997-ROUND_16-RACE-TEAM-AUDI
+- type: Game
+  code: MOT-F1-SEASON_1997-ROUND_17-RACE
+  attributes:
+    name: European Grand Prix
+    begin_date: '1997-10-26'
+    end_date: '1997-10-26'
+    details:
+      provider: jolpica
+      round: 17
+      session: race
+  references:
+    context: MOT-LEAGUE-F1
+    season: MOT-F1-SEASON_1997
+    stadium: STADIUM-ES-AN-JEREZ_DE_LA_FRONTERA-CIRCUITO_DE_JEREZ
+  source:
+    url: https://en.wikipedia.org/wiki/1997_European_Grand_Prix
+    captured_on: '2026-12-14'
+- type: ContestGame
+  code: MOT-F1-SEASON_1997-ROUND_17-RACE-CHAMPIONSHIP
+  attributes:
+    metadata:
+      round: round_17
+  references:
+    contest: MOT-F1-SEASON_1997-CHAMPIONSHIP
+    game: MOT-F1-SEASON_1997-ROUND_17-RACE
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_17-RACE-TEAM-ALPINE
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_17-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-ALPINE
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_17-RACE-TEAM-ARROWS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_17-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-ARROWS
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_17-RACE-TEAM-ASTON_MARTIN
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_17-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-ASTON_MARTIN
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_17-RACE-TEAM-AUDI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_17-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-AUDI
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_17-RACE-TEAM-FERRARI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_17-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-FERRARI
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_17-RACE-TEAM-MCLAREN
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_17-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-MCLAREN
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_17-RACE-TEAM-PROST
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_17-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-PROST
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_17-RACE-TEAM-RB
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_17-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-RB
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_17-RACE-TEAM-RED_BULL
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_17-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-RED_BULL
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_17-RACE-TEAM-TYRRELL
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_17-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-TYRRELL
+- type: Contestant
+  code: MOT-F1-SEASON_1997-ROUND_17-RACE-TEAM-WILLIAMS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1997-ROUND_17-RACE
+    campaign: MOT-F1-SEASON_1997-TEAM-WILLIAMS
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_17-RACE-PLAYER-HAKKINEN_MIKA
+  attributes:
+    jersey_number: '9'
+    statistics:
+      finish_position: 1
+      position_text: '1'
+      grid: 5
+      laps: 69
+      points: 10
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-HAKKINEN_MIKA
+    contestant: MOT-F1-SEASON_1997-ROUND_17-RACE-TEAM-MCLAREN
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_17-RACE-PLAYER-COULTHARD_DAVID
+  attributes:
+    jersey_number: '10'
+    statistics:
+      finish_position: 2
+      position_text: '2'
+      grid: 6
+      laps: 69
+      points: 6
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-COULTHARD_DAVID
+    contestant: MOT-F1-SEASON_1997-ROUND_17-RACE-TEAM-MCLAREN
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_17-RACE-PLAYER-VILLENEUVE_JACQUES
+  attributes:
+    jersey_number: '3'
+    statistics:
+      finish_position: 3
+      position_text: '3'
+      grid: 1
+      laps: 69
+      points: 4
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-VILLENEUVE_JACQUES
+    contestant: MOT-F1-SEASON_1997-ROUND_17-RACE-TEAM-WILLIAMS
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_17-RACE-PLAYER-BERGER_GERHARD
+  attributes:
+    jersey_number: '8'
+    statistics:
+      finish_position: 4
+      position_text: '4'
+      grid: 8
+      laps: 69
+      points: 3
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-BERGER_GERHARD
+    contestant: MOT-F1-SEASON_1997-ROUND_17-RACE-TEAM-ALPINE
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_17-RACE-PLAYER-IRVINE_EDDIE
+  attributes:
+    jersey_number: '6'
+    statistics:
+      finish_position: 5
+      position_text: '5'
+      grid: 7
+      laps: 69
+      points: 2
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-IRVINE_EDDIE
+    contestant: MOT-F1-SEASON_1997-ROUND_17-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_17-RACE-PLAYER-FRENTZEN_HEINZ_HARALD
+  attributes:
+    jersey_number: '4'
+    statistics:
+      finish_position: 6
+      position_text: '6'
+      grid: 3
+      laps: 69
+      points: 1
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-FRENTZEN_HEINZ_HARALD
+    contestant: MOT-F1-SEASON_1997-ROUND_17-RACE-TEAM-WILLIAMS
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_17-RACE-PLAYER-PANIS_OLIVIER
+  attributes:
+    jersey_number: '14'
+    statistics:
+      finish_position: 7
+      position_text: '7'
+      grid: 9
+      laps: 69
+      points: 0
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-PANIS_OLIVIER
+    contestant: MOT-F1-SEASON_1997-ROUND_17-RACE-TEAM-PROST
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_17-RACE-PLAYER-HERBERT_JOHNNY
+  attributes:
+    jersey_number: '16'
+    statistics:
+      finish_position: 8
+      position_text: '8'
+      grid: 14
+      laps: 69
+      points: 0
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-HERBERT_JOHNNY
+    contestant: MOT-F1-SEASON_1997-ROUND_17-RACE-TEAM-AUDI
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_17-RACE-PLAYER-MAGNUSSEN_JAN
+  attributes:
+    jersey_number: '23'
+    statistics:
+      finish_position: 9
+      position_text: '9'
+      grid: 11
+      laps: 69
+      points: 0
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-MAGNUSSEN_JAN
+    contestant: MOT-F1-SEASON_1997-ROUND_17-RACE-TEAM-RED_BULL
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_17-RACE-PLAYER-NAKANO_SHINJI
+  attributes:
+    jersey_number: '15'
+    statistics:
+      finish_position: 10
+      position_text: '10'
+      grid: 15
+      laps: 69
+      points: 0
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-NAKANO_SHINJI
+    contestant: MOT-F1-SEASON_1997-ROUND_17-RACE-TEAM-PROST
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_17-RACE-PLAYER-FISICHELLA_GIANCARLO
+  attributes:
+    jersey_number: '12'
+    statistics:
+      finish_position: 11
+      position_text: '11'
+      grid: 17
+      laps: 68
+      points: 0
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-FISICHELLA_GIANCARLO
+    contestant: MOT-F1-SEASON_1997-ROUND_17-RACE-TEAM-ASTON_MARTIN
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_17-RACE-PLAYER-SALO_MIKA
+  attributes:
+    jersey_number: '19'
+    statistics:
+      finish_position: 12
+      position_text: '12'
+      grid: 21
+      laps: 68
+      points: 0
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-SALO_MIKA
+    contestant: MOT-F1-SEASON_1997-ROUND_17-RACE-TEAM-TYRRELL
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_17-RACE-PLAYER-ALESI_JEAN
+  attributes:
+    jersey_number: '7'
+    statistics:
+      finish_position: 13
+      position_text: '13'
+      grid: 10
+      laps: 68
+      points: 0
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-ALESI_JEAN
+    contestant: MOT-F1-SEASON_1997-ROUND_17-RACE-TEAM-ALPINE
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_17-RACE-PLAYER-FONTANA_NORBERTO
+  attributes:
+    jersey_number: '17'
+    statistics:
+      finish_position: 14
+      position_text: '14'
+      grid: 18
+      laps: 68
+      points: 0
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-FONTANA_NORBERTO
+    contestant: MOT-F1-SEASON_1997-ROUND_17-RACE-TEAM-AUDI
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_17-RACE-PLAYER-MARQUES_TARSO
+  attributes:
+    jersey_number: '21'
+    statistics:
+      finish_position: 15
+      position_text: '15'
+      grid: 20
+      laps: 68
+      points: 0
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-MARQUES_TARSO
+    contestant: MOT-F1-SEASON_1997-ROUND_17-RACE-TEAM-RB
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_17-RACE-PLAYER-VERSTAPPEN_JOS
+  attributes:
+    jersey_number: '18'
+    statistics:
+      finish_position: 16
+      position_text: '16'
+      grid: 22
+      laps: 68
+      points: 0
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-VERSTAPPEN_JOS
+    contestant: MOT-F1-SEASON_1997-ROUND_17-RACE-TEAM-TYRRELL
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_17-RACE-PLAYER-KATAYAMA_UKYO
+  attributes:
+    jersey_number: '20'
+    statistics:
+      finish_position: 17
+      position_text: '17'
+      grid: 19
+      laps: 68
+      points: 0
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-KATAYAMA_UKYO
+    contestant: MOT-F1-SEASON_1997-ROUND_17-RACE-TEAM-RB
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_17-RACE-PLAYER-SCHUMACHER_MICHAEL
+  attributes:
+    jersey_number: '5'
+    statistics:
+      finish_position: 18
+      position_text: R
+      grid: 2
+      laps: 47
+      points: 0
+      status: Collision
+  references:
+    player: MOT-F1-PLAYER-SCHUMACHER_MICHAEL
+    contestant: MOT-F1-SEASON_1997-ROUND_17-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_17-RACE-PLAYER-HILL_DAMON
+  attributes:
+    jersey_number: '1'
+    statistics:
+      finish_position: 19
+      position_text: R
+      grid: 4
+      laps: 47
+      points: 0
+      status: Gearbox
+  references:
+    player: MOT-F1-PLAYER-HILL_DAMON
+    contestant: MOT-F1-SEASON_1997-ROUND_17-RACE-TEAM-ARROWS
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_17-RACE-PLAYER-SCHUMACHER_RALF
+  attributes:
+    jersey_number: '11'
+    statistics:
+      finish_position: 20
+      position_text: R
+      grid: 16
+      laps: 44
+      points: 0
+      status: Water leak
+  references:
+    player: MOT-F1-PLAYER-SCHUMACHER_RALF
+    contestant: MOT-F1-SEASON_1997-ROUND_17-RACE-TEAM-ASTON_MARTIN
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_17-RACE-PLAYER-BARRICHELLO_RUBENS
+  attributes:
+    jersey_number: '22'
+    statistics:
+      finish_position: 21
+      position_text: R
+      grid: 12
+      laps: 30
+      points: 0
+      status: Gearbox
+  references:
+    player: MOT-F1-PLAYER-BARRICHELLO_RUBENS
+    contestant: MOT-F1-SEASON_1997-ROUND_17-RACE-TEAM-RED_BULL
+- type: Appearance
+  code: MOT-F1-SEASON_1997-ROUND_17-RACE-PLAYER-DINIZ_PEDRO
+  attributes:
+    jersey_number: '2'
+    statistics:
+      finish_position: 22
+      position_text: R
+      grid: 13
+      laps: 11
+      points: 0
+      status: Spun off
+  references:
+    player: MOT-F1-PLAYER-DINIZ_PEDRO
+    contestant: MOT-F1-SEASON_1997-ROUND_17-RACE-TEAM-ARROWS
+- type: TitleAward
+  code: MOT-F1-SEASON_1997-CHAMPIONSHIP-DRIVERS_TITLE
+  attributes:
+    key: f1_drivers_championship
+    name: World Drivers' Championship
+    details:
+      points: 81
+      wins: 7
+  references:
+    contest: MOT-F1-SEASON_1997-CHAMPIONSHIP
+    player: MOT-F1-PLAYER-VILLENEUVE_JACQUES
+  source:
+    url: https://api.jolpi.ca/ergast/f1/1997/driverstandings.json
+    captured_on: '2026-12-14'
+- type: TitleAward
+  code: MOT-F1-SEASON_1997-CHAMPIONSHIP-CONSTRUCTORS_TITLE
+  attributes:
+    key: f1_constructors_championship
+    name: World Constructors' Championship
+    details:
+      points: 123
+      wins: 8
+  references:
+    contest: MOT-F1-SEASON_1997-CHAMPIONSHIP
+    winner: MOT-F1-SEASON_1997-CHAMPIONSHIP-TEAM-WILLIAMS
+  source:
+    url: https://api.jolpi.ca/ergast/f1/1997/constructorstandings.json
+    captured_on: '2026-12-14'

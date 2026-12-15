@@ -1,12 +1,12 @@
 # Formula One
 
-This batch holds FIA Formula One World Championship seasons from Jolpica-F1, one season per directory. The first batch covered 2026 through round 20, captured on 2026-11-13. On 2026-12-13 the whole 2026 season was recaptured after Abu Dhabi, and 2025 and 1958 were added as the pilot for the full history back to 1950.
+This batch holds every FIA Formula One World Championship season, 1950 to 2026, from Jolpica-F1, one season per directory. The first batch covered 2026 through round 20, captured on 2026-11-13. On 2026-12-13 the whole 2026 season was recaptured after Abu Dhabi, and 2025 and 1958 were added as the pilot for the full history. The other 74 seasons were captured on 2026-12-14.
 
-| Season | Rounds | Circuits | Constructors | Drivers with results | Sessions (Game) | Appearances | Drivers' champion | Constructors' champion |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2026 | 23 | 23 | 11 | 25 | 29 (6 sprints) | 638 | Andrea Kimi Antonelli | Mercedes |
-| 2025 | 24 | 24 | 10 | 21 | 30 (6 sprints) | 599 | Lando Norris | McLaren |
-| 1958 | 11 | 11 | 16 | 79 | 11 | 224 | Mike Hawthorn | Vanwall |
+| Seasons | Sessions (Game) | Appearances | Drivers with results | Teams | Titles |
+| --- | --- | --- | --- | --- | --- |
+| 1950–2026 (77) | 1,202 races and sprints | 26,917 | 820 | 194 | 77 drivers' championships; 69 constructors' championships (from 1958) |
+
+Every drivers' and constructors' champion was checked against the established list: Farina in 1950 to Antonelli in 2026, and Vanwall in 1958 to Mercedes in 2026.
 
 Each season's `report.json` has the full record counts.
 
@@ -29,7 +29,18 @@ The manifests are `yaml/f1/{season}/`. Import one season with its catalog record
   - `MOT-F1-TEAM-AUDI`: Sauber, BMW Sauber, Alfa Romeo in 2019–2023, Audi.
   - `MOT-F1-TEAM-RB`: Toro Rosso, AlphaTauri, RB.
 
-  Every other constructor ID is its own Team. **Jolpica reuses some IDs for different teams in different eras:** `alfa` is the Alfa Romeo works team in 1950–51 and 1979–85 and Sauber's entry in 2019–23. A member with `from` and `through` covers only those seasons and isn't made a Team alias. `mercedes`, `renault` and `aston_martin` are reused the same way (1950s and modern works teams), and lineages like Toleman → Benetton → Renault → Lotus → Alpine aren't reviewed yet. Review them before building those eras.
+  - `MOT-F1-TEAM-MERCEDES`: BAR, Honda in 2006–08, Brawn, Mercedes from 2010 (Brackley). Tyrrell isn't part of it: BAR bought Tyrrell's entry, but Tyrrell's team stopped and BAR was a new team.
+  - `MOT-F1-TEAM-ASTON_MARTIN`: Jordan, Midland, Spyker, Force India, Racing Point, Aston Martin from 2021 (Silverstone).
+  - `MOT-F1-TEAM-ALPINE`: Toleman, Benetton, Renault from 2002, Lotus F1, Alpine (Enstone).
+  - `MOT-F1-TEAM-RED_BULL`: Stewart, Jaguar, Red Bull. `MOT-F1-TEAM-RB` starts with Minardi.
+  - `MOT-F1-TEAM-MANOR` (Virgin, Marussia, Manor), `MOT-F1-TEAM-CATERHAM` (Lotus Racing, Caterham), `MOT-F1-TEAM-ARROWS` (Arrows, Footwork), `MOT-F1-TEAM-MARCH` (March, Leyton House).
+
+  Each lineage cites the team's Wikipedia article, which states it. Every other constructor ID is its own Team, including the chassis-engine pairings of the 1950s–70s (`cooper-climax`, `lotus-ford`, `brabham-repco`), which the constructors' championship classified separately, sometimes two for one chassis maker in one season.
+
+  **Jolpica reuses some IDs for different teams in different eras.** Every era is reviewed, as a member with `from` and `through`, and such IDs aren't Team aliases:
+  - `alfa`: Alfa Romeo's works team of 1950–51 (`MOT-F1-TEAM-ALFA_ROMEO_1950`); Peter de Klerk's self-built Alfa Special at the 1963 and 1965 South African Grands Prix (`MOT-F1-TEAM-ALFA_SPECIAL`); Alfa Romeo's return of 1979–85 (`MOT-F1-TEAM-ALFA_ROMEO_1979`); Sauber's entry in 2019–23 (Audi).
+  - `mercedes` 1954–55 (`MOT-F1-TEAM-MERCEDES_1954`), `aston_martin` 1959–60 (`MOT-F1-TEAM-ASTON_MARTIN_1959`), `honda` 1964–68 (`MOT-F1-TEAM-HONDA_1964`) and `renault` 1977–85 (`MOT-F1-TEAM-RENAULT_1977`) are works teams unrelated to the later teams under those IDs.
+- **A team renamed mid-season** under a new constructor ID still has one Campaign that season, as the app allows. `constructor_teams.json` records it under `split_seasons`; the Campaign is named for both entries and its details list each entry's rounds and championship placing, and the team's championship Contestant has no placing. Only 2006 has one: Midland raced as MF1 for rounds 1–14 (10th) and as Spyker MF1 for rounds 15–18 (12th).
 - **Drivers are Players** coded `MOT-F1-PLAYER-{FAMILY}_{GIVEN}`. No two drivers in the registry share a name today. If a future registry has namesakes, both get `_SOURCE_{JOLPICA_ID}`, as `seed-identity` prescribes.
 - **Every session is a Game at its circuit**, linked to the season championship Contest (`MOT-F1-SEASON_{YEAR}-CHAMPIONSHIP`) with metadata `round` (and `series: Sprint` for sprints). Each constructor in a session is a Contestant, and each driver's result is an Appearance:
   - `jersey_number` holds the car number;
@@ -65,10 +76,9 @@ The manifests are `yaml/f1/{season}/`. Import one season with its catalog record
 
 ## Known gaps
 
-- **Only 1958, 2025 and 2026 are captured.** The other seasons from 1950 need era batches, each reviewing its circuits (`circuits.json`) and its constructor IDs (`constructor_teams.json`) first.
 - **Entrants without results aren't seeded.** Season driver tables include FP1 and reserve drivers and other entrants who never started: 2026 lists 37 drivers, of whom 25 have results.
 - **Drivers' championship placings below first aren't recorded.** Only the champion has a title record. The standings are in each capture.
-- **City is Jolpica's locality, as the geography policy says.** These circuits sit in a neighboring municipality, as `circuits.json` notes under `locality_notes`:
+- **City is Jolpica's locality, as the geography policy says,** except where Jolpica gives a region or the wrong place. For 13 circuits a sourced correction in `circuits.json` names the municipality from the circuit's Wikipedia article (revision recorded): Brands Hatch (West Kingsdown, not "Kent"), Buddh (Greater Noida), Prince George (East London), Long Beach, Riverside (Moreno Valley), Sebring, Mosport (Clarington), Mont-Tremblant, Watkins Glen (Dix), Mugello (Scarperia e San Piero), Zeltweg and Nivelles-Baulers (Nivelles, not Brussels). Caesars Palace's "Nevada" is bound to Las Vegas, as the 2023 circuit is. These circuits sit in a neighboring municipality, as `circuits.json` notes under `locality_notes`:
 
   | Circuit | Jolpica says | Actually in |
   | --- | --- | --- |
@@ -80,7 +90,7 @@ The manifests are `yaml/f1/{season}/`. Import one season with its catalog record
   | Indianapolis Motor Speedway | Indianapolis | Speedway, Indiana |
   | Reims-Gueux | Reims | Gueux |
 
-  Marina Bay is a district of Singapore. Boavista's locality is Jolpica's "Oporto", the English name for Porto. Each correction needs its own source.
+  Aintree, Dijon-Prenois, Rouen-Les-Essarts, Estoril, Jarama, Okayama and Kyalami have the same kind of gap; see `locality_notes`. Marina Bay is a district of Singapore. Boavista's locality is Jolpica's "Oporto", the English name for Porto. Each correction needs its own source.
 - **Liam Lawson has no current team.** He has 2026 activations with both Red Bull teams, so `CurrentTeamImporter` reports him as ambiguous rather than picking one.
 - **No qualifying, practice, lap or pit-stop data.**
 
@@ -89,13 +99,13 @@ The manifests are `yaml/f1/{season}/`. Import one season with its catalog record
 From the AthleteAce application root, with a UTF-8 locale:
 
 ```sh
-mise exec -- ruby db/seeds/athlete_ace_data/scripts/capture_f1.rb --as-of YYYY-MM-DD --seasons 1958,2025,2026 [--registry]   # network; --refresh bypasses the cache
+mise exec -- ruby db/seeds/athlete_ace_data/scripts/capture_f1.rb --as-of YYYY-MM-DD --seasons 1950-2026 [--registry]   # network; --refresh bypasses the cache
 mise exec -- ruby db/seeds/athlete_ace_data/scripts/build_f1.rb            # every captured season; --seasons limits it
 mise exec -- ruby db/seeds/athlete_ace_data/scripts/build_f1.rb --check
 mise exec -- bundle exec rails seeds:validate
 mise exec -- bundle exec rails db:seed   # twice: the replay must create 0 records and report 0 conflicts
 ```
 
-`--seasons` takes lists and ranges (`1950-1959,1961`). Jolpica allows four requests a second and 500 an hour; a capture waits out a 429 response, honoring `Retry-After`. A full era takes several hours.
+`--seasons` takes lists and ranges (`1950-1959,1961`). Jolpica allows four requests a second and 500 an hour; a capture waits out a 429 response, honoring `Retry-After`. The 74 seasons captured on 2026-12-14 took about two hours, mostly waiting on the hourly limit. Rebuild the MOT catalog from nothing when lineage decisions change (`rm -r yaml/catalog/MOT` before building), since the catalog writer keeps a record's earlier aliases.
 
 A recapture of a season that was in progress changes number-run end dates. An existing database keeps its old values and reports them as conflicts, so rebuild it from the seeds (`rails db:reset`) rather than reconciling.

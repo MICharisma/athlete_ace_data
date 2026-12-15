@@ -32,3 +32,33 @@ records:
       capture date. The driver table includes drivers who entered but never started;
       only drivers with results are race entrants. Races after the capture date have
       no results.
+- type: Stadium
+  code: STADIUM-IT-52-SCARPERIA_E_SAN_PIERO-AUTODROMO_INTERNAZIONALE_DEL_MUGELLO
+  attributes:
+    name: Autodromo Internazionale del Mugello
+    url: https://en.wikipedia.org/wiki/Mugello_Circuit
+  references:
+    city: CITY-IT-52-SCARPERIA_E_SAN_PIERO
+  source:
+    url: https://api.jolpi.ca/ergast/f1/circuits/mugello.json
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 2020 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Stadium
+  code: STADIUM-IT-65-PESCARA-PESCARA_CIRCUIT
+  attributes:
+    name: Pescara Circuit
+    url: https://en.wikipedia.org/wiki/Pescara_Circuit
+  references:
+    city: CITY-IT-65-PESCARA
+  source:
+    url: https://api.jolpi.ca/ergast/f1/circuits/pescara.json
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1957 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.

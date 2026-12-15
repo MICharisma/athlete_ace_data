@@ -4,6 +4,21 @@ namespace: MIC
 catalog: ALA
 records:
 - type: Stadium
+  code: STADIUM-AU-SA-ADELAIDE-ADELAIDE_STREET_CIRCUIT
+  attributes:
+    name: Adelaide Street Circuit
+    url: https://en.wikipedia.org/wiki/Adelaide_Street_Circuit
+  references:
+    city: CITY-AU-SA-ADELAIDE
+  source:
+    url: https://api.jolpi.ca/ergast/f1/circuits/adelaide.json
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1985 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Stadium
   code: STADIUM-AU-VIC-MELBOURNE-ALBERT_PARK_GRAND_PRIX_CIRCUIT
   attributes:
     name: Albert Park Grand Prix Circuit

@@ -4,6 +4,30 @@ namespace: MIC
 catalog: ALA
 records:
 - type: City
+  code: CITY-BE-VLG-HEUSDEN_ZOLDER
+  attributes:
+    name: Heusden-Zolder
+  references:
+    state: STATE-BE-VLG
+  source:
+    url: https://api.jolpi.ca/ergast/f1/circuits/zolder.json
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1973 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: City
+  code: CITY-BE-WAL-NIVELLES
+  attributes:
+    name: Nivelles
+  references:
+    state: STATE-BE-WAL
+  source:
+    url: https://en.wikipedia.org/wiki/Nivelles-Baulers
+    captured_on: '2026-12-14'
+    note: Jolpica gives the locality as Brussels; revision 1349960241.
+- type: City
   code: CITY-BE-WAL-SPA
   attributes:
     name: Spa
@@ -29,6 +53,21 @@ records:
       with every published race and sprint result as of the capture date. The driver
       table includes practice and reserve drivers; only drivers with race or sprint
       results are race entrants. Races after the capture date have no results.
+- type: State
+  code: STATE-BE-VLG
+  attributes:
+    name: Flanders
+    abbreviation: VLG
+  references:
+    country: COUNTRY-BE
+  source:
+    url: https://www.iso.org/obp/ui/#iso:code:3166:BE
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1973 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
 - type: State
   code: STATE-BE-WAL
   attributes:

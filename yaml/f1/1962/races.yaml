@@ -1,0 +1,3714 @@
+---
+format: micharisma-seeds/v1
+namespace: MIC
+catalog: ALA
+source:
+  url: https://api.jolpi.ca/ergast/f1/1962.json
+  captured_on: '2026-12-14'
+  note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1962 season,
+    with every published race and sprint result and the latest standings as of the
+    capture date. The driver table includes drivers who entered but never started;
+    only drivers with results are race entrants. Races after the capture date have
+    no results.
+records:
+- type: Contest
+  code: MOT-F1-SEASON_1962-CHAMPIONSHIP
+  attributes:
+    name: 1962 FIA Formula One World Championship
+    kind: championship
+    begin_date: '1962-05-20'
+    end_date: '1962-12-29'
+  references:
+    context: MOT-LEAGUE-F1
+    season: MOT-F1-SEASON_1962
+  source:
+    url: https://api.jolpi.ca/ergast/f1/1962.json
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1962 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Contestant
+  code: MOT-F1-SEASON_1962-CHAMPIONSHIP-TEAM-BRABHAM
+  attributes:
+    placing: 7
+  references:
+    contest: MOT-F1-SEASON_1962-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1962-TEAM-BRABHAM
+- type: Contestant
+  code: MOT-F1-SEASON_1962-CHAMPIONSHIP-TEAM-BRM
+  attributes:
+    placing: 1
+  references:
+    contest: MOT-F1-SEASON_1962-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1962-TEAM-BRM
+- type: Contestant
+  code: MOT-F1-SEASON_1962-CHAMPIONSHIP-TEAM-COOPER
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1962-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1962-TEAM-COOPER
+- type: Contestant
+  code: MOT-F1-SEASON_1962-CHAMPIONSHIP-TEAM-COOPER_ALFA_ROMEO
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1962-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1962-TEAM-COOPER_ALFA_ROMEO
+- type: Contestant
+  code: MOT-F1-SEASON_1962-CHAMPIONSHIP-TEAM-COOPER_CLIMAX
+  attributes:
+    placing: 3
+  references:
+    contest: MOT-F1-SEASON_1962-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1962-TEAM-COOPER_CLIMAX
+- type: Contestant
+  code: MOT-F1-SEASON_1962-CHAMPIONSHIP-TEAM-DE_TOMASO_ALFA_ROMEO
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1962-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1962-TEAM-DE_TOMASO_ALFA_ROMEO
+- type: Contestant
+  code: MOT-F1-SEASON_1962-CHAMPIONSHIP-TEAM-DE_TOMASO_OSCA
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1962-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1962-TEAM-DE_TOMASO_OSCA
+- type: Contestant
+  code: MOT-F1-SEASON_1962-CHAMPIONSHIP-TEAM-EMERYSON
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1962-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1962-TEAM-EMERYSON
+- type: Contestant
+  code: MOT-F1-SEASON_1962-CHAMPIONSHIP-TEAM-ENB
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1962-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1962-TEAM-ENB
+- type: Contestant
+  code: MOT-F1-SEASON_1962-CHAMPIONSHIP-TEAM-FERRARI
+  attributes:
+    placing: 6
+  references:
+    contest: MOT-F1-SEASON_1962-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1962-TEAM-FERRARI
+- type: Contestant
+  code: MOT-F1-SEASON_1962-CHAMPIONSHIP-TEAM-GILBY
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1962-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1962-TEAM-GILBY
+- type: Contestant
+  code: MOT-F1-SEASON_1962-CHAMPIONSHIP-TEAM-LDS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1962-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1962-TEAM-LDS
+- type: Contestant
+  code: MOT-F1-SEASON_1962-CHAMPIONSHIP-TEAM-LOLA
+  attributes:
+    placing: 4
+  references:
+    contest: MOT-F1-SEASON_1962-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1962-TEAM-LOLA
+- type: Contestant
+  code: MOT-F1-SEASON_1962-CHAMPIONSHIP-TEAM-LOTUS_BORGWARD
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1962-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1962-TEAM-LOTUS_BORGWARD
+- type: Contestant
+  code: MOT-F1-SEASON_1962-CHAMPIONSHIP-TEAM-LOTUS_BRM
+  attributes:
+    placing: 8
+  references:
+    contest: MOT-F1-SEASON_1962-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1962-TEAM-LOTUS_BRM
+- type: Contestant
+  code: MOT-F1-SEASON_1962-CHAMPIONSHIP-TEAM-LOTUS_CLIMAX
+  attributes:
+    placing: 2
+  references:
+    contest: MOT-F1-SEASON_1962-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1962-TEAM-LOTUS_CLIMAX
+- type: Contestant
+  code: MOT-F1-SEASON_1962-CHAMPIONSHIP-TEAM-PORSCHE
+  attributes:
+    placing: 5
+  references:
+    contest: MOT-F1-SEASON_1962-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1962-TEAM-PORSCHE
+- type: Contestant
+  code: MOT-F1-SEASON_1962-CHAMPIONSHIP-TEAM-TEAM_LOTUS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1962-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1962-TEAM-TEAM_LOTUS
+- type: Contestant
+  code: MOT-F1-SEASON_1962-CHAMPIONSHIP-TEAM-TOMASO
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1962-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1962-TEAM-TOMASO
+- type: Game
+  code: MOT-F1-SEASON_1962-ROUND_01-RACE
+  attributes:
+    name: Dutch Grand Prix
+    begin_date: '1962-05-20'
+    end_date: '1962-05-20'
+    details:
+      provider: jolpica
+      round: 1
+      session: race
+  references:
+    context: MOT-LEAGUE-F1
+    season: MOT-F1-SEASON_1962
+    stadium: STADIUM-NL-NH-ZANDVOORT-CIRCUIT_PARK_ZANDVOORT
+  source:
+    url: https://en.wikipedia.org/wiki/1962_Dutch_Grand_Prix
+    captured_on: '2026-12-14'
+- type: ContestGame
+  code: MOT-F1-SEASON_1962-ROUND_01-RACE-CHAMPIONSHIP
+  attributes:
+    metadata:
+      round: round_1
+  references:
+    contest: MOT-F1-SEASON_1962-CHAMPIONSHIP
+    game: MOT-F1-SEASON_1962-ROUND_01-RACE
+- type: Contestant
+  code: MOT-F1-SEASON_1962-ROUND_01-RACE-TEAM-BRM
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1962-ROUND_01-RACE
+    campaign: MOT-F1-SEASON_1962-TEAM-BRM
+- type: Contestant
+  code: MOT-F1-SEASON_1962-ROUND_01-RACE-TEAM-COOPER_CLIMAX
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1962-ROUND_01-RACE
+    campaign: MOT-F1-SEASON_1962-TEAM-COOPER_CLIMAX
+- type: Contestant
+  code: MOT-F1-SEASON_1962-ROUND_01-RACE-TEAM-EMERYSON
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1962-ROUND_01-RACE
+    campaign: MOT-F1-SEASON_1962-TEAM-EMERYSON
+- type: Contestant
+  code: MOT-F1-SEASON_1962-ROUND_01-RACE-TEAM-FERRARI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1962-ROUND_01-RACE
+    campaign: MOT-F1-SEASON_1962-TEAM-FERRARI
+- type: Contestant
+  code: MOT-F1-SEASON_1962-ROUND_01-RACE-TEAM-LOLA
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1962-ROUND_01-RACE
+    campaign: MOT-F1-SEASON_1962-TEAM-LOLA
+- type: Contestant
+  code: MOT-F1-SEASON_1962-ROUND_01-RACE-TEAM-LOTUS_CLIMAX
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1962-ROUND_01-RACE
+    campaign: MOT-F1-SEASON_1962-TEAM-LOTUS_CLIMAX
+- type: Contestant
+  code: MOT-F1-SEASON_1962-ROUND_01-RACE-TEAM-PORSCHE
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1962-ROUND_01-RACE
+    campaign: MOT-F1-SEASON_1962-TEAM-PORSCHE
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_01-RACE-PLAYER-HILL_GRAHAM
+  attributes:
+    jersey_number: '17'
+    statistics:
+      finish_position: 1
+      position_text: '1'
+      grid: 2
+      laps: 80
+      points: 9
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-HILL_GRAHAM
+    contestant: MOT-F1-SEASON_1962-ROUND_01-RACE-TEAM-BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_01-RACE-PLAYER-TAYLOR_TREVOR
+  attributes:
+    jersey_number: '5'
+    statistics:
+      finish_position: 2
+      position_text: '2'
+      grid: 10
+      laps: 80
+      points: 6
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-TAYLOR_TREVOR
+    contestant: MOT-F1-SEASON_1962-ROUND_01-RACE-TEAM-LOTUS_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_01-RACE-PLAYER-HILL_PHIL
+  attributes:
+    jersey_number: '1'
+    statistics:
+      finish_position: 3
+      position_text: '3'
+      grid: 9
+      laps: 80
+      points: 4
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-HILL_PHIL
+    contestant: MOT-F1-SEASON_1962-ROUND_01-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_01-RACE-PLAYER-BAGHETTI_GIANCARLO
+  attributes:
+    jersey_number: '2'
+    statistics:
+      finish_position: 4
+      position_text: '4'
+      grid: 12
+      laps: 79
+      points: 3
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-BAGHETTI_GIANCARLO
+    contestant: MOT-F1-SEASON_1962-ROUND_01-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_01-RACE-PLAYER-MAGGS_TONY
+  attributes:
+    jersey_number: '7'
+    statistics:
+      finish_position: 5
+      position_text: '5'
+      grid: 15
+      laps: 78
+      points: 2
+      status: "+2 Laps"
+  references:
+    player: MOT-F1-PLAYER-MAGGS_TONY
+    contestant: MOT-F1-SEASON_1962-ROUND_01-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_01-RACE-PLAYER-DE_BEAUFORT_CAREL_GODIN
+  attributes:
+    jersey_number: '14'
+    statistics:
+      finish_position: 6
+      position_text: '6'
+      grid: 14
+      laps: 76
+      points: 1
+      status: "+4 Laps"
+  references:
+    player: MOT-F1-PLAYER-DE_BEAUFORT_CAREL_GODIN
+    contestant: MOT-F1-SEASON_1962-ROUND_01-RACE-TEAM-PORSCHE
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_01-RACE-PLAYER-BONNIER_JO
+  attributes:
+    jersey_number: '11'
+    statistics:
+      finish_position: 7
+      position_text: '7'
+      grid: 13
+      laps: 75
+      points: 0
+      status: "+5 Laps"
+  references:
+    player: MOT-F1-PLAYER-BONNIER_JO
+    contestant: MOT-F1-SEASON_1962-ROUND_01-RACE-TEAM-PORSCHE
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_01-RACE-PLAYER-LEWIS_JACKIE
+  attributes:
+    jersey_number: '21'
+    statistics:
+      finish_position: 8
+      position_text: '8'
+      grid: 7
+      laps: 70
+      points: 0
+      status: "+10 Laps"
+  references:
+    player: MOT-F1-PLAYER-LEWIS_JACKIE
+    contestant: MOT-F1-SEASON_1962-ROUND_01-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_01-RACE-PLAYER-CLARK_JIM
+  attributes:
+    jersey_number: '4'
+    statistics:
+      finish_position: 9
+      position_text: '9'
+      grid: 3
+      laps: 70
+      points: 0
+      status: "+10 Laps"
+  references:
+    player: MOT-F1-PLAYER-CLARK_JIM
+    contestant: MOT-F1-SEASON_1962-ROUND_01-RACE-TEAM-LOTUS_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_01-RACE-PLAYER-RODRIGUEZ_RICARDO
+  attributes:
+    jersey_number: '3'
+    statistics:
+      finish_position: 10
+      position_text: R
+      grid: 11
+      laps: 73
+      points: 0
+      status: Accident
+  references:
+    player: MOT-F1-PLAYER-RODRIGUEZ_RICARDO
+    contestant: MOT-F1-SEASON_1962-ROUND_01-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_01-RACE-PLAYER-GINTHER_RICHIE
+  attributes:
+    jersey_number: '18'
+    statistics:
+      finish_position: 11
+      position_text: R
+      grid: 7
+      laps: 71
+      points: 0
+      status: Accident
+  references:
+    player: MOT-F1-PLAYER-GINTHER_RICHIE
+    contestant: MOT-F1-SEASON_1962-ROUND_01-RACE-TEAM-BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_01-RACE-PLAYER-IRELAND_INNES
+  attributes:
+    jersey_number: '9'
+    statistics:
+      finish_position: 12
+      position_text: R
+      grid: 6
+      laps: 61
+      points: 0
+      status: Accident
+  references:
+    player: MOT-F1-PLAYER-IRELAND_INNES
+    contestant: MOT-F1-SEASON_1962-ROUND_01-RACE-TEAM-LOTUS_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_01-RACE-PLAYER-GREGORY_MASTEN
+  attributes:
+    jersey_number: '10'
+    statistics:
+      finish_position: 13
+      position_text: R
+      grid: 16
+      laps: 54
+      points: 0
+      status: Halfshaft
+  references:
+    player: MOT-F1-PLAYER-GREGORY_MASTEN
+    contestant: MOT-F1-SEASON_1962-ROUND_01-RACE-TEAM-LOTUS_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_01-RACE-PLAYER-SEIDEL_WOLFGANG
+  attributes:
+    jersey_number: '16'
+    statistics:
+      finish_position: 14
+      position_text: R
+      grid: 20
+      laps: 52
+      points: 0
+      status: Not classified
+  references:
+    player: MOT-F1-PLAYER-SEIDEL_WOLFGANG
+    contestant: MOT-F1-SEASON_1962-ROUND_01-RACE-TEAM-EMERYSON
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_01-RACE-PLAYER-GURNEY_DAN
+  attributes:
+    jersey_number: '12'
+    statistics:
+      finish_position: 15
+      position_text: R
+      grid: 8
+      laps: 47
+      points: 0
+      status: Gearbox
+  references:
+    player: MOT-F1-PLAYER-GURNEY_DAN
+    contestant: MOT-F1-SEASON_1962-ROUND_01-RACE-TEAM-PORSCHE
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_01-RACE-PLAYER-MCLAREN_BRUCE
+  attributes:
+    jersey_number: '6'
+    statistics:
+      finish_position: 16
+      position_text: R
+      grid: 5
+      laps: 21
+      points: 0
+      status: Gearbox
+  references:
+    player: MOT-F1-PLAYER-MCLAREN_BRUCE
+    contestant: MOT-F1-SEASON_1962-ROUND_01-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_01-RACE-PLAYER-SALVADORI_ROY
+  attributes:
+    jersey_number: '20'
+    statistics:
+      finish_position: 17
+      position_text: W
+      grid: 17
+      laps: 12
+      points: 0
+      status: Withdrew
+  references:
+    player: MOT-F1-PLAYER-SALVADORI_ROY
+    contestant: MOT-F1-SEASON_1962-ROUND_01-RACE-TEAM-LOLA
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_01-RACE-PLAYER-SURTEES_JOHN
+  attributes:
+    jersey_number: '19'
+    statistics:
+      finish_position: 18
+      position_text: R
+      grid: 1
+      laps: 8
+      points: 0
+      status: Accident
+  references:
+    player: MOT-F1-PLAYER-SURTEES_JOHN
+    contestant: MOT-F1-SEASON_1962-ROUND_01-RACE-TEAM-LOLA
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_01-RACE-PLAYER-BRABHAM_JACK
+  attributes:
+    jersey_number: '8'
+    statistics:
+      finish_position: 19
+      position_text: R
+      grid: 4
+      laps: 4
+      points: 0
+      status: Accident
+  references:
+    player: MOT-F1-PLAYER-BRABHAM_JACK
+    contestant: MOT-F1-SEASON_1962-ROUND_01-RACE-TEAM-LOTUS_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_01-RACE-PLAYER-PON_BEN
+  attributes:
+    jersey_number: '15'
+    statistics:
+      finish_position: 20
+      position_text: R
+      grid: 10
+      laps: 2
+      points: 0
+      status: Accident
+  references:
+    player: MOT-F1-PLAYER-PON_BEN
+    contestant: MOT-F1-SEASON_1962-ROUND_01-RACE-TEAM-PORSCHE
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_01-RACE-PLAYER-SLOTEMAKER_ROB
+  attributes:
+    jersey_number: '16'
+    statistics:
+      finish_position: 21
+      position_text: W
+      grid: 0
+      laps: 0
+      points: 0
+      status: Withdrew
+  references:
+    player: MOT-F1-PLAYER-SLOTEMAKER_ROB
+    contestant: MOT-F1-SEASON_1962-ROUND_01-RACE-TEAM-PORSCHE
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_01-RACE-PLAYER-TRINTIGNANT_MAURICE
+  attributes:
+    jersey_number: '21'
+    statistics:
+      finish_position: 22
+      position_text: W
+      grid: 0
+      laps: 0
+      points: 0
+      status: Withdrew
+  references:
+    player: MOT-F1-PLAYER-TRINTIGNANT_MAURICE
+    contestant: MOT-F1-SEASON_1962-ROUND_01-RACE-TEAM-LOTUS_CLIMAX
+- type: Game
+  code: MOT-F1-SEASON_1962-ROUND_02-RACE
+  attributes:
+    name: Monaco Grand Prix
+    begin_date: '1962-06-03'
+    end_date: '1962-06-03'
+    details:
+      provider: jolpica
+      round: 2
+      session: race
+  references:
+    context: MOT-LEAGUE-F1
+    season: MOT-F1-SEASON_1962
+    stadium: STADIUM-MC-MC-MONTE_CARLO-CIRCUIT_DE_MONACO
+  source:
+    url: https://en.wikipedia.org/wiki/1962_Monaco_Grand_Prix
+    captured_on: '2026-12-14'
+- type: ContestGame
+  code: MOT-F1-SEASON_1962-ROUND_02-RACE-CHAMPIONSHIP
+  attributes:
+    metadata:
+      round: round_2
+  references:
+    contest: MOT-F1-SEASON_1962-CHAMPIONSHIP
+    game: MOT-F1-SEASON_1962-ROUND_02-RACE
+- type: Contestant
+  code: MOT-F1-SEASON_1962-ROUND_02-RACE-TEAM-BRM
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1962-ROUND_02-RACE
+    campaign: MOT-F1-SEASON_1962-TEAM-BRM
+- type: Contestant
+  code: MOT-F1-SEASON_1962-ROUND_02-RACE-TEAM-COOPER_CLIMAX
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1962-ROUND_02-RACE
+    campaign: MOT-F1-SEASON_1962-TEAM-COOPER_CLIMAX
+- type: Contestant
+  code: MOT-F1-SEASON_1962-ROUND_02-RACE-TEAM-DE_TOMASO_ALFA_ROMEO
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1962-ROUND_02-RACE
+    campaign: MOT-F1-SEASON_1962-TEAM-DE_TOMASO_ALFA_ROMEO
+- type: Contestant
+  code: MOT-F1-SEASON_1962-ROUND_02-RACE-TEAM-FERRARI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1962-ROUND_02-RACE
+    campaign: MOT-F1-SEASON_1962-TEAM-FERRARI
+- type: Contestant
+  code: MOT-F1-SEASON_1962-ROUND_02-RACE-TEAM-LOLA
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1962-ROUND_02-RACE
+    campaign: MOT-F1-SEASON_1962-TEAM-LOLA
+- type: Contestant
+  code: MOT-F1-SEASON_1962-ROUND_02-RACE-TEAM-LOTUS_CLIMAX
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1962-ROUND_02-RACE
+    campaign: MOT-F1-SEASON_1962-TEAM-LOTUS_CLIMAX
+- type: Contestant
+  code: MOT-F1-SEASON_1962-ROUND_02-RACE-TEAM-PORSCHE
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1962-ROUND_02-RACE
+    campaign: MOT-F1-SEASON_1962-TEAM-PORSCHE
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_02-RACE-PLAYER-MCLAREN_BRUCE
+  attributes:
+    jersey_number: '14'
+    statistics:
+      finish_position: 1
+      position_text: '1'
+      grid: 3
+      laps: 100
+      points: 9
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-MCLAREN_BRUCE
+    contestant: MOT-F1-SEASON_1962-ROUND_02-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_02-RACE-PLAYER-HILL_PHIL
+  attributes:
+    jersey_number: '36'
+    statistics:
+      finish_position: 2
+      position_text: '2'
+      grid: 9
+      laps: 100
+      points: 6
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-HILL_PHIL
+    contestant: MOT-F1-SEASON_1962-ROUND_02-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_02-RACE-PLAYER-BANDINI_LORENZO
+  attributes:
+    jersey_number: '38'
+    statistics:
+      finish_position: 3
+      position_text: '3'
+      grid: 10
+      laps: 100
+      points: 4
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-BANDINI_LORENZO
+    contestant: MOT-F1-SEASON_1962-ROUND_02-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_02-RACE-PLAYER-SURTEES_JOHN
+  attributes:
+    jersey_number: '28'
+    statistics:
+      finish_position: 4
+      position_text: '4'
+      grid: 11
+      laps: 99
+      points: 3
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-SURTEES_JOHN
+    contestant: MOT-F1-SEASON_1962-ROUND_02-RACE-TEAM-LOLA
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_02-RACE-PLAYER-BONNIER_JO
+  attributes:
+    jersey_number: '2'
+    statistics:
+      finish_position: 5
+      position_text: '5'
+      grid: 18
+      laps: 93
+      points: 2
+      status: "+7 Laps"
+  references:
+    player: MOT-F1-PLAYER-BONNIER_JO
+    contestant: MOT-F1-SEASON_1962-ROUND_02-RACE-TEAM-PORSCHE
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_02-RACE-PLAYER-HILL_GRAHAM
+  attributes:
+    jersey_number: '10'
+    statistics:
+      finish_position: 6
+      position_text: '6'
+      grid: 2
+      laps: 92
+      points: 1
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-HILL_GRAHAM
+    contestant: MOT-F1-SEASON_1962-ROUND_02-RACE-TEAM-BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_02-RACE-PLAYER-MAIRESSE_WILLY
+  attributes:
+    jersey_number: '40'
+    statistics:
+      finish_position: 7
+      position_text: '7'
+      grid: 4
+      laps: 90
+      points: 0
+      status: Oil pressure
+  references:
+    player: MOT-F1-PLAYER-MAIRESSE_WILLY
+    contestant: MOT-F1-SEASON_1962-ROUND_02-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_02-RACE-PLAYER-BRABHAM_JACK
+  attributes:
+    jersey_number: '22'
+    statistics:
+      finish_position: 8
+      position_text: '8'
+      grid: 6
+      laps: 77
+      points: 0
+      status: Accident
+  references:
+    player: MOT-F1-PLAYER-BRABHAM_JACK
+    contestant: MOT-F1-SEASON_1962-ROUND_02-RACE-TEAM-LOTUS_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_02-RACE-PLAYER-IRELAND_INNES
+  attributes:
+    jersey_number: '34'
+    statistics:
+      finish_position: 9
+      position_text: R
+      grid: 8
+      laps: 64
+      points: 0
+      status: Fuel pump
+  references:
+    player: MOT-F1-PLAYER-IRELAND_INNES
+    contestant: MOT-F1-SEASON_1962-ROUND_02-RACE-TEAM-LOTUS_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_02-RACE-PLAYER-CLARK_JIM
+  attributes:
+    jersey_number: '18'
+    statistics:
+      finish_position: 10
+      position_text: R
+      grid: 1
+      laps: 55
+      points: 0
+      status: Clutch
+  references:
+    player: MOT-F1-PLAYER-CLARK_JIM
+    contestant: MOT-F1-SEASON_1962-ROUND_02-RACE-TEAM-LOTUS_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_02-RACE-PLAYER-SALVADORI_ROY
+  attributes:
+    jersey_number: '26'
+    statistics:
+      finish_position: 11
+      position_text: R
+      grid: 12
+      laps: 44
+      points: 0
+      status: Suspension
+  references:
+    player: MOT-F1-PLAYER-SALVADORI_ROY
+    contestant: MOT-F1-SEASON_1962-ROUND_02-RACE-TEAM-LOLA
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_02-RACE-PLAYER-MAGGS_TONY
+  attributes:
+    jersey_number: '16'
+    statistics:
+      finish_position: 12
+      position_text: R
+      grid: 19
+      laps: 43
+      points: 0
+      status: Gearbox
+  references:
+    player: MOT-F1-PLAYER-MAGGS_TONY
+    contestant: MOT-F1-SEASON_1962-ROUND_02-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_02-RACE-PLAYER-TAYLOR_TREVOR
+  attributes:
+    jersey_number: '20'
+    statistics:
+      finish_position: 13
+      position_text: R
+      grid: 17
+      laps: 24
+      points: 0
+      status: Oil leak
+  references:
+    player: MOT-F1-PLAYER-TAYLOR_TREVOR
+    contestant: MOT-F1-SEASON_1962-ROUND_02-RACE-TEAM-LOTUS_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_02-RACE-PLAYER-GURNEY_DAN
+  attributes:
+    jersey_number: '4'
+    statistics:
+      finish_position: 14
+      position_text: R
+      grid: 5
+      laps: 0
+      points: 0
+      status: Accident
+  references:
+    player: MOT-F1-PLAYER-GURNEY_DAN
+    contestant: MOT-F1-SEASON_1962-ROUND_02-RACE-TEAM-PORSCHE
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_02-RACE-PLAYER-TRINTIGNANT_MAURICE
+  attributes:
+    jersey_number: '30'
+    statistics:
+      finish_position: 15
+      position_text: R
+      grid: 7
+      laps: 0
+      points: 0
+      status: Accident
+  references:
+    player: MOT-F1-PLAYER-TRINTIGNANT_MAURICE
+    contestant: MOT-F1-SEASON_1962-ROUND_02-RACE-TEAM-LOTUS_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_02-RACE-PLAYER-GINTHER_RICHIE
+  attributes:
+    jersey_number: '8'
+    statistics:
+      finish_position: 16
+      position_text: R
+      grid: 14
+      laps: 0
+      points: 0
+      status: Accident
+  references:
+    player: MOT-F1-PLAYER-GINTHER_RICHIE
+    contestant: MOT-F1-SEASON_1962-ROUND_02-RACE-TEAM-BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_02-RACE-PLAYER-RODRIGUEZ_RICARDO
+  attributes:
+    jersey_number: '40'
+    statistics:
+      finish_position: 22
+      position_text: W
+      grid: 0
+      laps: 0
+      points: 0
+      status: Withdrew
+  references:
+    player: MOT-F1-PLAYER-RODRIGUEZ_RICARDO
+    contestant: MOT-F1-SEASON_1962-ROUND_02-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_02-RACE-PLAYER-BUSSINELLO_ROBERTO
+  attributes:
+    jersey_number: '6'
+    statistics:
+      finish_position: 23
+      position_text: W
+      grid: 0
+      laps: 0
+      points: 0
+      status: Withdrew
+  references:
+    player: MOT-F1-PLAYER-BUSSINELLO_ROBERTO
+    contestant: MOT-F1-SEASON_1962-ROUND_02-RACE-TEAM-DE_TOMASO_ALFA_ROMEO
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_02-RACE-PLAYER-MARSH_TONY
+  attributes:
+    jersey_number: '12'
+    statistics:
+      finish_position: 24
+      position_text: W
+      grid: 0
+      laps: 0
+      points: 0
+      status: Withdrew
+  references:
+    player: MOT-F1-PLAYER-MARSH_TONY
+    contestant: MOT-F1-SEASON_1962-ROUND_02-RACE-TEAM-BRM
+- type: Game
+  code: MOT-F1-SEASON_1962-ROUND_03-RACE
+  attributes:
+    name: Belgian Grand Prix
+    begin_date: '1962-06-17'
+    end_date: '1962-06-17'
+    details:
+      provider: jolpica
+      round: 3
+      session: race
+  references:
+    context: MOT-LEAGUE-F1
+    season: MOT-F1-SEASON_1962
+    stadium: STADIUM-BE-WAL-SPA-CIRCUIT_DE_SPA_FRANCORCHAMPS
+  source:
+    url: https://en.wikipedia.org/wiki/1962_Belgian_Grand_Prix
+    captured_on: '2026-12-14'
+- type: ContestGame
+  code: MOT-F1-SEASON_1962-ROUND_03-RACE-CHAMPIONSHIP
+  attributes:
+    metadata:
+      round: round_3
+  references:
+    contest: MOT-F1-SEASON_1962-CHAMPIONSHIP
+    game: MOT-F1-SEASON_1962-ROUND_03-RACE
+- type: Contestant
+  code: MOT-F1-SEASON_1962-ROUND_03-RACE-TEAM-BRM
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1962-ROUND_03-RACE
+    campaign: MOT-F1-SEASON_1962-TEAM-BRM
+- type: Contestant
+  code: MOT-F1-SEASON_1962-ROUND_03-RACE-TEAM-COOPER_CLIMAX
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1962-ROUND_03-RACE
+    campaign: MOT-F1-SEASON_1962-TEAM-COOPER_CLIMAX
+- type: Contestant
+  code: MOT-F1-SEASON_1962-ROUND_03-RACE-TEAM-FERRARI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1962-ROUND_03-RACE
+    campaign: MOT-F1-SEASON_1962-TEAM-FERRARI
+- type: Contestant
+  code: MOT-F1-SEASON_1962-ROUND_03-RACE-TEAM-LOLA
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1962-ROUND_03-RACE
+    campaign: MOT-F1-SEASON_1962-TEAM-LOLA
+- type: Contestant
+  code: MOT-F1-SEASON_1962-ROUND_03-RACE-TEAM-LOTUS_BRM
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1962-ROUND_03-RACE
+    campaign: MOT-F1-SEASON_1962-TEAM-LOTUS_BRM
+- type: Contestant
+  code: MOT-F1-SEASON_1962-ROUND_03-RACE-TEAM-LOTUS_CLIMAX
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1962-ROUND_03-RACE
+    campaign: MOT-F1-SEASON_1962-TEAM-LOTUS_CLIMAX
+- type: Contestant
+  code: MOT-F1-SEASON_1962-ROUND_03-RACE-TEAM-PORSCHE
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1962-ROUND_03-RACE
+    campaign: MOT-F1-SEASON_1962-TEAM-PORSCHE
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_03-RACE-PLAYER-CLARK_JIM
+  attributes:
+    jersey_number: '16'
+    statistics:
+      finish_position: 1
+      position_text: '1'
+      grid: 13
+      laps: 32
+      points: 9
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-CLARK_JIM
+    contestant: MOT-F1-SEASON_1962-ROUND_03-RACE-TEAM-LOTUS_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_03-RACE-PLAYER-HILL_GRAHAM
+  attributes:
+    jersey_number: '1'
+    statistics:
+      finish_position: 2
+      position_text: '2'
+      grid: 1
+      laps: 32
+      points: 6
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-HILL_GRAHAM
+    contestant: MOT-F1-SEASON_1962-ROUND_03-RACE-TEAM-BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_03-RACE-PLAYER-HILL_PHIL
+  attributes:
+    jersey_number: '9'
+    statistics:
+      finish_position: 3
+      position_text: '3'
+      grid: 4
+      laps: 32
+      points: 4
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-HILL_PHIL
+    contestant: MOT-F1-SEASON_1962-ROUND_03-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_03-RACE-PLAYER-RODRIGUEZ_RICARDO
+  attributes:
+    jersey_number: '12'
+    statistics:
+      finish_position: 4
+      position_text: '4'
+      grid: 7
+      laps: 32
+      points: 3
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-RODRIGUEZ_RICARDO
+    contestant: MOT-F1-SEASON_1962-ROUND_03-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_03-RACE-PLAYER-SURTEES_JOHN
+  attributes:
+    jersey_number: '5'
+    statistics:
+      finish_position: 5
+      position_text: '5'
+      grid: 11
+      laps: 31
+      points: 2
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-SURTEES_JOHN
+    contestant: MOT-F1-SEASON_1962-ROUND_03-RACE-TEAM-LOLA
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_03-RACE-PLAYER-BRABHAM_JACK
+  attributes:
+    jersey_number: '15'
+    statistics:
+      finish_position: 6
+      position_text: '6'
+      grid: 15
+      laps: 30
+      points: 1
+      status: "+2 Laps"
+  references:
+    player: MOT-F1-PLAYER-BRABHAM_JACK
+    contestant: MOT-F1-SEASON_1962-ROUND_03-RACE-TEAM-LOTUS_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_03-RACE-PLAYER-DE_BEAUFORT_CAREL_GODIN
+  attributes:
+    jersey_number: '7'
+    statistics:
+      finish_position: 7
+      position_text: '7'
+      grid: 13
+      laps: 30
+      points: 0
+      status: "+2 Laps"
+  references:
+    player: MOT-F1-PLAYER-DE_BEAUFORT_CAREL_GODIN
+    contestant: MOT-F1-SEASON_1962-ROUND_03-RACE-TEAM-PORSCHE
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_03-RACE-PLAYER-TRINTIGNANT_MAURICE
+  attributes:
+    jersey_number: '18'
+    statistics:
+      finish_position: 8
+      position_text: '8'
+      grid: 16
+      laps: 30
+      points: 0
+      status: "+2 Laps"
+  references:
+    player: MOT-F1-PLAYER-TRINTIGNANT_MAURICE
+    contestant: MOT-F1-SEASON_1962-ROUND_03-RACE-TEAM-LOTUS_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_03-RACE-PLAYER-BIANCHI_LUCIEN
+  attributes:
+    jersey_number: '19'
+    statistics:
+      finish_position: 9
+      position_text: '9'
+      grid: 18
+      laps: 29
+      points: 0
+      status: "+3 Laps"
+  references:
+    player: MOT-F1-PLAYER-BIANCHI_LUCIEN
+    contestant: MOT-F1-SEASON_1962-ROUND_03-RACE-TEAM-LOTUS_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_03-RACE-PLAYER-SIFFERT_JO
+  attributes:
+    jersey_number: '22'
+    statistics:
+      finish_position: 10
+      position_text: '10'
+      grid: 17
+      laps: 29
+      points: 0
+      status: "+3 Laps"
+  references:
+    player: MOT-F1-PLAYER-SIFFERT_JO
+    contestant: MOT-F1-SEASON_1962-ROUND_03-RACE-TEAM-LOTUS_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_03-RACE-PLAYER-CAMPBELL_JONES_JOHN
+  attributes:
+    jersey_number: '4'
+    statistics:
+      finish_position: 11
+      position_text: '11'
+      grid: 19
+      laps: 16
+      points: 0
+      status: "+16 Laps"
+  references:
+    player: MOT-F1-PLAYER-CAMPBELL_JONES_JOHN
+    contestant: MOT-F1-SEASON_1962-ROUND_03-RACE-TEAM-LOTUS_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_03-RACE-PLAYER-TAYLOR_TREVOR
+  attributes:
+    jersey_number: '17'
+    statistics:
+      finish_position: 12
+      position_text: R
+      grid: 3
+      laps: 25
+      points: 0
+      status: Accident
+  references:
+    player: MOT-F1-PLAYER-TAYLOR_TREVOR
+    contestant: MOT-F1-SEASON_1962-ROUND_03-RACE-TEAM-LOTUS_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_03-RACE-PLAYER-MAIRESSE_WILLY
+  attributes:
+    jersey_number: '10'
+    statistics:
+      finish_position: 13
+      position_text: R
+      grid: 6
+      laps: 25
+      points: 0
+      status: Accident
+  references:
+    player: MOT-F1-PLAYER-MAIRESSE_WILLY
+    contestant: MOT-F1-SEASON_1962-ROUND_03-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_03-RACE-PLAYER-GINTHER_RICHIE
+  attributes:
+    jersey_number: '2'
+    statistics:
+      finish_position: 14
+      position_text: R
+      grid: 9
+      laps: 22
+      points: 0
+      status: Gearbox
+  references:
+    player: MOT-F1-PLAYER-GINTHER_RICHIE
+    contestant: MOT-F1-SEASON_1962-ROUND_03-RACE-TEAM-BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_03-RACE-PLAYER-MAGGS_TONY
+  attributes:
+    jersey_number: '26'
+    statistics:
+      finish_position: 15
+      position_text: R
+      grid: 10
+      laps: 22
+      points: 0
+      status: Gearbox
+  references:
+    player: MOT-F1-PLAYER-MAGGS_TONY
+    contestant: MOT-F1-SEASON_1962-ROUND_03-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_03-RACE-PLAYER-MCLAREN_BRUCE
+  attributes:
+    jersey_number: '25'
+    statistics:
+      finish_position: 16
+      position_text: R
+      grid: 2
+      laps: 19
+      points: 0
+      status: Wheel bearing
+  references:
+    player: MOT-F1-PLAYER-MCLAREN_BRUCE
+    contestant: MOT-F1-SEASON_1962-ROUND_03-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_03-RACE-PLAYER-GREGORY_MASTEN
+  attributes:
+    jersey_number: '21'
+    statistics:
+      finish_position: 17
+      position_text: W
+      grid: 8
+      laps: 13
+      points: 0
+      status: Withdrew
+  references:
+    player: MOT-F1-PLAYER-GREGORY_MASTEN
+    contestant: MOT-F1-SEASON_1962-ROUND_03-RACE-TEAM-LOTUS_BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_03-RACE-PLAYER-IRELAND_INNES
+  attributes:
+    jersey_number: '20'
+    statistics:
+      finish_position: 18
+      position_text: R
+      grid: 5
+      laps: 8
+      points: 0
+      status: Suspension
+  references:
+    player: MOT-F1-PLAYER-IRELAND_INNES
+    contestant: MOT-F1-SEASON_1962-ROUND_03-RACE-TEAM-LOTUS_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_03-RACE-PLAYER-BAGHETTI_GIANCARLO
+  attributes:
+    jersey_number: '11'
+    statistics:
+      finish_position: 19
+      position_text: R
+      grid: 14
+      laps: 3
+      points: 0
+      status: Ignition
+  references:
+    player: MOT-F1-PLAYER-BAGHETTI_GIANCARLO
+    contestant: MOT-F1-SEASON_1962-ROUND_03-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_03-RACE-PLAYER-GURNEY_DAN
+  attributes:
+    jersey_number: '23'
+    statistics:
+      finish_position: 20
+      position_text: W
+      grid: 0
+      laps: 0
+      points: 0
+      status: Withdrew
+  references:
+    player: MOT-F1-PLAYER-GURNEY_DAN
+    contestant: MOT-F1-SEASON_1962-ROUND_03-RACE-TEAM-LOTUS_BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_03-RACE-PLAYER-MARSH_TONY
+  attributes:
+    jersey_number: '3'
+    statistics:
+      finish_position: 21
+      position_text: W
+      grid: 0
+      laps: 0
+      points: 0
+      status: Withdrew
+  references:
+    player: MOT-F1-PLAYER-MARSH_TONY
+    contestant: MOT-F1-SEASON_1962-ROUND_03-RACE-TEAM-BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_03-RACE-PLAYER-LEWIS_JACKIE
+  attributes:
+    jersey_number: '4'
+    statistics:
+      finish_position: 22
+      position_text: W
+      grid: 0
+      laps: 0
+      points: 0
+      status: Withdrew
+  references:
+    player: MOT-F1-PLAYER-LEWIS_JACKIE
+    contestant: MOT-F1-SEASON_1962-ROUND_03-RACE-TEAM-BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_03-RACE-PLAYER-ASHMORE_GERRY
+  attributes:
+    jersey_number: '4'
+    statistics:
+      finish_position: 23
+      position_text: W
+      grid: 0
+      laps: 0
+      points: 0
+      status: Withdrew
+  references:
+    player: MOT-F1-PLAYER-ASHMORE_GERRY
+    contestant: MOT-F1-SEASON_1962-ROUND_03-RACE-TEAM-BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_03-RACE-PLAYER-SALVADORI_ROY
+  attributes:
+    jersey_number: '6'
+    statistics:
+      finish_position: 24
+      position_text: W
+      grid: 0
+      laps: 0
+      points: 0
+      status: Withdrew
+  references:
+    player: MOT-F1-PLAYER-SALVADORI_ROY
+    contestant: MOT-F1-SEASON_1962-ROUND_03-RACE-TEAM-LOLA
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_03-RACE-PLAYER-SCHILLER_HEINZ
+  attributes:
+    jersey_number: '8'
+    statistics:
+      finish_position: 25
+      position_text: W
+      grid: 0
+      laps: 0
+      points: 0
+      status: Withdrew
+  references:
+    player: MOT-F1-PLAYER-SCHILLER_HEINZ
+    contestant: MOT-F1-SEASON_1962-ROUND_03-RACE-TEAM-PORSCHE
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_03-RACE-PLAYER-BONNIER_JO
+  attributes:
+    jersey_number: '24'
+    statistics:
+      finish_position: 26
+      position_text: W
+      grid: 0
+      laps: 0
+      points: 0
+      status: Withdrew
+  references:
+    player: MOT-F1-PLAYER-BONNIER_JO
+    contestant: MOT-F1-SEASON_1962-ROUND_03-RACE-TEAM-PORSCHE
+- type: Game
+  code: MOT-F1-SEASON_1962-ROUND_04-RACE
+  attributes:
+    name: French Grand Prix
+    begin_date: '1962-07-08'
+    end_date: '1962-07-08'
+    details:
+      provider: jolpica
+      round: 4
+      session: race
+  references:
+    context: MOT-LEAGUE-F1
+    season: MOT-F1-SEASON_1962
+    stadium: STADIUM-FR-NOR-ROUEN-ROUEN_LES_ESSARTS
+  source:
+    url: https://en.wikipedia.org/wiki/1962_French_Grand_Prix
+    captured_on: '2026-12-14'
+- type: ContestGame
+  code: MOT-F1-SEASON_1962-ROUND_04-RACE-CHAMPIONSHIP
+  attributes:
+    metadata:
+      round: round_4
+  references:
+    contest: MOT-F1-SEASON_1962-CHAMPIONSHIP
+    game: MOT-F1-SEASON_1962-ROUND_04-RACE
+- type: Contestant
+  code: MOT-F1-SEASON_1962-ROUND_04-RACE-TEAM-BRM
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1962-ROUND_04-RACE
+    campaign: MOT-F1-SEASON_1962-TEAM-BRM
+- type: Contestant
+  code: MOT-F1-SEASON_1962-ROUND_04-RACE-TEAM-COOPER
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1962-ROUND_04-RACE
+    campaign: MOT-F1-SEASON_1962-TEAM-COOPER
+- type: Contestant
+  code: MOT-F1-SEASON_1962-ROUND_04-RACE-TEAM-COOPER_CLIMAX
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1962-ROUND_04-RACE
+    campaign: MOT-F1-SEASON_1962-TEAM-COOPER_CLIMAX
+- type: Contestant
+  code: MOT-F1-SEASON_1962-ROUND_04-RACE-TEAM-LOLA
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1962-ROUND_04-RACE
+    campaign: MOT-F1-SEASON_1962-TEAM-LOLA
+- type: Contestant
+  code: MOT-F1-SEASON_1962-ROUND_04-RACE-TEAM-LOTUS_BRM
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1962-ROUND_04-RACE
+    campaign: MOT-F1-SEASON_1962-TEAM-LOTUS_BRM
+- type: Contestant
+  code: MOT-F1-SEASON_1962-ROUND_04-RACE-TEAM-LOTUS_CLIMAX
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1962-ROUND_04-RACE
+    campaign: MOT-F1-SEASON_1962-TEAM-LOTUS_CLIMAX
+- type: Contestant
+  code: MOT-F1-SEASON_1962-ROUND_04-RACE-TEAM-PORSCHE
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1962-ROUND_04-RACE
+    campaign: MOT-F1-SEASON_1962-TEAM-PORSCHE
+- type: Contestant
+  code: MOT-F1-SEASON_1962-ROUND_04-RACE-TEAM-TEAM_LOTUS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1962-ROUND_04-RACE
+    campaign: MOT-F1-SEASON_1962-TEAM-TEAM_LOTUS
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_04-RACE-PLAYER-GURNEY_DAN
+  attributes:
+    jersey_number: '30'
+    statistics:
+      finish_position: 1
+      position_text: '1'
+      grid: 6
+      laps: 54
+      points: 9
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-GURNEY_DAN
+    contestant: MOT-F1-SEASON_1962-ROUND_04-RACE-TEAM-PORSCHE
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_04-RACE-PLAYER-MAGGS_TONY
+  attributes:
+    jersey_number: '24'
+    statistics:
+      finish_position: 2
+      position_text: '2'
+      grid: 11
+      laps: 53
+      points: 6
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-MAGGS_TONY
+    contestant: MOT-F1-SEASON_1962-ROUND_04-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_04-RACE-PLAYER-GINTHER_RICHIE
+  attributes:
+    jersey_number: '10'
+    statistics:
+      finish_position: 3
+      position_text: '3'
+      grid: 10
+      laps: 52
+      points: 4
+      status: "+2 Laps"
+  references:
+    player: MOT-F1-PLAYER-GINTHER_RICHIE
+    contestant: MOT-F1-SEASON_1962-ROUND_04-RACE-TEAM-BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_04-RACE-PLAYER-MCLAREN_BRUCE
+  attributes:
+    jersey_number: '22'
+    statistics:
+      finish_position: 4
+      position_text: '4'
+      grid: 3
+      laps: 51
+      points: 3
+      status: "+3 Laps"
+  references:
+    player: MOT-F1-PLAYER-MCLAREN_BRUCE
+    contestant: MOT-F1-SEASON_1962-ROUND_04-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_04-RACE-PLAYER-SURTEES_JOHN
+  attributes:
+    jersey_number: '18'
+    statistics:
+      finish_position: 5
+      position_text: '5'
+      grid: 5
+      laps: 51
+      points: 2
+      status: "+3 Laps"
+  references:
+    player: MOT-F1-PLAYER-SURTEES_JOHN
+    contestant: MOT-F1-SEASON_1962-ROUND_04-RACE-TEAM-LOLA
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_04-RACE-PLAYER-DE_BEAUFORT_CAREL_GODIN
+  attributes:
+    jersey_number: '38'
+    statistics:
+      finish_position: 6
+      position_text: '6'
+      grid: 17
+      laps: 51
+      points: 1
+      status: "+3 Laps"
+  references:
+    player: MOT-F1-PLAYER-DE_BEAUFORT_CAREL_GODIN
+    contestant: MOT-F1-SEASON_1962-ROUND_04-RACE-TEAM-PORSCHE
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_04-RACE-PLAYER-TRINTIGNANT_MAURICE
+  attributes:
+    jersey_number: '28'
+    statistics:
+      finish_position: 7
+      position_text: '7'
+      grid: 13
+      laps: 50
+      points: 0
+      status: "+4 Laps"
+  references:
+    player: MOT-F1-PLAYER-TRINTIGNANT_MAURICE
+    contestant: MOT-F1-SEASON_1962-ROUND_04-RACE-TEAM-LOTUS_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_04-RACE-PLAYER-TAYLOR_TREVOR
+  attributes:
+    jersey_number: '14'
+    statistics:
+      finish_position: 8
+      position_text: '8'
+      grid: 12
+      laps: 48
+      points: 0
+      status: "+6 Laps"
+  references:
+    player: MOT-F1-PLAYER-TAYLOR_TREVOR
+    contestant: MOT-F1-SEASON_1962-ROUND_04-RACE-TEAM-LOTUS_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_04-RACE-PLAYER-HILL_GRAHAM
+  attributes:
+    jersey_number: '8'
+    statistics:
+      finish_position: 9
+      position_text: '9'
+      grid: 2
+      laps: 44
+      points: 0
+      status: "+10 Laps"
+  references:
+    player: MOT-F1-PLAYER-HILL_GRAHAM
+    contestant: MOT-F1-SEASON_1962-ROUND_04-RACE-TEAM-BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_04-RACE-PLAYER-BONNIER_JO
+  attributes:
+    jersey_number: '32'
+    statistics:
+      finish_position: 10
+      position_text: R
+      grid: 9
+      laps: 43
+      points: 0
+      status: Fuel system
+  references:
+    player: MOT-F1-PLAYER-BONNIER_JO
+    contestant: MOT-F1-SEASON_1962-ROUND_04-RACE-TEAM-PORSCHE
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_04-RACE-PLAYER-CLARK_JIM
+  attributes:
+    jersey_number: '12'
+    statistics:
+      finish_position: 11
+      position_text: R
+      grid: 1
+      laps: 34
+      points: 0
+      status: Suspension
+  references:
+    player: MOT-F1-PLAYER-CLARK_JIM
+    contestant: MOT-F1-SEASON_1962-ROUND_04-RACE-TEAM-LOTUS_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_04-RACE-PLAYER-LEWIS_JACKIE
+  attributes:
+    jersey_number: '42'
+    statistics:
+      finish_position: 12
+      position_text: R
+      grid: 16
+      laps: 28
+      points: 0
+      status: Accident
+  references:
+    player: MOT-F1-PLAYER-LEWIS_JACKIE
+    contestant: MOT-F1-SEASON_1962-ROUND_04-RACE-TEAM-COOPER
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_04-RACE-PLAYER-SALVADORI_ROY
+  attributes:
+    jersey_number: '20'
+    statistics:
+      finish_position: 13
+      position_text: R
+      grid: 14
+      laps: 21
+      points: 0
+      status: Oil pressure
+  references:
+    player: MOT-F1-PLAYER-SALVADORI_ROY
+    contestant: MOT-F1-SEASON_1962-ROUND_04-RACE-TEAM-LOLA
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_04-RACE-PLAYER-GREGORY_MASTEN
+  attributes:
+    jersey_number: '34'
+    statistics:
+      finish_position: 14
+      position_text: R
+      grid: 7
+      laps: 15
+      points: 0
+      status: Overheating
+  references:
+    player: MOT-F1-PLAYER-GREGORY_MASTEN
+    contestant: MOT-F1-SEASON_1962-ROUND_04-RACE-TEAM-LOTUS_BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_04-RACE-PLAYER-BRABHAM_JACK
+  attributes:
+    jersey_number: '26'
+    statistics:
+      finish_position: 15
+      position_text: R
+      grid: 4
+      laps: 11
+      points: 0
+      status: Suspension
+  references:
+    player: MOT-F1-PLAYER-BRABHAM_JACK
+    contestant: MOT-F1-SEASON_1962-ROUND_04-RACE-TEAM-LOTUS_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_04-RACE-PLAYER-SIFFERT_JO
+  attributes:
+    jersey_number: '40'
+    statistics:
+      finish_position: 16
+      position_text: R
+      grid: 15
+      laps: 6
+      points: 0
+      status: Clutch
+  references:
+    player: MOT-F1-PLAYER-SIFFERT_JO
+    contestant: MOT-F1-SEASON_1962-ROUND_04-RACE-TEAM-LOTUS_BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_04-RACE-PLAYER-IRELAND_INNES
+  attributes:
+    jersey_number: '36'
+    statistics:
+      finish_position: 17
+      position_text: R
+      grid: 8
+      laps: 1
+      points: 0
+      status: Puncture
+  references:
+    player: MOT-F1-PLAYER-IRELAND_INNES
+    contestant: MOT-F1-SEASON_1962-ROUND_04-RACE-TEAM-LOTUS_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_04-RACE-PLAYER-ARUNDELL_PETER
+  attributes:
+    jersey_number: '16'
+    statistics:
+      finish_position: 18
+      position_text: W
+      grid: 0
+      laps: 0
+      points: 0
+      status: Withdrew
+  references:
+    player: MOT-F1-PLAYER-ARUNDELL_PETER
+    contestant: MOT-F1-SEASON_1962-ROUND_04-RACE-TEAM-TEAM_LOTUS
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_04-RACE-PLAYER-MARSH_TONY
+  attributes:
+    jersey_number: None
+    statistics:
+      finish_position: 19
+      position_text: W
+      grid: 0
+      laps: 0
+      points: 0
+      status: Withdrew
+  references:
+    player: MOT-F1-PLAYER-MARSH_TONY
+    contestant: MOT-F1-SEASON_1962-ROUND_04-RACE-TEAM-BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_04-RACE-PLAYER-DAVIS_COLIN
+  attributes:
+    jersey_number: None
+    statistics:
+      finish_position: 20
+      position_text: W
+      grid: 0
+      laps: 0
+      points: 0
+      status: Withdrew
+  references:
+    player: MOT-F1-PLAYER-DAVIS_COLIN
+    contestant: MOT-F1-SEASON_1962-ROUND_04-RACE-TEAM-PORSCHE
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_04-RACE-PLAYER-ABATE_CARLO
+  attributes:
+    jersey_number: None
+    statistics:
+      finish_position: 21
+      position_text: W
+      grid: 0
+      laps: 0
+      points: 0
+      status: Withdrew
+  references:
+    player: MOT-F1-PLAYER-ABATE_CARLO
+    contestant: MOT-F1-SEASON_1962-ROUND_04-RACE-TEAM-LOTUS_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_04-RACE-PLAYER-BURGESS_IAN
+  attributes:
+    jersey_number: None
+    statistics:
+      finish_position: 22
+      position_text: W
+      grid: 0
+      laps: 0
+      points: 0
+      status: Withdrew
+  references:
+    player: MOT-F1-PLAYER-BURGESS_IAN
+    contestant: MOT-F1-SEASON_1962-ROUND_04-RACE-TEAM-COOPER_CLIMAX
+- type: Game
+  code: MOT-F1-SEASON_1962-ROUND_05-RACE
+  attributes:
+    name: British Grand Prix
+    begin_date: '1962-07-21'
+    end_date: '1962-07-21'
+    details:
+      provider: jolpica
+      round: 5
+      session: race
+  references:
+    context: MOT-LEAGUE-F1
+    season: MOT-F1-SEASON_1962
+    stadium: STADIUM-GB-ENG-LIVERPOOL-AINTREE
+  source:
+    url: https://en.wikipedia.org/wiki/1962_British_Grand_Prix
+    captured_on: '2026-12-14'
+- type: ContestGame
+  code: MOT-F1-SEASON_1962-ROUND_05-RACE-CHAMPIONSHIP
+  attributes:
+    metadata:
+      round: round_5
+  references:
+    contest: MOT-F1-SEASON_1962-CHAMPIONSHIP
+    game: MOT-F1-SEASON_1962-ROUND_05-RACE
+- type: Contestant
+  code: MOT-F1-SEASON_1962-ROUND_05-RACE-TEAM-BRM
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1962-ROUND_05-RACE
+    campaign: MOT-F1-SEASON_1962-TEAM-BRM
+- type: Contestant
+  code: MOT-F1-SEASON_1962-ROUND_05-RACE-TEAM-COOPER_CLIMAX
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1962-ROUND_05-RACE
+    campaign: MOT-F1-SEASON_1962-TEAM-COOPER_CLIMAX
+- type: Contestant
+  code: MOT-F1-SEASON_1962-ROUND_05-RACE-TEAM-EMERYSON
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1962-ROUND_05-RACE
+    campaign: MOT-F1-SEASON_1962-TEAM-EMERYSON
+- type: Contestant
+  code: MOT-F1-SEASON_1962-ROUND_05-RACE-TEAM-FERRARI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1962-ROUND_05-RACE
+    campaign: MOT-F1-SEASON_1962-TEAM-FERRARI
+- type: Contestant
+  code: MOT-F1-SEASON_1962-ROUND_05-RACE-TEAM-GILBY
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1962-ROUND_05-RACE
+    campaign: MOT-F1-SEASON_1962-TEAM-GILBY
+- type: Contestant
+  code: MOT-F1-SEASON_1962-ROUND_05-RACE-TEAM-LOLA
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1962-ROUND_05-RACE
+    campaign: MOT-F1-SEASON_1962-TEAM-LOLA
+- type: Contestant
+  code: MOT-F1-SEASON_1962-ROUND_05-RACE-TEAM-LOTUS_BRM
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1962-ROUND_05-RACE
+    campaign: MOT-F1-SEASON_1962-TEAM-LOTUS_BRM
+- type: Contestant
+  code: MOT-F1-SEASON_1962-ROUND_05-RACE-TEAM-LOTUS_CLIMAX
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1962-ROUND_05-RACE
+    campaign: MOT-F1-SEASON_1962-TEAM-LOTUS_CLIMAX
+- type: Contestant
+  code: MOT-F1-SEASON_1962-ROUND_05-RACE-TEAM-PORSCHE
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1962-ROUND_05-RACE
+    campaign: MOT-F1-SEASON_1962-TEAM-PORSCHE
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_05-RACE-PLAYER-CLARK_JIM
+  attributes:
+    jersey_number: '20'
+    statistics:
+      finish_position: 1
+      position_text: '1'
+      grid: 1
+      laps: 75
+      points: 9
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-CLARK_JIM
+    contestant: MOT-F1-SEASON_1962-ROUND_05-RACE-TEAM-LOTUS_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_05-RACE-PLAYER-SURTEES_JOHN
+  attributes:
+    jersey_number: '24'
+    statistics:
+      finish_position: 2
+      position_text: '2'
+      grid: 2
+      laps: 75
+      points: 6
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-SURTEES_JOHN
+    contestant: MOT-F1-SEASON_1962-ROUND_05-RACE-TEAM-LOLA
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_05-RACE-PLAYER-MCLAREN_BRUCE
+  attributes:
+    jersey_number: '16'
+    statistics:
+      finish_position: 3
+      position_text: '3'
+      grid: 4
+      laps: 75
+      points: 4
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-MCLAREN_BRUCE
+    contestant: MOT-F1-SEASON_1962-ROUND_05-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_05-RACE-PLAYER-HILL_GRAHAM
+  attributes:
+    jersey_number: '12'
+    statistics:
+      finish_position: 4
+      position_text: '4'
+      grid: 5
+      laps: 75
+      points: 3
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-HILL_GRAHAM
+    contestant: MOT-F1-SEASON_1962-ROUND_05-RACE-TEAM-BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_05-RACE-PLAYER-BRABHAM_JACK
+  attributes:
+    jersey_number: '30'
+    statistics:
+      finish_position: 5
+      position_text: '5'
+      grid: 9
+      laps: 74
+      points: 2
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-BRABHAM_JACK
+    contestant: MOT-F1-SEASON_1962-ROUND_05-RACE-TEAM-LOTUS_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_05-RACE-PLAYER-MAGGS_TONY
+  attributes:
+    jersey_number: '18'
+    statistics:
+      finish_position: 6
+      position_text: '6'
+      grid: 13
+      laps: 74
+      points: 1
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-MAGGS_TONY
+    contestant: MOT-F1-SEASON_1962-ROUND_05-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_05-RACE-PLAYER-GREGORY_MASTEN
+  attributes:
+    jersey_number: '34'
+    statistics:
+      finish_position: 7
+      position_text: '7'
+      grid: 14
+      laps: 74
+      points: 0
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-GREGORY_MASTEN
+    contestant: MOT-F1-SEASON_1962-ROUND_05-RACE-TEAM-LOTUS_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_05-RACE-PLAYER-TAYLOR_TREVOR
+  attributes:
+    jersey_number: '22'
+    statistics:
+      finish_position: 8
+      position_text: '8'
+      grid: 10
+      laps: 74
+      points: 0
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-TAYLOR_TREVOR
+    contestant: MOT-F1-SEASON_1962-ROUND_05-RACE-TEAM-LOTUS_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_05-RACE-PLAYER-GURNEY_DAN
+  attributes:
+    jersey_number: '8'
+    statistics:
+      finish_position: 9
+      position_text: '9'
+      grid: 6
+      laps: 73
+      points: 0
+      status: "+2 Laps"
+  references:
+    player: MOT-F1-PLAYER-GURNEY_DAN
+    contestant: MOT-F1-SEASON_1962-ROUND_05-RACE-TEAM-PORSCHE
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_05-RACE-PLAYER-LEWIS_JACKIE
+  attributes:
+    jersey_number: '42'
+    statistics:
+      finish_position: 10
+      position_text: '10'
+      grid: 15
+      laps: 72
+      points: 0
+      status: "+3 Laps"
+  references:
+    player: MOT-F1-PLAYER-LEWIS_JACKIE
+    contestant: MOT-F1-SEASON_1962-ROUND_05-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_05-RACE-PLAYER-SETTEMBER_TONY
+  attributes:
+    jersey_number: '40'
+    statistics:
+      finish_position: 11
+      position_text: '11'
+      grid: 19
+      laps: 71
+      points: 0
+      status: "+4 Laps"
+  references:
+    player: MOT-F1-PLAYER-SETTEMBER_TONY
+    contestant: MOT-F1-SEASON_1962-ROUND_05-RACE-TEAM-EMERYSON
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_05-RACE-PLAYER-BURGESS_IAN
+  attributes:
+    jersey_number: '36'
+    statistics:
+      finish_position: 12
+      position_text: '12'
+      grid: 16
+      laps: 71
+      points: 0
+      status: "+4 Laps"
+  references:
+    player: MOT-F1-PLAYER-BURGESS_IAN
+    contestant: MOT-F1-SEASON_1962-ROUND_05-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_05-RACE-PLAYER-GINTHER_RICHIE
+  attributes:
+    jersey_number: '14'
+    statistics:
+      finish_position: 13
+      position_text: '13'
+      grid: 8
+      laps: 70
+      points: 0
+      status: "+5 Laps"
+  references:
+    player: MOT-F1-PLAYER-GINTHER_RICHIE
+    contestant: MOT-F1-SEASON_1962-ROUND_05-RACE-TEAM-BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_05-RACE-PLAYER-DE_BEAUFORT_CAREL_GODIN
+  attributes:
+    jersey_number: '54'
+    statistics:
+      finish_position: 14
+      position_text: '14'
+      grid: 17
+      laps: 69
+      points: 0
+      status: "+6 Laps"
+  references:
+    player: MOT-F1-PLAYER-DE_BEAUFORT_CAREL_GODIN
+    contestant: MOT-F1-SEASON_1962-ROUND_05-RACE-TEAM-PORSCHE
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_05-RACE-PLAYER-CHAMBERLAIN_JAY
+  attributes:
+    jersey_number: '46'
+    statistics:
+      finish_position: 15
+      position_text: '15'
+      grid: 20
+      laps: 64
+      points: 0
+      status: "+11 Laps"
+  references:
+    player: MOT-F1-PLAYER-CHAMBERLAIN_JAY
+    contestant: MOT-F1-SEASON_1962-ROUND_05-RACE-TEAM-LOTUS_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_05-RACE-PLAYER-IRELAND_INNES
+  attributes:
+    jersey_number: '32'
+    statistics:
+      finish_position: 16
+      position_text: '16'
+      grid: 3
+      laps: 61
+      points: 0
+      status: "+14 Laps"
+  references:
+    player: MOT-F1-PLAYER-IRELAND_INNES
+    contestant: MOT-F1-SEASON_1962-ROUND_05-RACE-TEAM-LOTUS_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_05-RACE-PLAYER-HILL_PHIL
+  attributes:
+    jersey_number: '2'
+    statistics:
+      finish_position: 17
+      position_text: R
+      grid: 12
+      laps: 47
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-HILL_PHIL
+    contestant: MOT-F1-SEASON_1962-ROUND_05-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_05-RACE-PLAYER-SALVADORI_ROY
+  attributes:
+    jersey_number: '26'
+    statistics:
+      finish_position: 18
+      position_text: R
+      grid: 11
+      laps: 35
+      points: 0
+      status: Battery
+  references:
+    player: MOT-F1-PLAYER-SALVADORI_ROY
+    contestant: MOT-F1-SEASON_1962-ROUND_05-RACE-TEAM-LOLA
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_05-RACE-PLAYER-BONNIER_JO
+  attributes:
+    jersey_number: '10'
+    statistics:
+      finish_position: 19
+      position_text: R
+      grid: 7
+      laps: 27
+      points: 0
+      status: Differential
+  references:
+    player: MOT-F1-PLAYER-BONNIER_JO
+    contestant: MOT-F1-SEASON_1962-ROUND_05-RACE-TEAM-PORSCHE
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_05-RACE-PLAYER-SEIDEL_WOLFGANG
+  attributes:
+    jersey_number: '44'
+    statistics:
+      finish_position: 20
+      position_text: R
+      grid: 21
+      laps: 11
+      points: 0
+      status: Brakes
+  references:
+    player: MOT-F1-PLAYER-SEIDEL_WOLFGANG
+    contestant: MOT-F1-SEASON_1962-ROUND_05-RACE-TEAM-LOTUS_BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_05-RACE-PLAYER-SHELLY_TONY
+  attributes:
+    jersey_number: '48'
+    statistics:
+      finish_position: 21
+      position_text: R
+      grid: 18
+      laps: 6
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-SHELLY_TONY
+    contestant: MOT-F1-SEASON_1962-ROUND_05-RACE-TEAM-LOTUS_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_05-RACE-PLAYER-GREENE_KEITH-CAR_48
+  attributes:
+    jersey_number: '48'
+    statistics:
+      finish_position: 22
+      position_text: W
+      grid: 0
+      laps: 0
+      points: 0
+      status: Withdrew
+  references:
+    player: MOT-F1-PLAYER-GREENE_KEITH
+    contestant: MOT-F1-SEASON_1962-ROUND_05-RACE-TEAM-LOTUS_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_05-RACE-PLAYER-TRINTIGNANT_MAURICE
+  attributes:
+    jersey_number: '28'
+    statistics:
+      finish_position: 23
+      position_text: W
+      grid: 0
+      laps: 0
+      points: 0
+      status: Withdrew
+  references:
+    player: MOT-F1-PLAYER-TRINTIGNANT_MAURICE
+    contestant: MOT-F1-SEASON_1962-ROUND_05-RACE-TEAM-LOTUS_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_05-RACE-PLAYER-CAMPBELL_JONES_JOHN
+  attributes:
+    jersey_number: '38'
+    statistics:
+      finish_position: 24
+      position_text: W
+      grid: 0
+      laps: 0
+      points: 0
+      status: Withdrew
+  references:
+    player: MOT-F1-PLAYER-CAMPBELL_JONES_JOHN
+    contestant: MOT-F1-SEASON_1962-ROUND_05-RACE-TEAM-EMERYSON
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_05-RACE-PLAYER-GREENE_KEITH-CAR_50
+  attributes:
+    jersey_number: '50'
+    statistics:
+      finish_position: 25
+      position_text: W
+      grid: 0
+      laps: 0
+      points: 0
+      status: Withdrew
+  references:
+    player: MOT-F1-PLAYER-GREENE_KEITH
+    contestant: MOT-F1-SEASON_1962-ROUND_05-RACE-TEAM-GILBY
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_05-RACE-PLAYER-SIFFERT_JO
+  attributes:
+    jersey_number: '52'
+    statistics:
+      finish_position: 26
+      position_text: W
+      grid: 0
+      laps: 0
+      points: 0
+      status: Withdrew
+  references:
+    player: MOT-F1-PLAYER-SIFFERT_JO
+    contestant: MOT-F1-SEASON_1962-ROUND_05-RACE-TEAM-LOTUS_BRM
+- type: Game
+  code: MOT-F1-SEASON_1962-ROUND_06-RACE
+  attributes:
+    name: German Grand Prix
+    begin_date: '1962-08-05'
+    end_date: '1962-08-05'
+    details:
+      provider: jolpica
+      round: 6
+      session: race
+  references:
+    context: MOT-LEAGUE-F1
+    season: MOT-F1-SEASON_1962
+    stadium: STADIUM-DE-RP-NURBURG-NURBURGRING
+  source:
+    url: https://en.wikipedia.org/wiki/1962_German_Grand_Prix
+    captured_on: '2026-12-14'
+- type: ContestGame
+  code: MOT-F1-SEASON_1962-ROUND_06-RACE-CHAMPIONSHIP
+  attributes:
+    metadata:
+      round: round_6
+  references:
+    contest: MOT-F1-SEASON_1962-CHAMPIONSHIP
+    game: MOT-F1-SEASON_1962-ROUND_06-RACE
+- type: Contestant
+  code: MOT-F1-SEASON_1962-ROUND_06-RACE-TEAM-BRABHAM
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1962-ROUND_06-RACE
+    campaign: MOT-F1-SEASON_1962-TEAM-BRABHAM
+- type: Contestant
+  code: MOT-F1-SEASON_1962-ROUND_06-RACE-TEAM-BRM
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1962-ROUND_06-RACE
+    campaign: MOT-F1-SEASON_1962-TEAM-BRM
+- type: Contestant
+  code: MOT-F1-SEASON_1962-ROUND_06-RACE-TEAM-COOPER_CLIMAX
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1962-ROUND_06-RACE
+    campaign: MOT-F1-SEASON_1962-TEAM-COOPER_CLIMAX
+- type: Contestant
+  code: MOT-F1-SEASON_1962-ROUND_06-RACE-TEAM-ENB
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1962-ROUND_06-RACE
+    campaign: MOT-F1-SEASON_1962-TEAM-ENB
+- type: Contestant
+  code: MOT-F1-SEASON_1962-ROUND_06-RACE-TEAM-FERRARI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1962-ROUND_06-RACE
+    campaign: MOT-F1-SEASON_1962-TEAM-FERRARI
+- type: Contestant
+  code: MOT-F1-SEASON_1962-ROUND_06-RACE-TEAM-GILBY
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1962-ROUND_06-RACE
+    campaign: MOT-F1-SEASON_1962-TEAM-GILBY
+- type: Contestant
+  code: MOT-F1-SEASON_1962-ROUND_06-RACE-TEAM-LOLA
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1962-ROUND_06-RACE
+    campaign: MOT-F1-SEASON_1962-TEAM-LOLA
+- type: Contestant
+  code: MOT-F1-SEASON_1962-ROUND_06-RACE-TEAM-LOTUS_BRM
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1962-ROUND_06-RACE
+    campaign: MOT-F1-SEASON_1962-TEAM-LOTUS_BRM
+- type: Contestant
+  code: MOT-F1-SEASON_1962-ROUND_06-RACE-TEAM-LOTUS_CLIMAX
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1962-ROUND_06-RACE
+    campaign: MOT-F1-SEASON_1962-TEAM-LOTUS_CLIMAX
+- type: Contestant
+  code: MOT-F1-SEASON_1962-ROUND_06-RACE-TEAM-PORSCHE
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1962-ROUND_06-RACE
+    campaign: MOT-F1-SEASON_1962-TEAM-PORSCHE
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_06-RACE-PLAYER-HILL_GRAHAM
+  attributes:
+    jersey_number: '11'
+    statistics:
+      finish_position: 1
+      position_text: '1'
+      grid: 2
+      laps: 15
+      points: 9
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-HILL_GRAHAM
+    contestant: MOT-F1-SEASON_1962-ROUND_06-RACE-TEAM-BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_06-RACE-PLAYER-SURTEES_JOHN
+  attributes:
+    jersey_number: '14'
+    statistics:
+      finish_position: 2
+      position_text: '2'
+      grid: 4
+      laps: 15
+      points: 6
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-SURTEES_JOHN
+    contestant: MOT-F1-SEASON_1962-ROUND_06-RACE-TEAM-LOLA
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_06-RACE-PLAYER-GURNEY_DAN
+  attributes:
+    jersey_number: '7'
+    statistics:
+      finish_position: 3
+      position_text: '3'
+      grid: 1
+      laps: 15
+      points: 4
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-GURNEY_DAN
+    contestant: MOT-F1-SEASON_1962-ROUND_06-RACE-TEAM-PORSCHE
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_06-RACE-PLAYER-CLARK_JIM
+  attributes:
+    jersey_number: '5'
+    statistics:
+      finish_position: 4
+      position_text: '4'
+      grid: 3
+      laps: 15
+      points: 3
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-CLARK_JIM
+    contestant: MOT-F1-SEASON_1962-ROUND_06-RACE-TEAM-LOTUS_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_06-RACE-PLAYER-MCLAREN_BRUCE
+  attributes:
+    jersey_number: '9'
+    statistics:
+      finish_position: 5
+      position_text: '5'
+      grid: 5
+      laps: 15
+      points: 2
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-MCLAREN_BRUCE
+    contestant: MOT-F1-SEASON_1962-ROUND_06-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_06-RACE-PLAYER-RODRIGUEZ_RICARDO
+  attributes:
+    jersey_number: '3'
+    statistics:
+      finish_position: 6
+      position_text: '6'
+      grid: 10
+      laps: 15
+      points: 1
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-RODRIGUEZ_RICARDO
+    contestant: MOT-F1-SEASON_1962-ROUND_06-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_06-RACE-PLAYER-BONNIER_JO
+  attributes:
+    jersey_number: '8'
+    statistics:
+      finish_position: 7
+      position_text: '7'
+      grid: 6
+      laps: 15
+      points: 0
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-BONNIER_JO
+    contestant: MOT-F1-SEASON_1962-ROUND_06-RACE-TEAM-PORSCHE
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_06-RACE-PLAYER-GINTHER_RICHIE
+  attributes:
+    jersey_number: '12'
+    statistics:
+      finish_position: 8
+      position_text: '8'
+      grid: 7
+      laps: 15
+      points: 0
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-GINTHER_RICHIE
+    contestant: MOT-F1-SEASON_1962-ROUND_06-RACE-TEAM-BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_06-RACE-PLAYER-MAGGS_TONY
+  attributes:
+    jersey_number: '10'
+    statistics:
+      finish_position: 9
+      position_text: '9'
+      grid: 23
+      laps: 15
+      points: 0
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-MAGGS_TONY
+    contestant: MOT-F1-SEASON_1962-ROUND_06-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_06-RACE-PLAYER-BAGHETTI_GIANCARLO
+  attributes:
+    jersey_number: '2'
+    statistics:
+      finish_position: 10
+      position_text: '10'
+      grid: 13
+      laps: 15
+      points: 0
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-BAGHETTI_GIANCARLO
+    contestant: MOT-F1-SEASON_1962-ROUND_06-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_06-RACE-PLAYER-BURGESS_IAN
+  attributes:
+    jersey_number: '25'
+    statistics:
+      finish_position: 11
+      position_text: '11'
+      grid: 16
+      laps: 15
+      points: 0
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-BURGESS_IAN
+    contestant: MOT-F1-SEASON_1962-ROUND_06-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_06-RACE-PLAYER-SIFFERT_JO
+  attributes:
+    jersey_number: '19'
+    statistics:
+      finish_position: 12
+      position_text: '12'
+      grid: 17
+      laps: 15
+      points: 0
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-SIFFERT_JO
+    contestant: MOT-F1-SEASON_1962-ROUND_06-RACE-TEAM-LOTUS_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_06-RACE-PLAYER-DE_BEAUFORT_CAREL_GODIN
+  attributes:
+    jersey_number: '18'
+    statistics:
+      finish_position: 13
+      position_text: '13'
+      grid: 8
+      laps: 15
+      points: 0
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-DE_BEAUFORT_CAREL_GODIN
+    contestant: MOT-F1-SEASON_1962-ROUND_06-RACE-TEAM-PORSCHE
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_06-RACE-PLAYER-WALTER_HEINI
+  attributes:
+    jersey_number: '32'
+    statistics:
+      finish_position: 14
+      position_text: '14'
+      grid: 14
+      laps: 14
+      points: 0
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-WALTER_HEINI
+    contestant: MOT-F1-SEASON_1962-ROUND_06-RACE-TEAM-PORSCHE
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_06-RACE-PLAYER-VACCARELLA_NINO
+  attributes:
+    jersey_number: '26'
+    statistics:
+      finish_position: 15
+      position_text: '15'
+      grid: 15
+      laps: 14
+      points: 0
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-VACCARELLA_NINO
+    contestant: MOT-F1-SEASON_1962-ROUND_06-RACE-TEAM-PORSCHE
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_06-RACE-PLAYER-BIANCHI_LUCIEN
+  attributes:
+    jersey_number: '21'
+    statistics:
+      finish_position: 16
+      position_text: '16'
+      grid: 25
+      laps: 14
+      points: 0
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-BIANCHI_LUCIEN
+    contestant: MOT-F1-SEASON_1962-ROUND_06-RACE-TEAM-ENB
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_06-RACE-PLAYER-LEWIS_JACKIE
+  attributes:
+    jersey_number: '20'
+    statistics:
+      finish_position: 17
+      position_text: R
+      grid: 21
+      laps: 10
+      points: 0
+      status: Suspension
+  references:
+    player: MOT-F1-PLAYER-LEWIS_JACKIE
+    contestant: MOT-F1-SEASON_1962-ROUND_06-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_06-RACE-PLAYER-HILL_PHIL
+  attributes:
+    jersey_number: '1'
+    statistics:
+      finish_position: 18
+      position_text: R
+      grid: 12
+      laps: 9
+      points: 0
+      status: Suspension
+  references:
+    player: MOT-F1-PLAYER-HILL_PHIL
+    contestant: MOT-F1-SEASON_1962-ROUND_06-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_06-RACE-PLAYER-BRABHAM_JACK
+  attributes:
+    jersey_number: '16'
+    statistics:
+      finish_position: 19
+      position_text: R
+      grid: 24
+      laps: 9
+      points: 0
+      status: Throttle
+  references:
+    player: MOT-F1-PLAYER-BRABHAM_JACK
+    contestant: MOT-F1-SEASON_1962-ROUND_06-RACE-TEAM-BRABHAM
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_06-RACE-PLAYER-GREENE_KEITH
+  attributes:
+    jersey_number: '27'
+    statistics:
+      finish_position: 20
+      position_text: R
+      grid: 19
+      laps: 7
+      points: 0
+      status: Suspension
+  references:
+    player: MOT-F1-PLAYER-GREENE_KEITH
+    contestant: MOT-F1-SEASON_1962-ROUND_06-RACE-TEAM-GILBY
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_06-RACE-PLAYER-SALVADORI_ROY
+  attributes:
+    jersey_number: '15'
+    statistics:
+      finish_position: 21
+      position_text: R
+      grid: 9
+      laps: 4
+      points: 0
+      status: Gearbox
+  references:
+    player: MOT-F1-PLAYER-SALVADORI_ROY
+    contestant: MOT-F1-SEASON_1962-ROUND_06-RACE-TEAM-LOLA
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_06-RACE-PLAYER-TRINTIGNANT_MAURICE
+  attributes:
+    jersey_number: '17'
+    statistics:
+      finish_position: 22
+      position_text: R
+      grid: 11
+      laps: 4
+      points: 0
+      status: Gearbox
+  references:
+    player: MOT-F1-PLAYER-TRINTIGNANT_MAURICE
+    contestant: MOT-F1-SEASON_1962-ROUND_06-RACE-TEAM-LOTUS_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_06-RACE-PLAYER-BANDINI_LORENZO
+  attributes:
+    jersey_number: '4'
+    statistics:
+      finish_position: 23
+      position_text: R
+      grid: 18
+      laps: 4
+      points: 0
+      status: Accident
+  references:
+    player: MOT-F1-PLAYER-BANDINI_LORENZO
+    contestant: MOT-F1-SEASON_1962-ROUND_06-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_06-RACE-PLAYER-SCHILLER_HEINZ
+  attributes:
+    jersey_number: '28'
+    statistics:
+      finish_position: 24
+      position_text: R
+      grid: 20
+      laps: 4
+      points: 0
+      status: Oil pressure
+  references:
+    player: MOT-F1-PLAYER-SCHILLER_HEINZ
+    contestant: MOT-F1-SEASON_1962-ROUND_06-RACE-TEAM-LOTUS_BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_06-RACE-PLAYER-COLLOMB_BERNARD
+  attributes:
+    jersey_number: '31'
+    statistics:
+      finish_position: 25
+      position_text: R
+      grid: 22
+      laps: 2
+      points: 0
+      status: Gearbox
+  references:
+    player: MOT-F1-PLAYER-COLLOMB_BERNARD
+    contestant: MOT-F1-SEASON_1962-ROUND_06-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_06-RACE-PLAYER-TAYLOR_TREVOR
+  attributes:
+    jersey_number: '6'
+    statistics:
+      finish_position: 26
+      position_text: R
+      grid: 26
+      laps: 0
+      points: 0
+      status: Accident
+  references:
+    player: MOT-F1-PLAYER-TAYLOR_TREVOR
+    contestant: MOT-F1-SEASON_1962-ROUND_06-RACE-TEAM-LOTUS_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_06-RACE-PLAYER-MARSH_TONY
+  attributes:
+    jersey_number: '33'
+    statistics:
+      finish_position: 31
+      position_text: W
+      grid: 0
+      laps: 0
+      points: 0
+      status: Withdrew
+  references:
+    player: MOT-F1-PLAYER-MARSH_TONY
+    contestant: MOT-F1-SEASON_1962-ROUND_06-RACE-TEAM-BRM
+- type: Game
+  code: MOT-F1-SEASON_1962-ROUND_07-RACE
+  attributes:
+    name: Italian Grand Prix
+    begin_date: '1962-09-16'
+    end_date: '1962-09-16'
+    details:
+      provider: jolpica
+      round: 7
+      session: race
+  references:
+    context: MOT-LEAGUE-F1
+    season: MOT-F1-SEASON_1962
+    stadium: STADIUM-IT-25-MONZA-AUTODROMO_NAZIONALE_DI_MONZA
+  source:
+    url: https://en.wikipedia.org/wiki/1962_Italian_Grand_Prix
+    captured_on: '2026-12-14'
+- type: ContestGame
+  code: MOT-F1-SEASON_1962-ROUND_07-RACE-CHAMPIONSHIP
+  attributes:
+    metadata:
+      round: round_7
+  references:
+    contest: MOT-F1-SEASON_1962-CHAMPIONSHIP
+    game: MOT-F1-SEASON_1962-ROUND_07-RACE
+- type: Contestant
+  code: MOT-F1-SEASON_1962-ROUND_07-RACE-TEAM-BRM
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1962-ROUND_07-RACE
+    campaign: MOT-F1-SEASON_1962-TEAM-BRM
+- type: Contestant
+  code: MOT-F1-SEASON_1962-ROUND_07-RACE-TEAM-COOPER_CLIMAX
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1962-ROUND_07-RACE
+    campaign: MOT-F1-SEASON_1962-TEAM-COOPER_CLIMAX
+- type: Contestant
+  code: MOT-F1-SEASON_1962-ROUND_07-RACE-TEAM-EMERYSON
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1962-ROUND_07-RACE
+    campaign: MOT-F1-SEASON_1962-TEAM-EMERYSON
+- type: Contestant
+  code: MOT-F1-SEASON_1962-ROUND_07-RACE-TEAM-FERRARI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1962-ROUND_07-RACE
+    campaign: MOT-F1-SEASON_1962-TEAM-FERRARI
+- type: Contestant
+  code: MOT-F1-SEASON_1962-ROUND_07-RACE-TEAM-LOLA
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1962-ROUND_07-RACE
+    campaign: MOT-F1-SEASON_1962-TEAM-LOLA
+- type: Contestant
+  code: MOT-F1-SEASON_1962-ROUND_07-RACE-TEAM-LOTUS_BORGWARD
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1962-ROUND_07-RACE
+    campaign: MOT-F1-SEASON_1962-TEAM-LOTUS_BORGWARD
+- type: Contestant
+  code: MOT-F1-SEASON_1962-ROUND_07-RACE-TEAM-LOTUS_BRM
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1962-ROUND_07-RACE
+    campaign: MOT-F1-SEASON_1962-TEAM-LOTUS_BRM
+- type: Contestant
+  code: MOT-F1-SEASON_1962-ROUND_07-RACE-TEAM-LOTUS_CLIMAX
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1962-ROUND_07-RACE
+    campaign: MOT-F1-SEASON_1962-TEAM-LOTUS_CLIMAX
+- type: Contestant
+  code: MOT-F1-SEASON_1962-ROUND_07-RACE-TEAM-PORSCHE
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1962-ROUND_07-RACE
+    campaign: MOT-F1-SEASON_1962-TEAM-PORSCHE
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_07-RACE-PLAYER-HILL_GRAHAM
+  attributes:
+    jersey_number: '14'
+    statistics:
+      finish_position: 1
+      position_text: '1'
+      grid: 2
+      laps: 86
+      points: 9
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-HILL_GRAHAM
+    contestant: MOT-F1-SEASON_1962-ROUND_07-RACE-TEAM-BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_07-RACE-PLAYER-GINTHER_RICHIE
+  attributes:
+    jersey_number: '12'
+    statistics:
+      finish_position: 2
+      position_text: '2'
+      grid: 3
+      laps: 86
+      points: 6
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-GINTHER_RICHIE
+    contestant: MOT-F1-SEASON_1962-ROUND_07-RACE-TEAM-BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_07-RACE-PLAYER-MCLAREN_BRUCE
+  attributes:
+    jersey_number: '28'
+    statistics:
+      finish_position: 3
+      position_text: '3'
+      grid: 4
+      laps: 86
+      points: 4
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-MCLAREN_BRUCE
+    contestant: MOT-F1-SEASON_1962-ROUND_07-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_07-RACE-PLAYER-MAIRESSE_WILLY
+  attributes:
+    jersey_number: '8'
+    statistics:
+      finish_position: 4
+      position_text: '4'
+      grid: 10
+      laps: 86
+      points: 3
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-MAIRESSE_WILLY
+    contestant: MOT-F1-SEASON_1962-ROUND_07-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_07-RACE-PLAYER-BAGHETTI_GIANCARLO
+  attributes:
+    jersey_number: '2'
+    statistics:
+      finish_position: 5
+      position_text: '5'
+      grid: 18
+      laps: 86
+      points: 2
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-BAGHETTI_GIANCARLO
+    contestant: MOT-F1-SEASON_1962-ROUND_07-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_07-RACE-PLAYER-BONNIER_JO
+  attributes:
+    jersey_number: '18'
+    statistics:
+      finish_position: 6
+      position_text: '6'
+      grid: 9
+      laps: 85
+      points: 1
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-BONNIER_JO
+    contestant: MOT-F1-SEASON_1962-ROUND_07-RACE-TEAM-PORSCHE
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_07-RACE-PLAYER-MAGGS_TONY
+  attributes:
+    jersey_number: '30'
+    statistics:
+      finish_position: 7
+      position_text: '7'
+      grid: 12
+      laps: 85
+      points: 0
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-MAGGS_TONY
+    contestant: MOT-F1-SEASON_1962-ROUND_07-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_07-RACE-PLAYER-BANDINI_LORENZO
+  attributes:
+    jersey_number: '6'
+    statistics:
+      finish_position: 8
+      position_text: '8'
+      grid: 17
+      laps: 84
+      points: 0
+      status: "+2 Laps"
+  references:
+    player: MOT-F1-PLAYER-BANDINI_LORENZO
+    contestant: MOT-F1-SEASON_1962-ROUND_07-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_07-RACE-PLAYER-VACCARELLA_NINO
+  attributes:
+    jersey_number: '24'
+    statistics:
+      finish_position: 9
+      position_text: '9'
+      grid: 14
+      laps: 84
+      points: 0
+      status: "+2 Laps"
+  references:
+    player: MOT-F1-PLAYER-VACCARELLA_NINO
+    contestant: MOT-F1-SEASON_1962-ROUND_07-RACE-TEAM-LOTUS_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_07-RACE-PLAYER-DE_BEAUFORT_CAREL_GODIN
+  attributes:
+    jersey_number: '32'
+    statistics:
+      finish_position: 10
+      position_text: '10'
+      grid: 20
+      laps: 81
+      points: 0
+      status: "+5 Laps"
+  references:
+    player: MOT-F1-PLAYER-DE_BEAUFORT_CAREL_GODIN
+    contestant: MOT-F1-SEASON_1962-ROUND_07-RACE-TEAM-PORSCHE
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_07-RACE-PLAYER-HILL_PHIL
+  attributes:
+    jersey_number: '10'
+    statistics:
+      finish_position: 11
+      position_text: '11'
+      grid: 15
+      laps: 81
+      points: 0
+      status: "+5 Laps"
+  references:
+    player: MOT-F1-PLAYER-HILL_PHIL
+    contestant: MOT-F1-SEASON_1962-ROUND_07-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_07-RACE-PLAYER-GREGORY_MASTEN
+  attributes:
+    jersey_number: '38'
+    statistics:
+      finish_position: 12
+      position_text: '12'
+      grid: 6
+      laps: 77
+      points: 0
+      status: "+9 Laps"
+  references:
+    player: MOT-F1-PLAYER-GREGORY_MASTEN
+    contestant: MOT-F1-SEASON_1962-ROUND_07-RACE-TEAM-LOTUS_BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_07-RACE-PLAYER-GURNEY_DAN
+  attributes:
+    jersey_number: '16'
+    statistics:
+      finish_position: 13
+      position_text: '13'
+      grid: 7
+      laps: 66
+      points: 0
+      status: Differential
+  references:
+    player: MOT-F1-PLAYER-GURNEY_DAN
+    contestant: MOT-F1-SEASON_1962-ROUND_07-RACE-TEAM-PORSCHE
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_07-RACE-PLAYER-RODRIGUEZ_RICARDO
+  attributes:
+    jersey_number: '4'
+    statistics:
+      finish_position: 14
+      position_text: '14'
+      grid: 11
+      laps: 63
+      points: 0
+      status: Ignition
+  references:
+    player: MOT-F1-PLAYER-RODRIGUEZ_RICARDO
+    contestant: MOT-F1-SEASON_1962-ROUND_07-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_07-RACE-PLAYER-IRELAND_INNES
+  attributes:
+    jersey_number: '40'
+    statistics:
+      finish_position: 15
+      position_text: R
+      grid: 5
+      laps: 45
+      points: 0
+      status: Suspension
+  references:
+    player: MOT-F1-PLAYER-IRELAND_INNES
+    contestant: MOT-F1-SEASON_1962-ROUND_07-RACE-TEAM-LOTUS_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_07-RACE-PLAYER-SURTEES_JOHN
+  attributes:
+    jersey_number: '46'
+    statistics:
+      finish_position: 16
+      position_text: R
+      grid: 8
+      laps: 42
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-SURTEES_JOHN
+    contestant: MOT-F1-SEASON_1962-ROUND_07-RACE-TEAM-LOLA
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_07-RACE-PLAYER-SALVADORI_ROY
+  attributes:
+    jersey_number: '44'
+    statistics:
+      finish_position: 17
+      position_text: R
+      grid: 13
+      laps: 41
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-SALVADORI_ROY
+    contestant: MOT-F1-SEASON_1962-ROUND_07-RACE-TEAM-LOLA
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_07-RACE-PLAYER-TAYLOR_TREVOR
+  attributes:
+    jersey_number: '22'
+    statistics:
+      finish_position: 18
+      position_text: R
+      grid: 16
+      laps: 25
+      points: 0
+      status: Gearbox
+  references:
+    player: MOT-F1-PLAYER-TAYLOR_TREVOR
+    contestant: MOT-F1-SEASON_1962-ROUND_07-RACE-TEAM-LOTUS_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_07-RACE-PLAYER-SETTEMBER_TONY
+  attributes:
+    jersey_number: '48'
+    statistics:
+      finish_position: 19
+      position_text: R
+      grid: 21
+      laps: 18
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-SETTEMBER_TONY
+    contestant: MOT-F1-SEASON_1962-ROUND_07-RACE-TEAM-EMERYSON
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_07-RACE-PLAYER-TRINTIGNANT_MAURICE
+  attributes:
+    jersey_number: '36'
+    statistics:
+      finish_position: 20
+      position_text: R
+      grid: 19
+      laps: 17
+      points: 0
+      status: Electrical
+  references:
+    player: MOT-F1-PLAYER-TRINTIGNANT_MAURICE
+    contestant: MOT-F1-SEASON_1962-ROUND_07-RACE-TEAM-LOTUS_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_07-RACE-PLAYER-CLARK_JIM
+  attributes:
+    jersey_number: '20'
+    statistics:
+      finish_position: 21
+      position_text: R
+      grid: 1
+      laps: 12
+      points: 0
+      status: Gearbox
+  references:
+    player: MOT-F1-PLAYER-CLARK_JIM
+    contestant: MOT-F1-SEASON_1962-ROUND_07-RACE-TEAM-LOTUS_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_07-RACE-PLAYER-KUHNKE_KURT
+  attributes:
+    jersey_number: '58'
+    statistics:
+      finish_position: 31
+      position_text: W
+      grid: 0
+      laps: 0
+      points: 0
+      status: Withdrew
+  references:
+    player: MOT-F1-PLAYER-KUHNKE_KURT
+    contestant: MOT-F1-SEASON_1962-ROUND_07-RACE-TEAM-LOTUS_BORGWARD
+- type: Game
+  code: MOT-F1-SEASON_1962-ROUND_08-RACE
+  attributes:
+    name: United States Grand Prix
+    begin_date: '1962-10-07'
+    end_date: '1962-10-07'
+    details:
+      provider: jolpica
+      round: 8
+      session: race
+  references:
+    context: MOT-LEAGUE-F1
+    season: MOT-F1-SEASON_1962
+    stadium: STADIUM-US-NY-DIX-WATKINS_GLEN
+  source:
+    url: https://en.wikipedia.org/wiki/1962_United_States_Grand_Prix
+    captured_on: '2026-12-14'
+- type: ContestGame
+  code: MOT-F1-SEASON_1962-ROUND_08-RACE-CHAMPIONSHIP
+  attributes:
+    metadata:
+      round: round_8
+  references:
+    contest: MOT-F1-SEASON_1962-CHAMPIONSHIP
+    game: MOT-F1-SEASON_1962-ROUND_08-RACE
+- type: Contestant
+  code: MOT-F1-SEASON_1962-ROUND_08-RACE-TEAM-BRABHAM
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1962-ROUND_08-RACE
+    campaign: MOT-F1-SEASON_1962-TEAM-BRABHAM
+- type: Contestant
+  code: MOT-F1-SEASON_1962-ROUND_08-RACE-TEAM-BRM
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1962-ROUND_08-RACE
+    campaign: MOT-F1-SEASON_1962-TEAM-BRM
+- type: Contestant
+  code: MOT-F1-SEASON_1962-ROUND_08-RACE-TEAM-COOPER_CLIMAX
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1962-ROUND_08-RACE
+    campaign: MOT-F1-SEASON_1962-TEAM-COOPER_CLIMAX
+- type: Contestant
+  code: MOT-F1-SEASON_1962-ROUND_08-RACE-TEAM-LOLA
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1962-ROUND_08-RACE
+    campaign: MOT-F1-SEASON_1962-TEAM-LOLA
+- type: Contestant
+  code: MOT-F1-SEASON_1962-ROUND_08-RACE-TEAM-LOTUS_BRM
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1962-ROUND_08-RACE
+    campaign: MOT-F1-SEASON_1962-TEAM-LOTUS_BRM
+- type: Contestant
+  code: MOT-F1-SEASON_1962-ROUND_08-RACE-TEAM-LOTUS_CLIMAX
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1962-ROUND_08-RACE
+    campaign: MOT-F1-SEASON_1962-TEAM-LOTUS_CLIMAX
+- type: Contestant
+  code: MOT-F1-SEASON_1962-ROUND_08-RACE-TEAM-PORSCHE
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1962-ROUND_08-RACE
+    campaign: MOT-F1-SEASON_1962-TEAM-PORSCHE
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_08-RACE-PLAYER-CLARK_JIM
+  attributes:
+    jersey_number: '8'
+    statistics:
+      finish_position: 1
+      position_text: '1'
+      grid: 1
+      laps: 100
+      points: 9
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-CLARK_JIM
+    contestant: MOT-F1-SEASON_1962-ROUND_08-RACE-TEAM-LOTUS_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_08-RACE-PLAYER-HILL_GRAHAM
+  attributes:
+    jersey_number: '4'
+    statistics:
+      finish_position: 2
+      position_text: '2'
+      grid: 3
+      laps: 100
+      points: 6
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-HILL_GRAHAM
+    contestant: MOT-F1-SEASON_1962-ROUND_08-RACE-TEAM-BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_08-RACE-PLAYER-MCLAREN_BRUCE
+  attributes:
+    jersey_number: '21'
+    statistics:
+      finish_position: 3
+      position_text: '3'
+      grid: 6
+      laps: 99
+      points: 4
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-MCLAREN_BRUCE
+    contestant: MOT-F1-SEASON_1962-ROUND_08-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_08-RACE-PLAYER-BRABHAM_JACK
+  attributes:
+    jersey_number: '17'
+    statistics:
+      finish_position: 4
+      position_text: '4'
+      grid: 5
+      laps: 99
+      points: 3
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-BRABHAM_JACK
+    contestant: MOT-F1-SEASON_1962-ROUND_08-RACE-TEAM-BRABHAM
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_08-RACE-PLAYER-GURNEY_DAN
+  attributes:
+    jersey_number: '10'
+    statistics:
+      finish_position: 5
+      position_text: '5'
+      grid: 4
+      laps: 99
+      points: 2
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-GURNEY_DAN
+    contestant: MOT-F1-SEASON_1962-ROUND_08-RACE-TEAM-PORSCHE
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_08-RACE-PLAYER-GREGORY_MASTEN
+  attributes:
+    jersey_number: '16'
+    statistics:
+      finish_position: 6
+      position_text: '6'
+      grid: 7
+      laps: 99
+      points: 1
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-GREGORY_MASTEN
+    contestant: MOT-F1-SEASON_1962-ROUND_08-RACE-TEAM-LOTUS_BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_08-RACE-PLAYER-MAGGS_TONY
+  attributes:
+    jersey_number: '22'
+    statistics:
+      finish_position: 7
+      position_text: '7'
+      grid: 10
+      laps: 97
+      points: 0
+      status: "+3 Laps"
+  references:
+    player: MOT-F1-PLAYER-MAGGS_TONY
+    contestant: MOT-F1-SEASON_1962-ROUND_08-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_08-RACE-PLAYER-IRELAND_INNES
+  attributes:
+    jersey_number: '15'
+    statistics:
+      finish_position: 8
+      position_text: '8'
+      grid: 16
+      laps: 96
+      points: 0
+      status: "+4 Laps"
+  references:
+    player: MOT-F1-PLAYER-IRELAND_INNES
+    contestant: MOT-F1-SEASON_1962-ROUND_08-RACE-TEAM-LOTUS_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_08-RACE-PLAYER-PENSKE_ROGER
+  attributes:
+    jersey_number: '14'
+    statistics:
+      finish_position: 9
+      position_text: '9'
+      grid: 13
+      laps: 96
+      points: 0
+      status: "+4 Laps"
+  references:
+    player: MOT-F1-PLAYER-PENSKE_ROGER
+    contestant: MOT-F1-SEASON_1962-ROUND_08-RACE-TEAM-LOTUS_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_08-RACE-PLAYER-SCHROEDER_ROB
+  attributes:
+    jersey_number: '26'
+    statistics:
+      finish_position: 10
+      position_text: '10'
+      grid: 17
+      laps: 93
+      points: 0
+      status: "+7 Laps"
+  references:
+    player: MOT-F1-PLAYER-SCHROEDER_ROB
+    contestant: MOT-F1-SEASON_1962-ROUND_08-RACE-TEAM-LOTUS_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_08-RACE-PLAYER-SHARP_HAP
+  attributes:
+    jersey_number: '24'
+    statistics:
+      finish_position: 11
+      position_text: '11'
+      grid: 15
+      laps: 91
+      points: 0
+      status: "+9 Laps"
+  references:
+    player: MOT-F1-PLAYER-SHARP_HAP
+    contestant: MOT-F1-SEASON_1962-ROUND_08-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_08-RACE-PLAYER-TAYLOR_TREVOR
+  attributes:
+    jersey_number: '9'
+    statistics:
+      finish_position: 12
+      position_text: '12'
+      grid: 8
+      laps: 85
+      points: 0
+      status: "+15 Laps"
+  references:
+    player: MOT-F1-PLAYER-TAYLOR_TREVOR
+    contestant: MOT-F1-SEASON_1962-ROUND_08-RACE-TEAM-LOTUS_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_08-RACE-PLAYER-BONNIER_JO
+  attributes:
+    jersey_number: '11'
+    statistics:
+      finish_position: 13
+      position_text: '13'
+      grid: 9
+      laps: 79
+      points: 0
+      status: "+21 Laps"
+  references:
+    player: MOT-F1-PLAYER-BONNIER_JO
+    contestant: MOT-F1-SEASON_1962-ROUND_08-RACE-TEAM-PORSCHE
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_08-RACE-PLAYER-GINTHER_RICHIE
+  attributes:
+    jersey_number: '5'
+    statistics:
+      finish_position: 14
+      position_text: R
+      grid: 2
+      laps: 35
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-GINTHER_RICHIE
+    contestant: MOT-F1-SEASON_1962-ROUND_08-RACE-TEAM-BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_08-RACE-PLAYER-TRINTIGNANT_MAURICE
+  attributes:
+    jersey_number: '6'
+    statistics:
+      finish_position: 15
+      position_text: R
+      grid: 19
+      laps: 32
+      points: 0
+      status: Brakes
+  references:
+    player: MOT-F1-PLAYER-TRINTIGNANT_MAURICE
+    contestant: MOT-F1-SEASON_1962-ROUND_08-RACE-TEAM-LOTUS_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_08-RACE-PLAYER-MAYER_TIMMY
+  attributes:
+    jersey_number: '23'
+    statistics:
+      finish_position: 16
+      position_text: R
+      grid: 12
+      laps: 31
+      points: 0
+      status: Ignition
+  references:
+    player: MOT-F1-PLAYER-MAYER_TIMMY
+    contestant: MOT-F1-SEASON_1962-ROUND_08-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_08-RACE-PLAYER-SURTEES_JOHN
+  attributes:
+    jersey_number: '18'
+    statistics:
+      finish_position: 17
+      position_text: R
+      grid: 20
+      laps: 19
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-SURTEES_JOHN
+    contestant: MOT-F1-SEASON_1962-ROUND_08-RACE-TEAM-LOLA
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_08-RACE-PLAYER-DE_BEAUFORT_CAREL_GODIN
+  attributes:
+    jersey_number: '12'
+    statistics:
+      finish_position: 18
+      position_text: R
+      grid: 14
+      laps: 9
+      points: 0
+      status: Accident
+  references:
+    player: MOT-F1-PLAYER-DE_BEAUFORT_CAREL_GODIN
+    contestant: MOT-F1-SEASON_1962-ROUND_08-RACE-TEAM-PORSCHE
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_08-RACE-PLAYER-SALVADORI_ROY
+  attributes:
+    jersey_number: '19'
+    statistics:
+      finish_position: 19
+      position_text: W
+      grid: 0
+      laps: 0
+      points: 0
+      status: Withdrew
+  references:
+    player: MOT-F1-PLAYER-SALVADORI_ROY
+    contestant: MOT-F1-SEASON_1962-ROUND_08-RACE-TEAM-LOLA
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_08-RACE-PLAYER-HALL_JIM
+  attributes:
+    jersey_number: '25'
+    statistics:
+      finish_position: 20
+      position_text: W
+      grid: 0
+      laps: 0
+      points: 0
+      status: Withdrew
+  references:
+    player: MOT-F1-PLAYER-HALL_JIM
+    contestant: MOT-F1-SEASON_1962-ROUND_08-RACE-TEAM-LOTUS_CLIMAX
+- type: Game
+  code: MOT-F1-SEASON_1962-ROUND_09-RACE
+  attributes:
+    name: South African Grand Prix
+    begin_date: '1962-12-29'
+    end_date: '1962-12-29'
+    details:
+      provider: jolpica
+      round: 9
+      session: race
+  references:
+    context: MOT-LEAGUE-F1
+    season: MOT-F1-SEASON_1962
+    stadium: STADIUM-ZA-EC-EAST_LONDON-PRINCE_GEORGE_CIRCUIT
+  source:
+    url: https://en.wikipedia.org/wiki/1962_South_African_Grand_Prix
+    captured_on: '2026-12-14'
+- type: ContestGame
+  code: MOT-F1-SEASON_1962-ROUND_09-RACE-CHAMPIONSHIP
+  attributes:
+    metadata:
+      round: round_9
+  references:
+    contest: MOT-F1-SEASON_1962-CHAMPIONSHIP
+    game: MOT-F1-SEASON_1962-ROUND_09-RACE
+- type: Contestant
+  code: MOT-F1-SEASON_1962-ROUND_09-RACE-TEAM-BRABHAM
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1962-ROUND_09-RACE
+    campaign: MOT-F1-SEASON_1962-TEAM-BRABHAM
+- type: Contestant
+  code: MOT-F1-SEASON_1962-ROUND_09-RACE-TEAM-BRM
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1962-ROUND_09-RACE
+    campaign: MOT-F1-SEASON_1962-TEAM-BRM
+- type: Contestant
+  code: MOT-F1-SEASON_1962-ROUND_09-RACE-TEAM-COOPER_ALFA_ROMEO
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1962-ROUND_09-RACE
+    campaign: MOT-F1-SEASON_1962-TEAM-COOPER_ALFA_ROMEO
+- type: Contestant
+  code: MOT-F1-SEASON_1962-ROUND_09-RACE-TEAM-COOPER_CLIMAX
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1962-ROUND_09-RACE
+    campaign: MOT-F1-SEASON_1962-TEAM-COOPER_CLIMAX
+- type: Contestant
+  code: MOT-F1-SEASON_1962-ROUND_09-RACE-TEAM-EMERYSON
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1962-ROUND_09-RACE
+    campaign: MOT-F1-SEASON_1962-TEAM-EMERYSON
+- type: Contestant
+  code: MOT-F1-SEASON_1962-ROUND_09-RACE-TEAM-LDS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1962-ROUND_09-RACE
+    campaign: MOT-F1-SEASON_1962-TEAM-LDS
+- type: Contestant
+  code: MOT-F1-SEASON_1962-ROUND_09-RACE-TEAM-LOLA
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1962-ROUND_09-RACE
+    campaign: MOT-F1-SEASON_1962-TEAM-LOLA
+- type: Contestant
+  code: MOT-F1-SEASON_1962-ROUND_09-RACE-TEAM-LOTUS_CLIMAX
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1962-ROUND_09-RACE
+    campaign: MOT-F1-SEASON_1962-TEAM-LOTUS_CLIMAX
+- type: Contestant
+  code: MOT-F1-SEASON_1962-ROUND_09-RACE-TEAM-PORSCHE
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1962-ROUND_09-RACE
+    campaign: MOT-F1-SEASON_1962-TEAM-PORSCHE
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_09-RACE-PLAYER-HILL_GRAHAM
+  attributes:
+    jersey_number: '3'
+    statistics:
+      finish_position: 1
+      position_text: '1'
+      grid: 2
+      laps: 82
+      points: 9
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-HILL_GRAHAM
+    contestant: MOT-F1-SEASON_1962-ROUND_09-RACE-TEAM-BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_09-RACE-PLAYER-MCLAREN_BRUCE
+  attributes:
+    jersey_number: '8'
+    statistics:
+      finish_position: 2
+      position_text: '2'
+      grid: 8
+      laps: 82
+      points: 6
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-MCLAREN_BRUCE
+    contestant: MOT-F1-SEASON_1962-ROUND_09-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_09-RACE-PLAYER-MAGGS_TONY
+  attributes:
+    jersey_number: '9'
+    statistics:
+      finish_position: 3
+      position_text: '3'
+      grid: 6
+      laps: 82
+      points: 4
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-MAGGS_TONY
+    contestant: MOT-F1-SEASON_1962-ROUND_09-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_09-RACE-PLAYER-BRABHAM_JACK
+  attributes:
+    jersey_number: '10'
+    statistics:
+      finish_position: 4
+      position_text: '4'
+      grid: 3
+      laps: 82
+      points: 3
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-BRABHAM_JACK
+    contestant: MOT-F1-SEASON_1962-ROUND_09-RACE-TEAM-BRABHAM
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_09-RACE-PLAYER-IRELAND_INNES
+  attributes:
+    jersey_number: '11'
+    statistics:
+      finish_position: 5
+      position_text: '5'
+      grid: 4
+      laps: 81
+      points: 2
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-IRELAND_INNES
+    contestant: MOT-F1-SEASON_1962-ROUND_09-RACE-TEAM-LOTUS_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_09-RACE-PLAYER-LEDERLE_NEVILLE
+  attributes:
+    jersey_number: '20'
+    statistics:
+      finish_position: 6
+      position_text: '6'
+      grid: 10
+      laps: 78
+      points: 1
+      status: "+4 Laps"
+  references:
+    player: MOT-F1-PLAYER-LEDERLE_NEVILLE
+    contestant: MOT-F1-SEASON_1962-ROUND_09-RACE-TEAM-LOTUS_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_09-RACE-PLAYER-GINTHER_RICHIE
+  attributes:
+    jersey_number: '4'
+    statistics:
+      finish_position: 7
+      position_text: '7'
+      grid: 7
+      laps: 78
+      points: 0
+      status: "+4 Laps"
+  references:
+    player: MOT-F1-PLAYER-GINTHER_RICHIE
+    contestant: MOT-F1-SEASON_1962-ROUND_09-RACE-TEAM-BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_09-RACE-PLAYER-LOVE_JOHN
+  attributes:
+    jersey_number: '18'
+    statistics:
+      finish_position: 8
+      position_text: '8'
+      grid: 12
+      laps: 78
+      points: 0
+      status: "+4 Laps"
+  references:
+    player: MOT-F1-PLAYER-LOVE_JOHN
+    contestant: MOT-F1-SEASON_1962-ROUND_09-RACE-TEAM-COOPER_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_09-RACE-PLAYER-JOHNSTONE_BRUCE
+  attributes:
+    jersey_number: '5'
+    statistics:
+      finish_position: 9
+      position_text: '9'
+      grid: 17
+      laps: 76
+      points: 0
+      status: "+6 Laps"
+  references:
+    player: MOT-F1-PLAYER-JOHNSTONE_BRUCE
+    contestant: MOT-F1-SEASON_1962-ROUND_09-RACE-TEAM-BRM
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_09-RACE-PLAYER-PIETERSE_ERNIE
+  attributes:
+    jersey_number: '14'
+    statistics:
+      finish_position: 10
+      position_text: '10'
+      grid: 13
+      laps: 71
+      points: 0
+      status: "+11 Laps"
+  references:
+    player: MOT-F1-PLAYER-PIETERSE_ERNIE
+    contestant: MOT-F1-SEASON_1962-ROUND_09-RACE-TEAM-LOTUS_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_09-RACE-PLAYER-DE_BEAUFORT_CAREL_GODIN
+  attributes:
+    jersey_number: '15'
+    statistics:
+      finish_position: 11
+      position_text: '11'
+      grid: 16
+      laps: 70
+      points: 0
+      status: Fuel system
+  references:
+    player: MOT-F1-PLAYER-DE_BEAUFORT_CAREL_GODIN
+    contestant: MOT-F1-SEASON_1962-ROUND_09-RACE-TEAM-PORSCHE
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_09-RACE-PLAYER-CLARK_JIM
+  attributes:
+    jersey_number: '1'
+    statistics:
+      finish_position: 12
+      position_text: R
+      grid: 1
+      laps: 62
+      points: 0
+      status: Oil leak
+  references:
+    player: MOT-F1-PLAYER-CLARK_JIM
+    contestant: MOT-F1-SEASON_1962-ROUND_09-RACE-TEAM-LOTUS_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_09-RACE-PLAYER-SERRURIER_DOUG
+  attributes:
+    jersey_number: '21'
+    statistics:
+      finish_position: 13
+      position_text: R
+      grid: 14
+      laps: 62
+      points: 0
+      status: Radiator
+  references:
+    player: MOT-F1-PLAYER-SERRURIER_DOUG
+    contestant: MOT-F1-SEASON_1962-ROUND_09-RACE-TEAM-LDS
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_09-RACE-PLAYER-SALVADORI_ROY
+  attributes:
+    jersey_number: '7'
+    statistics:
+      finish_position: 14
+      position_text: R
+      grid: 11
+      laps: 56
+      points: 0
+      status: Fuel leak
+  references:
+    player: MOT-F1-PLAYER-SALVADORI_ROY
+    contestant: MOT-F1-SEASON_1962-ROUND_09-RACE-TEAM-LOLA
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_09-RACE-PLAYER-HARRIS_MIKE
+  attributes:
+    jersey_number: '22'
+    statistics:
+      finish_position: 15
+      position_text: R
+      grid: 15
+      laps: 31
+      points: 0
+      status: Wheel bearing
+  references:
+    player: MOT-F1-PLAYER-HARRIS_MIKE
+    contestant: MOT-F1-SEASON_1962-ROUND_09-RACE-TEAM-COOPER_ALFA_ROMEO
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_09-RACE-PLAYER-SURTEES_JOHN
+  attributes:
+    jersey_number: '6'
+    statistics:
+      finish_position: 16
+      position_text: R
+      grid: 5
+      laps: 26
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-SURTEES_JOHN
+    contestant: MOT-F1-SEASON_1962-ROUND_09-RACE-TEAM-LOLA
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_09-RACE-PLAYER-TAYLOR_TREVOR
+  attributes:
+    jersey_number: '2'
+    statistics:
+      finish_position: 17
+      position_text: R
+      grid: 9
+      laps: 11
+      points: 0
+      status: Gearbox
+  references:
+    player: MOT-F1-PLAYER-TAYLOR_TREVOR
+    contestant: MOT-F1-SEASON_1962-ROUND_09-RACE-TEAM-LOTUS_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_09-RACE-PLAYER-HOCKING_GARY
+  attributes:
+    jersey_number: '12'
+    statistics:
+      finish_position: 18
+      position_text: W
+      grid: 0
+      laps: 0
+      points: 0
+      status: Withdrew
+  references:
+    player: MOT-F1-PLAYER-HOCKING_GARY
+    contestant: MOT-F1-SEASON_1962-ROUND_09-RACE-TEAM-LOTUS_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_09-RACE-PLAYER-VAN_DER_VYVER_SYD
+  attributes:
+    jersey_number: '16'
+    statistics:
+      finish_position: 19
+      position_text: W
+      grid: 0
+      laps: 0
+      points: 0
+      status: Withdrew
+  references:
+    player: MOT-F1-PLAYER-VAN_DER_VYVER_SYD
+    contestant: MOT-F1-SEASON_1962-ROUND_09-RACE-TEAM-LOTUS_CLIMAX
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_09-RACE-PLAYER-SETTEMBER_TONY
+  attributes:
+    jersey_number: '17'
+    statistics:
+      finish_position: 20
+      position_text: W
+      grid: 0
+      laps: 0
+      points: 0
+      status: Withdrew
+  references:
+    player: MOT-F1-PLAYER-SETTEMBER_TONY
+    contestant: MOT-F1-SEASON_1962-ROUND_09-RACE-TEAM-EMERYSON
+- type: Appearance
+  code: MOT-F1-SEASON_1962-ROUND_09-RACE-PLAYER-TINGLE_SAM
+  attributes:
+    jersey_number: '19'
+    statistics:
+      finish_position: 21
+      position_text: W
+      grid: 0
+      laps: 0
+      points: 0
+      status: Withdrew
+  references:
+    player: MOT-F1-PLAYER-TINGLE_SAM
+    contestant: MOT-F1-SEASON_1962-ROUND_09-RACE-TEAM-LOTUS_CLIMAX
+- type: TitleAward
+  code: MOT-F1-SEASON_1962-CHAMPIONSHIP-DRIVERS_TITLE
+  attributes:
+    key: f1_drivers_championship
+    name: World Drivers' Championship
+    details:
+      points: 42
+      wins: 4
+  references:
+    contest: MOT-F1-SEASON_1962-CHAMPIONSHIP
+    player: MOT-F1-PLAYER-HILL_GRAHAM
+  source:
+    url: https://api.jolpi.ca/ergast/f1/1962/driverstandings.json
+    captured_on: '2026-12-14'
+- type: TitleAward
+  code: MOT-F1-SEASON_1962-CHAMPIONSHIP-CONSTRUCTORS_TITLE
+  attributes:
+    key: f1_constructors_championship
+    name: International Cup for F1 Constructors
+    details:
+      points: 42
+      wins: 4
+  references:
+    contest: MOT-F1-SEASON_1962-CHAMPIONSHIP
+    winner: MOT-F1-SEASON_1962-CHAMPIONSHIP-TEAM-BRM
+  source:
+    url: https://api.jolpi.ca/ergast/f1/1962/constructorstandings.json
+    captured_on: '2026-12-14'

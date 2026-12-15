@@ -1,0 +1,95 @@
+---
+format: micharisma-seeds/v1
+namespace: MIC
+catalog: ALA
+records:
+- type: Player
+  code: MOT-F1-PLAYER-ZANARDI_ALESSANDRO
+  aliases:
+  - MOT-JOLPICA-DRIVER_ZANARDI
+  attributes:
+    first_name: Alessandro
+    last_name: Zanardi
+    birthdate: '1966-10-23'
+  references:
+    sport: SPORT-MOT
+  source:
+    url: https://api.jolpi.ca/ergast/f1/1991.json
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1991 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Player
+  code: MOT-F1-PLAYER-ZHOU_GUANYU
+  aliases:
+  - MOT-JOLPICA-DRIVER_ZHOU
+  attributes:
+    first_name: Guanyu
+    last_name: Zhou
+    birthdate: '1999-05-30'
+  references:
+    sport: SPORT-MOT
+  source:
+    url: https://api.jolpi.ca/ergast/f1/2022.json
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 2022 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Player
+  code: MOT-F1-PLAYER-ZONTA_RICARDO
+  aliases:
+  - MOT-JOLPICA-DRIVER_ZONTA
+  attributes:
+    first_name: Ricardo
+    last_name: Zonta
+    birthdate: '1976-03-23'
+  references:
+    sport: SPORT-MOT
+  source:
+    url: https://api.jolpi.ca/ergast/f1/1999.json
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1999 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Player
+  code: MOT-F1-PLAYER-ZORZI_RENZO
+  aliases:
+  - MOT-JOLPICA-DRIVER_ZORZI
+  attributes:
+    first_name: Renzo
+    last_name: Zorzi
+    birthdate: '1946-12-12'
+  references:
+    sport: SPORT-MOT
+  source:
+    url: https://api.jolpi.ca/ergast/f1/1975.json
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1975 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Player
+  code: MOT-F1-PLAYER-ZUNINO_RICARDO
+  aliases:
+  - MOT-JOLPICA-DRIVER_ZUNINO
+  attributes:
+    first_name: Ricardo
+    last_name: Zunino
+    birthdate: '1949-04-13'
+  references:
+    sport: SPORT-MOT
+  source:
+    url: https://api.jolpi.ca/ergast/f1/1979.json
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1979 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.

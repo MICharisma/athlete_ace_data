@@ -96,6 +96,28 @@ records:
     note: Legacy JSON catalog
     path: sports/hockey/USA/NHL
 - type: Division
+  code: HCK-NHL-DIVISION-NORTHEAST_DIVISION
+  attributes:
+    name: Northeast Division
+  references:
+    conference: HCK-NHL-CONFERENCE-EASTERN_CONFERENCE
+  source:
+    url: https://site.web.api.espn.com/apis/v2/sports/hockey/nhl/standings?season=2013&level=3
+    captured_on: '2026-12-11'
+    note: Eastern Conference division in the captured listings from 2000-01 through
+      2012-13; the 2013-14 listings no longer use it.
+- type: Division
+  code: HCK-NHL-DIVISION-NORTHWEST_DIVISION
+  attributes:
+    name: Northwest Division
+  references:
+    conference: HCK-NHL-CONFERENCE-WESTERN_CONFERENCE
+  source:
+    url: https://site.web.api.espn.com/apis/v2/sports/hockey/nhl/standings?season=2013&level=3
+    captured_on: '2026-12-11'
+    note: Western Conference division in the captured listings from 2000-01 through
+      2012-13; the 2013-14 listings no longer use it.
+- type: Division
   code: HCK-NHL-DIVISION-PACIFIC_DIVISION
   attributes:
     name: Pacific Division
@@ -106,3 +128,14 @@ records:
   source:
     note: Legacy JSON catalog
     path: sports/hockey/USA/NHL
+- type: Division
+  code: HCK-NHL-DIVISION-SOUTHEAST_DIVISION
+  attributes:
+    name: Southeast Division
+  references:
+    conference: HCK-NHL-CONFERENCE-EASTERN_CONFERENCE
+  source:
+    url: https://site.web.api.espn.com/apis/v2/sports/hockey/nhl/standings?season=2013&level=3
+    captured_on: '2026-12-11'
+    note: Eastern Conference division in the captured listings from 2000-01 through
+      2012-13; the 2013-14 listings no longer use it.

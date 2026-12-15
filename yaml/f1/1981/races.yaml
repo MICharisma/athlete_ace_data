@@ -1,0 +1,6899 @@
+---
+format: micharisma-seeds/v1
+namespace: MIC
+catalog: ALA
+source:
+  url: https://api.jolpi.ca/ergast/f1/1981.json
+  captured_on: '2026-12-14'
+  note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1981 season,
+    with every published race and sprint result and the latest standings as of the
+    capture date. The driver table includes drivers who entered but never started;
+    only drivers with results are race entrants. Races after the capture date have
+    no results.
+records:
+- type: Contest
+  code: MOT-F1-SEASON_1981-CHAMPIONSHIP
+  attributes:
+    name: 1981 FIA Formula One World Championship
+    kind: championship
+    begin_date: '1981-03-15'
+    end_date: '1981-10-17'
+  references:
+    context: MOT-LEAGUE-F1
+    season: MOT-F1-SEASON_1981
+  source:
+    url: https://api.jolpi.ca/ergast/f1/1981.json
+    captured_on: '2026-12-14'
+    note: Jolpica-F1 calendar, circuits, constructors and drivers for the 1981 season,
+      with every published race and sprint result and the latest standings as of the
+      capture date. The driver table includes drivers who entered but never started;
+      only drivers with results are race entrants. Races after the capture date have
+      no results.
+- type: Contestant
+  code: MOT-F1-SEASON_1981-CHAMPIONSHIP-TEAM-ALFA_ROMEO_1979
+  attributes:
+    placing: 9
+  references:
+    contest: MOT-F1-SEASON_1981-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1981-TEAM-ALFA_ROMEO_1979
+- type: Contestant
+  code: MOT-F1-SEASON_1981-CHAMPIONSHIP-TEAM-ARROWS
+  attributes:
+    placing: 8
+  references:
+    contest: MOT-F1-SEASON_1981-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1981-TEAM-ARROWS
+- type: Contestant
+  code: MOT-F1-SEASON_1981-CHAMPIONSHIP-TEAM-ATS
+  attributes:
+    placing: 13
+  references:
+    contest: MOT-F1-SEASON_1981-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1981-TEAM-ATS
+- type: Contestant
+  code: MOT-F1-SEASON_1981-CHAMPIONSHIP-TEAM-BRABHAM
+  attributes:
+    placing: 2
+  references:
+    contest: MOT-F1-SEASON_1981-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1981-TEAM-BRABHAM
+- type: Contestant
+  code: MOT-F1-SEASON_1981-CHAMPIONSHIP-TEAM-ENSIGN
+  attributes:
+    placing: 11
+  references:
+    contest: MOT-F1-SEASON_1981-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1981-TEAM-ENSIGN
+- type: Contestant
+  code: MOT-F1-SEASON_1981-CHAMPIONSHIP-TEAM-FERRARI
+  attributes:
+    placing: 5
+  references:
+    contest: MOT-F1-SEASON_1981-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1981-TEAM-FERRARI
+- type: Contestant
+  code: MOT-F1-SEASON_1981-CHAMPIONSHIP-TEAM-FITTIPALDI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1981-TEAM-FITTIPALDI
+- type: Contestant
+  code: MOT-F1-SEASON_1981-CHAMPIONSHIP-TEAM-LIGIER
+  attributes:
+    placing: 4
+  references:
+    contest: MOT-F1-SEASON_1981-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1981-TEAM-LIGIER
+- type: Contestant
+  code: MOT-F1-SEASON_1981-CHAMPIONSHIP-TEAM-MARCH
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1981-TEAM-MARCH
+- type: Contestant
+  code: MOT-F1-SEASON_1981-CHAMPIONSHIP-TEAM-MCLAREN
+  attributes:
+    placing: 6
+  references:
+    contest: MOT-F1-SEASON_1981-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1981-TEAM-MCLAREN
+- type: Contestant
+  code: MOT-F1-SEASON_1981-CHAMPIONSHIP-TEAM-OSELLA
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1981-TEAM-OSELLA
+- type: Contestant
+  code: MOT-F1-SEASON_1981-CHAMPIONSHIP-TEAM-RENAULT_1977
+  attributes:
+    placing: 3
+  references:
+    contest: MOT-F1-SEASON_1981-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1981-TEAM-RENAULT_1977
+- type: Contestant
+  code: MOT-F1-SEASON_1981-CHAMPIONSHIP-TEAM-TEAM_LOTUS
+  attributes:
+    placing: 7
+  references:
+    contest: MOT-F1-SEASON_1981-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1981-TEAM-TEAM_LOTUS
+- type: Contestant
+  code: MOT-F1-SEASON_1981-CHAMPIONSHIP-TEAM-THEODORE
+  attributes:
+    placing: 12
+  references:
+    contest: MOT-F1-SEASON_1981-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1981-TEAM-THEODORE
+- type: Contestant
+  code: MOT-F1-SEASON_1981-CHAMPIONSHIP-TEAM-ALPINE
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1981-TEAM-ALPINE
+- type: Contestant
+  code: MOT-F1-SEASON_1981-CHAMPIONSHIP-TEAM-TYRRELL
+  attributes:
+    placing: 10
+  references:
+    contest: MOT-F1-SEASON_1981-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1981-TEAM-TYRRELL
+- type: Contestant
+  code: MOT-F1-SEASON_1981-CHAMPIONSHIP-TEAM-WILLIAMS
+  attributes:
+    placing: 1
+  references:
+    contest: MOT-F1-SEASON_1981-CHAMPIONSHIP
+    campaign: MOT-F1-SEASON_1981-TEAM-WILLIAMS
+- type: Game
+  code: MOT-F1-SEASON_1981-ROUND_01-RACE
+  attributes:
+    name: United States Grand Prix West
+    begin_date: '1981-03-15'
+    end_date: '1981-03-15'
+    details:
+      provider: jolpica
+      round: 1
+      session: race
+  references:
+    context: MOT-LEAGUE-F1
+    season: MOT-F1-SEASON_1981
+    stadium: STADIUM-US-CA-LONG_BEACH-LONG_BEACH
+  source:
+    url: https://en.wikipedia.org/wiki/1981_United_States_Grand_Prix_West
+    captured_on: '2026-12-14'
+- type: ContestGame
+  code: MOT-F1-SEASON_1981-ROUND_01-RACE-CHAMPIONSHIP
+  attributes:
+    metadata:
+      round: round_1
+  references:
+    contest: MOT-F1-SEASON_1981-CHAMPIONSHIP
+    game: MOT-F1-SEASON_1981-ROUND_01-RACE
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_01-RACE-TEAM-ALFA_ROMEO_1979
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_01-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-ALFA_ROMEO_1979
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_01-RACE-TEAM-ARROWS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_01-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-ARROWS
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_01-RACE-TEAM-ATS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_01-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-ATS
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_01-RACE-TEAM-BRABHAM
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_01-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-BRABHAM
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_01-RACE-TEAM-ENSIGN
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_01-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-ENSIGN
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_01-RACE-TEAM-FERRARI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_01-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-FERRARI
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_01-RACE-TEAM-FITTIPALDI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_01-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-FITTIPALDI
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_01-RACE-TEAM-LIGIER
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_01-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-LIGIER
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_01-RACE-TEAM-MCLAREN
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_01-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-MCLAREN
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_01-RACE-TEAM-OSELLA
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_01-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-OSELLA
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_01-RACE-TEAM-RENAULT_1977
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_01-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-RENAULT_1977
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_01-RACE-TEAM-TEAM_LOTUS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_01-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-TEAM_LOTUS
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_01-RACE-TEAM-THEODORE
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_01-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-THEODORE
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_01-RACE-TEAM-TYRRELL
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_01-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-TYRRELL
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_01-RACE-TEAM-WILLIAMS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_01-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-WILLIAMS
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_01-RACE-PLAYER-JONES_ALAN
+  attributes:
+    jersey_number: '1'
+    statistics:
+      finish_position: 1
+      position_text: '1'
+      grid: 2
+      laps: 80
+      points: 9
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-JONES_ALAN
+    contestant: MOT-F1-SEASON_1981-ROUND_01-RACE-TEAM-WILLIAMS
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_01-RACE-PLAYER-REUTEMANN_CARLOS
+  attributes:
+    jersey_number: '2'
+    statistics:
+      finish_position: 2
+      position_text: '2'
+      grid: 3
+      laps: 80
+      points: 6
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-REUTEMANN_CARLOS
+    contestant: MOT-F1-SEASON_1981-ROUND_01-RACE-TEAM-WILLIAMS
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_01-RACE-PLAYER-PIQUET_NELSON
+  attributes:
+    jersey_number: '5'
+    statistics:
+      finish_position: 3
+      position_text: '3'
+      grid: 4
+      laps: 80
+      points: 4
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-PIQUET_NELSON
+    contestant: MOT-F1-SEASON_1981-ROUND_01-RACE-TEAM-BRABHAM
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_01-RACE-PLAYER-ANDRETTI_MARIO
+  attributes:
+    jersey_number: '22'
+    statistics:
+      finish_position: 4
+      position_text: '4'
+      grid: 6
+      laps: 80
+      points: 3
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-ANDRETTI_MARIO
+    contestant: MOT-F1-SEASON_1981-ROUND_01-RACE-TEAM-ALFA_ROMEO_1979
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_01-RACE-PLAYER-CHEEVER_EDDIE
+  attributes:
+    jersey_number: '3'
+    statistics:
+      finish_position: 5
+      position_text: '5'
+      grid: 8
+      laps: 80
+      points: 2
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-CHEEVER_EDDIE
+    contestant: MOT-F1-SEASON_1981-ROUND_01-RACE-TEAM-TYRRELL
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_01-RACE-PLAYER-TAMBAY_PATRICK
+  attributes:
+    jersey_number: '33'
+    statistics:
+      finish_position: 6
+      position_text: '6'
+      grid: 17
+      laps: 79
+      points: 1
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-TAMBAY_PATRICK
+    contestant: MOT-F1-SEASON_1981-ROUND_01-RACE-TEAM-THEODORE
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_01-RACE-PLAYER-SERRA_CHICO
+  attributes:
+    jersey_number: '21'
+    statistics:
+      finish_position: 7
+      position_text: '7'
+      grid: 18
+      laps: 78
+      points: 0
+      status: "+2 Laps"
+  references:
+    player: MOT-F1-PLAYER-SERRA_CHICO
+    contestant: MOT-F1-SEASON_1981-ROUND_01-RACE-TEAM-FITTIPALDI
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_01-RACE-PLAYER-ARNOUX_RENE
+  attributes:
+    jersey_number: '16'
+    statistics:
+      finish_position: 8
+      position_text: '8'
+      grid: 20
+      laps: 77
+      points: 0
+      status: "+3 Laps"
+  references:
+    player: MOT-F1-PLAYER-ARNOUX_RENE
+    contestant: MOT-F1-SEASON_1981-ROUND_01-RACE-TEAM-RENAULT_1977
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_01-RACE-PLAYER-SURER_MARC
+  attributes:
+    jersey_number: '14'
+    statistics:
+      finish_position: 9
+      position_text: R
+      grid: 19
+      laps: 70
+      points: 0
+      status: Fuel system
+  references:
+    player: MOT-F1-PLAYER-SURER_MARC
+    contestant: MOT-F1-SEASON_1981-ROUND_01-RACE-TEAM-ENSIGN
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_01-RACE-PLAYER-PIRONI_DIDIER
+  attributes:
+    jersey_number: '28'
+    statistics:
+      finish_position: 10
+      position_text: R
+      grid: 11
+      laps: 67
+      points: 0
+      status: Fuel system
+  references:
+    player: MOT-F1-PLAYER-PIRONI_DIDIER
+    contestant: MOT-F1-SEASON_1981-ROUND_01-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_01-RACE-PLAYER-JARIER_JEAN_PIERRE
+  attributes:
+    jersey_number: '25'
+    statistics:
+      finish_position: 11
+      position_text: R
+      grid: 10
+      laps: 64
+      points: 0
+      status: Fuel pump
+  references:
+    player: MOT-F1-PLAYER-JARIER_JEAN_PIERRE
+    contestant: MOT-F1-SEASON_1981-ROUND_01-RACE-TEAM-LIGIER
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_01-RACE-PLAYER-REBAQUE_HECTOR
+  attributes:
+    jersey_number: '6'
+    statistics:
+      finish_position: 12
+      position_text: R
+      grid: 15
+      laps: 49
+      points: 0
+      status: Accident
+  references:
+    player: MOT-F1-PLAYER-REBAQUE_HECTOR
+    contestant: MOT-F1-SEASON_1981-ROUND_01-RACE-TEAM-BRABHAM
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_01-RACE-PLAYER-GIACOMELLI_BRUNO
+  attributes:
+    jersey_number: '23'
+    statistics:
+      finish_position: 13
+      position_text: R
+      grid: 9
+      laps: 41
+      points: 0
+      status: Collision
+  references:
+    player: MOT-F1-PLAYER-GIACOMELLI_BRUNO
+    contestant: MOT-F1-SEASON_1981-ROUND_01-RACE-TEAM-ALFA_ROMEO_1979
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_01-RACE-PLAYER-LAFFITE_JACQUES
+  attributes:
+    jersey_number: '26'
+    statistics:
+      finish_position: 14
+      position_text: R
+      grid: 12
+      laps: 41
+      points: 0
+      status: Collision
+  references:
+    player: MOT-F1-PLAYER-LAFFITE_JACQUES
+    contestant: MOT-F1-SEASON_1981-ROUND_01-RACE-TEAM-LIGIER
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_01-RACE-PLAYER-ROSBERG_KEKE
+  attributes:
+    jersey_number: '20'
+    statistics:
+      finish_position: 15
+      position_text: R
+      grid: 16
+      laps: 41
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-ROSBERG_KEKE
+    contestant: MOT-F1-SEASON_1981-ROUND_01-RACE-TEAM-FITTIPALDI
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_01-RACE-PLAYER-LAMMERS_JAN
+  attributes:
+    jersey_number: '9'
+    statistics:
+      finish_position: 16
+      position_text: R
+      grid: 21
+      laps: 41
+      points: 0
+      status: Collision
+  references:
+    player: MOT-F1-PLAYER-LAMMERS_JAN
+    contestant: MOT-F1-SEASON_1981-ROUND_01-RACE-TEAM-ATS
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_01-RACE-PLAYER-PATRESE_RICCARDO
+  attributes:
+    jersey_number: '29'
+    statistics:
+      finish_position: 17
+      position_text: R
+      grid: 1
+      laps: 33
+      points: 0
+      status: Fuel system
+  references:
+    player: MOT-F1-PLAYER-PATRESE_RICCARDO
+    contestant: MOT-F1-SEASON_1981-ROUND_01-RACE-TEAM-ARROWS
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_01-RACE-PLAYER-GABBIANI_BEPPE
+  attributes:
+    jersey_number: '32'
+    statistics:
+      finish_position: 18
+      position_text: R
+      grid: 24
+      laps: 26
+      points: 0
+      status: Accident
+  references:
+    player: MOT-F1-PLAYER-GABBIANI_BEPPE
+    contestant: MOT-F1-SEASON_1981-ROUND_01-RACE-TEAM-OSELLA
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_01-RACE-PLAYER-MANSELL_NIGEL
+  attributes:
+    jersey_number: '12'
+    statistics:
+      finish_position: 19
+      position_text: R
+      grid: 7
+      laps: 25
+      points: 0
+      status: Accident
+  references:
+    player: MOT-F1-PLAYER-MANSELL_NIGEL
+    contestant: MOT-F1-SEASON_1981-ROUND_01-RACE-TEAM-TEAM_LOTUS
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_01-RACE-PLAYER-VILLENEUVE_GILLES
+  attributes:
+    jersey_number: '27'
+    statistics:
+      finish_position: 20
+      position_text: R
+      grid: 5
+      laps: 17
+      points: 0
+      status: Halfshaft
+  references:
+    player: MOT-F1-PLAYER-VILLENEUVE_GILLES
+    contestant: MOT-F1-SEASON_1981-ROUND_01-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_01-RACE-PLAYER-WATSON_JOHN
+  attributes:
+    jersey_number: '7'
+    statistics:
+      finish_position: 21
+      position_text: R
+      grid: 23
+      laps: 16
+      points: 0
+      status: Brakes
+  references:
+    player: MOT-F1-PLAYER-WATSON_JOHN
+    contestant: MOT-F1-SEASON_1981-ROUND_01-RACE-TEAM-MCLAREN
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_01-RACE-PLAYER-DE_ANGELIS_ELIO
+  attributes:
+    jersey_number: '11'
+    statistics:
+      finish_position: 22
+      position_text: R
+      grid: 13
+      laps: 13
+      points: 0
+      status: Accident
+  references:
+    player: MOT-F1-PLAYER-DE_ANGELIS_ELIO
+    contestant: MOT-F1-SEASON_1981-ROUND_01-RACE-TEAM-TEAM_LOTUS
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_01-RACE-PLAYER-PROST_ALAIN
+  attributes:
+    jersey_number: '15'
+    statistics:
+      finish_position: 23
+      position_text: R
+      grid: 14
+      laps: 0
+      points: 0
+      status: Collision
+  references:
+    player: MOT-F1-PLAYER-PROST_ALAIN
+    contestant: MOT-F1-SEASON_1981-ROUND_01-RACE-TEAM-RENAULT_1977
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_01-RACE-PLAYER-DE_CESARIS_ANDREA
+  attributes:
+    jersey_number: '8'
+    statistics:
+      finish_position: 24
+      position_text: R
+      grid: 22
+      laps: 0
+      points: 0
+      status: Collision
+  references:
+    player: MOT-F1-PLAYER-DE_CESARIS_ANDREA
+    contestant: MOT-F1-SEASON_1981-ROUND_01-RACE-TEAM-MCLAREN
+- type: Game
+  code: MOT-F1-SEASON_1981-ROUND_02-RACE
+  attributes:
+    name: Brazilian Grand Prix
+    begin_date: '1981-03-29'
+    end_date: '1981-03-29'
+    details:
+      provider: jolpica
+      round: 2
+      session: race
+  references:
+    context: MOT-LEAGUE-F1
+    season: MOT-F1-SEASON_1981
+    stadium: STADIUM-BR-RJ-RIO_DE_JANEIRO-AUTODROMO_INTERNACIONAL_NELSON_PIQUET
+  source:
+    url: https://en.wikipedia.org/wiki/1981_Brazilian_Grand_Prix
+    captured_on: '2026-12-14'
+- type: ContestGame
+  code: MOT-F1-SEASON_1981-ROUND_02-RACE-CHAMPIONSHIP
+  attributes:
+    metadata:
+      round: round_2
+  references:
+    contest: MOT-F1-SEASON_1981-CHAMPIONSHIP
+    game: MOT-F1-SEASON_1981-ROUND_02-RACE
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_02-RACE-TEAM-ALFA_ROMEO_1979
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_02-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-ALFA_ROMEO_1979
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_02-RACE-TEAM-ARROWS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_02-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-ARROWS
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_02-RACE-TEAM-BRABHAM
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_02-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-BRABHAM
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_02-RACE-TEAM-ENSIGN
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_02-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-ENSIGN
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_02-RACE-TEAM-FERRARI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_02-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-FERRARI
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_02-RACE-TEAM-FITTIPALDI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_02-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-FITTIPALDI
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_02-RACE-TEAM-LIGIER
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_02-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-LIGIER
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_02-RACE-TEAM-MCLAREN
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_02-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-MCLAREN
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_02-RACE-TEAM-RENAULT_1977
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_02-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-RENAULT_1977
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_02-RACE-TEAM-TEAM_LOTUS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_02-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-TEAM_LOTUS
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_02-RACE-TEAM-THEODORE
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_02-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-THEODORE
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_02-RACE-TEAM-TYRRELL
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_02-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-TYRRELL
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_02-RACE-TEAM-WILLIAMS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_02-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-WILLIAMS
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_02-RACE-PLAYER-REUTEMANN_CARLOS
+  attributes:
+    jersey_number: '2'
+    statistics:
+      finish_position: 1
+      position_text: '1'
+      grid: 2
+      laps: 62
+      points: 9
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-REUTEMANN_CARLOS
+    contestant: MOT-F1-SEASON_1981-ROUND_02-RACE-TEAM-WILLIAMS
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_02-RACE-PLAYER-JONES_ALAN
+  attributes:
+    jersey_number: '1'
+    statistics:
+      finish_position: 2
+      position_text: '2'
+      grid: 3
+      laps: 62
+      points: 6
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-JONES_ALAN
+    contestant: MOT-F1-SEASON_1981-ROUND_02-RACE-TEAM-WILLIAMS
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_02-RACE-PLAYER-PATRESE_RICCARDO
+  attributes:
+    jersey_number: '29'
+    statistics:
+      finish_position: 3
+      position_text: '3'
+      grid: 4
+      laps: 62
+      points: 4
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-PATRESE_RICCARDO
+    contestant: MOT-F1-SEASON_1981-ROUND_02-RACE-TEAM-ARROWS
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_02-RACE-PLAYER-SURER_MARC
+  attributes:
+    jersey_number: '14'
+    statistics:
+      finish_position: 4
+      position_text: '4'
+      grid: 18
+      laps: 62
+      points: 3
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-SURER_MARC
+    contestant: MOT-F1-SEASON_1981-ROUND_02-RACE-TEAM-ENSIGN
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_02-RACE-PLAYER-DE_ANGELIS_ELIO
+  attributes:
+    jersey_number: '11'
+    statistics:
+      finish_position: 5
+      position_text: '5'
+      grid: 10
+      laps: 62
+      points: 2
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-DE_ANGELIS_ELIO
+    contestant: MOT-F1-SEASON_1981-ROUND_02-RACE-TEAM-TEAM_LOTUS
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_02-RACE-PLAYER-LAFFITE_JACQUES
+  attributes:
+    jersey_number: '26'
+    statistics:
+      finish_position: 6
+      position_text: '6'
+      grid: 16
+      laps: 62
+      points: 1
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-LAFFITE_JACQUES
+    contestant: MOT-F1-SEASON_1981-ROUND_02-RACE-TEAM-LIGIER
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_02-RACE-PLAYER-JARIER_JEAN_PIERRE
+  attributes:
+    jersey_number: '25'
+    statistics:
+      finish_position: 7
+      position_text: '7'
+      grid: 23
+      laps: 62
+      points: 0
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-JARIER_JEAN_PIERRE
+    contestant: MOT-F1-SEASON_1981-ROUND_02-RACE-TEAM-LIGIER
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_02-RACE-PLAYER-WATSON_JOHN
+  attributes:
+    jersey_number: '7'
+    statistics:
+      finish_position: 8
+      position_text: '8'
+      grid: 15
+      laps: 61
+      points: 0
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-WATSON_JOHN
+    contestant: MOT-F1-SEASON_1981-ROUND_02-RACE-TEAM-MCLAREN
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_02-RACE-PLAYER-ROSBERG_KEKE
+  attributes:
+    jersey_number: '20'
+    statistics:
+      finish_position: 9
+      position_text: '9'
+      grid: 12
+      laps: 61
+      points: 0
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-ROSBERG_KEKE
+    contestant: MOT-F1-SEASON_1981-ROUND_02-RACE-TEAM-FITTIPALDI
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_02-RACE-PLAYER-TAMBAY_PATRICK
+  attributes:
+    jersey_number: '33'
+    statistics:
+      finish_position: 10
+      position_text: '10'
+      grid: 19
+      laps: 61
+      points: 0
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-TAMBAY_PATRICK
+    contestant: MOT-F1-SEASON_1981-ROUND_02-RACE-TEAM-THEODORE
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_02-RACE-PLAYER-MANSELL_NIGEL
+  attributes:
+    jersey_number: '12'
+    statistics:
+      finish_position: 11
+      position_text: '11'
+      grid: 13
+      laps: 61
+      points: 0
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-MANSELL_NIGEL
+    contestant: MOT-F1-SEASON_1981-ROUND_02-RACE-TEAM-TEAM_LOTUS
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_02-RACE-PLAYER-PIQUET_NELSON
+  attributes:
+    jersey_number: '5'
+    statistics:
+      finish_position: 12
+      position_text: '12'
+      grid: 1
+      laps: 60
+      points: 0
+      status: "+2 Laps"
+  references:
+    player: MOT-F1-PLAYER-PIQUET_NELSON
+    contestant: MOT-F1-SEASON_1981-ROUND_02-RACE-TEAM-BRABHAM
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_02-RACE-PLAYER-ZUNINO_RICARDO
+  attributes:
+    jersey_number: '4'
+    statistics:
+      finish_position: 13
+      position_text: '13'
+      grid: 24
+      laps: 57
+      points: 0
+      status: "+5 Laps"
+  references:
+    player: MOT-F1-PLAYER-ZUNINO_RICARDO
+    contestant: MOT-F1-SEASON_1981-ROUND_02-RACE-TEAM-TYRRELL
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_02-RACE-PLAYER-CHEEVER_EDDIE
+  attributes:
+    jersey_number: '3'
+    statistics:
+      finish_position: 14
+      position_text: R
+      grid: 14
+      laps: 49
+      points: 0
+      status: Not classified
+  references:
+    player: MOT-F1-PLAYER-CHEEVER_EDDIE
+    contestant: MOT-F1-SEASON_1981-ROUND_02-RACE-TEAM-TYRRELL
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_02-RACE-PLAYER-GIACOMELLI_BRUNO
+  attributes:
+    jersey_number: '23'
+    statistics:
+      finish_position: 15
+      position_text: R
+      grid: 6
+      laps: 40
+      points: 0
+      status: Not classified
+  references:
+    player: MOT-F1-PLAYER-GIACOMELLI_BRUNO
+    contestant: MOT-F1-SEASON_1981-ROUND_02-RACE-TEAM-ALFA_ROMEO_1979
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_02-RACE-PLAYER-VILLENEUVE_GILLES
+  attributes:
+    jersey_number: '27'
+    statistics:
+      finish_position: 16
+      position_text: R
+      grid: 7
+      laps: 25
+      points: 0
+      status: Turbo
+  references:
+    player: MOT-F1-PLAYER-VILLENEUVE_GILLES
+    contestant: MOT-F1-SEASON_1981-ROUND_02-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_02-RACE-PLAYER-REBAQUE_HECTOR
+  attributes:
+    jersey_number: '6'
+    statistics:
+      finish_position: 17
+      position_text: R
+      grid: 11
+      laps: 22
+      points: 0
+      status: Spun off
+  references:
+    player: MOT-F1-PLAYER-REBAQUE_HECTOR
+    contestant: MOT-F1-SEASON_1981-ROUND_02-RACE-TEAM-BRABHAM
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_02-RACE-PLAYER-PROST_ALAIN
+  attributes:
+    jersey_number: '15'
+    statistics:
+      finish_position: 18
+      position_text: R
+      grid: 5
+      laps: 20
+      points: 0
+      status: Collision
+  references:
+    player: MOT-F1-PLAYER-PROST_ALAIN
+    contestant: MOT-F1-SEASON_1981-ROUND_02-RACE-TEAM-RENAULT_1977
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_02-RACE-PLAYER-STOHR_SIEGFRIED
+  attributes:
+    jersey_number: '30'
+    statistics:
+      finish_position: 19
+      position_text: R
+      grid: 21
+      laps: 20
+      points: 0
+      status: Accident
+  references:
+    player: MOT-F1-PLAYER-STOHR_SIEGFRIED
+    contestant: MOT-F1-SEASON_1981-ROUND_02-RACE-TEAM-ARROWS
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_02-RACE-PLAYER-PIRONI_DIDIER
+  attributes:
+    jersey_number: '28'
+    statistics:
+      finish_position: 20
+      position_text: R
+      grid: 17
+      laps: 19
+      points: 0
+      status: Collision
+  references:
+    player: MOT-F1-PLAYER-PIRONI_DIDIER
+    contestant: MOT-F1-SEASON_1981-ROUND_02-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_02-RACE-PLAYER-DE_CESARIS_ANDREA
+  attributes:
+    jersey_number: '8'
+    statistics:
+      finish_position: 21
+      position_text: R
+      grid: 20
+      laps: 9
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-DE_CESARIS_ANDREA
+    contestant: MOT-F1-SEASON_1981-ROUND_02-RACE-TEAM-MCLAREN
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_02-RACE-PLAYER-ARNOUX_RENE
+  attributes:
+    jersey_number: '16'
+    statistics:
+      finish_position: 22
+      position_text: R
+      grid: 8
+      laps: 0
+      points: 0
+      status: Collision
+  references:
+    player: MOT-F1-PLAYER-ARNOUX_RENE
+    contestant: MOT-F1-SEASON_1981-ROUND_02-RACE-TEAM-RENAULT_1977
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_02-RACE-PLAYER-ANDRETTI_MARIO
+  attributes:
+    jersey_number: '22'
+    statistics:
+      finish_position: 23
+      position_text: R
+      grid: 9
+      laps: 0
+      points: 0
+      status: Collision
+  references:
+    player: MOT-F1-PLAYER-ANDRETTI_MARIO
+    contestant: MOT-F1-SEASON_1981-ROUND_02-RACE-TEAM-ALFA_ROMEO_1979
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_02-RACE-PLAYER-SERRA_CHICO
+  attributes:
+    jersey_number: '21'
+    statistics:
+      finish_position: 24
+      position_text: R
+      grid: 22
+      laps: 0
+      points: 0
+      status: Collision
+  references:
+    player: MOT-F1-PLAYER-SERRA_CHICO
+    contestant: MOT-F1-SEASON_1981-ROUND_02-RACE-TEAM-FITTIPALDI
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_02-RACE-PLAYER-LONDONO_RICARDO
+  attributes:
+    jersey_number: '14'
+    statistics:
+      finish_position: 30
+      position_text: W
+      grid: 0
+      laps: 0
+      points: 0
+      status: Withdrew
+  references:
+    player: MOT-F1-PLAYER-LONDONO_RICARDO
+    contestant: MOT-F1-SEASON_1981-ROUND_02-RACE-TEAM-ENSIGN
+- type: Game
+  code: MOT-F1-SEASON_1981-ROUND_03-RACE
+  attributes:
+    name: Argentine Grand Prix
+    begin_date: '1981-04-12'
+    end_date: '1981-04-12'
+    details:
+      provider: jolpica
+      round: 3
+      session: race
+  references:
+    context: MOT-LEAGUE-F1
+    season: MOT-F1-SEASON_1981
+    stadium: STADIUM-AR-C-BUENOS_AIRES-AUTODROMO_JUAN_Y_OSCAR_GALVEZ
+  source:
+    url: https://en.wikipedia.org/wiki/1981_Argentine_Grand_Prix
+    captured_on: '2026-12-14'
+- type: ContestGame
+  code: MOT-F1-SEASON_1981-ROUND_03-RACE-CHAMPIONSHIP
+  attributes:
+    metadata:
+      round: round_3
+  references:
+    contest: MOT-F1-SEASON_1981-CHAMPIONSHIP
+    game: MOT-F1-SEASON_1981-ROUND_03-RACE
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_03-RACE-TEAM-ALFA_ROMEO_1979
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_03-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-ALFA_ROMEO_1979
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_03-RACE-TEAM-ARROWS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_03-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-ARROWS
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_03-RACE-TEAM-ATS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_03-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-ATS
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_03-RACE-TEAM-BRABHAM
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_03-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-BRABHAM
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_03-RACE-TEAM-ENSIGN
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_03-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-ENSIGN
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_03-RACE-TEAM-FERRARI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_03-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-FERRARI
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_03-RACE-TEAM-FITTIPALDI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_03-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-FITTIPALDI
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_03-RACE-TEAM-LIGIER
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_03-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-LIGIER
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_03-RACE-TEAM-MCLAREN
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_03-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-MCLAREN
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_03-RACE-TEAM-RENAULT_1977
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_03-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-RENAULT_1977
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_03-RACE-TEAM-TEAM_LOTUS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_03-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-TEAM_LOTUS
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_03-RACE-TEAM-THEODORE
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_03-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-THEODORE
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_03-RACE-TEAM-TYRRELL
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_03-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-TYRRELL
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_03-RACE-TEAM-WILLIAMS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_03-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-WILLIAMS
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_03-RACE-PLAYER-PIQUET_NELSON
+  attributes:
+    jersey_number: '5'
+    statistics:
+      finish_position: 1
+      position_text: '1'
+      grid: 1
+      laps: 53
+      points: 9
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-PIQUET_NELSON
+    contestant: MOT-F1-SEASON_1981-ROUND_03-RACE-TEAM-BRABHAM
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_03-RACE-PLAYER-REUTEMANN_CARLOS
+  attributes:
+    jersey_number: '2'
+    statistics:
+      finish_position: 2
+      position_text: '2'
+      grid: 4
+      laps: 53
+      points: 6
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-REUTEMANN_CARLOS
+    contestant: MOT-F1-SEASON_1981-ROUND_03-RACE-TEAM-WILLIAMS
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_03-RACE-PLAYER-PROST_ALAIN
+  attributes:
+    jersey_number: '15'
+    statistics:
+      finish_position: 3
+      position_text: '3'
+      grid: 2
+      laps: 53
+      points: 4
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-PROST_ALAIN
+    contestant: MOT-F1-SEASON_1981-ROUND_03-RACE-TEAM-RENAULT_1977
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_03-RACE-PLAYER-JONES_ALAN
+  attributes:
+    jersey_number: '1'
+    statistics:
+      finish_position: 4
+      position_text: '4'
+      grid: 3
+      laps: 53
+      points: 3
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-JONES_ALAN
+    contestant: MOT-F1-SEASON_1981-ROUND_03-RACE-TEAM-WILLIAMS
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_03-RACE-PLAYER-ARNOUX_RENE
+  attributes:
+    jersey_number: '16'
+    statistics:
+      finish_position: 5
+      position_text: '5'
+      grid: 5
+      laps: 53
+      points: 2
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-ARNOUX_RENE
+    contestant: MOT-F1-SEASON_1981-ROUND_03-RACE-TEAM-RENAULT_1977
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_03-RACE-PLAYER-DE_ANGELIS_ELIO
+  attributes:
+    jersey_number: '11'
+    statistics:
+      finish_position: 6
+      position_text: '6'
+      grid: 10
+      laps: 52
+      points: 1
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-DE_ANGELIS_ELIO
+    contestant: MOT-F1-SEASON_1981-ROUND_03-RACE-TEAM-TEAM_LOTUS
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_03-RACE-PLAYER-PATRESE_RICCARDO
+  attributes:
+    jersey_number: '29'
+    statistics:
+      finish_position: 7
+      position_text: '7'
+      grid: 9
+      laps: 52
+      points: 0
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-PATRESE_RICCARDO
+    contestant: MOT-F1-SEASON_1981-ROUND_03-RACE-TEAM-ARROWS
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_03-RACE-PLAYER-ANDRETTI_MARIO
+  attributes:
+    jersey_number: '22'
+    statistics:
+      finish_position: 8
+      position_text: '8'
+      grid: 17
+      laps: 52
+      points: 0
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-ANDRETTI_MARIO
+    contestant: MOT-F1-SEASON_1981-ROUND_03-RACE-TEAM-ALFA_ROMEO_1979
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_03-RACE-PLAYER-STOHR_SIEGFRIED
+  attributes:
+    jersey_number: '30'
+    statistics:
+      finish_position: 9
+      position_text: '9'
+      grid: 19
+      laps: 52
+      points: 0
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-STOHR_SIEGFRIED
+    contestant: MOT-F1-SEASON_1981-ROUND_03-RACE-TEAM-ARROWS
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_03-RACE-PLAYER-GIACOMELLI_BRUNO
+  attributes:
+    jersey_number: '23'
+    statistics:
+      finish_position: 10
+      position_text: '10'
+      grid: 22
+      laps: 51
+      points: 0
+      status: Out of fuel
+  references:
+    player: MOT-F1-PLAYER-GIACOMELLI_BRUNO
+    contestant: MOT-F1-SEASON_1981-ROUND_03-RACE-TEAM-ALFA_ROMEO_1979
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_03-RACE-PLAYER-DE_CESARIS_ANDREA
+  attributes:
+    jersey_number: '8'
+    statistics:
+      finish_position: 11
+      position_text: '11'
+      grid: 18
+      laps: 51
+      points: 0
+      status: "+2 Laps"
+  references:
+    player: MOT-F1-PLAYER-DE_CESARIS_ANDREA
+    contestant: MOT-F1-SEASON_1981-ROUND_03-RACE-TEAM-MCLAREN
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_03-RACE-PLAYER-LAMMERS_JAN
+  attributes:
+    jersey_number: '9'
+    statistics:
+      finish_position: 12
+      position_text: '12'
+      grid: 23
+      laps: 51
+      points: 0
+      status: "+2 Laps"
+  references:
+    player: MOT-F1-PLAYER-LAMMERS_JAN
+    contestant: MOT-F1-SEASON_1981-ROUND_03-RACE-TEAM-ATS
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_03-RACE-PLAYER-ZUNINO_RICARDO
+  attributes:
+    jersey_number: '4'
+    statistics:
+      finish_position: 13
+      position_text: '13'
+      grid: 24
+      laps: 51
+      points: 0
+      status: "+2 Laps"
+  references:
+    player: MOT-F1-PLAYER-ZUNINO_RICARDO
+    contestant: MOT-F1-SEASON_1981-ROUND_03-RACE-TEAM-TYRRELL
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_03-RACE-PLAYER-VILLENEUVE_GILLES
+  attributes:
+    jersey_number: '27'
+    statistics:
+      finish_position: 14
+      position_text: R
+      grid: 7
+      laps: 40
+      points: 0
+      status: Transmission
+  references:
+    player: MOT-F1-PLAYER-VILLENEUVE_GILLES
+    contestant: MOT-F1-SEASON_1981-ROUND_03-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_03-RACE-PLAYER-TAMBAY_PATRICK
+  attributes:
+    jersey_number: '33'
+    statistics:
+      finish_position: 15
+      position_text: R
+      grid: 14
+      laps: 36
+      points: 0
+      status: Oil leak
+  references:
+    player: MOT-F1-PLAYER-TAMBAY_PATRICK
+    contestant: MOT-F1-SEASON_1981-ROUND_03-RACE-TEAM-THEODORE
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_03-RACE-PLAYER-WATSON_JOHN
+  attributes:
+    jersey_number: '7'
+    statistics:
+      finish_position: 16
+      position_text: R
+      grid: 11
+      laps: 36
+      points: 0
+      status: Transmission
+  references:
+    player: MOT-F1-PLAYER-WATSON_JOHN
+    contestant: MOT-F1-SEASON_1981-ROUND_03-RACE-TEAM-MCLAREN
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_03-RACE-PLAYER-REBAQUE_HECTOR
+  attributes:
+    jersey_number: '6'
+    statistics:
+      finish_position: 17
+      position_text: R
+      grid: 6
+      laps: 32
+      points: 0
+      status: Electrical
+  references:
+    player: MOT-F1-PLAYER-REBAQUE_HECTOR
+    contestant: MOT-F1-SEASON_1981-ROUND_03-RACE-TEAM-BRABHAM
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_03-RACE-PLAYER-SERRA_CHICO
+  attributes:
+    jersey_number: '21'
+    statistics:
+      finish_position: 18
+      position_text: R
+      grid: 20
+      laps: 28
+      points: 0
+      status: Gearbox
+  references:
+    player: MOT-F1-PLAYER-SERRA_CHICO
+    contestant: MOT-F1-SEASON_1981-ROUND_03-RACE-TEAM-FITTIPALDI
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_03-RACE-PLAYER-LAFFITE_JACQUES
+  attributes:
+    jersey_number: '26'
+    statistics:
+      finish_position: 19
+      position_text: R
+      grid: 21
+      laps: 19
+      points: 0
+      status: Handling
+  references:
+    player: MOT-F1-PLAYER-LAFFITE_JACQUES
+    contestant: MOT-F1-SEASON_1981-ROUND_03-RACE-TEAM-LIGIER
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_03-RACE-PLAYER-SURER_MARC
+  attributes:
+    jersey_number: '14'
+    statistics:
+      finish_position: 20
+      position_text: R
+      grid: 16
+      laps: 14
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-SURER_MARC
+    contestant: MOT-F1-SEASON_1981-ROUND_03-RACE-TEAM-ENSIGN
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_03-RACE-PLAYER-ROSBERG_KEKE
+  attributes:
+    jersey_number: '20'
+    statistics:
+      finish_position: 21
+      position_text: R
+      grid: 8
+      laps: 4
+      points: 0
+      status: Fuel system
+  references:
+    player: MOT-F1-PLAYER-ROSBERG_KEKE
+    contestant: MOT-F1-SEASON_1981-ROUND_03-RACE-TEAM-FITTIPALDI
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_03-RACE-PLAYER-MANSELL_NIGEL
+  attributes:
+    jersey_number: '12'
+    statistics:
+      finish_position: 22
+      position_text: R
+      grid: 15
+      laps: 3
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-MANSELL_NIGEL
+    contestant: MOT-F1-SEASON_1981-ROUND_03-RACE-TEAM-TEAM_LOTUS
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_03-RACE-PLAYER-PIRONI_DIDIER
+  attributes:
+    jersey_number: '28'
+    statistics:
+      finish_position: 23
+      position_text: R
+      grid: 12
+      laps: 3
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-PIRONI_DIDIER
+    contestant: MOT-F1-SEASON_1981-ROUND_03-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_03-RACE-PLAYER-CHEEVER_EDDIE
+  attributes:
+    jersey_number: '3'
+    statistics:
+      finish_position: 24
+      position_text: R
+      grid: 13
+      laps: 1
+      points: 0
+      status: Clutch
+  references:
+    player: MOT-F1-PLAYER-CHEEVER_EDDIE
+    contestant: MOT-F1-SEASON_1981-ROUND_03-RACE-TEAM-TYRRELL
+- type: Game
+  code: MOT-F1-SEASON_1981-ROUND_04-RACE
+  attributes:
+    name: San Marino Grand Prix
+    begin_date: '1981-05-03'
+    end_date: '1981-05-03'
+    details:
+      provider: jolpica
+      round: 4
+      session: race
+  references:
+    context: MOT-LEAGUE-F1
+    season: MOT-F1-SEASON_1981
+    stadium: STADIUM-IT-45-IMOLA-AUTODROMO_ENZO_E_DINO_FERRARI
+  source:
+    url: https://en.wikipedia.org/wiki/1981_San_Marino_Grand_Prix
+    captured_on: '2026-12-14'
+- type: ContestGame
+  code: MOT-F1-SEASON_1981-ROUND_04-RACE-CHAMPIONSHIP
+  attributes:
+    metadata:
+      round: round_4
+  references:
+    contest: MOT-F1-SEASON_1981-CHAMPIONSHIP
+    game: MOT-F1-SEASON_1981-ROUND_04-RACE
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_04-RACE-TEAM-ALFA_ROMEO_1979
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_04-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-ALFA_ROMEO_1979
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_04-RACE-TEAM-ARROWS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_04-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-ARROWS
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_04-RACE-TEAM-ATS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_04-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-ATS
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_04-RACE-TEAM-BRABHAM
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_04-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-BRABHAM
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_04-RACE-TEAM-ENSIGN
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_04-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-ENSIGN
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_04-RACE-TEAM-FERRARI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_04-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-FERRARI
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_04-RACE-TEAM-FITTIPALDI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_04-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-FITTIPALDI
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_04-RACE-TEAM-LIGIER
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_04-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-LIGIER
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_04-RACE-TEAM-MARCH
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_04-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-MARCH
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_04-RACE-TEAM-MCLAREN
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_04-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-MCLAREN
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_04-RACE-TEAM-OSELLA
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_04-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-OSELLA
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_04-RACE-TEAM-RENAULT_1977
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_04-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-RENAULT_1977
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_04-RACE-TEAM-TEAM_LOTUS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_04-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-TEAM_LOTUS
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_04-RACE-TEAM-THEODORE
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_04-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-THEODORE
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_04-RACE-TEAM-TYRRELL
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_04-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-TYRRELL
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_04-RACE-TEAM-WILLIAMS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_04-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-WILLIAMS
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_04-RACE-PLAYER-PIQUET_NELSON
+  attributes:
+    jersey_number: '5'
+    statistics:
+      finish_position: 1
+      position_text: '1'
+      grid: 5
+      laps: 60
+      points: 9
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-PIQUET_NELSON
+    contestant: MOT-F1-SEASON_1981-ROUND_04-RACE-TEAM-BRABHAM
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_04-RACE-PLAYER-PATRESE_RICCARDO
+  attributes:
+    jersey_number: '29'
+    statistics:
+      finish_position: 2
+      position_text: '2'
+      grid: 9
+      laps: 60
+      points: 6
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-PATRESE_RICCARDO
+    contestant: MOT-F1-SEASON_1981-ROUND_04-RACE-TEAM-ARROWS
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_04-RACE-PLAYER-REUTEMANN_CARLOS
+  attributes:
+    jersey_number: '2'
+    statistics:
+      finish_position: 3
+      position_text: '3'
+      grid: 2
+      laps: 60
+      points: 4
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-REUTEMANN_CARLOS
+    contestant: MOT-F1-SEASON_1981-ROUND_04-RACE-TEAM-WILLIAMS
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_04-RACE-PLAYER-REBAQUE_HECTOR
+  attributes:
+    jersey_number: '6'
+    statistics:
+      finish_position: 4
+      position_text: '4'
+      grid: 13
+      laps: 60
+      points: 3
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-REBAQUE_HECTOR
+    contestant: MOT-F1-SEASON_1981-ROUND_04-RACE-TEAM-BRABHAM
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_04-RACE-PLAYER-PIRONI_DIDIER
+  attributes:
+    jersey_number: '28'
+    statistics:
+      finish_position: 5
+      position_text: '5'
+      grid: 6
+      laps: 60
+      points: 2
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-PIRONI_DIDIER
+    contestant: MOT-F1-SEASON_1981-ROUND_04-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_04-RACE-PLAYER-DE_CESARIS_ANDREA
+  attributes:
+    jersey_number: '8'
+    statistics:
+      finish_position: 6
+      position_text: '6'
+      grid: 14
+      laps: 60
+      points: 1
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-DE_CESARIS_ANDREA
+    contestant: MOT-F1-SEASON_1981-ROUND_04-RACE-TEAM-MCLAREN
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_04-RACE-PLAYER-VILLENEUVE_GILLES
+  attributes:
+    jersey_number: '27'
+    statistics:
+      finish_position: 7
+      position_text: '7'
+      grid: 1
+      laps: 60
+      points: 0
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-VILLENEUVE_GILLES
+    contestant: MOT-F1-SEASON_1981-ROUND_04-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_04-RACE-PLAYER-ARNOUX_RENE
+  attributes:
+    jersey_number: '16'
+    statistics:
+      finish_position: 8
+      position_text: '8'
+      grid: 3
+      laps: 59
+      points: 0
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-ARNOUX_RENE
+    contestant: MOT-F1-SEASON_1981-ROUND_04-RACE-TEAM-RENAULT_1977
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_04-RACE-PLAYER-SURER_MARC
+  attributes:
+    jersey_number: '14'
+    statistics:
+      finish_position: 9
+      position_text: '9'
+      grid: 21
+      laps: 59
+      points: 0
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-SURER_MARC
+    contestant: MOT-F1-SEASON_1981-ROUND_04-RACE-TEAM-ENSIGN
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_04-RACE-PLAYER-WATSON_JOHN
+  attributes:
+    jersey_number: '7'
+    statistics:
+      finish_position: 10
+      position_text: '10'
+      grid: 7
+      laps: 58
+      points: 0
+      status: "+2 Laps"
+  references:
+    player: MOT-F1-PLAYER-WATSON_JOHN
+    contestant: MOT-F1-SEASON_1981-ROUND_04-RACE-TEAM-MCLAREN
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_04-RACE-PLAYER-TAMBAY_PATRICK
+  attributes:
+    jersey_number: '33'
+    statistics:
+      finish_position: 11
+      position_text: '11'
+      grid: 16
+      laps: 58
+      points: 0
+      status: "+2 Laps"
+  references:
+    player: MOT-F1-PLAYER-TAMBAY_PATRICK
+    contestant: MOT-F1-SEASON_1981-ROUND_04-RACE-TEAM-THEODORE
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_04-RACE-PLAYER-JONES_ALAN
+  attributes:
+    jersey_number: '1'
+    statistics:
+      finish_position: 12
+      position_text: '12'
+      grid: 8
+      laps: 58
+      points: 0
+      status: "+2 Laps"
+  references:
+    player: MOT-F1-PLAYER-JONES_ALAN
+    contestant: MOT-F1-SEASON_1981-ROUND_04-RACE-TEAM-WILLIAMS
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_04-RACE-PLAYER-BORGUDD_SLIM
+  attributes:
+    jersey_number: '10'
+    statistics:
+      finish_position: 13
+      position_text: '13'
+      grid: 24
+      laps: 57
+      points: 0
+      status: "+3 Laps"
+  references:
+    player: MOT-F1-PLAYER-BORGUDD_SLIM
+    contestant: MOT-F1-SEASON_1981-ROUND_04-RACE-TEAM-ATS
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_04-RACE-PLAYER-JABOUILLE_JEAN_PIERRE
+  attributes:
+    jersey_number: '25'
+    statistics:
+      finish_position: 14
+      position_text: R
+      grid: 18
+      laps: 45
+      points: 0
+      status: Not classified
+  references:
+    player: MOT-F1-PLAYER-JABOUILLE_JEAN_PIERRE
+    contestant: MOT-F1-SEASON_1981-ROUND_04-RACE-TEAM-LIGIER
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_04-RACE-PLAYER-SALAZAR_ELISEO
+  attributes:
+    jersey_number: '17'
+    statistics:
+      finish_position: 15
+      position_text: R
+      grid: 23
+      laps: 38
+      points: 0
+      status: Spun off
+  references:
+    player: MOT-F1-PLAYER-SALAZAR_ELISEO
+    contestant: MOT-F1-SEASON_1981-ROUND_04-RACE-TEAM-MARCH
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_04-RACE-PLAYER-ALBORETO_MICHELE
+  attributes:
+    jersey_number: '4'
+    statistics:
+      finish_position: 16
+      position_text: R
+      grid: 17
+      laps: 31
+      points: 0
+      status: Collision
+  references:
+    player: MOT-F1-PLAYER-ALBORETO_MICHELE
+    contestant: MOT-F1-SEASON_1981-ROUND_04-RACE-TEAM-TYRRELL
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_04-RACE-PLAYER-GABBIANI_BEPPE
+  attributes:
+    jersey_number: '32'
+    statistics:
+      finish_position: 17
+      position_text: R
+      grid: 20
+      laps: 31
+      points: 0
+      status: Collision
+  references:
+    player: MOT-F1-PLAYER-GABBIANI_BEPPE
+    contestant: MOT-F1-SEASON_1981-ROUND_04-RACE-TEAM-OSELLA
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_04-RACE-PLAYER-GIACOMELLI_BRUNO
+  attributes:
+    jersey_number: '23'
+    statistics:
+      finish_position: 18
+      position_text: R
+      grid: 11
+      laps: 28
+      points: 0
+      status: Collision
+  references:
+    player: MOT-F1-PLAYER-GIACOMELLI_BRUNO
+    contestant: MOT-F1-SEASON_1981-ROUND_04-RACE-TEAM-ALFA_ROMEO_1979
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_04-RACE-PLAYER-CHEEVER_EDDIE
+  attributes:
+    jersey_number: '3'
+    statistics:
+      finish_position: 19
+      position_text: R
+      grid: 19
+      laps: 28
+      points: 0
+      status: Collision
+  references:
+    player: MOT-F1-PLAYER-CHEEVER_EDDIE
+    contestant: MOT-F1-SEASON_1981-ROUND_04-RACE-TEAM-TYRRELL
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_04-RACE-PLAYER-ANDRETTI_MARIO
+  attributes:
+    jersey_number: '22'
+    statistics:
+      finish_position: 20
+      position_text: R
+      grid: 12
+      laps: 26
+      points: 0
+      status: Gearbox
+  references:
+    player: MOT-F1-PLAYER-ANDRETTI_MARIO
+    contestant: MOT-F1-SEASON_1981-ROUND_04-RACE-TEAM-ALFA_ROMEO_1979
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_04-RACE-PLAYER-ROSBERG_KEKE
+  attributes:
+    jersey_number: '20'
+    statistics:
+      finish_position: 21
+      position_text: R
+      grid: 15
+      laps: 14
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-ROSBERG_KEKE
+    contestant: MOT-F1-SEASON_1981-ROUND_04-RACE-TEAM-FITTIPALDI
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_04-RACE-PLAYER-LAFFITE_JACQUES
+  attributes:
+    jersey_number: '26'
+    statistics:
+      finish_position: 22
+      position_text: R
+      grid: 10
+      laps: 7
+      points: 0
+      status: Suspension
+  references:
+    player: MOT-F1-PLAYER-LAFFITE_JACQUES
+    contestant: MOT-F1-SEASON_1981-ROUND_04-RACE-TEAM-LIGIER
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_04-RACE-PLAYER-PROST_ALAIN
+  attributes:
+    jersey_number: '15'
+    statistics:
+      finish_position: 23
+      position_text: R
+      grid: 4
+      laps: 3
+      points: 0
+      status: Gearbox
+  references:
+    player: MOT-F1-PLAYER-PROST_ALAIN
+    contestant: MOT-F1-SEASON_1981-ROUND_04-RACE-TEAM-RENAULT_1977
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_04-RACE-PLAYER-GUERRA_MIGUEL_ANGEL
+  attributes:
+    jersey_number: '31'
+    statistics:
+      finish_position: 24
+      position_text: R
+      grid: 22
+      laps: 0
+      points: 0
+      status: Accident
+  references:
+    player: MOT-F1-PLAYER-GUERRA_MIGUEL_ANGEL
+    contestant: MOT-F1-SEASON_1981-ROUND_04-RACE-TEAM-OSELLA
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_04-RACE-PLAYER-LAMMERS_JAN
+  attributes:
+    jersey_number: '9'
+    statistics:
+      finish_position: 27
+      position_text: R
+      grid: 0
+      laps: 0
+      points: 0
+      status: Retired
+  references:
+    player: MOT-F1-PLAYER-LAMMERS_JAN
+    contestant: MOT-F1-SEASON_1981-ROUND_04-RACE-TEAM-ATS
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_04-RACE-PLAYER-DE_ANGELIS_ELIO
+  attributes:
+    jersey_number: '11'
+    statistics:
+      finish_position: 31
+      position_text: W
+      grid: 0
+      laps: 0
+      points: 0
+      status: Withdrew
+  references:
+    player: MOT-F1-PLAYER-DE_ANGELIS_ELIO
+    contestant: MOT-F1-SEASON_1981-ROUND_04-RACE-TEAM-TEAM_LOTUS
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_04-RACE-PLAYER-MANSELL_NIGEL
+  attributes:
+    jersey_number: '12'
+    statistics:
+      finish_position: 32
+      position_text: W
+      grid: 0
+      laps: 0
+      points: 0
+      status: Withdrew
+  references:
+    player: MOT-F1-PLAYER-MANSELL_NIGEL
+    contestant: MOT-F1-SEASON_1981-ROUND_04-RACE-TEAM-TEAM_LOTUS
+- type: Game
+  code: MOT-F1-SEASON_1981-ROUND_05-RACE
+  attributes:
+    name: Belgian Grand Prix
+    begin_date: '1981-05-17'
+    end_date: '1981-05-17'
+    details:
+      provider: jolpica
+      round: 5
+      session: race
+  references:
+    context: MOT-LEAGUE-F1
+    season: MOT-F1-SEASON_1981
+    stadium: STADIUM-BE-VLG-HEUSDEN_ZOLDER-ZOLDER
+  source:
+    url: https://en.wikipedia.org/wiki/1981_Belgian_Grand_Prix
+    captured_on: '2026-12-14'
+- type: ContestGame
+  code: MOT-F1-SEASON_1981-ROUND_05-RACE-CHAMPIONSHIP
+  attributes:
+    metadata:
+      round: round_5
+  references:
+    contest: MOT-F1-SEASON_1981-CHAMPIONSHIP
+    game: MOT-F1-SEASON_1981-ROUND_05-RACE
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_05-RACE-TEAM-ALFA_ROMEO_1979
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_05-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-ALFA_ROMEO_1979
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_05-RACE-TEAM-ARROWS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_05-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-ARROWS
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_05-RACE-TEAM-BRABHAM
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_05-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-BRABHAM
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_05-RACE-TEAM-ENSIGN
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_05-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-ENSIGN
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_05-RACE-TEAM-FERRARI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_05-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-FERRARI
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_05-RACE-TEAM-FITTIPALDI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_05-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-FITTIPALDI
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_05-RACE-TEAM-LIGIER
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_05-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-LIGIER
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_05-RACE-TEAM-MCLAREN
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_05-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-MCLAREN
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_05-RACE-TEAM-OSELLA
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_05-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-OSELLA
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_05-RACE-TEAM-RENAULT_1977
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_05-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-RENAULT_1977
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_05-RACE-TEAM-TEAM_LOTUS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_05-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-TEAM_LOTUS
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_05-RACE-TEAM-TYRRELL
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_05-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-TYRRELL
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_05-RACE-TEAM-WILLIAMS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_05-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-WILLIAMS
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_05-RACE-PLAYER-REUTEMANN_CARLOS
+  attributes:
+    jersey_number: '2'
+    statistics:
+      finish_position: 1
+      position_text: '1'
+      grid: 1
+      laps: 54
+      points: 9
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-REUTEMANN_CARLOS
+    contestant: MOT-F1-SEASON_1981-ROUND_05-RACE-TEAM-WILLIAMS
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_05-RACE-PLAYER-LAFFITE_JACQUES
+  attributes:
+    jersey_number: '26'
+    statistics:
+      finish_position: 2
+      position_text: '2'
+      grid: 9
+      laps: 54
+      points: 6
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-LAFFITE_JACQUES
+    contestant: MOT-F1-SEASON_1981-ROUND_05-RACE-TEAM-LIGIER
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_05-RACE-PLAYER-MANSELL_NIGEL
+  attributes:
+    jersey_number: '12'
+    statistics:
+      finish_position: 3
+      position_text: '3'
+      grid: 10
+      laps: 54
+      points: 4
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-MANSELL_NIGEL
+    contestant: MOT-F1-SEASON_1981-ROUND_05-RACE-TEAM-TEAM_LOTUS
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_05-RACE-PLAYER-VILLENEUVE_GILLES
+  attributes:
+    jersey_number: '27'
+    statistics:
+      finish_position: 4
+      position_text: '4'
+      grid: 7
+      laps: 54
+      points: 3
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-VILLENEUVE_GILLES
+    contestant: MOT-F1-SEASON_1981-ROUND_05-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_05-RACE-PLAYER-DE_ANGELIS_ELIO
+  attributes:
+    jersey_number: '11'
+    statistics:
+      finish_position: 5
+      position_text: '5'
+      grid: 14
+      laps: 54
+      points: 2
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-DE_ANGELIS_ELIO
+    contestant: MOT-F1-SEASON_1981-ROUND_05-RACE-TEAM-TEAM_LOTUS
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_05-RACE-PLAYER-CHEEVER_EDDIE
+  attributes:
+    jersey_number: '3'
+    statistics:
+      finish_position: 6
+      position_text: '6'
+      grid: 8
+      laps: 54
+      points: 1
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-CHEEVER_EDDIE
+    contestant: MOT-F1-SEASON_1981-ROUND_05-RACE-TEAM-TYRRELL
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_05-RACE-PLAYER-WATSON_JOHN
+  attributes:
+    jersey_number: '7'
+    statistics:
+      finish_position: 7
+      position_text: '7'
+      grid: 5
+      laps: 54
+      points: 0
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-WATSON_JOHN
+    contestant: MOT-F1-SEASON_1981-ROUND_05-RACE-TEAM-MCLAREN
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_05-RACE-PLAYER-PIRONI_DIDIER
+  attributes:
+    jersey_number: '28'
+    statistics:
+      finish_position: 8
+      position_text: '8'
+      grid: 3
+      laps: 54
+      points: 0
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-PIRONI_DIDIER
+    contestant: MOT-F1-SEASON_1981-ROUND_05-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_05-RACE-PLAYER-GIACOMELLI_BRUNO
+  attributes:
+    jersey_number: '23'
+    statistics:
+      finish_position: 9
+      position_text: '9'
+      grid: 17
+      laps: 54
+      points: 0
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-GIACOMELLI_BRUNO
+    contestant: MOT-F1-SEASON_1981-ROUND_05-RACE-TEAM-ALFA_ROMEO_1979
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_05-RACE-PLAYER-ANDRETTI_MARIO
+  attributes:
+    jersey_number: '22'
+    statistics:
+      finish_position: 10
+      position_text: '10'
+      grid: 18
+      laps: 53
+      points: 0
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-ANDRETTI_MARIO
+    contestant: MOT-F1-SEASON_1981-ROUND_05-RACE-TEAM-ALFA_ROMEO_1979
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_05-RACE-PLAYER-SURER_MARC
+  attributes:
+    jersey_number: '14'
+    statistics:
+      finish_position: 11
+      position_text: '11'
+      grid: 15
+      laps: 52
+      points: 0
+      status: "+2 Laps"
+  references:
+    player: MOT-F1-PLAYER-SURER_MARC
+    contestant: MOT-F1-SEASON_1981-ROUND_05-RACE-TEAM-ENSIGN
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_05-RACE-PLAYER-ALBORETO_MICHELE
+  attributes:
+    jersey_number: '4'
+    statistics:
+      finish_position: 12
+      position_text: '12'
+      grid: 19
+      laps: 52
+      points: 0
+      status: "+2 Laps"
+  references:
+    player: MOT-F1-PLAYER-ALBORETO_MICHELE
+    contestant: MOT-F1-SEASON_1981-ROUND_05-RACE-TEAM-TYRRELL
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_05-RACE-PLAYER-GHINZANI_PIERCARLO
+  attributes:
+    jersey_number: '31'
+    statistics:
+      finish_position: 13
+      position_text: '13'
+      grid: 24
+      laps: 50
+      points: 0
+      status: "+4 Laps"
+  references:
+    player: MOT-F1-PLAYER-GHINZANI_PIERCARLO
+    contestant: MOT-F1-SEASON_1981-ROUND_05-RACE-TEAM-OSELLA
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_05-RACE-PLAYER-REBAQUE_HECTOR
+  attributes:
+    jersey_number: '6'
+    statistics:
+      finish_position: 14
+      position_text: R
+      grid: 21
+      laps: 39
+      points: 0
+      status: Accident
+  references:
+    player: MOT-F1-PLAYER-REBAQUE_HECTOR
+    contestant: MOT-F1-SEASON_1981-ROUND_05-RACE-TEAM-BRABHAM
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_05-RACE-PLAYER-JABOUILLE_JEAN_PIERRE
+  attributes:
+    jersey_number: '25'
+    statistics:
+      finish_position: 15
+      position_text: R
+      grid: 16
+      laps: 35
+      points: 0
+      status: Transmission
+  references:
+    player: MOT-F1-PLAYER-JABOUILLE_JEAN_PIERRE
+    contestant: MOT-F1-SEASON_1981-ROUND_05-RACE-TEAM-LIGIER
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_05-RACE-PLAYER-SERRA_CHICO
+  attributes:
+    jersey_number: '21'
+    statistics:
+      finish_position: 16
+      position_text: R
+      grid: 20
+      laps: 29
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-SERRA_CHICO
+    contestant: MOT-F1-SEASON_1981-ROUND_05-RACE-TEAM-FITTIPALDI
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_05-RACE-PLAYER-GABBIANI_BEPPE
+  attributes:
+    jersey_number: '32'
+    statistics:
+      finish_position: 17
+      position_text: R
+      grid: 22
+      laps: 22
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-GABBIANI_BEPPE
+    contestant: MOT-F1-SEASON_1981-ROUND_05-RACE-TEAM-OSELLA
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_05-RACE-PLAYER-JONES_ALAN
+  attributes:
+    jersey_number: '1'
+    statistics:
+      finish_position: 18
+      position_text: R
+      grid: 6
+      laps: 19
+      points: 0
+      status: Accident
+  references:
+    player: MOT-F1-PLAYER-JONES_ALAN
+    contestant: MOT-F1-SEASON_1981-ROUND_05-RACE-TEAM-WILLIAMS
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_05-RACE-PLAYER-DE_CESARIS_ANDREA
+  attributes:
+    jersey_number: '8'
+    statistics:
+      finish_position: 19
+      position_text: R
+      grid: 23
+      laps: 11
+      points: 0
+      status: Gearbox
+  references:
+    player: MOT-F1-PLAYER-DE_CESARIS_ANDREA
+    contestant: MOT-F1-SEASON_1981-ROUND_05-RACE-TEAM-MCLAREN
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_05-RACE-PLAYER-PIQUET_NELSON
+  attributes:
+    jersey_number: '5'
+    statistics:
+      finish_position: 20
+      position_text: R
+      grid: 2
+      laps: 10
+      points: 0
+      status: Accident
+  references:
+    player: MOT-F1-PLAYER-PIQUET_NELSON
+    contestant: MOT-F1-SEASON_1981-ROUND_05-RACE-TEAM-BRABHAM
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_05-RACE-PLAYER-ROSBERG_KEKE
+  attributes:
+    jersey_number: '20'
+    statistics:
+      finish_position: 21
+      position_text: R
+      grid: 11
+      laps: 10
+      points: 0
+      status: Gearbox
+  references:
+    player: MOT-F1-PLAYER-ROSBERG_KEKE
+    contestant: MOT-F1-SEASON_1981-ROUND_05-RACE-TEAM-FITTIPALDI
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_05-RACE-PLAYER-PROST_ALAIN
+  attributes:
+    jersey_number: '15'
+    statistics:
+      finish_position: 22
+      position_text: R
+      grid: 12
+      laps: 2
+      points: 0
+      status: Clutch
+  references:
+    player: MOT-F1-PLAYER-PROST_ALAIN
+    contestant: MOT-F1-SEASON_1981-ROUND_05-RACE-TEAM-RENAULT_1977
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_05-RACE-PLAYER-PATRESE_RICCARDO
+  attributes:
+    jersey_number: '29'
+    statistics:
+      finish_position: 23
+      position_text: R
+      grid: 4
+      laps: 0
+      points: 0
+      status: Collision
+  references:
+    player: MOT-F1-PLAYER-PATRESE_RICCARDO
+    contestant: MOT-F1-SEASON_1981-ROUND_05-RACE-TEAM-ARROWS
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_05-RACE-PLAYER-STOHR_SIEGFRIED
+  attributes:
+    jersey_number: '30'
+    statistics:
+      finish_position: 24
+      position_text: R
+      grid: 13
+      laps: 0
+      points: 0
+      status: Collision
+  references:
+    player: MOT-F1-PLAYER-STOHR_SIEGFRIED
+    contestant: MOT-F1-SEASON_1981-ROUND_05-RACE-TEAM-ARROWS
+- type: Game
+  code: MOT-F1-SEASON_1981-ROUND_06-RACE
+  attributes:
+    name: Monaco Grand Prix
+    begin_date: '1981-05-31'
+    end_date: '1981-05-31'
+    details:
+      provider: jolpica
+      round: 6
+      session: race
+  references:
+    context: MOT-LEAGUE-F1
+    season: MOT-F1-SEASON_1981
+    stadium: STADIUM-MC-MC-MONTE_CARLO-CIRCUIT_DE_MONACO
+  source:
+    url: https://en.wikipedia.org/wiki/1981_Monaco_Grand_Prix
+    captured_on: '2026-12-14'
+- type: ContestGame
+  code: MOT-F1-SEASON_1981-ROUND_06-RACE-CHAMPIONSHIP
+  attributes:
+    metadata:
+      round: round_6
+  references:
+    contest: MOT-F1-SEASON_1981-CHAMPIONSHIP
+    game: MOT-F1-SEASON_1981-ROUND_06-RACE
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_06-RACE-TEAM-ALFA_ROMEO_1979
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_06-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-ALFA_ROMEO_1979
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_06-RACE-TEAM-ARROWS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_06-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-ARROWS
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_06-RACE-TEAM-BRABHAM
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_06-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-BRABHAM
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_06-RACE-TEAM-ENSIGN
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_06-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-ENSIGN
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_06-RACE-TEAM-FERRARI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_06-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-FERRARI
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_06-RACE-TEAM-LIGIER
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_06-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-LIGIER
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_06-RACE-TEAM-MCLAREN
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_06-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-MCLAREN
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_06-RACE-TEAM-RENAULT_1977
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_06-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-RENAULT_1977
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_06-RACE-TEAM-TEAM_LOTUS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_06-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-TEAM_LOTUS
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_06-RACE-TEAM-THEODORE
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_06-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-THEODORE
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_06-RACE-TEAM-TYRRELL
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_06-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-TYRRELL
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_06-RACE-TEAM-WILLIAMS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_06-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-WILLIAMS
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_06-RACE-PLAYER-VILLENEUVE_GILLES
+  attributes:
+    jersey_number: '27'
+    statistics:
+      finish_position: 1
+      position_text: '1'
+      grid: 2
+      laps: 76
+      points: 9
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-VILLENEUVE_GILLES
+    contestant: MOT-F1-SEASON_1981-ROUND_06-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_06-RACE-PLAYER-JONES_ALAN
+  attributes:
+    jersey_number: '1'
+    statistics:
+      finish_position: 2
+      position_text: '2'
+      grid: 7
+      laps: 76
+      points: 6
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-JONES_ALAN
+    contestant: MOT-F1-SEASON_1981-ROUND_06-RACE-TEAM-WILLIAMS
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_06-RACE-PLAYER-LAFFITE_JACQUES
+  attributes:
+    jersey_number: '26'
+    statistics:
+      finish_position: 3
+      position_text: '3'
+      grid: 8
+      laps: 76
+      points: 4
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-LAFFITE_JACQUES
+    contestant: MOT-F1-SEASON_1981-ROUND_06-RACE-TEAM-LIGIER
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_06-RACE-PLAYER-PIRONI_DIDIER
+  attributes:
+    jersey_number: '28'
+    statistics:
+      finish_position: 4
+      position_text: '4'
+      grid: 17
+      laps: 75
+      points: 3
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-PIRONI_DIDIER
+    contestant: MOT-F1-SEASON_1981-ROUND_06-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_06-RACE-PLAYER-CHEEVER_EDDIE
+  attributes:
+    jersey_number: '3'
+    statistics:
+      finish_position: 5
+      position_text: '5'
+      grid: 15
+      laps: 74
+      points: 2
+      status: "+2 Laps"
+  references:
+    player: MOT-F1-PLAYER-CHEEVER_EDDIE
+    contestant: MOT-F1-SEASON_1981-ROUND_06-RACE-TEAM-TYRRELL
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_06-RACE-PLAYER-SURER_MARC
+  attributes:
+    jersey_number: '14'
+    statistics:
+      finish_position: 6
+      position_text: '6'
+      grid: 19
+      laps: 74
+      points: 1
+      status: "+2 Laps"
+  references:
+    player: MOT-F1-PLAYER-SURER_MARC
+    contestant: MOT-F1-SEASON_1981-ROUND_06-RACE-TEAM-ENSIGN
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_06-RACE-PLAYER-TAMBAY_PATRICK
+  attributes:
+    jersey_number: '33'
+    statistics:
+      finish_position: 7
+      position_text: '7'
+      grid: 16
+      laps: 72
+      points: 0
+      status: "+4 Laps"
+  references:
+    player: MOT-F1-PLAYER-TAMBAY_PATRICK
+    contestant: MOT-F1-SEASON_1981-ROUND_06-RACE-TEAM-THEODORE
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_06-RACE-PLAYER-PIQUET_NELSON
+  attributes:
+    jersey_number: '5'
+    statistics:
+      finish_position: 8
+      position_text: R
+      grid: 1
+      laps: 53
+      points: 0
+      status: Spun off
+  references:
+    player: MOT-F1-PLAYER-PIQUET_NELSON
+    contestant: MOT-F1-SEASON_1981-ROUND_06-RACE-TEAM-BRABHAM
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_06-RACE-PLAYER-WATSON_JOHN
+  attributes:
+    jersey_number: '7'
+    statistics:
+      finish_position: 9
+      position_text: R
+      grid: 10
+      laps: 52
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-WATSON_JOHN
+    contestant: MOT-F1-SEASON_1981-ROUND_06-RACE-TEAM-MCLAREN
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_06-RACE-PLAYER-ALBORETO_MICHELE
+  attributes:
+    jersey_number: '4'
+    statistics:
+      finish_position: 10
+      position_text: R
+      grid: 20
+      laps: 50
+      points: 0
+      status: Collision
+  references:
+    player: MOT-F1-PLAYER-ALBORETO_MICHELE
+    contestant: MOT-F1-SEASON_1981-ROUND_06-RACE-TEAM-TYRRELL
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_06-RACE-PLAYER-GIACOMELLI_BRUNO
+  attributes:
+    jersey_number: '23'
+    statistics:
+      finish_position: 11
+      position_text: R
+      grid: 18
+      laps: 50
+      points: 0
+      status: Collision
+  references:
+    player: MOT-F1-PLAYER-GIACOMELLI_BRUNO
+    contestant: MOT-F1-SEASON_1981-ROUND_06-RACE-TEAM-ALFA_ROMEO_1979
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_06-RACE-PLAYER-PROST_ALAIN
+  attributes:
+    jersey_number: '15'
+    statistics:
+      finish_position: 12
+      position_text: R
+      grid: 9
+      laps: 45
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-PROST_ALAIN
+    contestant: MOT-F1-SEASON_1981-ROUND_06-RACE-TEAM-RENAULT_1977
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_06-RACE-PLAYER-REUTEMANN_CARLOS
+  attributes:
+    jersey_number: '2'
+    statistics:
+      finish_position: 13
+      position_text: R
+      grid: 4
+      laps: 33
+      points: 0
+      status: Gearbox
+  references:
+    player: MOT-F1-PLAYER-REUTEMANN_CARLOS
+    contestant: MOT-F1-SEASON_1981-ROUND_06-RACE-TEAM-WILLIAMS
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_06-RACE-PLAYER-DE_ANGELIS_ELIO
+  attributes:
+    jersey_number: '11'
+    statistics:
+      finish_position: 14
+      position_text: R
+      grid: 6
+      laps: 32
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-DE_ANGELIS_ELIO
+    contestant: MOT-F1-SEASON_1981-ROUND_06-RACE-TEAM-TEAM_LOTUS
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_06-RACE-PLAYER-ARNOUX_RENE
+  attributes:
+    jersey_number: '16'
+    statistics:
+      finish_position: 15
+      position_text: R
+      grid: 13
+      laps: 32
+      points: 0
+      status: Spun off
+  references:
+    player: MOT-F1-PLAYER-ARNOUX_RENE
+    contestant: MOT-F1-SEASON_1981-ROUND_06-RACE-TEAM-RENAULT_1977
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_06-RACE-PLAYER-PATRESE_RICCARDO
+  attributes:
+    jersey_number: '29'
+    statistics:
+      finish_position: 16
+      position_text: R
+      grid: 5
+      laps: 29
+      points: 0
+      status: Gearbox
+  references:
+    player: MOT-F1-PLAYER-PATRESE_RICCARDO
+    contestant: MOT-F1-SEASON_1981-ROUND_06-RACE-TEAM-ARROWS
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_06-RACE-PLAYER-MANSELL_NIGEL
+  attributes:
+    jersey_number: '12'
+    statistics:
+      finish_position: 17
+      position_text: R
+      grid: 3
+      laps: 15
+      points: 0
+      status: Suspension
+  references:
+    player: MOT-F1-PLAYER-MANSELL_NIGEL
+    contestant: MOT-F1-SEASON_1981-ROUND_06-RACE-TEAM-TEAM_LOTUS
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_06-RACE-PLAYER-STOHR_SIEGFRIED
+  attributes:
+    jersey_number: '30'
+    statistics:
+      finish_position: 18
+      position_text: R
+      grid: 14
+      laps: 14
+      points: 0
+      status: Fuel system
+  references:
+    player: MOT-F1-PLAYER-STOHR_SIEGFRIED
+    contestant: MOT-F1-SEASON_1981-ROUND_06-RACE-TEAM-ARROWS
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_06-RACE-PLAYER-DE_CESARIS_ANDREA
+  attributes:
+    jersey_number: '8'
+    statistics:
+      finish_position: 19
+      position_text: R
+      grid: 11
+      laps: 0
+      points: 0
+      status: Collision
+  references:
+    player: MOT-F1-PLAYER-DE_CESARIS_ANDREA
+    contestant: MOT-F1-SEASON_1981-ROUND_06-RACE-TEAM-MCLAREN
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_06-RACE-PLAYER-ANDRETTI_MARIO
+  attributes:
+    jersey_number: '22'
+    statistics:
+      finish_position: 20
+      position_text: R
+      grid: 12
+      laps: 0
+      points: 0
+      status: Collision
+  references:
+    player: MOT-F1-PLAYER-ANDRETTI_MARIO
+    contestant: MOT-F1-SEASON_1981-ROUND_06-RACE-TEAM-ALFA_ROMEO_1979
+- type: Game
+  code: MOT-F1-SEASON_1981-ROUND_07-RACE
+  attributes:
+    name: Spanish Grand Prix
+    begin_date: '1981-06-21'
+    end_date: '1981-06-21'
+    details:
+      provider: jolpica
+      round: 7
+      session: race
+  references:
+    context: MOT-LEAGUE-F1
+    season: MOT-F1-SEASON_1981
+    stadium: STADIUM-ES-MD-MADRID-JARAMA
+  source:
+    url: https://en.wikipedia.org/wiki/1981_Spanish_Grand_Prix
+    captured_on: '2026-12-14'
+- type: ContestGame
+  code: MOT-F1-SEASON_1981-ROUND_07-RACE-CHAMPIONSHIP
+  attributes:
+    metadata:
+      round: round_7
+  references:
+    contest: MOT-F1-SEASON_1981-CHAMPIONSHIP
+    game: MOT-F1-SEASON_1981-ROUND_07-RACE
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_07-RACE-TEAM-ALFA_ROMEO_1979
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_07-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-ALFA_ROMEO_1979
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_07-RACE-TEAM-ARROWS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_07-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-ARROWS
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_07-RACE-TEAM-BRABHAM
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_07-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-BRABHAM
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_07-RACE-TEAM-ENSIGN
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_07-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-ENSIGN
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_07-RACE-TEAM-FERRARI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_07-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-FERRARI
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_07-RACE-TEAM-FITTIPALDI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_07-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-FITTIPALDI
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_07-RACE-TEAM-LIGIER
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_07-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-LIGIER
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_07-RACE-TEAM-MARCH
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_07-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-MARCH
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_07-RACE-TEAM-MCLAREN
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_07-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-MCLAREN
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_07-RACE-TEAM-RENAULT_1977
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_07-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-RENAULT_1977
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_07-RACE-TEAM-TEAM_LOTUS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_07-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-TEAM_LOTUS
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_07-RACE-TEAM-THEODORE
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_07-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-THEODORE
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_07-RACE-TEAM-TYRRELL
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_07-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-TYRRELL
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_07-RACE-TEAM-WILLIAMS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_07-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-WILLIAMS
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_07-RACE-PLAYER-VILLENEUVE_GILLES
+  attributes:
+    jersey_number: '27'
+    statistics:
+      finish_position: 1
+      position_text: '1'
+      grid: 7
+      laps: 80
+      points: 9
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-VILLENEUVE_GILLES
+    contestant: MOT-F1-SEASON_1981-ROUND_07-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_07-RACE-PLAYER-LAFFITE_JACQUES
+  attributes:
+    jersey_number: '26'
+    statistics:
+      finish_position: 2
+      position_text: '2'
+      grid: 1
+      laps: 80
+      points: 6
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-LAFFITE_JACQUES
+    contestant: MOT-F1-SEASON_1981-ROUND_07-RACE-TEAM-LIGIER
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_07-RACE-PLAYER-WATSON_JOHN
+  attributes:
+    jersey_number: '7'
+    statistics:
+      finish_position: 3
+      position_text: '3'
+      grid: 4
+      laps: 80
+      points: 4
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-WATSON_JOHN
+    contestant: MOT-F1-SEASON_1981-ROUND_07-RACE-TEAM-MCLAREN
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_07-RACE-PLAYER-REUTEMANN_CARLOS
+  attributes:
+    jersey_number: '2'
+    statistics:
+      finish_position: 4
+      position_text: '4'
+      grid: 3
+      laps: 80
+      points: 3
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-REUTEMANN_CARLOS
+    contestant: MOT-F1-SEASON_1981-ROUND_07-RACE-TEAM-WILLIAMS
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_07-RACE-PLAYER-DE_ANGELIS_ELIO
+  attributes:
+    jersey_number: '11'
+    statistics:
+      finish_position: 5
+      position_text: '5'
+      grid: 10
+      laps: 80
+      points: 2
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-DE_ANGELIS_ELIO
+    contestant: MOT-F1-SEASON_1981-ROUND_07-RACE-TEAM-TEAM_LOTUS
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_07-RACE-PLAYER-MANSELL_NIGEL
+  attributes:
+    jersey_number: '12'
+    statistics:
+      finish_position: 6
+      position_text: '6'
+      grid: 11
+      laps: 80
+      points: 1
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-MANSELL_NIGEL
+    contestant: MOT-F1-SEASON_1981-ROUND_07-RACE-TEAM-TEAM_LOTUS
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_07-RACE-PLAYER-JONES_ALAN
+  attributes:
+    jersey_number: '1'
+    statistics:
+      finish_position: 7
+      position_text: '7'
+      grid: 2
+      laps: 80
+      points: 0
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-JONES_ALAN
+    contestant: MOT-F1-SEASON_1981-ROUND_07-RACE-TEAM-WILLIAMS
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_07-RACE-PLAYER-ANDRETTI_MARIO
+  attributes:
+    jersey_number: '22'
+    statistics:
+      finish_position: 8
+      position_text: '8'
+      grid: 8
+      laps: 80
+      points: 0
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-ANDRETTI_MARIO
+    contestant: MOT-F1-SEASON_1981-ROUND_07-RACE-TEAM-ALFA_ROMEO_1979
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_07-RACE-PLAYER-ARNOUX_RENE
+  attributes:
+    jersey_number: '16'
+    statistics:
+      finish_position: 9
+      position_text: '9'
+      grid: 17
+      laps: 80
+      points: 0
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-ARNOUX_RENE
+    contestant: MOT-F1-SEASON_1981-ROUND_07-RACE-TEAM-RENAULT_1977
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_07-RACE-PLAYER-GIACOMELLI_BRUNO
+  attributes:
+    jersey_number: '23'
+    statistics:
+      finish_position: 10
+      position_text: '10'
+      grid: 6
+      laps: 80
+      points: 0
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-GIACOMELLI_BRUNO
+    contestant: MOT-F1-SEASON_1981-ROUND_07-RACE-TEAM-ALFA_ROMEO_1979
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_07-RACE-PLAYER-SERRA_CHICO
+  attributes:
+    jersey_number: '21'
+    statistics:
+      finish_position: 11
+      position_text: '11'
+      grid: 21
+      laps: 79
+      points: 0
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-SERRA_CHICO
+    contestant: MOT-F1-SEASON_1981-ROUND_07-RACE-TEAM-FITTIPALDI
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_07-RACE-PLAYER-ROSBERG_KEKE
+  attributes:
+    jersey_number: '20'
+    statistics:
+      finish_position: 12
+      position_text: '12'
+      grid: 15
+      laps: 78
+      points: 0
+      status: "+2 Laps"
+  references:
+    player: MOT-F1-PLAYER-ROSBERG_KEKE
+    contestant: MOT-F1-SEASON_1981-ROUND_07-RACE-TEAM-FITTIPALDI
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_07-RACE-PLAYER-TAMBAY_PATRICK
+  attributes:
+    jersey_number: '33'
+    statistics:
+      finish_position: 13
+      position_text: '13'
+      grid: 16
+      laps: 78
+      points: 0
+      status: "+2 Laps"
+  references:
+    player: MOT-F1-PLAYER-TAMBAY_PATRICK
+    contestant: MOT-F1-SEASON_1981-ROUND_07-RACE-TEAM-THEODORE
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_07-RACE-PLAYER-SALAZAR_ELISEO
+  attributes:
+    jersey_number: '14'
+    statistics:
+      finish_position: 14
+      position_text: '14'
+      grid: 24
+      laps: 77
+      points: 0
+      status: "+3 Laps"
+  references:
+    player: MOT-F1-PLAYER-SALAZAR_ELISEO
+    contestant: MOT-F1-SEASON_1981-ROUND_07-RACE-TEAM-ENSIGN
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_07-RACE-PLAYER-PIRONI_DIDIER
+  attributes:
+    jersey_number: '28'
+    statistics:
+      finish_position: 15
+      position_text: '15'
+      grid: 13
+      laps: 76
+      points: 0
+      status: "+4 Laps"
+  references:
+    player: MOT-F1-PLAYER-PIRONI_DIDIER
+    contestant: MOT-F1-SEASON_1981-ROUND_07-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_07-RACE-PLAYER-DALY_DEREK
+  attributes:
+    jersey_number: '17'
+    statistics:
+      finish_position: 16
+      position_text: '16'
+      grid: 22
+      laps: 75
+      points: 0
+      status: "+5 Laps"
+  references:
+    player: MOT-F1-PLAYER-DALY_DEREK
+    contestant: MOT-F1-SEASON_1981-ROUND_07-RACE-TEAM-MARCH
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_07-RACE-PLAYER-CHEEVER_EDDIE
+  attributes:
+    jersey_number: '3'
+    statistics:
+      finish_position: 17
+      position_text: R
+      grid: 20
+      laps: 62
+      points: 0
+      status: Not classified
+  references:
+    player: MOT-F1-PLAYER-CHEEVER_EDDIE
+    contestant: MOT-F1-SEASON_1981-ROUND_07-RACE-TEAM-TYRRELL
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_07-RACE-PLAYER-JABOUILLE_JEAN_PIERRE
+  attributes:
+    jersey_number: '25'
+    statistics:
+      finish_position: 18
+      position_text: R
+      grid: 19
+      laps: 51
+      points: 0
+      status: Brakes
+  references:
+    player: MOT-F1-PLAYER-JABOUILLE_JEAN_PIERRE
+    contestant: MOT-F1-SEASON_1981-ROUND_07-RACE-TEAM-LIGIER
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_07-RACE-PLAYER-REBAQUE_HECTOR
+  attributes:
+    jersey_number: '6'
+    statistics:
+      finish_position: 19
+      position_text: R
+      grid: 18
+      laps: 46
+      points: 0
+      status: Gearbox
+  references:
+    player: MOT-F1-PLAYER-REBAQUE_HECTOR
+    contestant: MOT-F1-SEASON_1981-ROUND_07-RACE-TEAM-BRABHAM
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_07-RACE-PLAYER-STOHR_SIEGFRIED
+  attributes:
+    jersey_number: '30'
+    statistics:
+      finish_position: 20
+      position_text: R
+      grid: 23
+      laps: 43
+      points: 0
+      status: Ignition
+  references:
+    player: MOT-F1-PLAYER-STOHR_SIEGFRIED
+    contestant: MOT-F1-SEASON_1981-ROUND_07-RACE-TEAM-ARROWS
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_07-RACE-PLAYER-PIQUET_NELSON
+  attributes:
+    jersey_number: '5'
+    statistics:
+      finish_position: 21
+      position_text: R
+      grid: 9
+      laps: 43
+      points: 0
+      status: Accident
+  references:
+    player: MOT-F1-PLAYER-PIQUET_NELSON
+    contestant: MOT-F1-SEASON_1981-ROUND_07-RACE-TEAM-BRABHAM
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_07-RACE-PLAYER-PROST_ALAIN
+  attributes:
+    jersey_number: '15'
+    statistics:
+      finish_position: 22
+      position_text: R
+      grid: 5
+      laps: 28
+      points: 0
+      status: Spun off
+  references:
+    player: MOT-F1-PLAYER-PROST_ALAIN
+    contestant: MOT-F1-SEASON_1981-ROUND_07-RACE-TEAM-RENAULT_1977
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_07-RACE-PLAYER-PATRESE_RICCARDO
+  attributes:
+    jersey_number: '29'
+    statistics:
+      finish_position: 23
+      position_text: R
+      grid: 12
+      laps: 21
+      points: 0
+      status: Brakes
+  references:
+    player: MOT-F1-PLAYER-PATRESE_RICCARDO
+    contestant: MOT-F1-SEASON_1981-ROUND_07-RACE-TEAM-ARROWS
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_07-RACE-PLAYER-DE_CESARIS_ANDREA
+  attributes:
+    jersey_number: '8'
+    statistics:
+      finish_position: 24
+      position_text: R
+      grid: 14
+      laps: 9
+      points: 0
+      status: Accident
+  references:
+    player: MOT-F1-PLAYER-DE_CESARIS_ANDREA
+    contestant: MOT-F1-SEASON_1981-ROUND_07-RACE-TEAM-MCLAREN
+- type: Game
+  code: MOT-F1-SEASON_1981-ROUND_08-RACE
+  attributes:
+    name: French Grand Prix
+    begin_date: '1981-07-05'
+    end_date: '1981-07-05'
+    details:
+      provider: jolpica
+      round: 8
+      session: race
+  references:
+    context: MOT-LEAGUE-F1
+    season: MOT-F1-SEASON_1981
+    stadium: STADIUM-FR-BFC-DIJON-DIJON_PRENOIS
+  source:
+    url: https://en.wikipedia.org/wiki/1981_French_Grand_Prix
+    captured_on: '2026-12-14'
+- type: ContestGame
+  code: MOT-F1-SEASON_1981-ROUND_08-RACE-CHAMPIONSHIP
+  attributes:
+    metadata:
+      round: round_8
+  references:
+    contest: MOT-F1-SEASON_1981-CHAMPIONSHIP
+    game: MOT-F1-SEASON_1981-ROUND_08-RACE
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_08-RACE-TEAM-ALFA_ROMEO_1979
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_08-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-ALFA_ROMEO_1979
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_08-RACE-TEAM-ARROWS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_08-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-ARROWS
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_08-RACE-TEAM-BRABHAM
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_08-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-BRABHAM
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_08-RACE-TEAM-ENSIGN
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_08-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-ENSIGN
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_08-RACE-TEAM-FERRARI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_08-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-FERRARI
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_08-RACE-TEAM-FITTIPALDI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_08-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-FITTIPALDI
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_08-RACE-TEAM-LIGIER
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_08-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-LIGIER
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_08-RACE-TEAM-MARCH
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_08-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-MARCH
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_08-RACE-TEAM-MCLAREN
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_08-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-MCLAREN
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_08-RACE-TEAM-RENAULT_1977
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_08-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-RENAULT_1977
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_08-RACE-TEAM-TEAM_LOTUS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_08-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-TEAM_LOTUS
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_08-RACE-TEAM-THEODORE
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_08-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-THEODORE
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_08-RACE-TEAM-TYRRELL
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_08-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-TYRRELL
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_08-RACE-TEAM-WILLIAMS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_08-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-WILLIAMS
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_08-RACE-PLAYER-PROST_ALAIN
+  attributes:
+    jersey_number: '15'
+    statistics:
+      finish_position: 1
+      position_text: '1'
+      grid: 3
+      laps: 80
+      points: 9
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-PROST_ALAIN
+    contestant: MOT-F1-SEASON_1981-ROUND_08-RACE-TEAM-RENAULT_1977
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_08-RACE-PLAYER-WATSON_JOHN
+  attributes:
+    jersey_number: '7'
+    statistics:
+      finish_position: 2
+      position_text: '2'
+      grid: 2
+      laps: 80
+      points: 6
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-WATSON_JOHN
+    contestant: MOT-F1-SEASON_1981-ROUND_08-RACE-TEAM-MCLAREN
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_08-RACE-PLAYER-PIQUET_NELSON
+  attributes:
+    jersey_number: '5'
+    statistics:
+      finish_position: 3
+      position_text: '3'
+      grid: 4
+      laps: 80
+      points: 4
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-PIQUET_NELSON
+    contestant: MOT-F1-SEASON_1981-ROUND_08-RACE-TEAM-BRABHAM
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_08-RACE-PLAYER-ARNOUX_RENE
+  attributes:
+    jersey_number: '16'
+    statistics:
+      finish_position: 4
+      position_text: '4'
+      grid: 1
+      laps: 80
+      points: 3
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-ARNOUX_RENE
+    contestant: MOT-F1-SEASON_1981-ROUND_08-RACE-TEAM-RENAULT_1977
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_08-RACE-PLAYER-PIRONI_DIDIER
+  attributes:
+    jersey_number: '28'
+    statistics:
+      finish_position: 5
+      position_text: '5'
+      grid: 14
+      laps: 79
+      points: 2
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-PIRONI_DIDIER
+    contestant: MOT-F1-SEASON_1981-ROUND_08-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_08-RACE-PLAYER-DE_ANGELIS_ELIO
+  attributes:
+    jersey_number: '11'
+    statistics:
+      finish_position: 6
+      position_text: '6'
+      grid: 8
+      laps: 79
+      points: 1
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-DE_ANGELIS_ELIO
+    contestant: MOT-F1-SEASON_1981-ROUND_08-RACE-TEAM-TEAM_LOTUS
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_08-RACE-PLAYER-MANSELL_NIGEL
+  attributes:
+    jersey_number: '12'
+    statistics:
+      finish_position: 7
+      position_text: '7'
+      grid: 13
+      laps: 79
+      points: 0
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-MANSELL_NIGEL
+    contestant: MOT-F1-SEASON_1981-ROUND_08-RACE-TEAM-TEAM_LOTUS
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_08-RACE-PLAYER-ANDRETTI_MARIO
+  attributes:
+    jersey_number: '22'
+    statistics:
+      finish_position: 8
+      position_text: '8'
+      grid: 10
+      laps: 79
+      points: 0
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-ANDRETTI_MARIO
+    contestant: MOT-F1-SEASON_1981-ROUND_08-RACE-TEAM-ALFA_ROMEO_1979
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_08-RACE-PLAYER-REBAQUE_HECTOR
+  attributes:
+    jersey_number: '6'
+    statistics:
+      finish_position: 9
+      position_text: '9'
+      grid: 15
+      laps: 78
+      points: 0
+      status: "+2 Laps"
+  references:
+    player: MOT-F1-PLAYER-REBAQUE_HECTOR
+    contestant: MOT-F1-SEASON_1981-ROUND_08-RACE-TEAM-BRABHAM
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_08-RACE-PLAYER-REUTEMANN_CARLOS
+  attributes:
+    jersey_number: '2'
+    statistics:
+      finish_position: 10
+      position_text: '10'
+      grid: 7
+      laps: 78
+      points: 0
+      status: "+2 Laps"
+  references:
+    player: MOT-F1-PLAYER-REUTEMANN_CARLOS
+    contestant: MOT-F1-SEASON_1981-ROUND_08-RACE-TEAM-WILLIAMS
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_08-RACE-PLAYER-DE_CESARIS_ANDREA
+  attributes:
+    jersey_number: '8'
+    statistics:
+      finish_position: 11
+      position_text: '11'
+      grid: 5
+      laps: 78
+      points: 0
+      status: "+2 Laps"
+  references:
+    player: MOT-F1-PLAYER-DE_CESARIS_ANDREA
+    contestant: MOT-F1-SEASON_1981-ROUND_08-RACE-TEAM-MCLAREN
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_08-RACE-PLAYER-SURER_MARC
+  attributes:
+    jersey_number: '33'
+    statistics:
+      finish_position: 12
+      position_text: '12'
+      grid: 21
+      laps: 78
+      points: 0
+      status: "+2 Laps"
+  references:
+    player: MOT-F1-PLAYER-SURER_MARC
+    contestant: MOT-F1-SEASON_1981-ROUND_08-RACE-TEAM-THEODORE
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_08-RACE-PLAYER-CHEEVER_EDDIE
+  attributes:
+    jersey_number: '3'
+    statistics:
+      finish_position: 13
+      position_text: '13'
+      grid: 19
+      laps: 77
+      points: 0
+      status: "+3 Laps"
+  references:
+    player: MOT-F1-PLAYER-CHEEVER_EDDIE
+    contestant: MOT-F1-SEASON_1981-ROUND_08-RACE-TEAM-TYRRELL
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_08-RACE-PLAYER-PATRESE_RICCARDO
+  attributes:
+    jersey_number: '29'
+    statistics:
+      finish_position: 14
+      position_text: '14'
+      grid: 18
+      laps: 77
+      points: 0
+      status: "+3 Laps"
+  references:
+    player: MOT-F1-PLAYER-PATRESE_RICCARDO
+    contestant: MOT-F1-SEASON_1981-ROUND_08-RACE-TEAM-ARROWS
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_08-RACE-PLAYER-GIACOMELLI_BRUNO
+  attributes:
+    jersey_number: '23'
+    statistics:
+      finish_position: 15
+      position_text: '15'
+      grid: 12
+      laps: 77
+      points: 0
+      status: "+3 Laps"
+  references:
+    player: MOT-F1-PLAYER-GIACOMELLI_BRUNO
+    contestant: MOT-F1-SEASON_1981-ROUND_08-RACE-TEAM-ALFA_ROMEO_1979
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_08-RACE-PLAYER-ALBORETO_MICHELE
+  attributes:
+    jersey_number: '4'
+    statistics:
+      finish_position: 16
+      position_text: '16'
+      grid: 23
+      laps: 77
+      points: 0
+      status: "+3 Laps"
+  references:
+    player: MOT-F1-PLAYER-ALBORETO_MICHELE
+    contestant: MOT-F1-SEASON_1981-ROUND_08-RACE-TEAM-TYRRELL
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_08-RACE-PLAYER-JONES_ALAN
+  attributes:
+    jersey_number: '1'
+    statistics:
+      finish_position: 17
+      position_text: '17'
+      grid: 9
+      laps: 76
+      points: 0
+      status: Collision
+  references:
+    player: MOT-F1-PLAYER-JONES_ALAN
+    contestant: MOT-F1-SEASON_1981-ROUND_08-RACE-TEAM-WILLIAMS
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_08-RACE-PLAYER-LAFFITE_JACQUES
+  attributes:
+    jersey_number: '26'
+    statistics:
+      finish_position: 18
+      position_text: R
+      grid: 6
+      laps: 57
+      points: 0
+      status: Suspension
+  references:
+    player: MOT-F1-PLAYER-LAFFITE_JACQUES
+    contestant: MOT-F1-SEASON_1981-ROUND_08-RACE-TEAM-LIGIER
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_08-RACE-PLAYER-DALY_DEREK
+  attributes:
+    jersey_number: '17'
+    statistics:
+      finish_position: 19
+      position_text: R
+      grid: 20
+      laps: 55
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-DALY_DEREK
+    contestant: MOT-F1-SEASON_1981-ROUND_08-RACE-TEAM-MARCH
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_08-RACE-PLAYER-VILLENEUVE_GILLES
+  attributes:
+    jersey_number: '27'
+    statistics:
+      finish_position: 20
+      position_text: R
+      grid: 11
+      laps: 41
+      points: 0
+      status: Electrical
+  references:
+    player: MOT-F1-PLAYER-VILLENEUVE_GILLES
+    contestant: MOT-F1-SEASON_1981-ROUND_08-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_08-RACE-PLAYER-TAMBAY_PATRICK
+  attributes:
+    jersey_number: '25'
+    statistics:
+      finish_position: 21
+      position_text: R
+      grid: 16
+      laps: 30
+      points: 0
+      status: Wheel bearing
+  references:
+    player: MOT-F1-PLAYER-TAMBAY_PATRICK
+    contestant: MOT-F1-SEASON_1981-ROUND_08-RACE-TEAM-LIGIER
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_08-RACE-PLAYER-ROSBERG_KEKE
+  attributes:
+    jersey_number: '20'
+    statistics:
+      finish_position: 22
+      position_text: R
+      grid: 17
+      laps: 11
+      points: 0
+      status: Suspension
+  references:
+    player: MOT-F1-PLAYER-ROSBERG_KEKE
+    contestant: MOT-F1-SEASON_1981-ROUND_08-RACE-TEAM-FITTIPALDI
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_08-RACE-PLAYER-SALAZAR_ELISEO
+  attributes:
+    jersey_number: '14'
+    statistics:
+      finish_position: 23
+      position_text: R
+      grid: 22
+      laps: 6
+      points: 0
+      status: Suspension
+  references:
+    player: MOT-F1-PLAYER-SALAZAR_ELISEO
+    contestant: MOT-F1-SEASON_1981-ROUND_08-RACE-TEAM-ENSIGN
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_08-RACE-PLAYER-SERRA_CHICO
+  attributes:
+    jersey_number: '21'
+    statistics:
+      finish_position: 24
+      position_text: W
+      grid: 24
+      laps: 0
+      points: 0
+      status: Withdrew
+  references:
+    player: MOT-F1-PLAYER-SERRA_CHICO
+    contestant: MOT-F1-SEASON_1981-ROUND_08-RACE-TEAM-FITTIPALDI
+- type: Game
+  code: MOT-F1-SEASON_1981-ROUND_09-RACE
+  attributes:
+    name: British Grand Prix
+    begin_date: '1981-07-18'
+    end_date: '1981-07-18'
+    details:
+      provider: jolpica
+      round: 9
+      session: race
+  references:
+    context: MOT-LEAGUE-F1
+    season: MOT-F1-SEASON_1981
+    stadium: STADIUM-GB-ENG-SILVERSTONE-SILVERSTONE_CIRCUIT
+  source:
+    url: https://en.wikipedia.org/wiki/1981_British_Grand_Prix
+    captured_on: '2026-12-14'
+- type: ContestGame
+  code: MOT-F1-SEASON_1981-ROUND_09-RACE-CHAMPIONSHIP
+  attributes:
+    metadata:
+      round: round_9
+  references:
+    contest: MOT-F1-SEASON_1981-CHAMPIONSHIP
+    game: MOT-F1-SEASON_1981-ROUND_09-RACE
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_09-RACE-TEAM-ALFA_ROMEO_1979
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_09-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-ALFA_ROMEO_1979
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_09-RACE-TEAM-ARROWS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_09-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-ARROWS
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_09-RACE-TEAM-ATS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_09-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-ATS
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_09-RACE-TEAM-BRABHAM
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_09-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-BRABHAM
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_09-RACE-TEAM-FERRARI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_09-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-FERRARI
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_09-RACE-TEAM-FITTIPALDI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_09-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-FITTIPALDI
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_09-RACE-TEAM-LIGIER
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_09-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-LIGIER
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_09-RACE-TEAM-MARCH
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_09-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-MARCH
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_09-RACE-TEAM-MCLAREN
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_09-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-MCLAREN
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_09-RACE-TEAM-OSELLA
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_09-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-OSELLA
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_09-RACE-TEAM-RENAULT_1977
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_09-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-RENAULT_1977
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_09-RACE-TEAM-TEAM_LOTUS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_09-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-TEAM_LOTUS
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_09-RACE-TEAM-THEODORE
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_09-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-THEODORE
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_09-RACE-TEAM-TYRRELL
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_09-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-TYRRELL
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_09-RACE-TEAM-WILLIAMS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_09-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-WILLIAMS
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_09-RACE-PLAYER-WATSON_JOHN
+  attributes:
+    jersey_number: '7'
+    statistics:
+      finish_position: 1
+      position_text: '1'
+      grid: 5
+      laps: 68
+      points: 9
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-WATSON_JOHN
+    contestant: MOT-F1-SEASON_1981-ROUND_09-RACE-TEAM-MCLAREN
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_09-RACE-PLAYER-REUTEMANN_CARLOS
+  attributes:
+    jersey_number: '2'
+    statistics:
+      finish_position: 2
+      position_text: '2'
+      grid: 9
+      laps: 68
+      points: 6
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-REUTEMANN_CARLOS
+    contestant: MOT-F1-SEASON_1981-ROUND_09-RACE-TEAM-WILLIAMS
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_09-RACE-PLAYER-LAFFITE_JACQUES
+  attributes:
+    jersey_number: '26'
+    statistics:
+      finish_position: 3
+      position_text: '3'
+      grid: 14
+      laps: 67
+      points: 4
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-LAFFITE_JACQUES
+    contestant: MOT-F1-SEASON_1981-ROUND_09-RACE-TEAM-LIGIER
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_09-RACE-PLAYER-CHEEVER_EDDIE
+  attributes:
+    jersey_number: '3'
+    statistics:
+      finish_position: 4
+      position_text: '4'
+      grid: 23
+      laps: 67
+      points: 3
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-CHEEVER_EDDIE
+    contestant: MOT-F1-SEASON_1981-ROUND_09-RACE-TEAM-TYRRELL
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_09-RACE-PLAYER-REBAQUE_HECTOR
+  attributes:
+    jersey_number: '6'
+    statistics:
+      finish_position: 5
+      position_text: '5'
+      grid: 13
+      laps: 67
+      points: 2
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-REBAQUE_HECTOR
+    contestant: MOT-F1-SEASON_1981-ROUND_09-RACE-TEAM-BRABHAM
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_09-RACE-PLAYER-BORGUDD_SLIM
+  attributes:
+    jersey_number: '9'
+    statistics:
+      finish_position: 6
+      position_text: '6'
+      grid: 21
+      laps: 67
+      points: 1
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-BORGUDD_SLIM
+    contestant: MOT-F1-SEASON_1981-ROUND_09-RACE-TEAM-ATS
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_09-RACE-PLAYER-DALY_DEREK
+  attributes:
+    jersey_number: '17'
+    statistics:
+      finish_position: 7
+      position_text: '7'
+      grid: 17
+      laps: 66
+      points: 0
+      status: "+2 Laps"
+  references:
+    player: MOT-F1-PLAYER-DALY_DEREK
+    contestant: MOT-F1-SEASON_1981-ROUND_09-RACE-TEAM-MARCH
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_09-RACE-PLAYER-JARIER_JEAN_PIERRE
+  attributes:
+    jersey_number: '32'
+    statistics:
+      finish_position: 8
+      position_text: '8'
+      grid: 20
+      laps: 65
+      points: 0
+      status: "+3 Laps"
+  references:
+    player: MOT-F1-PLAYER-JARIER_JEAN_PIERRE
+    contestant: MOT-F1-SEASON_1981-ROUND_09-RACE-TEAM-OSELLA
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_09-RACE-PLAYER-ARNOUX_RENE
+  attributes:
+    jersey_number: '16'
+    statistics:
+      finish_position: 9
+      position_text: '9'
+      grid: 1
+      laps: 64
+      points: 0
+      status: Distributor
+  references:
+    player: MOT-F1-PLAYER-ARNOUX_RENE
+    contestant: MOT-F1-SEASON_1981-ROUND_09-RACE-TEAM-RENAULT_1977
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_09-RACE-PLAYER-PATRESE_RICCARDO
+  attributes:
+    jersey_number: '29'
+    statistics:
+      finish_position: 10
+      position_text: '10'
+      grid: 10
+      laps: 64
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-PATRESE_RICCARDO
+    contestant: MOT-F1-SEASON_1981-ROUND_09-RACE-TEAM-ARROWS
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_09-RACE-PLAYER-SURER_MARC
+  attributes:
+    jersey_number: '33'
+    statistics:
+      finish_position: 11
+      position_text: '11'
+      grid: 24
+      laps: 61
+      points: 0
+      status: Out of fuel
+  references:
+    player: MOT-F1-PLAYER-SURER_MARC
+    contestant: MOT-F1-SEASON_1981-ROUND_09-RACE-TEAM-THEODORE
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_09-RACE-PLAYER-ANDRETTI_MARIO
+  attributes:
+    jersey_number: '22'
+    statistics:
+      finish_position: 12
+      position_text: R
+      grid: 11
+      laps: 59
+      points: 0
+      status: Throttle
+  references:
+    player: MOT-F1-PLAYER-ANDRETTI_MARIO
+    contestant: MOT-F1-SEASON_1981-ROUND_09-RACE-TEAM-ALFA_ROMEO_1979
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_09-RACE-PLAYER-ROSBERG_KEKE
+  attributes:
+    jersey_number: '20'
+    statistics:
+      finish_position: 13
+      position_text: R
+      grid: 14
+      laps: 56
+      points: 0
+      status: Suspension
+  references:
+    player: MOT-F1-PLAYER-ROSBERG_KEKE
+    contestant: MOT-F1-SEASON_1981-ROUND_09-RACE-TEAM-FITTIPALDI
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_09-RACE-PLAYER-DE_ANGELIS_ELIO
+  attributes:
+    jersey_number: '11'
+    statistics:
+      finish_position: 14
+      position_text: D
+      grid: 22
+      laps: 25
+      points: 0
+      status: Disqualified
+  references:
+    player: MOT-F1-PLAYER-DE_ANGELIS_ELIO
+    contestant: MOT-F1-SEASON_1981-ROUND_09-RACE-TEAM-TEAM_LOTUS
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_09-RACE-PLAYER-PROST_ALAIN
+  attributes:
+    jersey_number: '15'
+    statistics:
+      finish_position: 15
+      position_text: R
+      grid: 2
+      laps: 17
+      points: 0
+      status: Distributor
+  references:
+    player: MOT-F1-PLAYER-PROST_ALAIN
+    contestant: MOT-F1-SEASON_1981-ROUND_09-RACE-TEAM-RENAULT_1977
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_09-RACE-PLAYER-TAMBAY_PATRICK
+  attributes:
+    jersey_number: '25'
+    statistics:
+      finish_position: 16
+      position_text: R
+      grid: 15
+      laps: 15
+      points: 0
+      status: Clutch
+  references:
+    player: MOT-F1-PLAYER-TAMBAY_PATRICK
+    contestant: MOT-F1-SEASON_1981-ROUND_09-RACE-TEAM-LIGIER
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_09-RACE-PLAYER-PIRONI_DIDIER
+  attributes:
+    jersey_number: '28'
+    statistics:
+      finish_position: 17
+      position_text: R
+      grid: 4
+      laps: 13
+      points: 0
+      status: Turbo
+  references:
+    player: MOT-F1-PLAYER-PIRONI_DIDIER
+    contestant: MOT-F1-SEASON_1981-ROUND_09-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_09-RACE-PLAYER-PIQUET_NELSON
+  attributes:
+    jersey_number: '5'
+    statistics:
+      finish_position: 18
+      position_text: R
+      grid: 3
+      laps: 11
+      points: 0
+      status: Tyre
+  references:
+    player: MOT-F1-PLAYER-PIQUET_NELSON
+    contestant: MOT-F1-SEASON_1981-ROUND_09-RACE-TEAM-BRABHAM
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_09-RACE-PLAYER-GIACOMELLI_BRUNO
+  attributes:
+    jersey_number: '23'
+    statistics:
+      finish_position: 19
+      position_text: R
+      grid: 12
+      laps: 5
+      points: 0
+      status: Transmission
+  references:
+    player: MOT-F1-PLAYER-GIACOMELLI_BRUNO
+    contestant: MOT-F1-SEASON_1981-ROUND_09-RACE-TEAM-ALFA_ROMEO_1979
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_09-RACE-PLAYER-VILLENEUVE_GILLES
+  attributes:
+    jersey_number: '27'
+    statistics:
+      finish_position: 20
+      position_text: R
+      grid: 8
+      laps: 4
+      points: 0
+      status: Spun off
+  references:
+    player: MOT-F1-PLAYER-VILLENEUVE_GILLES
+    contestant: MOT-F1-SEASON_1981-ROUND_09-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_09-RACE-PLAYER-JONES_ALAN
+  attributes:
+    jersey_number: '1'
+    statistics:
+      finish_position: 21
+      position_text: R
+      grid: 7
+      laps: 3
+      points: 0
+      status: Collision
+  references:
+    player: MOT-F1-PLAYER-JONES_ALAN
+    contestant: MOT-F1-SEASON_1981-ROUND_09-RACE-TEAM-WILLIAMS
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_09-RACE-PLAYER-DE_CESARIS_ANDREA
+  attributes:
+    jersey_number: '8'
+    statistics:
+      finish_position: 22
+      position_text: R
+      grid: 6
+      laps: 3
+      points: 0
+      status: Spun off
+  references:
+    player: MOT-F1-PLAYER-DE_CESARIS_ANDREA
+    contestant: MOT-F1-SEASON_1981-ROUND_09-RACE-TEAM-MCLAREN
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_09-RACE-PLAYER-ALBORETO_MICHELE
+  attributes:
+    jersey_number: '4'
+    statistics:
+      finish_position: 23
+      position_text: R
+      grid: 19
+      laps: 1
+      points: 0
+      status: Clutch
+  references:
+    player: MOT-F1-PLAYER-ALBORETO_MICHELE
+    contestant: MOT-F1-SEASON_1981-ROUND_09-RACE-TEAM-TYRRELL
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_09-RACE-PLAYER-STOHR_SIEGFRIED
+  attributes:
+    jersey_number: '30'
+    statistics:
+      finish_position: 24
+      position_text: R
+      grid: 18
+      laps: 8
+      points: 0
+      status: Spun off
+  references:
+    player: MOT-F1-PLAYER-STOHR_SIEGFRIED
+    contestant: MOT-F1-SEASON_1981-ROUND_09-RACE-TEAM-ARROWS
+- type: Game
+  code: MOT-F1-SEASON_1981-ROUND_10-RACE
+  attributes:
+    name: German Grand Prix
+    begin_date: '1981-08-02'
+    end_date: '1981-08-02'
+    details:
+      provider: jolpica
+      round: 10
+      session: race
+  references:
+    context: MOT-LEAGUE-F1
+    season: MOT-F1-SEASON_1981
+    stadium: STADIUM-DE-BW-HOCKENHEIM-HOCKENHEIMRING
+  source:
+    url: https://en.wikipedia.org/wiki/1981_German_Grand_Prix
+    captured_on: '2026-12-14'
+- type: ContestGame
+  code: MOT-F1-SEASON_1981-ROUND_10-RACE-CHAMPIONSHIP
+  attributes:
+    metadata:
+      round: round_10
+  references:
+    contest: MOT-F1-SEASON_1981-CHAMPIONSHIP
+    game: MOT-F1-SEASON_1981-ROUND_10-RACE
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_10-RACE-TEAM-ALFA_ROMEO_1979
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_10-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-ALFA_ROMEO_1979
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_10-RACE-TEAM-ARROWS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_10-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-ARROWS
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_10-RACE-TEAM-ATS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_10-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-ATS
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_10-RACE-TEAM-BRABHAM
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_10-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-BRABHAM
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_10-RACE-TEAM-ENSIGN
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_10-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-ENSIGN
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_10-RACE-TEAM-FERRARI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_10-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-FERRARI
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_10-RACE-TEAM-LIGIER
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_10-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-LIGIER
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_10-RACE-TEAM-MARCH
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_10-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-MARCH
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_10-RACE-TEAM-MCLAREN
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_10-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-MCLAREN
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_10-RACE-TEAM-OSELLA
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_10-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-OSELLA
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_10-RACE-TEAM-RENAULT_1977
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_10-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-RENAULT_1977
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_10-RACE-TEAM-TEAM_LOTUS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_10-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-TEAM_LOTUS
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_10-RACE-TEAM-THEODORE
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_10-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-THEODORE
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_10-RACE-TEAM-TYRRELL
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_10-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-TYRRELL
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_10-RACE-TEAM-WILLIAMS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_10-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-WILLIAMS
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_10-RACE-PLAYER-PIQUET_NELSON
+  attributes:
+    jersey_number: '5'
+    statistics:
+      finish_position: 1
+      position_text: '1'
+      grid: 6
+      laps: 45
+      points: 9
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-PIQUET_NELSON
+    contestant: MOT-F1-SEASON_1981-ROUND_10-RACE-TEAM-BRABHAM
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_10-RACE-PLAYER-PROST_ALAIN
+  attributes:
+    jersey_number: '15'
+    statistics:
+      finish_position: 2
+      position_text: '2'
+      grid: 1
+      laps: 45
+      points: 6
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-PROST_ALAIN
+    contestant: MOT-F1-SEASON_1981-ROUND_10-RACE-TEAM-RENAULT_1977
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_10-RACE-PLAYER-LAFFITE_JACQUES
+  attributes:
+    jersey_number: '26'
+    statistics:
+      finish_position: 3
+      position_text: '3'
+      grid: 7
+      laps: 45
+      points: 4
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-LAFFITE_JACQUES
+    contestant: MOT-F1-SEASON_1981-ROUND_10-RACE-TEAM-LIGIER
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_10-RACE-PLAYER-REBAQUE_HECTOR
+  attributes:
+    jersey_number: '6'
+    statistics:
+      finish_position: 4
+      position_text: '4'
+      grid: 16
+      laps: 45
+      points: 3
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-REBAQUE_HECTOR
+    contestant: MOT-F1-SEASON_1981-ROUND_10-RACE-TEAM-BRABHAM
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_10-RACE-PLAYER-CHEEVER_EDDIE
+  attributes:
+    jersey_number: '3'
+    statistics:
+      finish_position: 5
+      position_text: '5'
+      grid: 18
+      laps: 45
+      points: 2
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-CHEEVER_EDDIE
+    contestant: MOT-F1-SEASON_1981-ROUND_10-RACE-TEAM-TYRRELL
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_10-RACE-PLAYER-WATSON_JOHN
+  attributes:
+    jersey_number: '7'
+    statistics:
+      finish_position: 6
+      position_text: '6'
+      grid: 9
+      laps: 44
+      points: 1
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-WATSON_JOHN
+    contestant: MOT-F1-SEASON_1981-ROUND_10-RACE-TEAM-MCLAREN
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_10-RACE-PLAYER-DE_ANGELIS_ELIO
+  attributes:
+    jersey_number: '11'
+    statistics:
+      finish_position: 7
+      position_text: '7'
+      grid: 14
+      laps: 44
+      points: 0
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-DE_ANGELIS_ELIO
+    contestant: MOT-F1-SEASON_1981-ROUND_10-RACE-TEAM-TEAM_LOTUS
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_10-RACE-PLAYER-JARIER_JEAN_PIERRE
+  attributes:
+    jersey_number: '32'
+    statistics:
+      finish_position: 8
+      position_text: '8'
+      grid: 17
+      laps: 44
+      points: 0
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-JARIER_JEAN_PIERRE
+    contestant: MOT-F1-SEASON_1981-ROUND_10-RACE-TEAM-OSELLA
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_10-RACE-PLAYER-ANDRETTI_MARIO
+  attributes:
+    jersey_number: '22'
+    statistics:
+      finish_position: 9
+      position_text: '9'
+      grid: 12
+      laps: 44
+      points: 0
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-ANDRETTI_MARIO
+    contestant: MOT-F1-SEASON_1981-ROUND_10-RACE-TEAM-ALFA_ROMEO_1979
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_10-RACE-PLAYER-VILLENEUVE_GILLES
+  attributes:
+    jersey_number: '27'
+    statistics:
+      finish_position: 10
+      position_text: '10'
+      grid: 8
+      laps: 44
+      points: 0
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-VILLENEUVE_GILLES
+    contestant: MOT-F1-SEASON_1981-ROUND_10-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_10-RACE-PLAYER-JONES_ALAN
+  attributes:
+    jersey_number: '1'
+    statistics:
+      finish_position: 11
+      position_text: '11'
+      grid: 4
+      laps: 44
+      points: 0
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-JONES_ALAN
+    contestant: MOT-F1-SEASON_1981-ROUND_10-RACE-TEAM-WILLIAMS
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_10-RACE-PLAYER-STOHR_SIEGFRIED
+  attributes:
+    jersey_number: '30'
+    statistics:
+      finish_position: 12
+      position_text: '12'
+      grid: 26
+      laps: 44
+      points: 0
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-STOHR_SIEGFRIED
+    contestant: MOT-F1-SEASON_1981-ROUND_10-RACE-TEAM-ARROWS
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_10-RACE-PLAYER-ARNOUX_RENE
+  attributes:
+    jersey_number: '16'
+    statistics:
+      finish_position: 13
+      position_text: '13'
+      grid: 2
+      laps: 44
+      points: 0
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-ARNOUX_RENE
+    contestant: MOT-F1-SEASON_1981-ROUND_10-RACE-TEAM-RENAULT_1977
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_10-RACE-PLAYER-SURER_MARC
+  attributes:
+    jersey_number: '33'
+    statistics:
+      finish_position: 14
+      position_text: '14'
+      grid: 22
+      laps: 43
+      points: 0
+      status: Suspension
+  references:
+    player: MOT-F1-PLAYER-SURER_MARC
+    contestant: MOT-F1-SEASON_1981-ROUND_10-RACE-TEAM-THEODORE
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_10-RACE-PLAYER-GIACOMELLI_BRUNO
+  attributes:
+    jersey_number: '23'
+    statistics:
+      finish_position: 15
+      position_text: '15'
+      grid: 17
+      laps: 43
+      points: 0
+      status: "+2 Laps"
+  references:
+    player: MOT-F1-PLAYER-GIACOMELLI_BRUNO
+    contestant: MOT-F1-SEASON_1981-ROUND_10-RACE-TEAM-ALFA_ROMEO_1979
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_10-RACE-PLAYER-SALAZAR_ELISEO
+  attributes:
+    jersey_number: '14'
+    statistics:
+      finish_position: 16
+      position_text: R
+      grid: 23
+      laps: 39
+      points: 0
+      status: Not classified
+  references:
+    player: MOT-F1-PLAYER-SALAZAR_ELISEO
+    contestant: MOT-F1-SEASON_1981-ROUND_10-RACE-TEAM-ENSIGN
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_10-RACE-PLAYER-BORGUDD_SLIM
+  attributes:
+    jersey_number: '9'
+    statistics:
+      finish_position: 17
+      position_text: R
+      grid: 28
+      laps: 35
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-BORGUDD_SLIM
+    contestant: MOT-F1-SEASON_1981-ROUND_10-RACE-TEAM-ATS
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_10-RACE-PLAYER-REUTEMANN_CARLOS
+  attributes:
+    jersey_number: '2'
+    statistics:
+      finish_position: 18
+      position_text: R
+      grid: 3
+      laps: 27
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-REUTEMANN_CARLOS
+    contestant: MOT-F1-SEASON_1981-ROUND_10-RACE-TEAM-WILLIAMS
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_10-RACE-PLAYER-PATRESE_RICCARDO
+  attributes:
+    jersey_number: '29'
+    statistics:
+      finish_position: 19
+      position_text: R
+      grid: 13
+      laps: 27
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-PATRESE_RICCARDO
+    contestant: MOT-F1-SEASON_1981-ROUND_10-RACE-TEAM-ARROWS
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_10-RACE-PLAYER-TAMBAY_PATRICK
+  attributes:
+    jersey_number: '25'
+    statistics:
+      finish_position: 20
+      position_text: R
+      grid: 11
+      laps: 27
+      points: 0
+      status: Transmission
+  references:
+    player: MOT-F1-PLAYER-TAMBAY_PATRICK
+    contestant: MOT-F1-SEASON_1981-ROUND_10-RACE-TEAM-LIGIER
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_10-RACE-PLAYER-DALY_DEREK
+  attributes:
+    jersey_number: '17'
+    statistics:
+      finish_position: 21
+      position_text: R
+      grid: 21
+      laps: 15
+      points: 0
+      status: Suspension
+  references:
+    player: MOT-F1-PLAYER-DALY_DEREK
+    contestant: MOT-F1-SEASON_1981-ROUND_10-RACE-TEAM-MARCH
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_10-RACE-PLAYER-MANSELL_NIGEL
+  attributes:
+    jersey_number: '12'
+    statistics:
+      finish_position: 22
+      position_text: R
+      grid: 15
+      laps: 12
+      points: 0
+      status: Fuel leak
+  references:
+    player: MOT-F1-PLAYER-MANSELL_NIGEL
+    contestant: MOT-F1-SEASON_1981-ROUND_10-RACE-TEAM-TEAM_LOTUS
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_10-RACE-PLAYER-DE_CESARIS_ANDREA
+  attributes:
+    jersey_number: '8'
+    statistics:
+      finish_position: 23
+      position_text: R
+      grid: 10
+      laps: 4
+      points: 0
+      status: Collision
+  references:
+    player: MOT-F1-PLAYER-DE_CESARIS_ANDREA
+    contestant: MOT-F1-SEASON_1981-ROUND_10-RACE-TEAM-MCLAREN
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_10-RACE-PLAYER-PIRONI_DIDIER
+  attributes:
+    jersey_number: '28'
+    statistics:
+      finish_position: 24
+      position_text: R
+      grid: 5
+      laps: 1
+      points: 0
+      status: Electrical
+  references:
+    player: MOT-F1-PLAYER-PIRONI_DIDIER
+    contestant: MOT-F1-SEASON_1981-ROUND_10-RACE-TEAM-FERRARI
+- type: Game
+  code: MOT-F1-SEASON_1981-ROUND_11-RACE
+  attributes:
+    name: Austrian Grand Prix
+    begin_date: '1981-08-16'
+    end_date: '1981-08-16'
+    details:
+      provider: jolpica
+      round: 11
+      session: race
+  references:
+    context: MOT-LEAGUE-F1
+    season: MOT-F1-SEASON_1981
+    stadium: STADIUM-AT-6-SPIELBERG-RED_BULL_RING
+  source:
+    url: https://en.wikipedia.org/wiki/1981_Austrian_Grand_Prix
+    captured_on: '2026-12-14'
+- type: ContestGame
+  code: MOT-F1-SEASON_1981-ROUND_11-RACE-CHAMPIONSHIP
+  attributes:
+    metadata:
+      round: round_11
+  references:
+    contest: MOT-F1-SEASON_1981-CHAMPIONSHIP
+    game: MOT-F1-SEASON_1981-ROUND_11-RACE
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_11-RACE-TEAM-ALFA_ROMEO_1979
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_11-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-ALFA_ROMEO_1979
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_11-RACE-TEAM-ARROWS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_11-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-ARROWS
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_11-RACE-TEAM-ATS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_11-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-ATS
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_11-RACE-TEAM-BRABHAM
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_11-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-BRABHAM
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_11-RACE-TEAM-ENSIGN
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_11-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-ENSIGN
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_11-RACE-TEAM-FERRARI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_11-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-FERRARI
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_11-RACE-TEAM-LIGIER
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_11-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-LIGIER
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_11-RACE-TEAM-MARCH
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_11-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-MARCH
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_11-RACE-TEAM-MCLAREN
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_11-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-MCLAREN
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_11-RACE-TEAM-OSELLA
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_11-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-OSELLA
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_11-RACE-TEAM-RENAULT_1977
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_11-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-RENAULT_1977
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_11-RACE-TEAM-TEAM_LOTUS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_11-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-TEAM_LOTUS
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_11-RACE-TEAM-THEODORE
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_11-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-THEODORE
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_11-RACE-TEAM-TYRRELL
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_11-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-TYRRELL
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_11-RACE-TEAM-WILLIAMS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_11-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-WILLIAMS
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_11-RACE-PLAYER-LAFFITE_JACQUES
+  attributes:
+    jersey_number: '26'
+    statistics:
+      finish_position: 1
+      position_text: '1'
+      grid: 4
+      laps: 53
+      points: 9
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-LAFFITE_JACQUES
+    contestant: MOT-F1-SEASON_1981-ROUND_11-RACE-TEAM-LIGIER
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_11-RACE-PLAYER-ARNOUX_RENE
+  attributes:
+    jersey_number: '16'
+    statistics:
+      finish_position: 2
+      position_text: '2'
+      grid: 1
+      laps: 53
+      points: 6
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-ARNOUX_RENE
+    contestant: MOT-F1-SEASON_1981-ROUND_11-RACE-TEAM-RENAULT_1977
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_11-RACE-PLAYER-PIQUET_NELSON
+  attributes:
+    jersey_number: '5'
+    statistics:
+      finish_position: 3
+      position_text: '3'
+      grid: 7
+      laps: 53
+      points: 4
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-PIQUET_NELSON
+    contestant: MOT-F1-SEASON_1981-ROUND_11-RACE-TEAM-BRABHAM
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_11-RACE-PLAYER-JONES_ALAN
+  attributes:
+    jersey_number: '1'
+    statistics:
+      finish_position: 4
+      position_text: '4'
+      grid: 6
+      laps: 53
+      points: 3
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-JONES_ALAN
+    contestant: MOT-F1-SEASON_1981-ROUND_11-RACE-TEAM-WILLIAMS
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_11-RACE-PLAYER-REUTEMANN_CARLOS
+  attributes:
+    jersey_number: '2'
+    statistics:
+      finish_position: 5
+      position_text: '5'
+      grid: 5
+      laps: 53
+      points: 2
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-REUTEMANN_CARLOS
+    contestant: MOT-F1-SEASON_1981-ROUND_11-RACE-TEAM-WILLIAMS
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_11-RACE-PLAYER-WATSON_JOHN
+  attributes:
+    jersey_number: '7'
+    statistics:
+      finish_position: 6
+      position_text: '6'
+      grid: 12
+      laps: 53
+      points: 1
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-WATSON_JOHN
+    contestant: MOT-F1-SEASON_1981-ROUND_11-RACE-TEAM-MCLAREN
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_11-RACE-PLAYER-DE_ANGELIS_ELIO
+  attributes:
+    jersey_number: '11'
+    statistics:
+      finish_position: 7
+      position_text: '7'
+      grid: 9
+      laps: 52
+      points: 0
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-DE_ANGELIS_ELIO
+    contestant: MOT-F1-SEASON_1981-ROUND_11-RACE-TEAM-TEAM_LOTUS
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_11-RACE-PLAYER-DE_CESARIS_ANDREA
+  attributes:
+    jersey_number: '8'
+    statistics:
+      finish_position: 8
+      position_text: '8'
+      grid: 18
+      laps: 52
+      points: 0
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-DE_CESARIS_ANDREA
+    contestant: MOT-F1-SEASON_1981-ROUND_11-RACE-TEAM-MCLAREN
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_11-RACE-PLAYER-PIRONI_DIDIER
+  attributes:
+    jersey_number: '28'
+    statistics:
+      finish_position: 9
+      position_text: '9'
+      grid: 8
+      laps: 52
+      points: 0
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-PIRONI_DIDIER
+    contestant: MOT-F1-SEASON_1981-ROUND_11-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_11-RACE-PLAYER-JARIER_JEAN_PIERRE
+  attributes:
+    jersey_number: '32'
+    statistics:
+      finish_position: 10
+      position_text: '10'
+      grid: 14
+      laps: 51
+      points: 0
+      status: "+2 Laps"
+  references:
+    player: MOT-F1-PLAYER-JARIER_JEAN_PIERRE
+    contestant: MOT-F1-SEASON_1981-ROUND_11-RACE-TEAM-OSELLA
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_11-RACE-PLAYER-DALY_DEREK
+  attributes:
+    jersey_number: '17'
+    statistics:
+      finish_position: 11
+      position_text: '11'
+      grid: 19
+      laps: 47
+      points: 0
+      status: "+6 Laps"
+  references:
+    player: MOT-F1-PLAYER-DALY_DEREK
+    contestant: MOT-F1-SEASON_1981-ROUND_11-RACE-TEAM-MARCH
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_11-RACE-PLAYER-ANDRETTI_MARIO
+  attributes:
+    jersey_number: '22'
+    statistics:
+      finish_position: 12
+      position_text: R
+      grid: 13
+      laps: 46
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-ANDRETTI_MARIO
+    contestant: MOT-F1-SEASON_1981-ROUND_11-RACE-TEAM-ALFA_ROMEO_1979
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_11-RACE-PLAYER-BORGUDD_SLIM
+  attributes:
+    jersey_number: '9'
+    statistics:
+      finish_position: 13
+      position_text: R
+      grid: 21
+      laps: 44
+      points: 0
+      status: Brakes
+  references:
+    player: MOT-F1-PLAYER-BORGUDD_SLIM
+    contestant: MOT-F1-SEASON_1981-ROUND_11-RACE-TEAM-ATS
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_11-RACE-PLAYER-PATRESE_RICCARDO
+  attributes:
+    jersey_number: '29'
+    statistics:
+      finish_position: 14
+      position_text: R
+      grid: 10
+      laps: 43
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-PATRESE_RICCARDO
+    contestant: MOT-F1-SEASON_1981-ROUND_11-RACE-TEAM-ARROWS
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_11-RACE-PLAYER-SALAZAR_ELISEO
+  attributes:
+    jersey_number: '14'
+    statistics:
+      finish_position: 15
+      position_text: R
+      grid: 20
+      laps: 43
+      points: 0
+      status: Oil pressure
+  references:
+    player: MOT-F1-PLAYER-SALAZAR_ELISEO
+    contestant: MOT-F1-SEASON_1981-ROUND_11-RACE-TEAM-ENSIGN
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_11-RACE-PLAYER-ALBORETO_MICHELE
+  attributes:
+    jersey_number: '4'
+    statistics:
+      finish_position: 16
+      position_text: R
+      grid: 22
+      laps: 40
+      points: 0
+      status: Gearbox
+  references:
+    player: MOT-F1-PLAYER-ALBORETO_MICHELE
+    contestant: MOT-F1-SEASON_1981-ROUND_11-RACE-TEAM-TYRRELL
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_11-RACE-PLAYER-GIACOMELLI_BRUNO
+  attributes:
+    jersey_number: '23'
+    statistics:
+      finish_position: 17
+      position_text: R
+      grid: 16
+      laps: 35
+      points: 0
+      status: Heat shield fire
+  references:
+    player: MOT-F1-PLAYER-GIACOMELLI_BRUNO
+    contestant: MOT-F1-SEASON_1981-ROUND_11-RACE-TEAM-ALFA_ROMEO_1979
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_11-RACE-PLAYER-REBAQUE_HECTOR
+  attributes:
+    jersey_number: '6'
+    statistics:
+      finish_position: 18
+      position_text: R
+      grid: 15
+      laps: 32
+      points: 0
+      status: Clutch
+  references:
+    player: MOT-F1-PLAYER-REBAQUE_HECTOR
+    contestant: MOT-F1-SEASON_1981-ROUND_11-RACE-TEAM-BRABHAM
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_11-RACE-PLAYER-STOHR_SIEGFRIED
+  attributes:
+    jersey_number: '30'
+    statistics:
+      finish_position: 19
+      position_text: R
+      grid: 24
+      laps: 27
+      points: 0
+      status: Overheating
+  references:
+    player: MOT-F1-PLAYER-STOHR_SIEGFRIED
+    contestant: MOT-F1-SEASON_1981-ROUND_11-RACE-TEAM-ARROWS
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_11-RACE-PLAYER-PROST_ALAIN
+  attributes:
+    jersey_number: '15'
+    statistics:
+      finish_position: 20
+      position_text: R
+      grid: 2
+      laps: 26
+      points: 0
+      status: Suspension
+  references:
+    player: MOT-F1-PLAYER-PROST_ALAIN
+    contestant: MOT-F1-SEASON_1981-ROUND_11-RACE-TEAM-RENAULT_1977
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_11-RACE-PLAYER-TAMBAY_PATRICK
+  attributes:
+    jersey_number: '25'
+    statistics:
+      finish_position: 21
+      position_text: R
+      grid: 17
+      laps: 26
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-TAMBAY_PATRICK
+    contestant: MOT-F1-SEASON_1981-ROUND_11-RACE-TEAM-LIGIER
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_11-RACE-PLAYER-MANSELL_NIGEL
+  attributes:
+    jersey_number: '12'
+    statistics:
+      finish_position: 22
+      position_text: R
+      grid: 11
+      laps: 23
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-MANSELL_NIGEL
+    contestant: MOT-F1-SEASON_1981-ROUND_11-RACE-TEAM-TEAM_LOTUS
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_11-RACE-PLAYER-VILLENEUVE_GILLES
+  attributes:
+    jersey_number: '27'
+    statistics:
+      finish_position: 23
+      position_text: R
+      grid: 3
+      laps: 11
+      points: 0
+      status: Accident
+  references:
+    player: MOT-F1-PLAYER-VILLENEUVE_GILLES
+    contestant: MOT-F1-SEASON_1981-ROUND_11-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_11-RACE-PLAYER-SURER_MARC
+  attributes:
+    jersey_number: '33'
+    statistics:
+      finish_position: 24
+      position_text: R
+      grid: 23
+      laps: 0
+      points: 0
+      status: Distributor
+  references:
+    player: MOT-F1-PLAYER-SURER_MARC
+    contestant: MOT-F1-SEASON_1981-ROUND_11-RACE-TEAM-THEODORE
+- type: Game
+  code: MOT-F1-SEASON_1981-ROUND_12-RACE
+  attributes:
+    name: Dutch Grand Prix
+    begin_date: '1981-08-30'
+    end_date: '1981-08-30'
+    details:
+      provider: jolpica
+      round: 12
+      session: race
+  references:
+    context: MOT-LEAGUE-F1
+    season: MOT-F1-SEASON_1981
+    stadium: STADIUM-NL-NH-ZANDVOORT-CIRCUIT_PARK_ZANDVOORT
+  source:
+    url: https://en.wikipedia.org/wiki/1981_Dutch_Grand_Prix
+    captured_on: '2026-12-14'
+- type: ContestGame
+  code: MOT-F1-SEASON_1981-ROUND_12-RACE-CHAMPIONSHIP
+  attributes:
+    metadata:
+      round: round_12
+  references:
+    contest: MOT-F1-SEASON_1981-CHAMPIONSHIP
+    game: MOT-F1-SEASON_1981-ROUND_12-RACE
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_12-RACE-TEAM-ALFA_ROMEO_1979
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_12-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-ALFA_ROMEO_1979
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_12-RACE-TEAM-ARROWS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_12-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-ARROWS
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_12-RACE-TEAM-ATS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_12-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-ATS
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_12-RACE-TEAM-BRABHAM
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_12-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-BRABHAM
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_12-RACE-TEAM-ENSIGN
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_12-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-ENSIGN
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_12-RACE-TEAM-FERRARI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_12-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-FERRARI
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_12-RACE-TEAM-LIGIER
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_12-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-LIGIER
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_12-RACE-TEAM-MARCH
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_12-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-MARCH
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_12-RACE-TEAM-MCLAREN
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_12-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-MCLAREN
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_12-RACE-TEAM-OSELLA
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_12-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-OSELLA
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_12-RACE-TEAM-RENAULT_1977
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_12-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-RENAULT_1977
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_12-RACE-TEAM-TEAM_LOTUS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_12-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-TEAM_LOTUS
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_12-RACE-TEAM-THEODORE
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_12-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-THEODORE
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_12-RACE-TEAM-TYRRELL
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_12-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-TYRRELL
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_12-RACE-TEAM-WILLIAMS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_12-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-WILLIAMS
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_12-RACE-PLAYER-PROST_ALAIN
+  attributes:
+    jersey_number: '15'
+    statistics:
+      finish_position: 1
+      position_text: '1'
+      grid: 1
+      laps: 72
+      points: 9
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-PROST_ALAIN
+    contestant: MOT-F1-SEASON_1981-ROUND_12-RACE-TEAM-RENAULT_1977
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_12-RACE-PLAYER-PIQUET_NELSON
+  attributes:
+    jersey_number: '5'
+    statistics:
+      finish_position: 2
+      position_text: '2'
+      grid: 3
+      laps: 72
+      points: 6
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-PIQUET_NELSON
+    contestant: MOT-F1-SEASON_1981-ROUND_12-RACE-TEAM-BRABHAM
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_12-RACE-PLAYER-JONES_ALAN
+  attributes:
+    jersey_number: '1'
+    statistics:
+      finish_position: 3
+      position_text: '3'
+      grid: 4
+      laps: 72
+      points: 4
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-JONES_ALAN
+    contestant: MOT-F1-SEASON_1981-ROUND_12-RACE-TEAM-WILLIAMS
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_12-RACE-PLAYER-REBAQUE_HECTOR
+  attributes:
+    jersey_number: '6'
+    statistics:
+      finish_position: 4
+      position_text: '4'
+      grid: 15
+      laps: 71
+      points: 3
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-REBAQUE_HECTOR
+    contestant: MOT-F1-SEASON_1981-ROUND_12-RACE-TEAM-BRABHAM
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_12-RACE-PLAYER-DE_ANGELIS_ELIO
+  attributes:
+    jersey_number: '11'
+    statistics:
+      finish_position: 5
+      position_text: '5'
+      grid: 9
+      laps: 71
+      points: 2
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-DE_ANGELIS_ELIO
+    contestant: MOT-F1-SEASON_1981-ROUND_12-RACE-TEAM-TEAM_LOTUS
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_12-RACE-PLAYER-SALAZAR_ELISEO
+  attributes:
+    jersey_number: '14'
+    statistics:
+      finish_position: 6
+      position_text: '6'
+      grid: 24
+      laps: 70
+      points: 1
+      status: "+2 Laps"
+  references:
+    player: MOT-F1-PLAYER-SALAZAR_ELISEO
+    contestant: MOT-F1-SEASON_1981-ROUND_12-RACE-TEAM-ENSIGN
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_12-RACE-PLAYER-STOHR_SIEGFRIED
+  attributes:
+    jersey_number: '30'
+    statistics:
+      finish_position: 7
+      position_text: '7'
+      grid: 21
+      laps: 69
+      points: 0
+      status: "+3 Laps"
+  references:
+    player: MOT-F1-PLAYER-STOHR_SIEGFRIED
+    contestant: MOT-F1-SEASON_1981-ROUND_12-RACE-TEAM-ARROWS
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_12-RACE-PLAYER-SURER_MARC
+  attributes:
+    jersey_number: '33'
+    statistics:
+      finish_position: 8
+      position_text: '8'
+      grid: 20
+      laps: 69
+      points: 0
+      status: "+3 Laps"
+  references:
+    player: MOT-F1-PLAYER-SURER_MARC
+    contestant: MOT-F1-SEASON_1981-ROUND_12-RACE-TEAM-THEODORE
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_12-RACE-PLAYER-ALBORETO_MICHELE
+  attributes:
+    jersey_number: '4'
+    statistics:
+      finish_position: 9
+      position_text: '9'
+      grid: 25
+      laps: 68
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-ALBORETO_MICHELE
+    contestant: MOT-F1-SEASON_1981-ROUND_12-RACE-TEAM-TYRRELL
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_12-RACE-PLAYER-BORGUDD_SLIM
+  attributes:
+    jersey_number: '9'
+    statistics:
+      finish_position: 10
+      position_text: '10'
+      grid: 23
+      laps: 68
+      points: 0
+      status: "+4 Laps"
+  references:
+    player: MOT-F1-PLAYER-BORGUDD_SLIM
+    contestant: MOT-F1-SEASON_1981-ROUND_12-RACE-TEAM-ATS
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_12-RACE-PLAYER-ANDRETTI_MARIO
+  attributes:
+    jersey_number: '22'
+    statistics:
+      finish_position: 11
+      position_text: R
+      grid: 7
+      laps: 62
+      points: 0
+      status: Accident
+  references:
+    player: MOT-F1-PLAYER-ANDRETTI_MARIO
+    contestant: MOT-F1-SEASON_1981-ROUND_12-RACE-TEAM-ALFA_ROMEO_1979
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_12-RACE-PLAYER-WATSON_JOHN
+  attributes:
+    jersey_number: '7'
+    statistics:
+      finish_position: 12
+      position_text: R
+      grid: 8
+      laps: 50
+      points: 0
+      status: Ignition
+  references:
+    player: MOT-F1-PLAYER-WATSON_JOHN
+    contestant: MOT-F1-SEASON_1981-ROUND_12-RACE-TEAM-MCLAREN
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_12-RACE-PLAYER-CHEEVER_EDDIE
+  attributes:
+    jersey_number: '3'
+    statistics:
+      finish_position: 13
+      position_text: R
+      grid: 22
+      laps: 46
+      points: 0
+      status: Suspension
+  references:
+    player: MOT-F1-PLAYER-CHEEVER_EDDIE
+    contestant: MOT-F1-SEASON_1981-ROUND_12-RACE-TEAM-TYRRELL
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_12-RACE-PLAYER-JARIER_JEAN_PIERRE
+  attributes:
+    jersey_number: '32'
+    statistics:
+      finish_position: 14
+      position_text: R
+      grid: 18
+      laps: 29
+      points: 0
+      status: Transmission
+  references:
+    player: MOT-F1-PLAYER-JARIER_JEAN_PIERRE
+    contestant: MOT-F1-SEASON_1981-ROUND_12-RACE-TEAM-OSELLA
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_12-RACE-PLAYER-ARNOUX_RENE
+  attributes:
+    jersey_number: '16'
+    statistics:
+      finish_position: 15
+      position_text: R
+      grid: 2
+      laps: 21
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-ARNOUX_RENE
+    contestant: MOT-F1-SEASON_1981-ROUND_12-RACE-TEAM-RENAULT_1977
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_12-RACE-PLAYER-GIACOMELLI_BRUNO
+  attributes:
+    jersey_number: '23'
+    statistics:
+      finish_position: 16
+      position_text: R
+      grid: 14
+      laps: 19
+      points: 0
+      status: Tyre
+  references:
+    player: MOT-F1-PLAYER-GIACOMELLI_BRUNO
+    contestant: MOT-F1-SEASON_1981-ROUND_12-RACE-TEAM-ALFA_ROMEO_1979
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_12-RACE-PLAYER-LAFFITE_JACQUES
+  attributes:
+    jersey_number: '26'
+    statistics:
+      finish_position: 17
+      position_text: R
+      grid: 6
+      laps: 18
+      points: 0
+      status: Collision
+  references:
+    player: MOT-F1-PLAYER-LAFFITE_JACQUES
+    contestant: MOT-F1-SEASON_1981-ROUND_12-RACE-TEAM-LIGIER
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_12-RACE-PLAYER-REUTEMANN_CARLOS
+  attributes:
+    jersey_number: '2'
+    statistics:
+      finish_position: 18
+      position_text: R
+      grid: 5
+      laps: 18
+      points: 0
+      status: Collision
+  references:
+    player: MOT-F1-PLAYER-REUTEMANN_CARLOS
+    contestant: MOT-F1-SEASON_1981-ROUND_12-RACE-TEAM-WILLIAMS
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_12-RACE-PLAYER-PATRESE_RICCARDO
+  attributes:
+    jersey_number: '29'
+    statistics:
+      finish_position: 19
+      position_text: R
+      grid: 10
+      laps: 16
+      points: 0
+      status: Suspension
+  references:
+    player: MOT-F1-PLAYER-PATRESE_RICCARDO
+    contestant: MOT-F1-SEASON_1981-ROUND_12-RACE-TEAM-ARROWS
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_12-RACE-PLAYER-DALY_DEREK
+  attributes:
+    jersey_number: '17'
+    statistics:
+      finish_position: 20
+      position_text: R
+      grid: 19
+      laps: 5
+      points: 0
+      status: Suspension
+  references:
+    player: MOT-F1-PLAYER-DALY_DEREK
+    contestant: MOT-F1-SEASON_1981-ROUND_12-RACE-TEAM-MARCH
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_12-RACE-PLAYER-PIRONI_DIDIER
+  attributes:
+    jersey_number: '28'
+    statistics:
+      finish_position: 21
+      position_text: R
+      grid: 12
+      laps: 4
+      points: 0
+      status: Collision
+  references:
+    player: MOT-F1-PLAYER-PIRONI_DIDIER
+    contestant: MOT-F1-SEASON_1981-ROUND_12-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_12-RACE-PLAYER-MANSELL_NIGEL
+  attributes:
+    jersey_number: '12'
+    statistics:
+      finish_position: 22
+      position_text: R
+      grid: 17
+      laps: 1
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-MANSELL_NIGEL
+    contestant: MOT-F1-SEASON_1981-ROUND_12-RACE-TEAM-TEAM_LOTUS
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_12-RACE-PLAYER-TAMBAY_PATRICK
+  attributes:
+    jersey_number: '25'
+    statistics:
+      finish_position: 23
+      position_text: R
+      grid: 11
+      laps: 1
+      points: 0
+      status: Collision
+  references:
+    player: MOT-F1-PLAYER-TAMBAY_PATRICK
+    contestant: MOT-F1-SEASON_1981-ROUND_12-RACE-TEAM-LIGIER
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_12-RACE-PLAYER-VILLENEUVE_GILLES
+  attributes:
+    jersey_number: '27'
+    statistics:
+      finish_position: 24
+      position_text: R
+      grid: 16
+      laps: 0
+      points: 0
+      status: Collision
+  references:
+    player: MOT-F1-PLAYER-VILLENEUVE_GILLES
+    contestant: MOT-F1-SEASON_1981-ROUND_12-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_12-RACE-PLAYER-DE_CESARIS_ANDREA
+  attributes:
+    jersey_number: '8'
+    statistics:
+      finish_position: 25
+      position_text: W
+      grid: 0
+      laps: 0
+      points: 0
+      status: Withdrew
+  references:
+    player: MOT-F1-PLAYER-DE_CESARIS_ANDREA
+    contestant: MOT-F1-SEASON_1981-ROUND_12-RACE-TEAM-MCLAREN
+- type: Game
+  code: MOT-F1-SEASON_1981-ROUND_13-RACE
+  attributes:
+    name: Italian Grand Prix
+    begin_date: '1981-09-13'
+    end_date: '1981-09-13'
+    details:
+      provider: jolpica
+      round: 13
+      session: race
+  references:
+    context: MOT-LEAGUE-F1
+    season: MOT-F1-SEASON_1981
+    stadium: STADIUM-IT-25-MONZA-AUTODROMO_NAZIONALE_DI_MONZA
+  source:
+    url: https://en.wikipedia.org/wiki/1981_Italian_Grand_Prix
+    captured_on: '2026-12-14'
+- type: ContestGame
+  code: MOT-F1-SEASON_1981-ROUND_13-RACE-CHAMPIONSHIP
+  attributes:
+    metadata:
+      round: round_13
+  references:
+    contest: MOT-F1-SEASON_1981-CHAMPIONSHIP
+    game: MOT-F1-SEASON_1981-ROUND_13-RACE
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_13-RACE-TEAM-ALFA_ROMEO_1979
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_13-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-ALFA_ROMEO_1979
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_13-RACE-TEAM-ALPINE
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_13-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-ALPINE
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_13-RACE-TEAM-ARROWS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_13-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-ARROWS
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_13-RACE-TEAM-ATS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_13-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-ATS
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_13-RACE-TEAM-BRABHAM
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_13-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-BRABHAM
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_13-RACE-TEAM-ENSIGN
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_13-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-ENSIGN
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_13-RACE-TEAM-FERRARI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_13-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-FERRARI
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_13-RACE-TEAM-LIGIER
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_13-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-LIGIER
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_13-RACE-TEAM-MARCH
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_13-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-MARCH
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_13-RACE-TEAM-MCLAREN
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_13-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-MCLAREN
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_13-RACE-TEAM-OSELLA
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_13-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-OSELLA
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_13-RACE-TEAM-RENAULT_1977
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_13-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-RENAULT_1977
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_13-RACE-TEAM-TEAM_LOTUS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_13-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-TEAM_LOTUS
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_13-RACE-TEAM-TYRRELL
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_13-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-TYRRELL
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_13-RACE-TEAM-WILLIAMS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_13-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-WILLIAMS
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_13-RACE-PLAYER-PROST_ALAIN
+  attributes:
+    jersey_number: '15'
+    statistics:
+      finish_position: 1
+      position_text: '1'
+      grid: 3
+      laps: 52
+      points: 9
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-PROST_ALAIN
+    contestant: MOT-F1-SEASON_1981-ROUND_13-RACE-TEAM-RENAULT_1977
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_13-RACE-PLAYER-JONES_ALAN
+  attributes:
+    jersey_number: '1'
+    statistics:
+      finish_position: 2
+      position_text: '2'
+      grid: 5
+      laps: 52
+      points: 6
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-JONES_ALAN
+    contestant: MOT-F1-SEASON_1981-ROUND_13-RACE-TEAM-WILLIAMS
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_13-RACE-PLAYER-REUTEMANN_CARLOS
+  attributes:
+    jersey_number: '2'
+    statistics:
+      finish_position: 3
+      position_text: '3'
+      grid: 2
+      laps: 52
+      points: 4
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-REUTEMANN_CARLOS
+    contestant: MOT-F1-SEASON_1981-ROUND_13-RACE-TEAM-WILLIAMS
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_13-RACE-PLAYER-DE_ANGELIS_ELIO
+  attributes:
+    jersey_number: '11'
+    statistics:
+      finish_position: 4
+      position_text: '4'
+      grid: 11
+      laps: 52
+      points: 3
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-DE_ANGELIS_ELIO
+    contestant: MOT-F1-SEASON_1981-ROUND_13-RACE-TEAM-TEAM_LOTUS
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_13-RACE-PLAYER-PIRONI_DIDIER
+  attributes:
+    jersey_number: '28'
+    statistics:
+      finish_position: 5
+      position_text: '5'
+      grid: 8
+      laps: 52
+      points: 2
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-PIRONI_DIDIER
+    contestant: MOT-F1-SEASON_1981-ROUND_13-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_13-RACE-PLAYER-PIQUET_NELSON
+  attributes:
+    jersey_number: '5'
+    statistics:
+      finish_position: 6
+      position_text: '6'
+      grid: 6
+      laps: 51
+      points: 1
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-PIQUET_NELSON
+    contestant: MOT-F1-SEASON_1981-ROUND_13-RACE-TEAM-BRABHAM
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_13-RACE-PLAYER-DE_CESARIS_ANDREA
+  attributes:
+    jersey_number: '8'
+    statistics:
+      finish_position: 7
+      position_text: '7'
+      grid: 16
+      laps: 51
+      points: 0
+      status: Puncture
+  references:
+    player: MOT-F1-PLAYER-DE_CESARIS_ANDREA
+    contestant: MOT-F1-SEASON_1981-ROUND_13-RACE-TEAM-MCLAREN
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_13-RACE-PLAYER-GIACOMELLI_BRUNO
+  attributes:
+    jersey_number: '23'
+    statistics:
+      finish_position: 8
+      position_text: '8'
+      grid: 10
+      laps: 50
+      points: 0
+      status: "+2 Laps"
+  references:
+    player: MOT-F1-PLAYER-GIACOMELLI_BRUNO
+    contestant: MOT-F1-SEASON_1981-ROUND_13-RACE-TEAM-ALFA_ROMEO_1979
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_13-RACE-PLAYER-JARIER_JEAN_PIERRE
+  attributes:
+    jersey_number: '32'
+    statistics:
+      finish_position: 9
+      position_text: '9'
+      grid: 18
+      laps: 50
+      points: 0
+      status: "+2 Laps"
+  references:
+    player: MOT-F1-PLAYER-JARIER_JEAN_PIERRE
+    contestant: MOT-F1-SEASON_1981-ROUND_13-RACE-TEAM-OSELLA
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_13-RACE-PLAYER-HENTON_BRIAN
+  attributes:
+    jersey_number: '35'
+    statistics:
+      finish_position: 10
+      position_text: '10'
+      grid: 23
+      laps: 49
+      points: 0
+      status: "+3 Laps"
+  references:
+    player: MOT-F1-PLAYER-HENTON_BRIAN
+    contestant: MOT-F1-SEASON_1981-ROUND_13-RACE-TEAM-ALPINE
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_13-RACE-PLAYER-ANDRETTI_MARIO
+  attributes:
+    jersey_number: '22'
+    statistics:
+      finish_position: 11
+      position_text: R
+      grid: 13
+      laps: 40
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-ANDRETTI_MARIO
+    contestant: MOT-F1-SEASON_1981-ROUND_13-RACE-TEAM-ALFA_ROMEO_1979
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_13-RACE-PLAYER-DALY_DEREK
+  attributes:
+    jersey_number: '17'
+    statistics:
+      finish_position: 12
+      position_text: R
+      grid: 19
+      laps: 36
+      points: 0
+      status: Gearbox
+  references:
+    player: MOT-F1-PLAYER-DALY_DEREK
+    contestant: MOT-F1-SEASON_1981-ROUND_13-RACE-TEAM-MARCH
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_13-RACE-PLAYER-TAMBAY_PATRICK
+  attributes:
+    jersey_number: '25'
+    statistics:
+      finish_position: 13
+      position_text: R
+      grid: 15
+      laps: 22
+      points: 0
+      status: Puncture
+  references:
+    player: MOT-F1-PLAYER-TAMBAY_PATRICK
+    contestant: MOT-F1-SEASON_1981-ROUND_13-RACE-TEAM-LIGIER
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_13-RACE-PLAYER-MANSELL_NIGEL
+  attributes:
+    jersey_number: '12'
+    statistics:
+      finish_position: 14
+      position_text: R
+      grid: 12
+      laps: 21
+      points: 0
+      status: Suspension
+  references:
+    player: MOT-F1-PLAYER-MANSELL_NIGEL
+    contestant: MOT-F1-SEASON_1981-ROUND_13-RACE-TEAM-TEAM_LOTUS
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_13-RACE-PLAYER-WATSON_JOHN
+  attributes:
+    jersey_number: '7'
+    statistics:
+      finish_position: 15
+      position_text: R
+      grid: 7
+      laps: 19
+      points: 0
+      status: Accident
+  references:
+    player: MOT-F1-PLAYER-WATSON_JOHN
+    contestant: MOT-F1-SEASON_1981-ROUND_13-RACE-TEAM-MCLAREN
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_13-RACE-PLAYER-PATRESE_RICCARDO
+  attributes:
+    jersey_number: '29'
+    statistics:
+      finish_position: 16
+      position_text: R
+      grid: 20
+      laps: 18
+      points: 0
+      status: Gearbox
+  references:
+    player: MOT-F1-PLAYER-PATRESE_RICCARDO
+    contestant: MOT-F1-SEASON_1981-ROUND_13-RACE-TEAM-ARROWS
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_13-RACE-PLAYER-ALBORETO_MICHELE
+  attributes:
+    jersey_number: '4'
+    statistics:
+      finish_position: 17
+      position_text: R
+      grid: 22
+      laps: 17
+      points: 0
+      status: Accident
+  references:
+    player: MOT-F1-PLAYER-ALBORETO_MICHELE
+    contestant: MOT-F1-SEASON_1981-ROUND_13-RACE-TEAM-TYRRELL
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_13-RACE-PLAYER-SALAZAR_ELISEO
+  attributes:
+    jersey_number: '14'
+    statistics:
+      finish_position: 18
+      position_text: R
+      grid: 24
+      laps: 13
+      points: 0
+      status: Spun off
+  references:
+    player: MOT-F1-PLAYER-SALAZAR_ELISEO
+    contestant: MOT-F1-SEASON_1981-ROUND_13-RACE-TEAM-ENSIGN
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_13-RACE-PLAYER-ARNOUX_RENE
+  attributes:
+    jersey_number: '16'
+    statistics:
+      finish_position: 19
+      position_text: R
+      grid: 1
+      laps: 12
+      points: 0
+      status: Spun off
+  references:
+    player: MOT-F1-PLAYER-ARNOUX_RENE
+    contestant: MOT-F1-SEASON_1981-ROUND_13-RACE-TEAM-RENAULT_1977
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_13-RACE-PLAYER-LAFFITE_JACQUES
+  attributes:
+    jersey_number: '26'
+    statistics:
+      finish_position: 20
+      position_text: R
+      grid: 4
+      laps: 11
+      points: 0
+      status: Puncture
+  references:
+    player: MOT-F1-PLAYER-LAFFITE_JACQUES
+    contestant: MOT-F1-SEASON_1981-ROUND_13-RACE-TEAM-LIGIER
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_13-RACE-PLAYER-CHEEVER_EDDIE
+  attributes:
+    jersey_number: '3'
+    statistics:
+      finish_position: 21
+      position_text: R
+      grid: 17
+      laps: 11
+      points: 0
+      status: Spun off
+  references:
+    player: MOT-F1-PLAYER-CHEEVER_EDDIE
+    contestant: MOT-F1-SEASON_1981-ROUND_13-RACE-TEAM-TYRRELL
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_13-RACE-PLAYER-BORGUDD_SLIM
+  attributes:
+    jersey_number: '9'
+    statistics:
+      finish_position: 22
+      position_text: R
+      grid: 21
+      laps: 10
+      points: 0
+      status: Spun off
+  references:
+    player: MOT-F1-PLAYER-BORGUDD_SLIM
+    contestant: MOT-F1-SEASON_1981-ROUND_13-RACE-TEAM-ATS
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_13-RACE-PLAYER-VILLENEUVE_GILLES
+  attributes:
+    jersey_number: '27'
+    statistics:
+      finish_position: 23
+      position_text: R
+      grid: 9
+      laps: 5
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-VILLENEUVE_GILLES
+    contestant: MOT-F1-SEASON_1981-ROUND_13-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_13-RACE-PLAYER-REBAQUE_HECTOR
+  attributes:
+    jersey_number: '6'
+    statistics:
+      finish_position: 24
+      position_text: R
+      grid: 14
+      laps: 1
+      points: 0
+      status: Electrical
+  references:
+    player: MOT-F1-PLAYER-REBAQUE_HECTOR
+    contestant: MOT-F1-SEASON_1981-ROUND_13-RACE-TEAM-BRABHAM
+- type: Game
+  code: MOT-F1-SEASON_1981-ROUND_14-RACE
+  attributes:
+    name: Canadian Grand Prix
+    begin_date: '1981-09-27'
+    end_date: '1981-09-27'
+    details:
+      provider: jolpica
+      round: 14
+      session: race
+  references:
+    context: MOT-LEAGUE-F1
+    season: MOT-F1-SEASON_1981
+    stadium: STADIUM-CA-QC-MONTREAL-CIRCUIT_GILLES_VILLENEUVE
+  source:
+    url: https://en.wikipedia.org/wiki/1981_Canadian_Grand_Prix
+    captured_on: '2026-12-14'
+- type: ContestGame
+  code: MOT-F1-SEASON_1981-ROUND_14-RACE-CHAMPIONSHIP
+  attributes:
+    metadata:
+      round: round_14
+  references:
+    contest: MOT-F1-SEASON_1981-CHAMPIONSHIP
+    game: MOT-F1-SEASON_1981-ROUND_14-RACE
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_14-RACE-TEAM-ALFA_ROMEO_1979
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_14-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-ALFA_ROMEO_1979
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_14-RACE-TEAM-ARROWS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_14-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-ARROWS
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_14-RACE-TEAM-ATS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_14-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-ATS
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_14-RACE-TEAM-BRABHAM
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_14-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-BRABHAM
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_14-RACE-TEAM-ENSIGN
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_14-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-ENSIGN
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_14-RACE-TEAM-FERRARI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_14-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-FERRARI
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_14-RACE-TEAM-LIGIER
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_14-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-LIGIER
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_14-RACE-TEAM-MARCH
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_14-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-MARCH
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_14-RACE-TEAM-MCLAREN
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_14-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-MCLAREN
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_14-RACE-TEAM-OSELLA
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_14-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-OSELLA
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_14-RACE-TEAM-RENAULT_1977
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_14-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-RENAULT_1977
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_14-RACE-TEAM-TEAM_LOTUS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_14-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-TEAM_LOTUS
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_14-RACE-TEAM-THEODORE
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_14-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-THEODORE
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_14-RACE-TEAM-TYRRELL
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_14-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-TYRRELL
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_14-RACE-TEAM-WILLIAMS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_14-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-WILLIAMS
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_14-RACE-PLAYER-LAFFITE_JACQUES
+  attributes:
+    jersey_number: '26'
+    statistics:
+      finish_position: 1
+      position_text: '1'
+      grid: 10
+      laps: 63
+      points: 9
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-LAFFITE_JACQUES
+    contestant: MOT-F1-SEASON_1981-ROUND_14-RACE-TEAM-LIGIER
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_14-RACE-PLAYER-WATSON_JOHN
+  attributes:
+    jersey_number: '7'
+    statistics:
+      finish_position: 2
+      position_text: '2'
+      grid: 9
+      laps: 63
+      points: 6
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-WATSON_JOHN
+    contestant: MOT-F1-SEASON_1981-ROUND_14-RACE-TEAM-MCLAREN
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_14-RACE-PLAYER-VILLENEUVE_GILLES
+  attributes:
+    jersey_number: '27'
+    statistics:
+      finish_position: 3
+      position_text: '3'
+      grid: 11
+      laps: 63
+      points: 4
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-VILLENEUVE_GILLES
+    contestant: MOT-F1-SEASON_1981-ROUND_14-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_14-RACE-PLAYER-GIACOMELLI_BRUNO
+  attributes:
+    jersey_number: '23'
+    statistics:
+      finish_position: 4
+      position_text: '4'
+      grid: 15
+      laps: 62
+      points: 3
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-GIACOMELLI_BRUNO
+    contestant: MOT-F1-SEASON_1981-ROUND_14-RACE-TEAM-ALFA_ROMEO_1979
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_14-RACE-PLAYER-PIQUET_NELSON
+  attributes:
+    jersey_number: '5'
+    statistics:
+      finish_position: 5
+      position_text: '5'
+      grid: 1
+      laps: 62
+      points: 2
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-PIQUET_NELSON
+    contestant: MOT-F1-SEASON_1981-ROUND_14-RACE-TEAM-BRABHAM
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_14-RACE-PLAYER-DE_ANGELIS_ELIO
+  attributes:
+    jersey_number: '11'
+    statistics:
+      finish_position: 6
+      position_text: '6'
+      grid: 7
+      laps: 62
+      points: 1
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-DE_ANGELIS_ELIO
+    contestant: MOT-F1-SEASON_1981-ROUND_14-RACE-TEAM-TEAM_LOTUS
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_14-RACE-PLAYER-ANDRETTI_MARIO
+  attributes:
+    jersey_number: '22'
+    statistics:
+      finish_position: 7
+      position_text: '7'
+      grid: 16
+      laps: 62
+      points: 0
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-ANDRETTI_MARIO
+    contestant: MOT-F1-SEASON_1981-ROUND_14-RACE-TEAM-ALFA_ROMEO_1979
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_14-RACE-PLAYER-DALY_DEREK
+  attributes:
+    jersey_number: '17'
+    statistics:
+      finish_position: 8
+      position_text: '8'
+      grid: 20
+      laps: 61
+      points: 0
+      status: "+2 Laps"
+  references:
+    player: MOT-F1-PLAYER-DALY_DEREK
+    contestant: MOT-F1-SEASON_1981-ROUND_14-RACE-TEAM-MARCH
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_14-RACE-PLAYER-SURER_MARC
+  attributes:
+    jersey_number: '33'
+    statistics:
+      finish_position: 9
+      position_text: '9'
+      grid: 19
+      laps: 61
+      points: 0
+      status: "+2 Laps"
+  references:
+    player: MOT-F1-PLAYER-SURER_MARC
+    contestant: MOT-F1-SEASON_1981-ROUND_14-RACE-TEAM-THEODORE
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_14-RACE-PLAYER-REUTEMANN_CARLOS
+  attributes:
+    jersey_number: '2'
+    statistics:
+      finish_position: 10
+      position_text: '10'
+      grid: 2
+      laps: 60
+      points: 0
+      status: "+3 Laps"
+  references:
+    player: MOT-F1-PLAYER-REUTEMANN_CARLOS
+    contestant: MOT-F1-SEASON_1981-ROUND_14-RACE-TEAM-WILLIAMS
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_14-RACE-PLAYER-ALBORETO_MICHELE
+  attributes:
+    jersey_number: '4'
+    statistics:
+      finish_position: 11
+      position_text: '11'
+      grid: 22
+      laps: 59
+      points: 0
+      status: "+4 Laps"
+  references:
+    player: MOT-F1-PLAYER-ALBORETO_MICHELE
+    contestant: MOT-F1-SEASON_1981-ROUND_14-RACE-TEAM-TYRRELL
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_14-RACE-PLAYER-CHEEVER_EDDIE
+  attributes:
+    jersey_number: '3'
+    statistics:
+      finish_position: 12
+      position_text: '12'
+      grid: 14
+      laps: 56
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-CHEEVER_EDDIE
+    contestant: MOT-F1-SEASON_1981-ROUND_14-RACE-TEAM-TYRRELL
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_14-RACE-PLAYER-DE_CESARIS_ANDREA
+  attributes:
+    jersey_number: '8'
+    statistics:
+      finish_position: 13
+      position_text: R
+      grid: 13
+      laps: 51
+      points: 0
+      status: Spun off
+  references:
+    player: MOT-F1-PLAYER-DE_CESARIS_ANDREA
+    contestant: MOT-F1-SEASON_1981-ROUND_14-RACE-TEAM-MCLAREN
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_14-RACE-PLAYER-PROST_ALAIN
+  attributes:
+    jersey_number: '15'
+    statistics:
+      finish_position: 14
+      position_text: R
+      grid: 4
+      laps: 48
+      points: 0
+      status: Collision
+  references:
+    player: MOT-F1-PLAYER-PROST_ALAIN
+    contestant: MOT-F1-SEASON_1981-ROUND_14-RACE-TEAM-RENAULT_1977
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_14-RACE-PLAYER-MANSELL_NIGEL
+  attributes:
+    jersey_number: '12'
+    statistics:
+      finish_position: 15
+      position_text: R
+      grid: 5
+      laps: 45
+      points: 0
+      status: Collision
+  references:
+    player: MOT-F1-PLAYER-MANSELL_NIGEL
+    contestant: MOT-F1-SEASON_1981-ROUND_14-RACE-TEAM-TEAM_LOTUS
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_14-RACE-PLAYER-BORGUDD_SLIM
+  attributes:
+    jersey_number: '9'
+    statistics:
+      finish_position: 16
+      position_text: R
+      grid: 21
+      laps: 40
+      points: 0
+      status: Spun off
+  references:
+    player: MOT-F1-PLAYER-BORGUDD_SLIM
+    contestant: MOT-F1-SEASON_1981-ROUND_14-RACE-TEAM-ATS
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_14-RACE-PLAYER-REBAQUE_HECTOR
+  attributes:
+    jersey_number: '6'
+    statistics:
+      finish_position: 17
+      position_text: R
+      grid: 6
+      laps: 35
+      points: 0
+      status: Spun off
+  references:
+    player: MOT-F1-PLAYER-REBAQUE_HECTOR
+    contestant: MOT-F1-SEASON_1981-ROUND_14-RACE-TEAM-BRABHAM
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_14-RACE-PLAYER-JARIER_JEAN_PIERRE
+  attributes:
+    jersey_number: '32'
+    statistics:
+      finish_position: 18
+      position_text: R
+      grid: 23
+      laps: 26
+      points: 0
+      status: Collision
+  references:
+    player: MOT-F1-PLAYER-JARIER_JEAN_PIERRE
+    contestant: MOT-F1-SEASON_1981-ROUND_14-RACE-TEAM-OSELLA
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_14-RACE-PLAYER-JONES_ALAN
+  attributes:
+    jersey_number: '1'
+    statistics:
+      finish_position: 19
+      position_text: R
+      grid: 3
+      laps: 24
+      points: 0
+      status: Handling
+  references:
+    player: MOT-F1-PLAYER-JONES_ALAN
+    contestant: MOT-F1-SEASON_1981-ROUND_14-RACE-TEAM-WILLIAMS
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_14-RACE-PLAYER-PIRONI_DIDIER
+  attributes:
+    jersey_number: '28'
+    statistics:
+      finish_position: 20
+      position_text: R
+      grid: 12
+      laps: 24
+      points: 0
+      status: Ignition
+  references:
+    player: MOT-F1-PLAYER-PIRONI_DIDIER
+    contestant: MOT-F1-SEASON_1981-ROUND_14-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_14-RACE-PLAYER-SALAZAR_ELISEO
+  attributes:
+    jersey_number: '14'
+    statistics:
+      finish_position: 21
+      position_text: R
+      grid: 24
+      laps: 8
+      points: 0
+      status: Spun off
+  references:
+    player: MOT-F1-PLAYER-SALAZAR_ELISEO
+    contestant: MOT-F1-SEASON_1981-ROUND_14-RACE-TEAM-ENSIGN
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_14-RACE-PLAYER-TAMBAY_PATRICK
+  attributes:
+    jersey_number: '25'
+    statistics:
+      finish_position: 22
+      position_text: R
+      grid: 17
+      laps: 6
+      points: 0
+      status: Spun off
+  references:
+    player: MOT-F1-PLAYER-TAMBAY_PATRICK
+    contestant: MOT-F1-SEASON_1981-ROUND_14-RACE-TEAM-LIGIER
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_14-RACE-PLAYER-PATRESE_RICCARDO
+  attributes:
+    jersey_number: '29'
+    statistics:
+      finish_position: 23
+      position_text: R
+      grid: 18
+      laps: 6
+      points: 0
+      status: Spun off
+  references:
+    player: MOT-F1-PLAYER-PATRESE_RICCARDO
+    contestant: MOT-F1-SEASON_1981-ROUND_14-RACE-TEAM-ARROWS
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_14-RACE-PLAYER-ARNOUX_RENE
+  attributes:
+    jersey_number: '16'
+    statistics:
+      finish_position: 24
+      position_text: R
+      grid: 8
+      laps: 0
+      points: 0
+      status: Collision
+  references:
+    player: MOT-F1-PLAYER-ARNOUX_RENE
+    contestant: MOT-F1-SEASON_1981-ROUND_14-RACE-TEAM-RENAULT_1977
+- type: Game
+  code: MOT-F1-SEASON_1981-ROUND_15-RACE
+  attributes:
+    name: Caesars Palace Grand Prix
+    begin_date: '1981-10-17'
+    end_date: '1981-10-17'
+    details:
+      provider: jolpica
+      round: 15
+      session: race
+  references:
+    context: MOT-LEAGUE-F1
+    season: MOT-F1-SEASON_1981
+    stadium: STADIUM-US-NV-LAS_VEGAS-LAS_VEGAS_STREET_CIRCUIT
+  source:
+    url: https://en.wikipedia.org/wiki/1981_Caesars_Palace_Grand_Prix
+    captured_on: '2026-12-14'
+- type: ContestGame
+  code: MOT-F1-SEASON_1981-ROUND_15-RACE-CHAMPIONSHIP
+  attributes:
+    metadata:
+      round: round_15
+  references:
+    contest: MOT-F1-SEASON_1981-CHAMPIONSHIP
+    game: MOT-F1-SEASON_1981-ROUND_15-RACE
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_15-RACE-TEAM-ALFA_ROMEO_1979
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_15-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-ALFA_ROMEO_1979
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_15-RACE-TEAM-ALPINE
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_15-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-ALPINE
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_15-RACE-TEAM-ARROWS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_15-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-ARROWS
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_15-RACE-TEAM-BRABHAM
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_15-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-BRABHAM
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_15-RACE-TEAM-ENSIGN
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_15-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-ENSIGN
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_15-RACE-TEAM-FERRARI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_15-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-FERRARI
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_15-RACE-TEAM-FITTIPALDI
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_15-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-FITTIPALDI
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_15-RACE-TEAM-LIGIER
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_15-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-LIGIER
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_15-RACE-TEAM-MCLAREN
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_15-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-MCLAREN
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_15-RACE-TEAM-OSELLA
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_15-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-OSELLA
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_15-RACE-TEAM-RENAULT_1977
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_15-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-RENAULT_1977
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_15-RACE-TEAM-TEAM_LOTUS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_15-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-TEAM_LOTUS
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_15-RACE-TEAM-THEODORE
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_15-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-THEODORE
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_15-RACE-TEAM-TYRRELL
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_15-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-TYRRELL
+- type: Contestant
+  code: MOT-F1-SEASON_1981-ROUND_15-RACE-TEAM-WILLIAMS
+  attributes: {}
+  references:
+    contest: MOT-F1-SEASON_1981-ROUND_15-RACE
+    campaign: MOT-F1-SEASON_1981-TEAM-WILLIAMS
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_15-RACE-PLAYER-JONES_ALAN
+  attributes:
+    jersey_number: '1'
+    statistics:
+      finish_position: 1
+      position_text: '1'
+      grid: 2
+      laps: 75
+      points: 9
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-JONES_ALAN
+    contestant: MOT-F1-SEASON_1981-ROUND_15-RACE-TEAM-WILLIAMS
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_15-RACE-PLAYER-PROST_ALAIN
+  attributes:
+    jersey_number: '15'
+    statistics:
+      finish_position: 2
+      position_text: '2'
+      grid: 5
+      laps: 75
+      points: 6
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-PROST_ALAIN
+    contestant: MOT-F1-SEASON_1981-ROUND_15-RACE-TEAM-RENAULT_1977
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_15-RACE-PLAYER-GIACOMELLI_BRUNO
+  attributes:
+    jersey_number: '23'
+    statistics:
+      finish_position: 3
+      position_text: '3'
+      grid: 8
+      laps: 75
+      points: 4
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-GIACOMELLI_BRUNO
+    contestant: MOT-F1-SEASON_1981-ROUND_15-RACE-TEAM-ALFA_ROMEO_1979
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_15-RACE-PLAYER-MANSELL_NIGEL
+  attributes:
+    jersey_number: '12'
+    statistics:
+      finish_position: 4
+      position_text: '4'
+      grid: 9
+      laps: 75
+      points: 3
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-MANSELL_NIGEL
+    contestant: MOT-F1-SEASON_1981-ROUND_15-RACE-TEAM-TEAM_LOTUS
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_15-RACE-PLAYER-PIQUET_NELSON
+  attributes:
+    jersey_number: '5'
+    statistics:
+      finish_position: 5
+      position_text: '5'
+      grid: 4
+      laps: 75
+      points: 2
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-PIQUET_NELSON
+    contestant: MOT-F1-SEASON_1981-ROUND_15-RACE-TEAM-BRABHAM
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_15-RACE-PLAYER-LAFFITE_JACQUES
+  attributes:
+    jersey_number: '26'
+    statistics:
+      finish_position: 6
+      position_text: '6'
+      grid: 12
+      laps: 75
+      points: 1
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-LAFFITE_JACQUES
+    contestant: MOT-F1-SEASON_1981-ROUND_15-RACE-TEAM-LIGIER
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_15-RACE-PLAYER-WATSON_JOHN
+  attributes:
+    jersey_number: '7'
+    statistics:
+      finish_position: 7
+      position_text: '7'
+      grid: 6
+      laps: 75
+      points: 0
+      status: Finished
+  references:
+    player: MOT-F1-PLAYER-WATSON_JOHN
+    contestant: MOT-F1-SEASON_1981-ROUND_15-RACE-TEAM-MCLAREN
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_15-RACE-PLAYER-REUTEMANN_CARLOS
+  attributes:
+    jersey_number: '2'
+    statistics:
+      finish_position: 8
+      position_text: '8'
+      grid: 1
+      laps: 74
+      points: 0
+      status: "+1 Lap"
+  references:
+    player: MOT-F1-PLAYER-REUTEMANN_CARLOS
+    contestant: MOT-F1-SEASON_1981-ROUND_15-RACE-TEAM-WILLIAMS
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_15-RACE-PLAYER-PIRONI_DIDIER
+  attributes:
+    jersey_number: '28'
+    statistics:
+      finish_position: 9
+      position_text: '9'
+      grid: 18
+      laps: 73
+      points: 0
+      status: "+2 Laps"
+  references:
+    player: MOT-F1-PLAYER-PIRONI_DIDIER
+    contestant: MOT-F1-SEASON_1981-ROUND_15-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_15-RACE-PLAYER-ROSBERG_KEKE
+  attributes:
+    jersey_number: '20'
+    statistics:
+      finish_position: 10
+      position_text: '10'
+      grid: 20
+      laps: 73
+      points: 0
+      status: "+2 Laps"
+  references:
+    player: MOT-F1-PLAYER-ROSBERG_KEKE
+    contestant: MOT-F1-SEASON_1981-ROUND_15-RACE-TEAM-FITTIPALDI
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_15-RACE-PLAYER-PATRESE_RICCARDO
+  attributes:
+    jersey_number: '29'
+    statistics:
+      finish_position: 11
+      position_text: '11'
+      grid: 11
+      laps: 71
+      points: 0
+      status: "+4 Laps"
+  references:
+    player: MOT-F1-PLAYER-PATRESE_RICCARDO
+    contestant: MOT-F1-SEASON_1981-ROUND_15-RACE-TEAM-ARROWS
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_15-RACE-PLAYER-DE_CESARIS_ANDREA
+  attributes:
+    jersey_number: '8'
+    statistics:
+      finish_position: 12
+      position_text: '12'
+      grid: 14
+      laps: 69
+      points: 0
+      status: "+6 Laps"
+  references:
+    player: MOT-F1-PLAYER-DE_CESARIS_ANDREA
+    contestant: MOT-F1-SEASON_1981-ROUND_15-RACE-TEAM-MCLAREN
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_15-RACE-PLAYER-ALBORETO_MICHELE
+  attributes:
+    jersey_number: '4'
+    statistics:
+      finish_position: 13
+      position_text: '13'
+      grid: 17
+      laps: 67
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-ALBORETO_MICHELE
+    contestant: MOT-F1-SEASON_1981-ROUND_15-RACE-TEAM-TYRRELL
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_15-RACE-PLAYER-SALAZAR_ELISEO
+  attributes:
+    jersey_number: '14'
+    statistics:
+      finish_position: 14
+      position_text: R
+      grid: 24
+      laps: 61
+      points: 0
+      status: Not classified
+  references:
+    player: MOT-F1-PLAYER-SALAZAR_ELISEO
+    contestant: MOT-F1-SEASON_1981-ROUND_15-RACE-TEAM-ENSIGN
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_15-RACE-PLAYER-WARWICK_DEREK
+  attributes:
+    jersey_number: '36'
+    statistics:
+      finish_position: 15
+      position_text: R
+      grid: 22
+      laps: 43
+      points: 0
+      status: Gearbox
+  references:
+    player: MOT-F1-PLAYER-WARWICK_DEREK
+    contestant: MOT-F1-SEASON_1981-ROUND_15-RACE-TEAM-ALPINE
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_15-RACE-PLAYER-ANDRETTI_MARIO
+  attributes:
+    jersey_number: '22'
+    statistics:
+      finish_position: 16
+      position_text: R
+      grid: 10
+      laps: 29
+      points: 0
+      status: Suspension
+  references:
+    player: MOT-F1-PLAYER-ANDRETTI_MARIO
+    contestant: MOT-F1-SEASON_1981-ROUND_15-RACE-TEAM-ALFA_ROMEO_1979
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_15-RACE-PLAYER-VILLENEUVE_GILLES
+  attributes:
+    jersey_number: '27'
+    statistics:
+      finish_position: 17
+      position_text: D
+      grid: 3
+      laps: 22
+      points: 0
+      status: Disqualified
+  references:
+    player: MOT-F1-PLAYER-VILLENEUVE_GILLES
+    contestant: MOT-F1-SEASON_1981-ROUND_15-RACE-TEAM-FERRARI
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_15-RACE-PLAYER-REBAQUE_HECTOR
+  attributes:
+    jersey_number: '6'
+    statistics:
+      finish_position: 18
+      position_text: R
+      grid: 16
+      laps: 20
+      points: 0
+      status: Throttle
+  references:
+    player: MOT-F1-PLAYER-REBAQUE_HECTOR
+    contestant: MOT-F1-SEASON_1981-ROUND_15-RACE-TEAM-BRABHAM
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_15-RACE-PLAYER-SURER_MARC
+  attributes:
+    jersey_number: '33'
+    statistics:
+      finish_position: 19
+      position_text: R
+      grid: 23
+      laps: 19
+      points: 0
+      status: Suspension
+  references:
+    player: MOT-F1-PLAYER-SURER_MARC
+    contestant: MOT-F1-SEASON_1981-ROUND_15-RACE-TEAM-THEODORE
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_15-RACE-PLAYER-CHEEVER_EDDIE
+  attributes:
+    jersey_number: '3'
+    statistics:
+      finish_position: 20
+      position_text: R
+      grid: 19
+      laps: 10
+      points: 0
+      status: Engine
+  references:
+    player: MOT-F1-PLAYER-CHEEVER_EDDIE
+    contestant: MOT-F1-SEASON_1981-ROUND_15-RACE-TEAM-TYRRELL
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_15-RACE-PLAYER-ARNOUX_RENE
+  attributes:
+    jersey_number: '16'
+    statistics:
+      finish_position: 21
+      position_text: R
+      grid: 13
+      laps: 10
+      points: 0
+      status: Electrical
+  references:
+    player: MOT-F1-PLAYER-ARNOUX_RENE
+    contestant: MOT-F1-SEASON_1981-ROUND_15-RACE-TEAM-RENAULT_1977
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_15-RACE-PLAYER-TAMBAY_PATRICK
+  attributes:
+    jersey_number: '25'
+    statistics:
+      finish_position: 22
+      position_text: R
+      grid: 7
+      laps: 2
+      points: 0
+      status: Accident
+  references:
+    player: MOT-F1-PLAYER-TAMBAY_PATRICK
+    contestant: MOT-F1-SEASON_1981-ROUND_15-RACE-TEAM-LIGIER
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_15-RACE-PLAYER-DE_ANGELIS_ELIO
+  attributes:
+    jersey_number: '11'
+    statistics:
+      finish_position: 23
+      position_text: R
+      grid: 15
+      laps: 2
+      points: 0
+      status: Water leak
+  references:
+    player: MOT-F1-PLAYER-DE_ANGELIS_ELIO
+    contestant: MOT-F1-SEASON_1981-ROUND_15-RACE-TEAM-TEAM_LOTUS
+- type: Appearance
+  code: MOT-F1-SEASON_1981-ROUND_15-RACE-PLAYER-JARIER_JEAN_PIERRE
+  attributes:
+    jersey_number: '32'
+    statistics:
+      finish_position: 24
+      position_text: R
+      grid: 21
+      laps: 0
+      points: 0
+      status: Transmission
+  references:
+    player: MOT-F1-PLAYER-JARIER_JEAN_PIERRE
+    contestant: MOT-F1-SEASON_1981-ROUND_15-RACE-TEAM-OSELLA
+- type: TitleAward
+  code: MOT-F1-SEASON_1981-CHAMPIONSHIP-DRIVERS_TITLE
+  attributes:
+    key: f1_drivers_championship
+    name: World Drivers' Championship
+    details:
+      points: 50
+      wins: 3
+  references:
+    contest: MOT-F1-SEASON_1981-CHAMPIONSHIP
+    player: MOT-F1-PLAYER-PIQUET_NELSON
+  source:
+    url: https://api.jolpi.ca/ergast/f1/1981/driverstandings.json
+    captured_on: '2026-12-14'
+- type: TitleAward
+  code: MOT-F1-SEASON_1981-CHAMPIONSHIP-CONSTRUCTORS_TITLE
+  attributes:
+    key: f1_constructors_championship
+    name: World Constructors' Championship
+    details:
+      points: 95
+      wins: 4
+  references:
+    contest: MOT-F1-SEASON_1981-CHAMPIONSHIP
+    winner: MOT-F1-SEASON_1981-CHAMPIONSHIP-TEAM-WILLIAMS
+  source:
+    url: https://api.jolpi.ca/ergast/f1/1981/constructorstandings.json
+    captured_on: '2026-12-14'

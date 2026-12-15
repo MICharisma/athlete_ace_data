@@ -1,0 +1,476 @@
+---
+format: micharisma-seeds/v1
+namespace: MIC
+catalog: ALA
+records:
+- type: Campaign
+  code: HCK-NHL-SEASON_2001_2002-TEAM-ANA
+  attributes:
+    display_name: Mighty Ducks of Anaheim
+    abbreviation: ANA
+  references:
+    team: HCK-NHL-TEAM-ANA
+    season: HCK-NHL-SEASON_2001_2002
+    division: HCK-NHL-DIVISION-PACIFIC_DIVISION
+    conference: HCK-NHL-CONFERENCE-WESTERN_CONFERENCE
+  source:
+    url: https://site.web.api.espn.com/apis/v2/sports/hockey/nhl/standings?season=2002&level=3
+    captured_on: '2026-12-11'
+    note: Complete annual league/conference/division classification. No player roster,
+      game participation, or exact affiliation dates are asserted.
+    display_name_correction:
+      url: https://media.nhl.com/site/asset/public/ext/2025-26/2026StanleyCupFinal.pdf#page=123
+      observed_on: '2026-12-11'
+      note: The NHL's 2026 Stanley Cup Final media guide gives the franchise's name
+        as Mighty Ducks of Anaheim from 1993 to 2006. ESPN's listings for these seasons
+        use Anaheim Mighty Ducks.
+- type: Campaign
+  code: HCK-NHL-SEASON_2001_2002-TEAM-ARI
+  attributes:
+    display_name: Phoenix Coyotes
+    abbreviation: PHX
+  references:
+    team: HCK-NHL-TEAM-ARI
+    season: HCK-NHL-SEASON_2001_2002
+    division: HCK-NHL-DIVISION-PACIFIC_DIVISION
+    conference: HCK-NHL-CONFERENCE-WESTERN_CONFERENCE
+  source:
+    url: https://site.web.api.espn.com/apis/v2/sports/hockey/nhl/standings?season=2002&level=3
+    captured_on: '2026-12-11'
+    note: Complete annual league/conference/division classification. No player roster,
+      game participation, or exact affiliation dates are asserted.
+    identity_override:
+      basis: nhl_official_abbreviations
+      url: https://media.nhl.com/site/asset/public/ext/2025-26/2026StanleyCupFinal.pdf#page=372
+      observed_on: '2026-12-11'
+      note: The same guide's abbreviations list PHX as the Phoenix Coyotes (1996-14)
+        and ARI as the Arizona Coyotes (2014-24), and ESPN keeps team 24 through both
+        names. Reviewed as one franchise renamed for 2014-15; the guide has no franchise
+        page for the Coyotes.
+- type: Campaign
+  code: HCK-NHL-SEASON_2001_2002-TEAM-BOS
+  attributes:
+    display_name: Boston Bruins
+    abbreviation: BOS
+  references:
+    team: HCK-NHL-TEAM-BOS
+    season: HCK-NHL-SEASON_2001_2002
+    division: HCK-NHL-DIVISION-NORTHEAST_DIVISION
+    conference: HCK-NHL-CONFERENCE-EASTERN_CONFERENCE
+  source:
+    url: https://site.web.api.espn.com/apis/v2/sports/hockey/nhl/standings?season=2002&level=3
+    captured_on: '2026-12-11'
+    note: Complete annual league/conference/division classification. No player roster,
+      game participation, or exact affiliation dates are asserted.
+- type: Campaign
+  code: HCK-NHL-SEASON_2001_2002-TEAM-BUF
+  attributes:
+    display_name: Buffalo Sabres
+    abbreviation: BUF
+  references:
+    team: HCK-NHL-TEAM-BUF
+    season: HCK-NHL-SEASON_2001_2002
+    division: HCK-NHL-DIVISION-NORTHEAST_DIVISION
+    conference: HCK-NHL-CONFERENCE-EASTERN_CONFERENCE
+  source:
+    url: https://site.web.api.espn.com/apis/v2/sports/hockey/nhl/standings?season=2002&level=3
+    captured_on: '2026-12-11'
+    note: Complete annual league/conference/division classification. No player roster,
+      game participation, or exact affiliation dates are asserted.
+- type: Campaign
+  code: HCK-NHL-SEASON_2001_2002-TEAM-CAR
+  attributes:
+    display_name: Carolina Hurricanes
+    abbreviation: CAR
+  references:
+    team: HCK-NHL-TEAM-CAR
+    season: HCK-NHL-SEASON_2001_2002
+    division: HCK-NHL-DIVISION-SOUTHEAST_DIVISION
+    conference: HCK-NHL-CONFERENCE-EASTERN_CONFERENCE
+  source:
+    url: https://site.web.api.espn.com/apis/v2/sports/hockey/nhl/standings?season=2002&level=3
+    captured_on: '2026-12-11'
+    note: Complete annual league/conference/division classification. No player roster,
+      game participation, or exact affiliation dates are asserted.
+- type: Campaign
+  code: HCK-NHL-SEASON_2001_2002-TEAM-CBJ
+  attributes:
+    display_name: Columbus Blue Jackets
+    abbreviation: CBJ
+  references:
+    team: HCK-NHL-TEAM-CBJ
+    season: HCK-NHL-SEASON_2001_2002
+    division: HCK-NHL-DIVISION-CENTRAL_DIVISION
+    conference: HCK-NHL-CONFERENCE-WESTERN_CONFERENCE
+  source:
+    url: https://site.web.api.espn.com/apis/v2/sports/hockey/nhl/standings?season=2002&level=3
+    captured_on: '2026-12-11'
+    note: Complete annual league/conference/division classification. No player roster,
+      game participation, or exact affiliation dates are asserted.
+- type: Campaign
+  code: HCK-NHL-SEASON_2001_2002-TEAM-CGY
+  attributes:
+    display_name: Calgary Flames
+    abbreviation: CGY
+  references:
+    team: HCK-NHL-TEAM-CGY
+    season: HCK-NHL-SEASON_2001_2002
+    division: HCK-NHL-DIVISION-NORTHWEST_DIVISION
+    conference: HCK-NHL-CONFERENCE-WESTERN_CONFERENCE
+  source:
+    url: https://site.web.api.espn.com/apis/v2/sports/hockey/nhl/standings?season=2002&level=3
+    captured_on: '2026-12-11'
+    note: Complete annual league/conference/division classification. No player roster,
+      game participation, or exact affiliation dates are asserted.
+- type: Campaign
+  code: HCK-NHL-SEASON_2001_2002-TEAM-CHI
+  attributes:
+    display_name: Chicago Blackhawks
+    abbreviation: CHI
+  references:
+    team: HCK-NHL-TEAM-CHI
+    season: HCK-NHL-SEASON_2001_2002
+    division: HCK-NHL-DIVISION-CENTRAL_DIVISION
+    conference: HCK-NHL-CONFERENCE-WESTERN_CONFERENCE
+  source:
+    url: https://site.web.api.espn.com/apis/v2/sports/hockey/nhl/standings?season=2002&level=3
+    captured_on: '2026-12-11'
+    note: Complete annual league/conference/division classification. No player roster,
+      game participation, or exact affiliation dates are asserted.
+- type: Campaign
+  code: HCK-NHL-SEASON_2001_2002-TEAM-COL
+  attributes:
+    display_name: Colorado Avalanche
+    abbreviation: COL
+  references:
+    team: HCK-NHL-TEAM-COL
+    season: HCK-NHL-SEASON_2001_2002
+    division: HCK-NHL-DIVISION-NORTHWEST_DIVISION
+    conference: HCK-NHL-CONFERENCE-WESTERN_CONFERENCE
+  source:
+    url: https://site.web.api.espn.com/apis/v2/sports/hockey/nhl/standings?season=2002&level=3
+    captured_on: '2026-12-11'
+    note: Complete annual league/conference/division classification. No player roster,
+      game participation, or exact affiliation dates are asserted.
+- type: Campaign
+  code: HCK-NHL-SEASON_2001_2002-TEAM-DAL
+  attributes:
+    display_name: Dallas Stars
+    abbreviation: DAL
+  references:
+    team: HCK-NHL-TEAM-DAL
+    season: HCK-NHL-SEASON_2001_2002
+    division: HCK-NHL-DIVISION-PACIFIC_DIVISION
+    conference: HCK-NHL-CONFERENCE-WESTERN_CONFERENCE
+  source:
+    url: https://site.web.api.espn.com/apis/v2/sports/hockey/nhl/standings?season=2002&level=3
+    captured_on: '2026-12-11'
+    note: Complete annual league/conference/division classification. No player roster,
+      game participation, or exact affiliation dates are asserted.
+- type: Campaign
+  code: HCK-NHL-SEASON_2001_2002-TEAM-DET
+  attributes:
+    display_name: Detroit Red Wings
+    abbreviation: DET
+  references:
+    team: HCK-NHL-TEAM-DET
+    season: HCK-NHL-SEASON_2001_2002
+    division: HCK-NHL-DIVISION-CENTRAL_DIVISION
+    conference: HCK-NHL-CONFERENCE-WESTERN_CONFERENCE
+  source:
+    url: https://site.web.api.espn.com/apis/v2/sports/hockey/nhl/standings?season=2002&level=3
+    captured_on: '2026-12-11'
+    note: Complete annual league/conference/division classification. No player roster,
+      game participation, or exact affiliation dates are asserted.
+- type: Campaign
+  code: HCK-NHL-SEASON_2001_2002-TEAM-EDM
+  attributes:
+    display_name: Edmonton Oilers
+    abbreviation: EDM
+  references:
+    team: HCK-NHL-TEAM-EDM
+    season: HCK-NHL-SEASON_2001_2002
+    division: HCK-NHL-DIVISION-NORTHWEST_DIVISION
+    conference: HCK-NHL-CONFERENCE-WESTERN_CONFERENCE
+  source:
+    url: https://site.web.api.espn.com/apis/v2/sports/hockey/nhl/standings?season=2002&level=3
+    captured_on: '2026-12-11'
+    note: Complete annual league/conference/division classification. No player roster,
+      game participation, or exact affiliation dates are asserted.
+- type: Campaign
+  code: HCK-NHL-SEASON_2001_2002-TEAM-FLA
+  attributes:
+    display_name: Florida Panthers
+    abbreviation: FLA
+  references:
+    team: HCK-NHL-TEAM-FLA
+    season: HCK-NHL-SEASON_2001_2002
+    division: HCK-NHL-DIVISION-SOUTHEAST_DIVISION
+    conference: HCK-NHL-CONFERENCE-EASTERN_CONFERENCE
+  source:
+    url: https://site.web.api.espn.com/apis/v2/sports/hockey/nhl/standings?season=2002&level=3
+    captured_on: '2026-12-11'
+    note: Complete annual league/conference/division classification. No player roster,
+      game participation, or exact affiliation dates are asserted.
+- type: Campaign
+  code: HCK-NHL-SEASON_2001_2002-TEAM-LAK
+  attributes:
+    display_name: Los Angeles Kings
+    abbreviation: LAK
+  references:
+    team: HCK-NHL-TEAM-LAK
+    season: HCK-NHL-SEASON_2001_2002
+    division: HCK-NHL-DIVISION-PACIFIC_DIVISION
+    conference: HCK-NHL-CONFERENCE-WESTERN_CONFERENCE
+  source:
+    url: https://site.web.api.espn.com/apis/v2/sports/hockey/nhl/standings?season=2002&level=3
+    captured_on: '2026-12-11'
+    note: Complete annual league/conference/division classification. No player roster,
+      game participation, or exact affiliation dates are asserted.
+- type: Campaign
+  code: HCK-NHL-SEASON_2001_2002-TEAM-MIN
+  attributes:
+    display_name: Minnesota Wild
+    abbreviation: MIN
+  references:
+    team: HCK-NHL-TEAM-MIN
+    season: HCK-NHL-SEASON_2001_2002
+    division: HCK-NHL-DIVISION-NORTHWEST_DIVISION
+    conference: HCK-NHL-CONFERENCE-WESTERN_CONFERENCE
+  source:
+    url: https://site.web.api.espn.com/apis/v2/sports/hockey/nhl/standings?season=2002&level=3
+    captured_on: '2026-12-11'
+    note: Complete annual league/conference/division classification. No player roster,
+      game participation, or exact affiliation dates are asserted.
+- type: Campaign
+  code: HCK-NHL-SEASON_2001_2002-TEAM-MTL
+  attributes:
+    display_name: Montreal Canadiens
+    abbreviation: MTL
+  references:
+    team: HCK-NHL-TEAM-MTL
+    season: HCK-NHL-SEASON_2001_2002
+    division: HCK-NHL-DIVISION-NORTHEAST_DIVISION
+    conference: HCK-NHL-CONFERENCE-EASTERN_CONFERENCE
+  source:
+    url: https://site.web.api.espn.com/apis/v2/sports/hockey/nhl/standings?season=2002&level=3
+    captured_on: '2026-12-11'
+    note: Complete annual league/conference/division classification. No player roster,
+      game participation, or exact affiliation dates are asserted.
+- type: Campaign
+  code: HCK-NHL-SEASON_2001_2002-TEAM-NJD
+  attributes:
+    display_name: New Jersey Devils
+    abbreviation: NJD
+  references:
+    team: HCK-NHL-TEAM-NJD
+    season: HCK-NHL-SEASON_2001_2002
+    division: HCK-NHL-DIVISION-ATLANTIC_DIVISION
+    conference: HCK-NHL-CONFERENCE-EASTERN_CONFERENCE
+  source:
+    url: https://site.web.api.espn.com/apis/v2/sports/hockey/nhl/standings?season=2002&level=3
+    captured_on: '2026-12-11'
+    note: Complete annual league/conference/division classification. No player roster,
+      game participation, or exact affiliation dates are asserted.
+- type: Campaign
+  code: HCK-NHL-SEASON_2001_2002-TEAM-NSH
+  attributes:
+    display_name: Nashville Predators
+    abbreviation: NSH
+  references:
+    team: HCK-NHL-TEAM-NSH
+    season: HCK-NHL-SEASON_2001_2002
+    division: HCK-NHL-DIVISION-CENTRAL_DIVISION
+    conference: HCK-NHL-CONFERENCE-WESTERN_CONFERENCE
+  source:
+    url: https://site.web.api.espn.com/apis/v2/sports/hockey/nhl/standings?season=2002&level=3
+    captured_on: '2026-12-11'
+    note: Complete annual league/conference/division classification. No player roster,
+      game participation, or exact affiliation dates are asserted.
+- type: Campaign
+  code: HCK-NHL-SEASON_2001_2002-TEAM-NYI
+  attributes:
+    display_name: New York Islanders
+    abbreviation: NYI
+  references:
+    team: HCK-NHL-TEAM-NYI
+    season: HCK-NHL-SEASON_2001_2002
+    division: HCK-NHL-DIVISION-ATLANTIC_DIVISION
+    conference: HCK-NHL-CONFERENCE-EASTERN_CONFERENCE
+  source:
+    url: https://site.web.api.espn.com/apis/v2/sports/hockey/nhl/standings?season=2002&level=3
+    captured_on: '2026-12-11'
+    note: Complete annual league/conference/division classification. No player roster,
+      game participation, or exact affiliation dates are asserted.
+- type: Campaign
+  code: HCK-NHL-SEASON_2001_2002-TEAM-NYR
+  attributes:
+    display_name: New York Rangers
+    abbreviation: NYR
+  references:
+    team: HCK-NHL-TEAM-NYR
+    season: HCK-NHL-SEASON_2001_2002
+    division: HCK-NHL-DIVISION-ATLANTIC_DIVISION
+    conference: HCK-NHL-CONFERENCE-EASTERN_CONFERENCE
+  source:
+    url: https://site.web.api.espn.com/apis/v2/sports/hockey/nhl/standings?season=2002&level=3
+    captured_on: '2026-12-11'
+    note: Complete annual league/conference/division classification. No player roster,
+      game participation, or exact affiliation dates are asserted.
+- type: Campaign
+  code: HCK-NHL-SEASON_2001_2002-TEAM-OTT
+  attributes:
+    display_name: Ottawa Senators
+    abbreviation: OTT
+  references:
+    team: HCK-NHL-TEAM-OTT
+    season: HCK-NHL-SEASON_2001_2002
+    division: HCK-NHL-DIVISION-NORTHEAST_DIVISION
+    conference: HCK-NHL-CONFERENCE-EASTERN_CONFERENCE
+  source:
+    url: https://site.web.api.espn.com/apis/v2/sports/hockey/nhl/standings?season=2002&level=3
+    captured_on: '2026-12-11'
+    note: Complete annual league/conference/division classification. No player roster,
+      game participation, or exact affiliation dates are asserted.
+- type: Campaign
+  code: HCK-NHL-SEASON_2001_2002-TEAM-PHI
+  attributes:
+    display_name: Philadelphia Flyers
+    abbreviation: PHI
+  references:
+    team: HCK-NHL-TEAM-PHI
+    season: HCK-NHL-SEASON_2001_2002
+    division: HCK-NHL-DIVISION-ATLANTIC_DIVISION
+    conference: HCK-NHL-CONFERENCE-EASTERN_CONFERENCE
+  source:
+    url: https://site.web.api.espn.com/apis/v2/sports/hockey/nhl/standings?season=2002&level=3
+    captured_on: '2026-12-11'
+    note: Complete annual league/conference/division classification. No player roster,
+      game participation, or exact affiliation dates are asserted.
+- type: Campaign
+  code: HCK-NHL-SEASON_2001_2002-TEAM-PIT
+  attributes:
+    display_name: Pittsburgh Penguins
+    abbreviation: PIT
+  references:
+    team: HCK-NHL-TEAM-PIT
+    season: HCK-NHL-SEASON_2001_2002
+    division: HCK-NHL-DIVISION-ATLANTIC_DIVISION
+    conference: HCK-NHL-CONFERENCE-EASTERN_CONFERENCE
+  source:
+    url: https://site.web.api.espn.com/apis/v2/sports/hockey/nhl/standings?season=2002&level=3
+    captured_on: '2026-12-11'
+    note: Complete annual league/conference/division classification. No player roster,
+      game participation, or exact affiliation dates are asserted.
+- type: Campaign
+  code: HCK-NHL-SEASON_2001_2002-TEAM-SJS
+  attributes:
+    display_name: San Jose Sharks
+    abbreviation: SJS
+  references:
+    team: HCK-NHL-TEAM-SJS
+    season: HCK-NHL-SEASON_2001_2002
+    division: HCK-NHL-DIVISION-PACIFIC_DIVISION
+    conference: HCK-NHL-CONFERENCE-WESTERN_CONFERENCE
+  source:
+    url: https://site.web.api.espn.com/apis/v2/sports/hockey/nhl/standings?season=2002&level=3
+    captured_on: '2026-12-11'
+    note: Complete annual league/conference/division classification. No player roster,
+      game participation, or exact affiliation dates are asserted.
+- type: Campaign
+  code: HCK-NHL-SEASON_2001_2002-TEAM-STL
+  attributes:
+    display_name: St. Louis Blues
+    abbreviation: STL
+  references:
+    team: HCK-NHL-TEAM-STL
+    season: HCK-NHL-SEASON_2001_2002
+    division: HCK-NHL-DIVISION-CENTRAL_DIVISION
+    conference: HCK-NHL-CONFERENCE-WESTERN_CONFERENCE
+  source:
+    url: https://site.web.api.espn.com/apis/v2/sports/hockey/nhl/standings?season=2002&level=3
+    captured_on: '2026-12-11'
+    note: Complete annual league/conference/division classification. No player roster,
+      game participation, or exact affiliation dates are asserted.
+- type: Campaign
+  code: HCK-NHL-SEASON_2001_2002-TEAM-TBL
+  attributes:
+    display_name: Tampa Bay Lightning
+    abbreviation: TBL
+  references:
+    team: HCK-NHL-TEAM-TBL
+    season: HCK-NHL-SEASON_2001_2002
+    division: HCK-NHL-DIVISION-SOUTHEAST_DIVISION
+    conference: HCK-NHL-CONFERENCE-EASTERN_CONFERENCE
+  source:
+    url: https://site.web.api.espn.com/apis/v2/sports/hockey/nhl/standings?season=2002&level=3
+    captured_on: '2026-12-11'
+    note: Complete annual league/conference/division classification. No player roster,
+      game participation, or exact affiliation dates are asserted.
+- type: Campaign
+  code: HCK-NHL-SEASON_2001_2002-TEAM-TOR
+  attributes:
+    display_name: Toronto Maple Leafs
+    abbreviation: TOR
+  references:
+    team: HCK-NHL-TEAM-TOR
+    season: HCK-NHL-SEASON_2001_2002
+    division: HCK-NHL-DIVISION-NORTHEAST_DIVISION
+    conference: HCK-NHL-CONFERENCE-EASTERN_CONFERENCE
+  source:
+    url: https://site.web.api.espn.com/apis/v2/sports/hockey/nhl/standings?season=2002&level=3
+    captured_on: '2026-12-11'
+    note: Complete annual league/conference/division classification. No player roster,
+      game participation, or exact affiliation dates are asserted.
+- type: Campaign
+  code: HCK-NHL-SEASON_2001_2002-TEAM-VAN
+  attributes:
+    display_name: Vancouver Canucks
+    abbreviation: VAN
+  references:
+    team: HCK-NHL-TEAM-VAN
+    season: HCK-NHL-SEASON_2001_2002
+    division: HCK-NHL-DIVISION-NORTHWEST_DIVISION
+    conference: HCK-NHL-CONFERENCE-WESTERN_CONFERENCE
+  source:
+    url: https://site.web.api.espn.com/apis/v2/sports/hockey/nhl/standings?season=2002&level=3
+    captured_on: '2026-12-11'
+    note: Complete annual league/conference/division classification. No player roster,
+      game participation, or exact affiliation dates are asserted.
+- type: Campaign
+  code: HCK-NHL-SEASON_2001_2002-TEAM-WPG
+  attributes:
+    display_name: Atlanta Thrashers
+    abbreviation: ATL
+  references:
+    team: HCK-NHL-TEAM-WPG
+    season: HCK-NHL-SEASON_2001_2002
+    division: HCK-NHL-DIVISION-SOUTHEAST_DIVISION
+    conference: HCK-NHL-CONFERENCE-EASTERN_CONFERENCE
+  source:
+    url: https://site.web.api.espn.com/apis/v2/sports/hockey/nhl/standings?season=2002&level=3
+    captured_on: '2026-12-11'
+    note: Complete annual league/conference/division classification. No player roster,
+      game participation, or exact affiliation dates are asserted.
+    identity_override:
+      basis: nhl_official_franchise_history
+      url: https://media.nhl.com/site/asset/public/ext/2025-26/2026StanleyCupFinal.pdf#page=197
+      observed_on: '2026-12-11'
+      note: The NHL's 2026 Stanley Cup Final media guide lists the Atlanta Thrashers
+        (1999-11) under the Winnipeg Jets franchise record. ESPN also keeps team 28
+        from the 2000-01 Thrashers through today's Jets.
+- type: Campaign
+  code: HCK-NHL-SEASON_2001_2002-TEAM-WSH
+  attributes:
+    display_name: Washington Capitals
+    abbreviation: WSH
+  references:
+    team: HCK-NHL-TEAM-WSH
+    season: HCK-NHL-SEASON_2001_2002
+    division: HCK-NHL-DIVISION-SOUTHEAST_DIVISION
+    conference: HCK-NHL-CONFERENCE-EASTERN_CONFERENCE
+  source:
+    url: https://site.web.api.espn.com/apis/v2/sports/hockey/nhl/standings?season=2002&level=3
+    captured_on: '2026-12-11'
+    note: Complete annual league/conference/division classification. No player roster,
+      game participation, or exact affiliation dates are asserted.
