@@ -3,7 +3,8 @@
   "note": "Binds the venue names in ESPN's WNBA schedules (non-neutral home games) to Stadium codes for seasons through 2026. Names match case-insensitively and exactly; anything unmapped stops the build. New places and stadiums are defined here; the rest already exist in the catalog. Montreal is listed by ESPN in province PQ, the former abbreviation for Quebec (QC). ESPN lists Barclays Center in Brooklyn, grouped under New York as elsewhere in the catalog. KeyArena is the prior name of Climate Pledge Arena's site and maps to that Stadium.",
   "places": {
     "states": [
-      { "code": "STATE-US-CT", "name": "Connecticut", "abbreviation": "CT", "country": "COUNTRY-US", "source": "https://pe.usps.com/text/pub28/pub28apb.htm" }
+      { "code": "STATE-US-CT", "name": "Connecticut", "abbreviation": "CT", "country": "COUNTRY-US", "source": "https://pe.usps.com/text/pub28/pub28apb.htm" },
+      { "code": "STATE-US-VA", "name": "Virginia", "abbreviation": "VA", "country": "COUNTRY-US", "source": "https://pe.usps.com/text/pub28/pub28apb.htm" }
     ],
     "cities": [
       { "code": "CITY-US-CT-UNCASVILLE", "name": "Uncasville", "state": "STATE-US-CT" },
