@@ -4,6 +4,42 @@ namespace: MIC
 catalog: ALA
 records:
 - type: Player
+  code: BKT-WNBA-PLAYER-WALKER_ASHLEY
+  aliases:
+  - BKT-ESPN-PLAYER_840
+  attributes:
+    first_name: Ashley
+    last_name: Walker
+    birthdate: '1987-02-24'
+  references:
+    sport: SPORT-BKT
+  source:
+    url: https://sports.core.api.espn.com/v2/sports/basketball/leagues/wnba/athletes/840
+    captured_on: '2026-12-15'
+    note: Every player who got into at least one 2019 WNBA regular-season or playoff
+      game for the club, from ESPN box scores of every completed game in the clubs'
+      season schedules. Traded players are listed by each club they played for. Players
+      who never got into a game are absent.
+- type: Player
+  code: BKT-WNBA-PLAYER-WALKER_JASMINE
+  aliases:
+  - BKT-ESPN-PLAYER_4065832
+  attributes:
+    first_name: Jasmine
+    last_name: Walker
+    birthdate: '1998-02-03'
+    photo_urls:
+    - https://a.espncdn.com/i/headshots/wnba/players/full/4065832.png
+  references:
+    sport: SPORT-BKT
+  source:
+    url: https://sports.core.api.espn.com/v2/sports/basketball/leagues/wnba/athletes/4065832
+    captured_on: '2026-12-15'
+    note: Every player who got into at least one 2022 WNBA regular-season or playoff
+      game for the club, from ESPN box scores of every completed game in the clubs'
+      season schedules. Traded players are listed by each club they played for. Players
+      who never got into a game are absent.
+- type: Player
   code: BKT-WNBA-PLAYER-WALKER_KIMBROUGH_SHATORI
   aliases:
   - BKT-ESPN-PLAYER_3058893
@@ -23,6 +59,133 @@ records:
       season schedules. Traded players are listed by each club they played for. Players
       who never got into a game are absent.
 - type: Player
+  code: BKT-WNBA-PLAYER-WALKER_MEGAN
+  aliases:
+  - BKT-ESPN-PLAYER_4281077
+  attributes:
+    first_name: Megan
+    last_name: Walker
+    birthdate: '1999-11-23'
+    photo_urls:
+    - https://a.espncdn.com/i/headshots/wnba/players/full/4281077.png
+  references:
+    sport: SPORT-BKT
+  source:
+    url: https://sports.core.api.espn.com/v2/sports/basketball/leagues/wnba/athletes/4281077
+    captured_on: '2026-12-15'
+    note: Every player who got into at least one 2022 WNBA regular-season or playoff
+      game for the club, from ESPN box scores of every completed game in the clubs'
+      season schedules. Traded players are listed by each club they played for. Players
+      who never got into a game are absent.
+- type: Player
+  code: BKT-WNBA-PLAYER-WALLACE_KRISTY
+  aliases:
+  - BKT-ESPN-PLAYER_3156318
+  attributes:
+    first_name: Kristy
+    last_name: Wallace
+    birthdate: '1996-01-03'
+    photo_urls:
+    - https://a.espncdn.com/i/headshots/wnba/players/full/3156318.png
+  references:
+    sport: SPORT-BKT
+  source:
+    url: https://sports.core.api.espn.com/v2/sports/basketball/leagues/wnba/athletes/3156318
+    captured_on: '2026-12-15'
+    note: Every player who got into at least one 2022 WNBA regular-season or playoff
+      game for the club, from ESPN box scores of every completed game in the clubs'
+      season schedules. Traded players are listed by each club they played for. Players
+      who never got into a game are absent.
+- type: Player
+  code: BKT-WNBA-PLAYER-WARLEY_TALBERT_AVERY
+  aliases:
+  - BKT-ESPN-PLAYER_1085
+  attributes:
+    first_name: Avery
+    last_name: Warley-Talbert
+    birthdate: '1987-05-17'
+  references:
+    sport: SPORT-BKT
+  source:
+    url: https://sports.core.api.espn.com/v2/sports/basketball/leagues/wnba/athletes/1085
+    captured_on: '2026-12-15'
+    note: Every player who got into at least one 2020 WNBA regular-season or playoff
+      game for the club, from ESPN box scores of every completed game in the clubs'
+      season schedules. Traded players are listed by each club they played for. Players
+      who never got into a game are absent.
+- type: Player
+  code: BKT-WNBA-PLAYER-WATTS_STEPHANIE
+  aliases:
+  - BKT-ESPN-PLAYER_3944151
+  attributes:
+    first_name: Stephanie
+    last_name: Watts
+    birthdate: '1997-04-12'
+    photo_urls:
+    - https://a.espncdn.com/i/headshots/wnba/players/full/3944151.png
+  references:
+    sport: SPORT-BKT
+  source:
+    url: https://sports.core.api.espn.com/v2/sports/basketball/leagues/wnba/athletes/3944151
+    captured_on: '2026-12-15'
+    note: Every player who got into at least one 2021 WNBA regular-season or playoff
+      game for the club, from ESPN box scores of every completed game in the clubs'
+      season schedules. Traded players are listed by each club they played for. Players
+      who never got into a game are absent.
+- type: Player
+  code: BKT-WNBA-PLAYER-WAUTERS_ANN
+  aliases:
+  - BKT-ESPN-PLAYER_423
+  attributes:
+    first_name: Ann
+    last_name: Wauters
+    birthdate: '1980-10-12'
+  references:
+    sport: SPORT-BKT
+  source:
+    url: https://sports.core.api.espn.com/v2/sports/basketball/leagues/wnba/athletes/423
+    captured_on: '2026-12-15'
+    note: Every player who got into at least one 2016 WNBA regular-season or playoff
+      game for the club, from ESPN box scores of every completed game in the clubs'
+      season schedules. Traded players are listed by each club they played for. Players
+      who never got into a game are absent.
+- type: Player
+  code: BKT-WNBA-PLAYER-WEISNER_JAMIE
+  aliases:
+  - BKT-ESPN-PLAYER_2999042
+  attributes:
+    first_name: Jamie
+    last_name: Weisner
+    birthdate: '1994-08-09'
+  references:
+    sport: SPORT-BKT
+  source:
+    url: https://sports.core.api.espn.com/v2/sports/basketball/leagues/wnba/athletes/2999042
+    captured_on: '2026-12-15'
+    note: Every player who got into at least one 2016 WNBA regular-season or playoff
+      game for the club, from ESPN box scores of every completed game in the clubs'
+      season schedules. Traded players are listed by each club they played for. Players
+      who never got into a game are absent.
+- type: Player
+  code: BKT-WNBA-PLAYER-WESTBELD_KATHRYN
+  aliases:
+  - BKT-ESPN-PLAYER_3142087
+  attributes:
+    first_name: Kathryn
+    last_name: Westbeld
+    birthdate: '1996-01-29'
+    photo_urls:
+    - https://a.espncdn.com/i/headshots/wnba/players/full/3142087.png
+  references:
+    sport: SPORT-BKT
+  source:
+    url: https://sports.core.api.espn.com/v2/sports/basketball/leagues/wnba/athletes/3142087
+    captured_on: '2026-12-15'
+    note: Every player who got into at least one 2025 WNBA regular-season or playoff
+      game for the club, from ESPN box scores of every completed game in the clubs'
+      season schedules. Traded players are listed by each club they played for. Players
+      who never got into a game are absent.
+- type: Player
   code: BKT-WNBA-PLAYER-WESTBELD_MADDY
   aliases:
   - BKT-ESPN-PLAYER_4433424
@@ -38,6 +201,42 @@ records:
     url: https://sports.core.api.espn.com/v2/sports/basketball/leagues/wnba/athletes/4433424
     captured_on: '2026-12-13'
     note: Every player who got into at least one 2026 WNBA regular-season or playoff
+      game for the club, from ESPN box scores of every completed game in the clubs'
+      season schedules. Traded players are listed by each club they played for. Players
+      who never got into a game are absent.
+- type: Player
+  code: BKT-WNBA-PLAYER-WESTBROOK_EVINA
+  aliases:
+  - BKT-ESPN-PLAYER_4280890
+  attributes:
+    first_name: Evina
+    last_name: Westbrook
+    birthdate: '1998-09-28'
+    photo_urls:
+    - https://a.espncdn.com/i/headshots/wnba/players/full/4280890.png
+  references:
+    sport: SPORT-BKT
+  source:
+    url: https://sports.core.api.espn.com/v2/sports/basketball/leagues/wnba/athletes/4280890
+    captured_on: '2026-12-15'
+    note: Every player who got into at least one 2022 WNBA regular-season or playoff
+      game for the club, from ESPN box scores of every completed game in the clubs'
+      season schedules. Traded players are listed by each club they played for. Players
+      who never got into a game are absent.
+- type: Player
+  code: BKT-WNBA-PLAYER-WHALEN_LINDSAY
+  aliases:
+  - BKT-ESPN-PLAYER_545
+  attributes:
+    first_name: Lindsay
+    last_name: Whalen
+    birthdate: '1982-05-09'
+  references:
+    sport: SPORT-BKT
+  source:
+    url: https://sports.core.api.espn.com/v2/sports/basketball/leagues/wnba/athletes/545
+    captured_on: '2026-12-15'
+    note: Every player who got into at least one 2018 WNBA regular-season or playoff
       game for the club, from ESPN box scores of every completed game in the clubs'
       season schedules. Traded players are listed by each club they played for. Players
       who never got into a game are absent.
@@ -76,6 +275,25 @@ records:
     url: https://sports.core.api.espn.com/v2/sports/basketball/leagues/wnba/athletes/887
     captured_on: '2026-12-13'
     note: Every player who got into at least one 2026 WNBA regular-season or playoff
+      game for the club, from ESPN box scores of every completed game in the clubs'
+      season schedules. Traded players are listed by each club they played for. Players
+      who never got into a game are absent.
+- type: Player
+  code: BKT-WNBA-PLAYER-WIESE_SYDNEY
+  aliases:
+  - BKT-ESPN-PLAYER_3055808
+  attributes:
+    first_name: Sydney
+    last_name: Wiese
+    birthdate: '1995-06-16'
+    photo_urls:
+    - https://a.espncdn.com/i/headshots/wnba/players/full/3055808.png
+  references:
+    sport: SPORT-BKT
+  source:
+    url: https://sports.core.api.espn.com/v2/sports/basketball/leagues/wnba/athletes/3055808
+    captured_on: '2026-12-15'
+    note: Every player who got into at least one 2021 WNBA regular-season or playoff
       game for the club, from ESPN box scores of every completed game in the clubs'
       season schedules. Traded players are listed by each club they played for. Players
       who never got into a game are absent.
@@ -175,6 +393,23 @@ records:
       season schedules. Traded players are listed by each club they played for. Players
       who never got into a game are absent.
 - type: Player
+  code: BKT-WNBA-PLAYER-WILLIAMS_MADI
+  aliases:
+  - BKT-ESPN-PLAYER_4398883
+  attributes:
+    first_name: Madi
+    last_name: Williams
+    birthdate: '1999-10-29'
+  references:
+    sport: SPORT-BKT
+  source:
+    url: https://sports.core.api.espn.com/v2/sports/basketball/leagues/wnba/athletes/4398883
+    captured_on: '2026-12-15'
+    note: Every player who got into at least one 2023 WNBA regular-season or playoff
+      game for the club, from ESPN box scores of every completed game in the clubs'
+      season schedules. Traded players are listed by each club they played for. Players
+      who never got into a game are absent.
+- type: Player
   code: BKT-WNBA-PLAYER-WILLIAMS_PEYTON
   aliases:
   - BKT-ESPN-PLAYER_4068104
@@ -188,6 +423,25 @@ records:
     url: https://sports.core.api.espn.com/v2/sports/basketball/leagues/wnba/athletes/4068104
     captured_on: '2026-12-13'
     note: Every player who got into at least one 2026 WNBA regular-season or playoff
+      game for the club, from ESPN box scores of every completed game in the clubs'
+      season schedules. Traded players are listed by each club they played for. Players
+      who never got into a game are absent.
+- type: Player
+  code: BKT-WNBA-PLAYER-WILLIAMS_RIQUNA
+  aliases:
+  - BKT-ESPN-PLAYER_1049
+  attributes:
+    first_name: Riquna
+    last_name: Williams
+    birthdate: '1990-05-28'
+    photo_urls:
+    - https://a.espncdn.com/i/headshots/wnba/players/full/1049.png
+  references:
+    sport: SPORT-BKT
+  source:
+    url: https://sports.core.api.espn.com/v2/sports/basketball/leagues/wnba/athletes/1049
+    captured_on: '2026-12-15'
+    note: Every player who got into at least one 2022 WNBA regular-season or playoff
       game for the club, from ESPN box scores of every completed game in the clubs'
       season schedules. Traded players are listed by each club they played for. Players
       who never got into a game are absent.
@@ -207,6 +461,44 @@ records:
     url: https://sports.core.api.espn.com/v2/sports/basketball/leagues/wnba/athletes/5108550
     captured_on: '2026-12-13'
     note: Every player who got into at least one 2026 WNBA regular-season or playoff
+      game for the club, from ESPN box scores of every completed game in the clubs'
+      season schedules. Traded players are listed by each club they played for. Players
+      who never got into a game are absent.
+- type: Player
+  code: BKT-WNBA-PLAYER-WILLOUGHBY_JOCELYN
+  aliases:
+  - BKT-ESPN-PLAYER_4065879
+  attributes:
+    first_name: Jocelyn
+    last_name: Willoughby
+    birthdate: '1998-03-25'
+    photo_urls:
+    - https://a.espncdn.com/i/headshots/wnba/players/full/4065879.png
+  references:
+    sport: SPORT-BKT
+  source:
+    url: https://sports.core.api.espn.com/v2/sports/basketball/leagues/wnba/athletes/4065879
+    captured_on: '2026-12-15'
+    note: Every player who got into at least one 2022 WNBA regular-season or playoff
+      game for the club, from ESPN box scores of every completed game in the clubs'
+      season schedules. Traded players are listed by each club they played for. Players
+      who never got into a game are absent.
+- type: Player
+  code: BKT-WNBA-PLAYER-WILSON_AALIYAH
+  aliases:
+  - BKT-ESPN-PLAYER_4065692
+  attributes:
+    first_name: Aaliyah
+    last_name: Wilson
+    birthdate: '1998-08-28'
+    photo_urls:
+    - https://a.espncdn.com/i/headshots/wnba/players/full/4065692.png
+  references:
+    sport: SPORT-BKT
+  source:
+    url: https://sports.core.api.espn.com/v2/sports/basketball/leagues/wnba/athletes/4065692
+    captured_on: '2026-12-15'
+    note: Every player who got into at least one 2021 WNBA regular-season or playoff
       game for the club, from ESPN box scores of every completed game in the clubs'
       season schedules. Traded players are listed by each club they played for. Players
       who never got into a game are absent.
@@ -264,6 +556,57 @@ records:
     url: https://sports.core.api.espn.com/v2/sports/basketball/leagues/wnba/athletes/4433690
     captured_on: '2026-12-13'
     note: Every player who got into at least one 2026 WNBA regular-season or playoff
+      game for the club, from ESPN box scores of every completed game in the clubs'
+      season schedules. Traded players are listed by each club they played for. Players
+      who never got into a game are absent.
+- type: Player
+  code: BKT-WNBA-PLAYER-WRIGHT_IMANI
+  aliases:
+  - BKT-ESPN-PLAYER_3054094
+  attributes:
+    first_name: Imani
+    last_name: Wright
+    birthdate: '1995-02-05'
+  references:
+    sport: SPORT-BKT
+  source:
+    url: https://sports.core.api.espn.com/v2/sports/basketball/leagues/wnba/athletes/3054094
+    captured_on: '2026-12-15'
+    note: Every player who got into at least one 2018 WNBA regular-season or playoff
+      game for the club, from ESPN box scores of every completed game in the clubs'
+      season schedules. Traded players are listed by each club they played for. Players
+      who never got into a game are absent.
+- type: Player
+  code: BKT-WNBA-PLAYER-WRIGHT_MONICA
+  aliases:
+  - BKT-ESPN-PLAYER_881
+  attributes:
+    first_name: Monica
+    last_name: Wright
+    birthdate: '1988-07-15'
+  references:
+    sport: SPORT-BKT
+  source:
+    url: https://sports.core.api.espn.com/v2/sports/basketball/leagues/wnba/athletes/881
+    captured_on: '2026-12-15'
+    note: Every player who got into at least one 2016 WNBA regular-season or playoff
+      game for the club, from ESPN box scores of every completed game in the clubs'
+      season schedules. Traded players are listed by each club they played for. Players
+      who never got into a game are absent.
+- type: Player
+  code: BKT-WNBA-PLAYER-WRIGHT_TANISHA
+  aliases:
+  - BKT-ESPN-PLAYER_618
+  attributes:
+    first_name: Tanisha
+    last_name: Wright
+    birthdate: '1983-11-29'
+  references:
+    sport: SPORT-BKT
+  source:
+    url: https://sports.core.api.espn.com/v2/sports/basketball/leagues/wnba/athletes/618
+    captured_on: '2026-12-15'
+    note: Every player who got into at least one 2019 WNBA regular-season or playoff
       game for the club, from ESPN box scores of every completed game in the clubs'
       season schedules. Traded players are listed by each club they played for. Players
       who never got into a game are absent.

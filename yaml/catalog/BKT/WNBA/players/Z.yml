@@ -4,6 +4,25 @@ namespace: MIC
 catalog: ALA
 records:
 - type: Player
+  code: BKT-WNBA-PLAYER-ZAHUI_B_AMANDA
+  aliases:
+  - BKT-ESPN-PLAYER_3007473
+  attributes:
+    first_name: Amanda
+    last_name: Zahui B.
+    birthdate: '1993-09-08'
+    photo_urls:
+    - https://a.espncdn.com/i/headshots/wnba/players/full/3007473.png
+  references:
+    sport: SPORT-BKT
+  source:
+    url: https://sports.core.api.espn.com/v2/sports/basketball/leagues/wnba/athletes/3007473
+    captured_on: '2026-12-15'
+    note: Every player who got into at least one 2023 WNBA regular-season or playoff
+      game for the club, from ESPN box scores of every completed game in the clubs'
+      season schedules. Traded players are listed by each club they played for. Players
+      who never got into a game are absent.
+- type: Player
   code: BKT-WNBA-PLAYER-ZANDALASINI_CECILIA
   aliases:
   - BKT-ESPN-PLAYER_4257500
@@ -19,6 +38,25 @@ records:
     url: https://sports.core.api.espn.com/v2/sports/basketball/leagues/wnba/athletes/4257500
     captured_on: '2026-12-13'
     note: Every player who got into at least one 2026 WNBA regular-season or playoff
+      game for the club, from ESPN box scores of every completed game in the clubs'
+      season schedules. Traded players are listed by each club they played for. Players
+      who never got into a game are absent.
+- type: Player
+  code: BKT-WNBA-PLAYER-ZELLOUS_SHAVONTE
+  aliases:
+  - BKT-ESPN-PLAYER_851
+  attributes:
+    first_name: Shavonte
+    last_name: Zellous
+    birthdate: '1986-08-28'
+    photo_urls:
+    - https://a.espncdn.com/i/headshots/wnba/players/full/851.png
+  references:
+    sport: SPORT-BKT
+  source:
+    url: https://sports.core.api.espn.com/v2/sports/basketball/leagues/wnba/athletes/851
+    captured_on: '2026-12-15'
+    note: Every player who got into at least one 2021 WNBA regular-season or playoff
       game for the club, from ESPN box scores of every completed game in the clubs'
       season schedules. Traded players are listed by each club they played for. Players
       who never got into a game are absent.

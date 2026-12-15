@@ -43,7 +43,7 @@ Proposal: full coverage for every season since 2000 in the oldest leagues, and s
 | Premier League | 1992–93 | 35 | Since founding (35) | Complete rosters 2026–27; two-player samples 2025–26 |
 | UEFA Champions League | 1955–56 (as the European Cup) | 72 | 1992–93 on (35) | Complete squads 2026–27 for 36 clubs |
 | MLS | 1996 | 31 | Since founding (31) | Complete rosters 2026 |
-| WNBA | 1997 | 30 | Since founding (30) | Teams, conferences and arenas; appearance rosters for 2026 |
+| WNBA | 1997 | 30 | Since founding (30) | Teams, conferences and arenas; appearance rosters for 2016 through 2026 |
 | LaLiga | 1929 | 95 (no league 1936–39) | 1992–93 on (35), as for the Premier League | Clubs, grounds and memberships; appearance rosters for 2025–26 |
 | NWSL | 2013 | 14 | Since founding (14) | Clubs, grounds and memberships; champion and appearance rosters for 2026 |
 | FIFA World Cup (men's) | 1930 | 23 tournaments | Every tournament (23) | Champions for all 23; squads for 2026, with the 48 national teams and their confederations |
@@ -83,7 +83,7 @@ These extend data already in the catalog, so each one reuses an existing source 
 
 These add leagues or sports the catalog doesn't have yet. Each needs a new capture and builder; the first batch for a league also adds its catalog identities.
 
-- **WNBA history:** seasons before 2026, with relocated franchises (`sources/wnba/README.md`).
+- **WNBA history:** seasons before 2016, with earlier relocated franchises (`sources/wnba/README.md`).
 - **NCAA basketball beyond the Ivy League:** the major conferences, men's and women's.
 - **NCAA football:** start with one conference.
 - **More soccer:** NWSL seasons before 2026, with renamed and folded clubs; LaLiga seasons before 2025–26; Bundesliga, Serie A and Ligue 1 with the same capture and builder, sharing club identities with the Champions League by ESPN club ID (`sources/soccer_leagues/README.md`).

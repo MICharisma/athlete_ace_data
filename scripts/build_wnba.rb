@@ -21,6 +21,8 @@ class WnbaBuilder
   LEAGUE = "BKT-LEAGUE-WNBA".freeze
   SPORT = "SPORT-BKT".freeze
   CUP_FINAL = "WNBA Commissioner's Cup Championship".freeze
+  # 2021's Cup final is tagged only as "WNBA Commissioner's Cup" (no Championship), so match by event id.
+  CUP_FINAL_EVENTS = { "2021" => "401353913" }.freeze
   CONFERENCES = { "Eastern Conference" => "East", "Western Conference" => "West" }.freeze
 
   def self.token(value)
@@ -101,8 +103,10 @@ class WnbaBuilder
     end
 
     def source(url, note = nil) = { "url" => url, "captured_on" => @as_of, "note" => note }.compact
-    def team(espn_id) = @teams.fetch(espn_id) { raise "ESPN team #{espn_id} is not in sources/wnba/teams.json" }
-    def team_code(espn_id) = "BKT-WNBA-TEAM-#{team(espn_id).fetch('code')}"
+    # Franchise row in teams.json (stable Team code). Season overrides cover former names.
+    def franchise(espn_id) = @teams.fetch(espn_id.to_s) { raise "ESPN team #{espn_id} is not in sources/wnba/teams.json" }
+    def team(espn_id) = franchise(espn_id).merge(franchise(espn_id).dig("seasons", @label) || {})
+    def team_code(espn_id) = "BKT-WNBA-TEAM-#{franchise(espn_id).fetch('code')}"
     def conference_code(name) = "BKT-WNBA-CONFERENCE-#{WnbaBuilder.token(name)}"
     def player_code(id) = @bindings.fetch(id) { raise "ESPN athlete #{id} has no binding; run --bind" }.fetch("code")
 
@@ -113,7 +117,33 @@ class WnbaBuilder
       matches.first
     end
 
-    def games = @capture.fetch("games")
+    # Optional reviewed fixes when ESPN's box score disagrees with Basketball Reference
+    # (empty DNP lists, "--" minutes for a player who played, or a phantom 0-minute line).
+    def games
+      @games ||= patched_games
+    end
+
+    def patched_games
+      list = Marshal.load(Marshal.dump(@capture.fetch("games")))
+      path = File.join(@dir, "appearance_patches.json")
+      return list unless File.file?(path)
+      patches = WnbaBuilder.read(path)
+      by_id = list.to_h { [ it.fetch("id"), it ] }
+      patches.fetch("exclude", []).each do |row|
+        game = by_id.fetch(row.fetch("event_id"))
+        game.fetch("appearances").each_value { it.reject! { |line| line.fetch("id") == row.fetch("player_id") } }
+      end
+      patches.fetch("include", []).each do |row|
+        game = by_id.fetch(row.fetch("event_id"))
+        lines = game.fetch("appearances")[row.fetch("team_id")] ||= []
+        next if lines.any? { it.fetch("id") == row.fetch("player_id") }
+        line = { "id" => row.fetch("player_id") }
+        line["jersey"] = row["jersey"] if row["jersey"]
+        line["position"] = row["position"] if row["position"]
+        lines << line
+      end
+      list
+    end
     def regular = games.select { it.fetch("season_type") == "regular_season" }
 
     def run
@@ -219,8 +249,12 @@ class WnbaBuilder
       end
     end
 
+    def cup_final?(game)
+      game["note"] == WnbaBuilder::CUP_FINAL || game.fetch("id") == WnbaBuilder::CUP_FINAL_EVENTS[@label]
+    end
+
     def entry_details(player, lines)
-      kinds = lines.map { |game, _| game["note"] == CUP_FINAL ? "commissioners_cup_final" : game.fetch("season_type") }.tally
+      kinds = lines.map { |game, _| cup_final?(game) ? "commissioners_cup_final" : game.fetch("season_type") }.tally
       { "provider" => "espn", "source_id" => player,
         "positions" => lines.filter_map { |_, line| line["position"] }.uniq.sort,
         "jerseys" => lines.filter_map { |_, line| line["jersey"] }.uniq.sort_by(&:to_i),
@@ -249,7 +283,7 @@ class WnbaBuilder
       differences = @capture.fetch("teams").flat_map do |entry|
         id = entry.fetch("espn_id")
         espn = appearances(id).to_h do |player, lines|
-          [ name_key(names.fetch(player)), lines.count { |game, _| game.fetch("season_type") == "regular_season" && game["note"] != CUP_FINAL } ]
+          [ name_key(names.fetch(player)), lines.count { |game, _| game.fetch("season_type") == "regular_season" && !cup_final?(game) } ]
         end.reject { |_, count| count.zero? }
         theirs = reference.fetch(team(id).fetch("basketball_reference"), []).to_h { [ name_key(it.fetch("name")), it.fetch("games") ] }
         (espn.keys | theirs.keys).reject { espn[it] == theirs[it] }.map { [ team(id).fetch("code"), it, espn[it], theirs[it] ] }

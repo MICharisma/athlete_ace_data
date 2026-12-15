@@ -218,6 +218,16 @@ records:
     url: https://statsapi.mlb.com/api/v1/teams?sportId=1&season=2026&hydrate=venue(location,fieldInfo)
     captured_on: '2026-10-27'
 - type: City
+  code: CITY-US-FL-BRADENTON
+  attributes:
+    name: Bradenton
+  references:
+    state: STATE-US-FL
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/basketball/wnba
+    captured_on: '2026-12-15'
+    note: Venue locality from ESPN's 2025 WNBA season schedules, reviewed in sources/wnba/venues.json.
+- type: City
   code: CITY-US-FL-DUNEDIN
   attributes:
     name: Dunedin
@@ -338,6 +348,16 @@ records:
     captured_on: '2026-12-14'
     note: Ground locality reviewed in sources/soccer_leagues/nwsl/venues.json; ESPN's
       city fields are kept in the capture.
+- type: City
+  code: CITY-US-IL-ROSEMONT
+  attributes:
+    name: Rosemont
+  references:
+    state: STATE-US-IL
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/basketball/wnba
+    captured_on: '2026-12-15'
+    note: Venue locality from ESPN's 2025 WNBA season schedules, reviewed in sources/wnba/venues.json.
 - type: City
   code: CITY-US-IN-INDIANAPOLIS
   attributes:
@@ -589,6 +609,16 @@ records:
     url: https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/teams/12/schedule?season=2019&seasontype=2
     captured_on: '2026-12-11'
 - type: City
+  code: CITY-US-NY-WHITE_PLAINS
+  attributes:
+    name: White Plains
+  references:
+    state: STATE-US-NY
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/basketball/wnba
+    captured_on: '2026-12-15'
+    note: Venue locality from ESPN's 2025 WNBA season schedules, reviewed in sources/wnba/venues.json.
+- type: City
   code: CITY-US-OH-CINCINNATI
   attributes:
     name: Cincinnati
@@ -763,6 +793,26 @@ records:
   source:
     url: https://site.api.espn.com/apis/site/v2/sports/soccer/usa.1/teams/9726/schedule?season=2026
     captured_on: '2026-10-27'
+- type: City
+  code: CITY-US-VA-FAIRFAX
+  attributes:
+    name: Fairfax
+  references:
+    state: STATE-US-VA
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/basketball/wnba
+    captured_on: '2026-12-15'
+    note: Venue locality from ESPN's 2025 WNBA season schedules, reviewed in sources/wnba/venues.json.
+- type: City
+  code: CITY-US-WA-EVERETT
+  attributes:
+    name: Everett
+  references:
+    state: STATE-US-WA
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/basketball/wnba
+    captured_on: '2026-12-15'
+    note: Venue locality from ESPN's 2025 WNBA season schedules, reviewed in sources/wnba/venues.json.
 - type: City
   code: CITY-US-WA-SEATTLE
   attributes:

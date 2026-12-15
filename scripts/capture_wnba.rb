@@ -89,13 +89,16 @@ class WnbaCapture
       events = data.fetch("events", [])
       next [] if events.empty?
       raise "#{url} is season #{data.dig('requestedSeason', 'year')}" unless data.dig("requestedSeason", "year") == @season
-      events.map do |event|
+      events.filter_map do |event|
         competition = event.fetch("competitions").first
         raise "#{event['id']} is season type #{event.dig('seasonType', 'id')}" unless event.dig("seasonType", "id").to_i == type
+        status = competition.dig("status", "type") || {}
+        # Forfeits are completed with empty box scores (e.g. Mystics–Aces, 2018-08-04).
+        next if status["name"].to_s.include?("FORFEIT")
         sides = competition.fetch("competitors").to_h { [ it.fetch("homeAway"), it.fetch("id") ] }
         venue = competition.fetch("venue", {})
         { "id" => event.fetch("id"), "date" => eastern_date(event.fetch("date")), "season_type" => SEASON_TYPES.fetch(type),
-          "completed" => competition.dig("status", "type", "completed"), "neutral_site" => competition["neutralSite"] || false,
+          "completed" => status["completed"], "neutral_site" => competition["neutralSite"] || false,
           "home" => sides.fetch("home"), "away" => sides.fetch("away"),
           "venue" => { "name" => venue["fullName"], "city" => venue.dig("address", "city"), "state" => venue.dig("address", "state") }.compact,
           "schedule_url" => url }
@@ -112,6 +115,8 @@ class WnbaCapture
     raise "#{url} sides differ from the schedule" unless sides == game.slice("home", "away")
     appearances = summary.dig("boxscore", "players").to_h do |team|
       athletes = team.fetch("statistics").first.fetch("athletes")
+      # Minutes are a whole number of minutes. "0" still counts: ESPN rounds sub-minute stints down, and
+      # Basketball Reference keeps those games. Inactive lines use "--" and are left out.
       played = athletes.select { !it["didNotPlay"] && it.fetch("stats", []).first.to_s.match?(/\A\d+\z/) }
       [ team.dig("team", "id"), played.map { { "id" => it.dig("athlete", "id"), "jersey" => it.dig("athlete", "jersey"),
         "position" => it.dig("athlete", "position", "abbreviation") }.compact } ]
