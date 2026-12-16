@@ -19,6 +19,39 @@ records:
       only drivers with results are race entrants. Races after the capture date have
       no results.
 - type: Stadium
+  code: STADIUM-DE-BE-BERLIN-STADION_AN_DER_ALTEN_FORSTEREI
+  attributes:
+    name: Stadion An der Alten Försterei
+  references:
+    city: CITY-DE-BE-BERLIN
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1
+    captured_on: '2026-12-16'
+    note: Ground locality reviewed in sources/soccer_leagues/bundesliga/venues.json;
+      ESPN's city fields are kept in the capture.
+- type: Stadium
+  code: STADIUM-DE-BW-FREIBURG_IM_BREISGAU-EUROPA_PARK_STADION
+  attributes:
+    name: Europa-Park Stadion
+  references:
+    city: CITY-DE-BW-FREIBURG_IM_BREISGAU
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1
+    captured_on: '2026-12-16'
+    note: Ground locality reviewed in sources/soccer_leagues/bundesliga/venues.json;
+      ESPN's city fields are kept in the capture.
+- type: Stadium
+  code: STADIUM-DE-BW-HEIDENHEIM-VOITH_ARENA
+  attributes:
+    name: Voith-Arena
+  references:
+    city: CITY-DE-BW-HEIDENHEIM
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1
+    captured_on: '2026-12-16'
+    note: Ground locality reviewed in sources/soccer_leagues/bundesliga/venues.json;
+      ESPN's city fields are kept in the capture.
+- type: Stadium
   code: STADIUM-DE-BW-HOCKENHEIM-HOCKENHEIMRING
   attributes:
     name: Hockenheimring
@@ -34,6 +67,116 @@ records:
       only drivers with results are race entrants. Races after the capture date have
       no results.
 - type: Stadium
+  code: STADIUM-DE-BW-SINSHEIM-PREZERO_ARENA
+  attributes:
+    name: PreZero Arena
+  references:
+    city: CITY-DE-BW-SINSHEIM
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1
+    captured_on: '2026-12-16'
+    note: Ground locality reviewed in sources/soccer_leagues/bundesliga/venues.json;
+      ESPN's city fields are kept in the capture.
+- type: Stadium
+  code: STADIUM-DE-BW-STUTTGART-MHPARENA
+  attributes:
+    name: MHPArena
+  references:
+    city: CITY-DE-BW-STUTTGART
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1
+    captured_on: '2026-12-16'
+    note: Ground locality reviewed in sources/soccer_leagues/bundesliga/venues.json;
+      ESPN's city fields are kept in the capture.
+- type: Stadium
+  code: STADIUM-DE-BY-AUGSBURG-WWK_ARENA
+  attributes:
+    name: WWK Arena
+  references:
+    city: CITY-DE-BY-AUGSBURG
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1
+    captured_on: '2026-12-16'
+    note: Ground locality reviewed in sources/soccer_leagues/bundesliga/venues.json;
+      ESPN's city fields are kept in the capture.
+- type: Stadium
+  code: STADIUM-DE-BY-MUNCHEN-ALLIANZ_ARENA
+  attributes:
+    name: Allianz Arena
+  references:
+    city: CITY-DE-BY-MUNCHEN
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1
+    captured_on: '2026-12-16'
+    note: Ground locality reviewed in sources/soccer_leagues/bundesliga/venues.json;
+      ESPN's city fields are kept in the capture.
+- type: Stadium
+  code: STADIUM-DE-HB-BREMEN-WESERSTADION
+  attributes:
+    name: Weserstadion
+  references:
+    city: CITY-DE-HB-BREMEN
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1
+    captured_on: '2026-12-16'
+    note: Ground locality reviewed in sources/soccer_leagues/bundesliga/venues.json;
+      ESPN's city fields are kept in the capture.
+- type: Stadium
+  code: STADIUM-DE-HE-FRANKFURT_AM_MAIN-DEUTSCHE_BANK_PARK
+  attributes:
+    name: Deutsche Bank Park
+  references:
+    city: CITY-DE-HE-FRANKFURT_AM_MAIN
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1
+    captured_on: '2026-12-16'
+    note: Ground locality reviewed in sources/soccer_leagues/bundesliga/venues.json;
+      ESPN's city fields are kept in the capture.
+- type: Stadium
+  code: STADIUM-DE-HH-HAMBURG-MILLERNTOR_STADION
+  attributes:
+    name: Millerntor-Stadion
+  references:
+    city: CITY-DE-HH-HAMBURG
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1
+    captured_on: '2026-12-16'
+    note: Ground locality reviewed in sources/soccer_leagues/bundesliga/venues.json;
+      ESPN's city fields are kept in the capture.
+- type: Stadium
+  code: STADIUM-DE-HH-HAMBURG-VOLKSPARKSTADION
+  attributes:
+    name: Volksparkstadion
+  references:
+    city: CITY-DE-HH-HAMBURG
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1
+    captured_on: '2026-12-16'
+    note: Ground locality reviewed in sources/soccer_leagues/bundesliga/venues.json;
+      ESPN's city fields are kept in the capture.
+- type: Stadium
+  code: STADIUM-DE-NI-WOLFSBURG-VOLKSWAGEN_ARENA
+  attributes:
+    name: Volkswagen Arena
+  references:
+    city: CITY-DE-NI-WOLFSBURG
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1
+    captured_on: '2026-12-16'
+    note: Ground locality reviewed in sources/soccer_leagues/bundesliga/venues.json;
+      ESPN's city fields are kept in the capture.
+- type: Stadium
+  code: STADIUM-DE-NW-DORTMUND-SIGNAL_IDUNA_PARK
+  attributes:
+    name: Signal Iduna Park
+  references:
+    city: CITY-DE-NW-DORTMUND
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1
+    captured_on: '2026-12-16'
+    note: Ground locality reviewed in sources/soccer_leagues/bundesliga/venues.json;
+      ESPN's city fields are kept in the capture.
+- type: Stadium
   code: STADIUM-DE-NW-DUSSELDORF-PSD_BANK_DOME
   attributes:
     name: PSD Bank Dome
@@ -44,6 +187,50 @@ records:
       Rhine-Westphalia (ISO 3166-2 DE-NW).
     url: https://api-web.nhle.com/v1/gamecenter/2026020560/landing
     captured_on: '2026-11-13'
+- type: Stadium
+  code: STADIUM-DE-NW-KOLN-RHEINENERGIESTADION
+  attributes:
+    name: RheinEnergieStadion
+  references:
+    city: CITY-DE-NW-KOLN
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1
+    captured_on: '2026-12-16'
+    note: Ground locality reviewed in sources/soccer_leagues/bundesliga/venues.json;
+      ESPN's city fields are kept in the capture.
+- type: Stadium
+  code: STADIUM-DE-NW-LEVERKUSEN-BAYARENA
+  attributes:
+    name: BayArena
+  references:
+    city: CITY-DE-NW-LEVERKUSEN
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1
+    captured_on: '2026-12-16'
+    note: Ground locality reviewed in sources/soccer_leagues/bundesliga/venues.json;
+      ESPN's city fields are kept in the capture.
+- type: Stadium
+  code: STADIUM-DE-NW-MONCHENGLADBACH-BORUSSIA_PARK
+  attributes:
+    name: BORUSSIA-PARK
+  references:
+    city: CITY-DE-NW-MONCHENGLADBACH
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1
+    captured_on: '2026-12-16'
+    note: Ground locality reviewed in sources/soccer_leagues/bundesliga/venues.json;
+      ESPN's city fields are kept in the capture.
+- type: Stadium
+  code: STADIUM-DE-RP-MAINZ-MEWA_ARENA
+  attributes:
+    name: MEWA ARENA
+  references:
+    city: CITY-DE-RP-MAINZ
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1
+    captured_on: '2026-12-16'
+    note: Ground locality reviewed in sources/soccer_leagues/bundesliga/venues.json;
+      ESPN's city fields are kept in the capture.
 - type: Stadium
   code: STADIUM-DE-RP-NURBURG-NURBURGRING
   attributes:
@@ -59,3 +246,14 @@ records:
       capture date. The driver table includes drivers who entered but never started;
       only drivers with results are race entrants. Races after the capture date have
       no results.
+- type: Stadium
+  code: STADIUM-DE-SN-LEIPZIG-RED_BULL_ARENA
+  attributes:
+    name: Red Bull Arena
+  references:
+    city: CITY-DE-SN-LEIPZIG
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1
+    captured_on: '2026-12-16'
+    note: Ground locality reviewed in sources/soccer_leagues/bundesliga/venues.json;
+      ESPN's city fields are kept in the capture.

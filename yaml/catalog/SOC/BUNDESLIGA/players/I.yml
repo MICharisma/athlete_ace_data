@@ -1,0 +1,56 @@
+---
+format: micharisma-seeds/v1
+namespace: MIC
+catalog: ALA
+records:
+- type: Player
+  code: SOC-BUNDESLIGA-PLAYER-IBRAHIMOVIC_ARIJON
+  aliases:
+  - SOC-ESPN-PLAYER_333400
+  attributes:
+    first_name: Arijon
+    last_name: Ibrahimovic
+    birthdate: '2005-12-11'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://sports.core.api.espn.com/v2/sports/soccer/leagues/ger.1/athletes/333400
+    captured_on: '2026-12-16'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 306 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Player
+  code: SOC-BUNDESLIGA-PLAYER-ILIC_ANDREJ
+  aliases:
+  - SOC-ESPN-PLAYER_341441
+  attributes:
+    first_name: Andrej
+    last_name: Ilic
+    birthdate: '2000-04-03'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://sports.core.api.espn.com/v2/sports/soccer/leagues/ger.1/athletes/341441
+    captured_on: '2026-12-16'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 306 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Player
+  code: SOC-BUNDESLIGA-PLAYER-IRIE_CYRIAQUE
+  aliases:
+  - SOC-ESPN-PLAYER_390031
+  attributes:
+    first_name: Cyriaque
+    last_name: Irié
+    birthdate: '2005-06-20'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://sports.core.api.espn.com/v2/sports/soccer/leagues/ger.1/athletes/390031
+    captured_on: '2026-12-16'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 306 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.

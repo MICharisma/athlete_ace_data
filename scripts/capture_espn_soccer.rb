@@ -21,6 +21,7 @@ class EspnSoccerCapture
   ROOT = File.expand_path("..", __dir__)
   LEAGUES = {
     "laliga" => { "espn" => "esp.1", "clubs" => 20, "time_zone" => "Europe/Madrid" },
+    "bundesliga" => { "espn" => "ger.1", "clubs" => 18, "time_zone" => "Europe/Berlin" },
     # Matches are spread over US time zones; Pacific time gives every US kickoff its local date.
     "nwsl" => { "espn" => "usa.nwsl", "clubs" => 16, "time_zone" => "America/Los_Angeles", "calendar_year" => true,
       "wikipedia_final" => "NWSL_Championship" }
