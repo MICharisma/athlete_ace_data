@@ -1,6 +1,8 @@
 require "json"
+require "set"
 require_relative "../../../../lib/micharisma_seeders/lib/micharisma_seeders"
 require_relative "lib/seed_catalog"
+require_relative "lib/team_identity"
 
 # Builds WNBA seasons from sources/wnba: the league, its conferences, Teams
 # with their memberships and home tenancies, the arenas they played in, and
@@ -32,24 +34,27 @@ class WnbaBuilder
   def self.alias_code(id) = "BKT-ESPN-PLAYER_#{id}"
   def self.read(path) = JSON.parse(File.read(path, encoding: "UTF-8"))
 
-  def initialize(seasons: nil, check: false)
-    @check = check
-    captured = Dir.glob(File.join(SOURCES, "*/season.json")).map { File.basename(File.dirname(it)) }.sort
-    @seasons = seasons || captured
-    missing = @seasons - captured
+  def initialize(seasons: nil, check: false, sources: SOURCES, output: OUTPUT, library: SeedCatalog::LIBRARY, overrides: nil)
+    @check, @sources, @output, @library = check, sources, output, library
+    @captured = Dir.glob(File.join(@sources, "*/season.json")).map { File.basename(File.dirname(it)) }.sort
+    @seasons = seasons || @captured
+    missing = @seasons - @captured
     raise "Seasons not captured: #{missing.join(', ')}" if missing.any?
+    @teams = self.class.read(File.join(@sources, "teams.json")).fetch("teams")
+    @team_identity = TeamIdentity::Resolver.from_wnba_teams(@teams, league: LEAGUE, provider: "espn")
+      .merge(overrides || TeamIdentity::Resolver.load_overrides)
   end
 
   def bind
-    registry = MICharismaSeeders::SequenceRegistry.read(File.join(ROOT, "yaml/entity_sequences.yaml"))
+    registry = MICharismaSeeders::SequenceRegistry.read(File.join(@library, "entity_sequences.yaml"))
     reader = MICharismaSeeders::Reader.new(registry: registry)
-    rows = Dir.glob(File.join(ROOT, "yaml/**/*.{yaml,yml,json}")).reject { it.end_with?("entity_sequences.yaml") }.flat_map { reader.read(it) }
+    rows = Dir.glob(File.join(@library, "**/*.{yaml,yml,json}")).reject { it.end_with?("entity_sequences.yaml") }.flat_map { reader.read(it) }
     known = {}
     rows.each { |row| ([ row.code ] + row.aliases).each { known[it] = row.code } }
     @seasons.each do |season|
-      path = File.join(SOURCES, season, "identity_bindings.json")
+      path = File.join(@sources, season, "identity_bindings.json")
       raise "#{path} exists; bindings are reviewed once. Delete it to rebind." if File.file?(path)
-      players = self.class.read(File.join(SOURCES, season, "season.json")).fetch("players")
+      players = self.class.read(File.join(@sources, season, "season.json")).fetch("players")
       claimed = {}
       bindings = players.to_h do |player|
         id = player.fetch("source_id")
@@ -68,27 +73,58 @@ class WnbaBuilder
   end
 
   # Team-level records (stadium, membership, home tenancy) describe the present, so only the latest captured season writes them.
+  # Historical/defunct Teams that don't appear in the latest season emit their Team record in their final captured season.
   def run
-    latest = Dir.glob(File.join(SOURCES, "*/season.json")).map { File.basename(File.dirname(it)) }.max_by(&:to_i)
-    @seasons.each { SeasonBuild.new(it, check: @check, latest: it == latest).run }
+    latest = @captured.max_by(&:to_i)
+    latest_team_codes = Set.new
+    final_season_by_team = {}
+    @captured.sort_by(&:to_i).each do |season|
+      capture = self.class.read(File.join(@sources, season, "season.json"))
+      capture.fetch("teams").each do |entry|
+        espn_id = entry.fetch("espn_id")
+        code = @team_identity.team_code(espn_id, season: season, provider: "espn", league: LEAGUE) ||
+          raise("ESPN team #{espn_id} is not in sources/wnba/teams.json")
+        final_season_by_team[code] = season
+        latest_team_codes << code if season == latest
+      end
+    end
+    @seasons.each do |season|
+      SeasonBuild.new(
+        season,
+        check: @check,
+        latest: season == latest,
+        sources: @sources,
+        output: @output,
+        library: @library,
+        team_identity: @team_identity,
+        latest_team_codes: latest_team_codes,
+        final_season_by_team: final_season_by_team
+      ).run
+    end
   end
 
   class SeasonBuild
-    def initialize(season, check:, latest:)
+    def initialize(season, check:, latest:, sources: SOURCES, output: OUTPUT, library: SeedCatalog::LIBRARY, team_identity: nil, latest_team_codes: Set.new, final_season_by_team: {})
       @label = season
       @latest = latest
-      @dir = File.join(SOURCES, season)
+      @sources = sources
+      @output = output
+      @latest_team_codes = latest_team_codes
+      @final_season_by_team = final_season_by_team
+      @dir = File.join(@sources, season)
       @capture = WnbaBuilder.read(File.join(@dir, "season.json"))
       raise "#{season}/season.json is season #{@capture.fetch('season')}" unless @capture.fetch("season") == season
       bindings = File.join(@dir, "identity_bindings.json")
       raise "#{bindings} is missing; run --bind and review it" unless File.file?(bindings)
       @bindings = WnbaBuilder.read(bindings).fetch("bindings")
-      @teams = WnbaBuilder.read(File.join(SOURCES, "teams.json")).fetch("teams")
-      @venues = WnbaBuilder.read(File.join(SOURCES, "venues.json"))
+      @teams = WnbaBuilder.read(File.join(@sources, "teams.json")).fetch("teams")
+      @team_identity = team_identity || TeamIdentity::Resolver.from_wnba_teams(@teams, league: LEAGUE, provider: "espn")
+        .merge(TeamIdentity::Resolver.load_overrides)
+      @venues = WnbaBuilder.read(File.join(@sources, "venues.json"))
       check_path = File.join(@dir, "reference_check.json")
       @reference_names = File.file?(check_path) ? WnbaBuilder.read(check_path).fetch("name_variants") : {}
       @check = check
-      @writer = SeedCatalog::Writer.new(check: check)
+      @writer = SeedCatalog::Writer.new(check: check, library: library)
       @season = "BKT-WNBA-SEASON_#{season}"
       @as_of = @capture.fetch("as_of")
       @meaning = @capture.fetch("meaning")
@@ -103,12 +139,9 @@ class WnbaBuilder
     end
 
     def source(url, note = nil) = { "url" => url, "captured_on" => @as_of, "note" => note }.compact
-    # Provider team rows live in teams.json keyed by ESPN team ID. Season
-    # overrides resolve that ID with the season before assigning records; a
-    # team_code override sends a provider ID reused across Teams to the right Team.
-    def franchise(espn_id) = @teams.fetch(espn_id.to_s) { raise "ESPN team #{espn_id} is not in sources/wnba/teams.json" }
-    def team(espn_id) = franchise(espn_id).merge(franchise(espn_id).dig("seasons", @label) || {})
-    def team_code(espn_id) = team(espn_id)["team_code"] || "BKT-WNBA-TEAM-#{franchise(espn_id).fetch('code')}"
+    def resolved_team(espn_id) = @team_identity.resolve(espn_id, season: @label, provider: "espn", league: LEAGUE) || raise("ESPN team #{espn_id} is not in sources/wnba/teams.json")
+    def team(espn_id) = @teams.fetch(espn_id.to_s, {}).merge(resolved_team(espn_id).details)
+    def team_code(espn_id) = resolved_team(espn_id).team_code
     def conference_code(name) = "BKT-WNBA-CONFERENCE-#{WnbaBuilder.token(name)}"
     def player_code(id) = @bindings.fetch(id) { raise "ESPN athlete #{id} has no binding; run --bind" }.fetch("code")
 
@@ -154,7 +187,7 @@ class WnbaBuilder
       check_reference
       document = { "format" => "micharisma-seeds/v1", "namespace" => "MIC", "catalog" => "ALA",
         "source" => source("https://site.api.espn.com/apis/site/v2/sports/basketball/wnba", @meaning), "records" => records }
-      @writer.write_batch(File.join(OUTPUT, @label, "season.yaml"), document)
+      @writer.write_batch(File.join(@output, @label, "season.yaml"), document)
       @writer.finish(codes_path: File.join(@dir, "catalog_codes.json"))
       @report["records"] = records.group_by { it.fetch("type") }.transform_values(&:size).sort.to_h
       @report["bindings"] = @bindings.values.map { it.fetch("basis") }.tally.sort.to_h
@@ -215,18 +248,25 @@ class WnbaBuilder
       end
       team_source = source(entry.fetch("url"))
       schedule = source("https://site.api.espn.com/apis/site/v2/sports/basketball/wnba/teams/#{id}/schedule?season=#{@label}&seasontype=2")
-      current = [
-        record("Team", code, { "territory" => details.fetch("territory"), "mascot" => details.fetch("mascot"), "abbreviation" => abbreviation },
-          { "league" => LEAGUE, "stadium" => stadium }, source: team_source),
-        record("Membership", "#{code}-MEMBERSHIP-#{WnbaBuilder.token(entry.fetch('conference'))}", { "active" => true },
-          { "team" => code, "league" => LEAGUE, "conference" => conference }, source: source("https://site.api.espn.com/apis/v2/sports/basketball/wnba/standings?season=#{@label}")),
-        record("Tenancy", "#{code}-TENANCY-#{first_home.fetch('date').tr('-', '_')}",
-          { "role" => "home", "start_date" => first_home.fetch("date"),
-            "details" => { "bounds" => "observed", "season" => @season, "first_observed_event" => first_home.fetch("id") } },
-          { "team" => code, "stadium" => stadium },
-          source: schedule.merge("note" => "Home venue for most #{@label} regular-season home games. The start date is the first observation in this capture, not the date the team moved in."))
-      ]
-      records = (@latest ? current : []) + [
+      team_record = record("Team", code, { "territory" => details.fetch("territory"), "mascot" => details.fetch("mascot"), "abbreviation" => abbreviation },
+        { "league" => LEAGUE, "stadium" => stadium }, source: team_source)
+      current = if @latest
+        [
+          team_record,
+          record("Membership", "#{code}-MEMBERSHIP-#{WnbaBuilder.token(entry.fetch('conference'))}", { "active" => true },
+            { "team" => code, "league" => LEAGUE, "conference" => conference }, source: source("https://site.api.espn.com/apis/v2/sports/basketball/wnba/standings?season=#{@label}")),
+          record("Tenancy", "#{code}-TENANCY-#{first_home.fetch('date').tr('-', '_')}",
+            { "role" => "home", "start_date" => first_home.fetch("date"),
+              "details" => { "bounds" => "observed", "season" => @season, "first_observed_event" => first_home.fetch("id") } },
+            { "team" => code, "stadium" => stadium },
+            source: schedule.merge("note" => "Home venue for most #{@label} regular-season home games. The start date is the first observation in this capture, not the date the team moved in."))
+        ]
+      elsif !@latest_team_codes.include?(code) && @final_season_by_team.fetch(code, @label) == @label
+        [ team_record ]
+      else
+        []
+      end
+      records = current + [
         record("Campaign", campaign, { "display_name" => name, "abbreviation" => abbreviation,
           "details" => { "wins" => entry.fetch("wins"), "losses" => entry.fetch("losses") } },
           { "team" => code, "season" => @season, "conference" => conference, "stadium" => stadium, "city" => city }, source: team_source)

@@ -2,6 +2,7 @@ require "json"
 require "set"
 require_relative "../../../../lib/micharisma_seeders/lib/micharisma_seeders"
 require_relative "lib/seed_catalog"
+require_relative "lib/team_identity"
 
 # Builds domestic soccer league seasons from sources/soccer_leagues/{league}:
 # the league, its clubs with their league membership and home tenancy, the
@@ -102,6 +103,7 @@ class EspnSoccerBuilder
       @clubs = registry.fetch("clubs")
       @venues = EspnSoccerBuilder.read(File.join(sources, "venues.json"))
       @writer = SeedCatalog::Writer.new(check: check)
+      @team_identity = TeamIdentity::Resolver.load_overrides
       @league = @identity.fetch("code")
       @segment = @identity.fetch("segment")
       @season = "SOC-#{@segment}-SEASON_#{season}"
@@ -121,7 +123,7 @@ class EspnSoccerBuilder
 
     def source(url, note = nil) = { "url" => url, "captured_on" => @as_of, "note" => note }.compact
     def club(espn_id) = @clubs.fetch(espn_id) { raise "ESPN club #{espn_id} is not in clubs.json" }
-    def team_code(espn_id) = "SOC-CLUB-ESPN_#{espn_id}"
+    def team_code(espn_id) = @team_identity.team_code(espn_id, season: @label, provider: "espn", league: @league) || "SOC-CLUB-ESPN_#{espn_id}"
     def player_code(id) = @bindings.fetch(id) { raise "ESPN athlete #{id} has no binding; run --bind" }.fetch("code")
     def matches = @capture.fetch("matches")
 

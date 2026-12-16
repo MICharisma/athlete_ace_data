@@ -2,6 +2,7 @@ require "forwardable"
 require "json"
 require_relative "../../../../lib/micharisma_seeders/lib/micharisma_seeders"
 require_relative "lib/seed_catalog"
+require_relative "lib/team_identity"
 
 # Builds Formula One manifests offline from sources/f1, one batch per captured season:
 #   registry.json           Jolpica-F1 all-time drivers and constructors (codes, name collisions)
@@ -29,6 +30,8 @@ class F1Builder
     @registry = read("registry.json")
     @circuits = read("circuits.json")
     @constructor_teams = read("constructor_teams.json")
+    @team_identity = TeamIdentity::Resolver.from_constructor_teams(@constructor_teams, league: LEAGUE, provider: "jolpica")
+      .merge(TeamIdentity::Resolver.load_overrides)
     captured = Dir.glob(File.join(SOURCES, "*/season.json")).map { File.basename(File.dirname(it)) }.sort
     @seasons = seasons || captured
     missing = @seasons - captured
@@ -73,26 +76,22 @@ class F1Builder
   # The Team a constructor ID belongs to in a season: its own, unless a
   # reviewed rename continues an earlier or later Team.
   def team_code(constructor_id, season)
-    match = @constructor_teams.fetch("teams").find do |_, team|
-      team.fetch("members").any? do |member|
-        member.fetch("constructor_id") == constructor_id && season.to_i >= member.fetch("from", 0) && season.to_i <= member.fetch("through", 9999)
-      end
-    end
-    match ? match.first : "MOT-F1-TEAM-#{token(constructor_id)}"
+    @team_identity.team_code(constructor_id, season: season, provider: "jolpica", league: LEAGUE) || "MOT-F1-TEAM-#{token(constructor_id)}"
   end
 
   def team_record(code)
     reviewed = @constructor_teams.fetch("teams")[code]
     if reviewed
       # Only constructor IDs that never meant another team become aliases.
-      aliases = reviewed.fetch("members").reject { it.key?("from") || it.key?("through") }.map { "MOT-JOLPICA-CONSTRUCTOR_#{token(it.fetch('constructor_id'))}" }
+      aliases = @team_identity.permanent_source_ids_for(code, provider: "jolpica", league: LEAGUE).map { "MOT-JOLPICA-CONSTRUCTOR_#{token(it)}" }
       return record("Team", code, { "mascot" => reviewed.fetch("name") }, { "league" => LEAGUE }, source: { "url" => reviewed.fetch("source") }, aliases: aliases)
     end
     id = code.delete_prefix("MOT-F1-TEAM-")
     constructor = @registry.fetch("constructors").find { token(it.fetch("constructor_id")) == id } or raise "#{code} has no registry constructor"
+    aliases = @team_identity.reused_source_id?(constructor.fetch("constructor_id"), provider: "jolpica", league: LEAGUE) ? nil : [ "MOT-JOLPICA-CONSTRUCTOR_#{id}" ]
     record("Team", code, { "mascot" => constructor.fetch("name") }, { "league" => LEAGUE },
       source: { "url" => constructor.fetch("url", @registry.fetch("source_urls").last), "captured_on" => @registry.fetch("as_of") },
-      aliases: [ "MOT-JOLPICA-CONSTRUCTOR_#{id}" ])
+      aliases: aliases)
   end
 
   def run

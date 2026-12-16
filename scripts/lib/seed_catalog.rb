@@ -133,14 +133,14 @@ module SeedCatalog
     YAML.dump(JSON.parse(JSON.generate(document)))
   end
 
-  def read_catalog(relative)
-    path = File.join(LIBRARY, relative)
+  def read_catalog(relative, library: LIBRARY)
+    path = File.join(library, relative)
     return {} unless File.file?(path)
     YAML.safe_load(File.read(path, encoding: "UTF-8")).fetch("records").to_h { |row| [ row.fetch("code"), row ] }
   end
 
-  def write_catalog(relative, records)
-    path = File.join(LIBRARY, relative)
+  def write_catalog(relative, records, library: LIBRARY)
+    path = File.join(library, relative)
     FileUtils.mkdir_p(File.dirname(path))
     File.write(path, dump(ENVELOPE.merge("records" => records.values.sort_by { |row| row.fetch("code") })))
   end
@@ -151,8 +151,9 @@ module SeedCatalog
   class Writer
     attr_reader :identities
 
-    def initialize(check: false)
+    def initialize(check: false, library: LIBRARY)
       @check = check
+      @library = library
       @identities = Hash.new { |hash, key| hash[key] = {} }
       @written = []
     end
@@ -211,12 +212,12 @@ module SeedCatalog
     def finish(codes_path: nil)
       problems = []
       @identities.sort.each do |relative, records|
-        catalog = SeedCatalog.read_catalog(relative)
+        catalog = SeedCatalog.read_catalog(relative, library: @library)
         if @check
           records.each_value { |record| problems << "#{relative} lacks or contradicts #{record['code']}" unless SeedCatalog.covers?(catalog[record['code']], record) }
         else
           records.each_value { |record| catalog[record["code"]] = catalog.key?(record["code"]) ? SeedCatalog.merge(catalog[record["code"]], record) : record }
-          SeedCatalog.write_catalog(relative, catalog)
+          SeedCatalog.write_catalog(relative, catalog, library: @library)
         end
       end
       raise "Catalog out of date:\n  #{problems.first(20).join("\n  ")}#{problems.size > 20 ? "\n  ... #{problems.size - 20} more" : ''}" if problems.any?

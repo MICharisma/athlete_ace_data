@@ -2,6 +2,7 @@ require "fileutils"
 require "json"
 require "yaml"
 require_relative "build_2026"
+require_relative "lib/team_identity"
 
 class ChampionshipHistoryBuilder
   ROOT = File.expand_path("..", __dir__)
@@ -45,6 +46,8 @@ class ChampionshipHistoryBuilder
     @captures = SPORTS.keys.to_h { |league| [ league, JSON.parse(File.read(File.join(source, "#{league.downcase}_alignments.json"))) ] }
     @name_corrections = JSON.parse(File.read(File.join(source, "display_name_corrections.json"))).fetch("corrections")
     @overrides = JSON.parse(File.read(File.join(source, "identity_overrides.json"))).fetch("overrides")
+    @team_identity = TeamIdentity::Resolver.from_overrides(@overrides, league_map: ->(lg) { "#{SPORTS.fetch(lg)}-LEAGUE-#{lg}" })
+      .merge(TeamIdentity::Resolver.load_overrides)
   end
 
   def prepare_ranges
@@ -185,7 +188,7 @@ class ChampionshipHistoryBuilder
   end
 
   def override_for(league, source_id, year)
-    @overrides.find { |entry| entry.values_at("league", "source_id") == [ league, source_id ] && (entry.fetch("from")..entry.fetch("through")).cover?(year) }
+    @team_identity.resolve(source_id, season: year, league: "#{SPORTS.fetch(league)}-LEAGUE-#{league}")&.details
   end
 
   def team_for(league, source_id, year)

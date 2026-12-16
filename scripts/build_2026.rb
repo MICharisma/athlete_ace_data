@@ -4,6 +4,7 @@ require "json"
 require "yaml"
 require_relative "../../../../lib/micharisma_seeders/lib/micharisma_seeders"
 require_relative "lib/seed_catalog"
+require_relative "lib/team_identity"
 
 class Sports2026Builder
   ROOT = File.expand_path("..", __dir__)
@@ -47,6 +48,7 @@ class Sports2026Builder
     @claims = {}
     @identity_report = {}
     @team_ids = {}
+    @team_identity = TeamIdentity::Resolver.load_overrides
     @number_observations = Hash.new { |hash, key| hash[key] = [] }
     @summaries = {}
     legacy = JSON.parse(File.read(File.join(ROOT, "sources/coverage_2025.json")))
@@ -144,7 +146,11 @@ class Sports2026Builder
   def team_code(capture, team)
     league = capture.fetch("league")
     sport = SPORTS.fetch(league)
-    key = [ capture.fetch("provider"), sport, team.fetch("source_id") ]
+    season = capture.fetch("season")
+    resolved = @team_identity.team_code(team.fetch("source_id"), season: season, provider: capture.fetch("provider"), league: "#{sport}-LEAGUE-#{league}")
+    return resolved if resolved
+
+    key = [ capture.fetch("provider"), sport, season, team.fetch("source_id") ]
     return @team_ids[key] if @team_ids.key?(key)
     abbreviation = ABBREVIATIONS.fetch(league, {}).fetch(team.fetch("abbreviation"), team.fetch("abbreviation"))
     code = @known["#{sport}-#{league}-TEAM-#{abbreviation}"]
