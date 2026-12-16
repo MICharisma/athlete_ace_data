@@ -204,6 +204,8 @@ class Sports2026Builder
       end
     end
     if league == "NHL"
+      nhl_venues = JSON.parse(File.read(File.join(ROOT, "sources/nhl_venues_2026/bindings.json"), encoding: "UTF-8"))
+        .fetch("games").to_h { |row| [ row.fetch("game"), row.fetch("stadium") ] }
       campaign_codes = capture.fetch("teams").to_h do |team|
         [ team.fetch("abbreviation"), "#{season}-TEAM-#{team_code(capture, team).split('-TEAM-').last}" ]
       end
@@ -212,11 +214,11 @@ class Sports2026Builder
         records << { "type" => "Game", "code" => code, "attributes" => {
           "name" => "#{game.fetch('away')} at #{game.fetch('home')}", "begin_date" => game.fetch("date"), "end_date" => game.fetch("date"),
           "details" => game.slice("source_id", "start_time_utc", "venue", "state").merge("provider" => "nhl") },
-          "references" => { "context" => "HCK-LEAGUE-NHL", "season" => season },
+          "references" => { "context" => "HCK-LEAGUE-NHL", "season" => season, "stadium" => nhl_venues.fetch(code) },
           "source" => { "url" => game.fetch("source_url"), "captured_on" => capture.fetch("as_of") } }
         %w[home away].each do |side|
           records << { "type" => "Contestant", "code" => "#{code}-#{side.upcase}",
-            "attributes" => { "tiebreakers" => { "side" => side } },
+            "attributes" => { "side" => side, "tiebreakers" => { "side" => side } },
             "references" => { "contest" => code, "campaign" => campaign_codes.fetch(game.fetch(side)) } }
         end
       end

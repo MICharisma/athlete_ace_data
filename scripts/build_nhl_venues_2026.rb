@@ -11,8 +11,8 @@ require_relative "lib/seed_catalog"
 #   sources/geography_2026/*.json         (each team's bound home venues)
 #   sources/nhl_venues_2026/venues.json   (reviewed aliases and new places)
 #   sources/nhl_venues_2026/offsite.json  (NHL landing records for off-site games)
-# The application's Seeds::GameVenueImporter fills missing venues and sides
-# from bindings.json and reports differences. --check fails on drift.
+# scripts/build_2026.rb folds the resulting game stadium and home/away sides
+# from bindings.json directly into yaml/coverage_2026/nhl.yaml. --check fails on drift.
 class NhlVenues2026Builder
   ROOT = File.expand_path("..", __dir__)
   SOURCES = File.join(ROOT, "sources/nhl_venues_2026")
