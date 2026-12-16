@@ -1,0 +1,72 @@
+{
+  "catalog_dir": "catalog",
+  "extension": ".yml",
+  "identity_types": {
+    "Year": [
+      { "path": "years" }
+    ],
+    "Country": [
+      { "min_parts": 2, "path": "places/{part:1}" }
+    ],
+    "State": [
+      { "min_parts": 2, "path": "places/{part:1}" }
+    ],
+    "City": [
+      { "min_parts": 2, "path": "places/{part:1}" }
+    ],
+    "Stadium": [
+      { "min_parts": 2, "path": "venues/{part:1}" }
+    ],
+    "Federation": [
+      { "path": "federations" }
+    ],
+    "Sport": [
+      { "min_parts": 2, "path": "{part:1}/sport" }
+    ],
+    "Position": [
+      { "min_parts": 1, "path": "{part:0}/positions" }
+    ],
+    "Figure": [
+      { "min_parts": 1, "path": "figures/{initial:-1}" }
+    ],
+    "Business": [
+      { "path": "businesses" }
+    ],
+    "Practice": [
+      { "path": "practices" }
+    ],
+    "Protocol": [
+      { "path": "practices" }
+    ],
+    "Topic": [
+      { "path": "topics" }
+    ],
+    "League": [
+      { "exact_parts": 3, "equals": { "1": "LEAGUE" }, "path": "{part:0}/{part:2}/league" }
+    ],
+    "Conference": [
+      { "min_parts": 3, "path": "{part:0}/{part:1}/league" }
+    ],
+    "Division": [
+      { "min_parts": 3, "path": "{part:0}/{part:1}/league" }
+    ],
+    "Team": [
+      { "min_parts": 3, "equals": { "1": "CLUB" }, "path": "{part:0}/clubs" },
+      { "min_parts": 4, "equals": { "2": "TEAM" }, "path": "{part:0}/{part:1}/teams" }
+    ],
+    "Organization": [
+      { "min_parts": 4, "equals": { "2": "ORG" }, "path": "{part:0}/{part:1}/organizations" },
+      { "path": "organizations" }
+    ],
+    "Season": [
+      { "exact_parts": 3, "starts_with": { "2": "SEASON_" }, "path": "{part:0}/{part:1}/seasons" }
+    ],
+    "Campaign": [
+      { "min_parts": 5, "starts_with": { "2": "SEASON_" }, "equals": { "3": "TEAM" }, "path": "{part:0}/{part:1}/campaigns/{strip:2:SEASON_}" }
+    ],
+    "Player": [
+      { "exact_parts": 2, "path": "players/{initial:1}" },
+      { "min_parts": 3, "path": "{part:0}/{part:1}/players/{initial:-1}" }
+    ]
+  }
+}

@@ -1,7 +1,7 @@
 require "fileutils"
 require "json"
 require "yaml"
-require_relative "../../../../lib/micharisma_seeders/lib/micharisma_seeders"
+require_relative "lib/seeders"
 require_relative "capture_nhl_venues_2026"
 require_relative "lib/seed_catalog"
 
@@ -27,15 +27,12 @@ class NhlVenues2026Builder
     @registry = read("sources/nhl_venues_2026/venues.json")
     @offsite = read("sources/nhl_venues_2026/offsite.json")
     @home_names = NhlVenues2026Capture.home_venue_names(read("sources/geography_2026/bindings.json"), read("sources/geography_2026/venues.json"), @registry)
-    registry = MICharismaSeeders::SequenceRegistry.read(File.join(ROOT, "yaml/entity_sequences.yaml"))
-    reader = MICharismaSeeders::Reader.new(registry: registry)
-    @known = {}
+    rows = SeedCatalog.load_library(exclude: "/nhl_venues_2026/")
+    @known = SeedCatalog.known_types(rows)
     @entries = {}
-    Dir.glob(File.join(ROOT, "yaml/**/*.{yaml,yml,json}")).reject { |path| path.include?("/nhl_venues_2026/") || path.end_with?("entity_sequences.yaml") }
-      .flat_map { |path| reader.read(path) }.each do |row|
-        ([ row.code ] + row.aliases).each { |code| @known[code] = row.type }
-        @entries[row.code] = row.references.fetch("campaign") if row.type == "Contestant" && row.code.start_with?("HCK-NHL-GAME_")
-      end
+    rows.each do |row|
+      @entries[row.code] = row.references.fetch("campaign") if row.type == "Contestant" && row.code.start_with?("HCK-NHL-GAME_")
+    end
   end
 
   def read(path)
@@ -55,9 +52,7 @@ class NhlVenues2026Builder
     "CITY-#{venue.fetch('country')}-#{venue.fetch('subdivision')}-#{token(venue.fetch('city'))}"
   end
 
-  def token(value)
-    value.unicode_normalize(:nfd).gsub(/\p{Mn}/, "").upcase.gsub(/[^A-Z0-9]+/, "_").gsub(/\A_|_\z/, "")
-  end
+  def token(value) = SeedCatalog.token(value)
 
   def geography
     records = []

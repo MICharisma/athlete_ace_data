@@ -1,10 +1,9 @@
 require "date"
-require "digest"
 require "fileutils"
 require "json"
-require "net/http"
 require "nokogiri"
 require "optparse"
+require_relative "lib/http_capture"
 
 class Sports2026Capture
   ROOT = File.expand_path("..", __dir__)
@@ -20,21 +19,17 @@ class Sports2026Capture
     @as_of = Date.iso8601(as_of).iso8601
     @refresh = refresh
     @cache = File.join(ROOT, "sources/.http-cache")
-    FileUtils.mkdir_p(@cache)
+    @http = HttpCapture::Client.new(
+      cache_dir: @cache,
+      refresh: refresh,
+      headers: { "User-Agent" => "Mozilla/5.0", "Referer" => "https://www.nba.com/" },
+      open_timeout: 10,
+      read_timeout: 30
+    )
   end
 
   def fetch(url)
-    path = File.join(@cache, Digest::SHA256.hexdigest(url))
-    return File.read(path) if File.file?(path) && !@refresh
-
-    uri = URI(url)
-    response = Net::HTTP.start(uri.host, uri.port, use_ssl: true, open_timeout: 10, read_timeout: 30) do |http|
-      http.get(uri.request_uri, "User-Agent" => "Mozilla/5.0", "Referer" => "https://www.nba.com/")
-    end
-    raise "HTTP #{response.code}: #{url}" unless response.is_a?(Net::HTTPSuccess)
-
-    File.write(path, response.body)
-    response.body
+    @http.get(url)
   end
 
   def json(url)

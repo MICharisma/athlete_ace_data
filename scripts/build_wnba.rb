@@ -1,7 +1,8 @@
 require "json"
 require "set"
-require_relative "../../../../lib/micharisma_seeders/lib/micharisma_seeders"
+require_relative "lib/seeders"
 require_relative "lib/seed_catalog"
+require_relative "lib/player_identity"
 require_relative "lib/team_identity"
 
 # Builds WNBA seasons from sources/wnba: the league, its conferences, Teams
@@ -27,10 +28,7 @@ class WnbaBuilder
   CUP_FINAL_EVENTS = { "2021" => "401353913" }.freeze
   CONFERENCES = { "Eastern Conference" => "East", "Western Conference" => "West" }.freeze
 
-  def self.token(value)
-    value.to_s.unicode_normalize(:nfd).gsub(/\p{Mn}/, "").tr("øØłŁæÆœŒ", "oOlLaAoO").upcase.gsub(/[^A-Z0-9]+/, "_").gsub(/\A_|_\z/, "")
-  end
-
+  def self.token(value) = SeedCatalog.token(value)
   def self.alias_code(id) = "BKT-ESPN-PLAYER_#{id}"
   def self.read(path) = JSON.parse(File.read(path, encoding: "UTF-8"))
 
@@ -46,29 +44,22 @@ class WnbaBuilder
   end
 
   def bind
-    registry = MICharismaSeeders::SequenceRegistry.read(File.join(@library, "entity_sequences.yaml"))
-    reader = MICharismaSeeders::Reader.new(registry: registry)
-    rows = Dir.glob(File.join(@library, "**/*.{yaml,yml,json}")).reject { it.end_with?("entity_sequences.yaml") }.flat_map { reader.read(it) }
-    known = {}
-    rows.each { |row| ([ row.code ] + row.aliases).each { known[it] = row.code } }
+    catalog = PlayerIdentity::Catalog.load(library: @library, sport: SPORT, alias_prefix: /\ABKT-ESPN-PLAYER_(.+)\z/)
+    overrides_path = File.join(@sources, "identity_overrides.json")
+    overrides = File.file?(overrides_path) ? self.class.read(overrides_path).fetch("overrides") : {}
+    binder = PlayerIdentity::Binder.new(
+      catalog: catalog,
+      prefix: "BKT-WNBA-PLAYER-",
+      source_suffix: ->(id) { "_SOURCE_ESPN_#{id}" },
+      existing_basis: "existing_espn_id",
+      overrides: overrides,
+      overrides_path: overrides_path
+    )
+    rule = "An ESPN athlete ID binds to the catalog player already carrying its BKT-ESPN-PLAYER alias. Otherwise it is a new player; a new player whose code is taken is coded with _SOURCE_ESPN_{ID}. Names are never matched."
     @seasons.each do |season|
-      path = File.join(@sources, season, "identity_bindings.json")
-      raise "#{path} exists; bindings are reviewed once. Delete it to rebind." if File.file?(path)
       players = self.class.read(File.join(@sources, season, "season.json")).fetch("players")
-      claimed = {}
-      bindings = players.to_h do |player|
-        id = player.fetch("source_id")
-        existing = known[self.class.alias_code(id)]
-        next [ id, { "code" => existing, "basis" => "existing_espn_id" } ] if existing
-        code = "BKT-WNBA-PLAYER-#{[ player.fetch('last_name'), player.fetch('first_name') ].map { self.class.token(it) }.reject(&:empty?).join('_')}"
-        code += "_SOURCE_ESPN_#{id}" if known.key?(code) || claimed.key?(code)
-        claimed[code] = id
-        [ id, { "code" => code, "basis" => "new" } ]
-      end
-      document = { "season" => season, "rule" => "An ESPN athlete ID binds to the catalog player already carrying its BKT-ESPN-PLAYER alias. Otherwise it is a new player; a new player whose code is taken is coded with _SOURCE_ESPN_{ID}. Names are never matched.",
-        "bindings" => bindings.sort_by { |id, _| id.to_i }.to_h }
-      File.write(path, JSON.pretty_generate(document) + "\n")
-      puts({ season: season, bindings: bindings.size }.merge(bindings.values.map { it.fetch("basis") }.tally.sort.to_h).to_json)
+      summary = binder.write_bindings(path: File.join(@sources, season, "identity_bindings.json"), season: season, rule: rule, players: players)
+      puts summary.to_json
     end
   end
 

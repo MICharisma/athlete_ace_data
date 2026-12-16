@@ -1,9 +1,7 @@
-require "digest"
 require "fileutils"
 require "json"
-require "net/http"
 require "time"
-require "uri"
+require_relative "lib/http_capture"
 
 # Captures a completed WNBA season from ESPN: the clubs and conferences from
 # the season standings, every regular-season and playoff game from the clubs'
@@ -27,33 +25,12 @@ class WnbaCapture
 
   def initialize(as_of:, season:, refresh: false)
     @as_of, @season, @refresh = as_of, season, refresh
+    @http = HttpCapture::Client.new(cache_dir: CACHE, cache_ext: ".body", refresh: refresh, headers: HEADERS, delay: 0.4, retries: 4, min_retry_after: 30)
   end
 
-  def fetch(url, delay: 0.4)
-    cache = File.join(CACHE, "#{Digest::SHA256.hexdigest(url)}.body")
-    return File.read(cache, encoding: "UTF-8") if File.file?(cache) && !@refresh
+  def fetch(url, delay: 0.4) = @http.get(url, delay: delay)
 
-    attempts = 0
-    begin
-      sleep delay
-      uri = URI(url)
-      response = Net::HTTP.start(uri.host, uri.port, use_ssl: true) { it.get(uri.request_uri, HEADERS) }
-      if response.is_a?(Net::HTTPTooManyRequests) || response.is_a?(Net::HTTPServerError)
-        raise "#{url} returned #{response.code} too often" if (attempts += 1) > 4
-        sleep [ response["Retry-After"].to_i, 30 ].max
-        raise IOError
-      end
-      raise "#{url} returned #{response.code}" unless response.is_a?(Net::HTTPSuccess)
-    rescue IOError
-      retry
-    end
-    body = response.body.force_encoding("UTF-8")
-    FileUtils.mkdir_p(CACHE)
-    File.write(cache, body)
-    body
-  end
-
-  def json(url) = JSON.parse(fetch(url))
+  def json(url) = @http.json(url)
 
   # ESPN game times are UTC; dates are US Eastern scoreboard days.
   def eastern_date(time)

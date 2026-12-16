@@ -5,6 +5,7 @@ The JSON Schema Draft 2020-12 files in `v1/` describe both YAML and JSON documen
 - `manifest.schema.json`: shared `micharisma-seeds/v1` envelope and recursively nested groups, independent of an app catalog.
 - `ala.schema.json`: AthleteAce entity types, local definition codes, permitted attributes, and association reference names.
 - `entity-sequences.schema.json`: optional numeric sequence registry and terminology names.
+- `catalog_layout.json` (in `schemas/`): single source of truth for identity types and canonical catalog file rules shared by `scripts/lib/seed_catalog.rb` and `tools/seed_layout.py`.
 
 The catalog schema deliberately does not require relationships on each record: they can be inherited through scope. Model validations, reference resolution, and replay policies still belong to the app. Ascent can use the shared envelope while its model contract evolves; this publication does not install or finalize an Ascent adapter.
 

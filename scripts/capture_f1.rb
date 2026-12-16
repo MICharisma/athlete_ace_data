@@ -1,8 +1,6 @@
-require "digest"
 require "fileutils"
 require "json"
-require "net/http"
-require "uri"
+require_relative "lib/http_capture"
 
 # Captures Formula One seasons from Jolpica-F1, the Ergast-compatible successor
 # to the Ergast API. For each season: calendar, circuits, constructors, drivers,
@@ -21,31 +19,22 @@ class F1Capture
 
   def initialize(as_of:, seasons:, registry: false, refresh: false)
     @as_of, @seasons, @registry, @refresh = as_of, seasons, registry, refresh
+    @http = HttpCapture::Client.new(
+      cache_dir: CACHE,
+      cache_ext: ".json",
+      refresh: refresh,
+      headers: {},
+      delay: 0.5,
+      retries: 5,
+      min_retry_after: 60,
+      retry_on_5xx: false,
+      warn_on_rate_limit: true
+    )
   end
 
   def fetch(path, offset: 0)
     url = "#{BASE}/#{path}.json?limit=#{PAGE}&offset=#{offset}"
-    cache = File.join(CACHE, "#{Digest::SHA256.hexdigest(url)}.json")
-    body = if File.file?(cache) && !@refresh
-      File.read(cache, encoding: "UTF-8")
-    else
-      response = nil
-      # Jolpica allows four requests a second and 500 an hour. A 429 means wait:
-      # honor Retry-After, give up after an hour of waiting in total.
-      6.times do
-        sleep 0.5
-        response = Net::HTTP.get_response(URI(url))
-        break unless response.code == "429"
-        wait = [ response["Retry-After"].to_i, 60 ].max
-        warn "Rate limited on #{url}; waiting #{wait}s"
-        sleep wait
-      end
-      raise "#{url} returned #{response.code}" unless response.is_a?(Net::HTTPSuccess)
-      FileUtils.mkdir_p(CACHE)
-      File.write(cache, response.body)
-      response.body.force_encoding("UTF-8")
-    end
-    JSON.parse(body).fetch("MRData")
+    @http.json(url).fetch("MRData")
   end
 
   # Every page of a table, checked against the advertised total and the season echo.

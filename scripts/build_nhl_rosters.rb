@@ -1,6 +1,7 @@
 require "json"
-require_relative "../../../../lib/micharisma_seeders/lib/micharisma_seeders"
+require_relative "lib/seeders"
 require_relative "lib/seed_catalog"
+require_relative "lib/player_identity"
 
 # Builds past NHL seasons' appearance rosters from sources/nhl_rosters, one
 # batch per season: a Roster for each club's Campaign (its season appearance
@@ -30,9 +31,7 @@ class NhlRosterBuilder
     @existing_activations = existing_activation_codes
   end
 
-  def self.token(value)
-    value.to_s.unicode_normalize(:nfd).gsub(/\p{Mn}/, "").upcase.gsub(/[^A-Z0-9]+/, "_").gsub(/\A_|_\z/, "")
-  end
+  def self.token(value) = SeedCatalog.token(value, transliterate: false)
 
   def self.name_code(player) = "HCK-NHL-PLAYER-#{token(player.fetch('last_name'))}_#{token(player.fetch('first_name'))}"
   def self.alias_code(source_id) = "HCK-NHL-PLAYER_#{source_id}"
@@ -40,11 +39,7 @@ class NhlRosterBuilder
   # An Activation code defined by another batch is reused: each observation
   # code belongs to one file (CONTRIBUTING.md, "Library layout").
   def existing_activation_codes
-    registry = MICharismaSeeders::SequenceRegistry.read(File.join(ROOT, "yaml/entity_sequences.yaml"))
-    reader = MICharismaSeeders::Reader.new(registry: registry)
-    Dir.glob(File.join(ROOT, "yaml/**/*.{yaml,yml,json}"))
-      .reject { |path| path.end_with?("entity_sequences.yaml") || path.start_with?("#{OUTPUT}/") }
-      .flat_map { |path| reader.read(path) }
+    SeedCatalog.load_library(exclude: ->(path) { path.start_with?("#{OUTPUT}/") })
       .filter_map { |record| record.code if record.type == "Activation" }
       .to_h { |code| [ code, true ] }
   end
@@ -60,72 +55,45 @@ class NhlRosterBuilder
 
   # Proposes each season's provider bindings from what the catalog already knows.
   class Binder
+    RULE = "An NHL ID binds to the catalog player already carrying it (alias or the 2026 coverage bindings), then to a reviewed override, then to the one unbound catalog player with the same name and birthdate. Otherwise it is a new player; a new player whose name is taken is coded with _SOURCE_{NHL ID}. Any other case stops for review.".freeze
+
     def initialize
-      registry = MICharismaSeeders::SequenceRegistry.read(File.join(ROOT, "yaml/entity_sequences.yaml"))
-      reader = MICharismaSeeders::Reader.new(registry: registry)
-      players = Dir.glob(File.join(ROOT, "yaml/**/*.{yaml,yml,json}")).reject { it.end_with?("entity_sequences.yaml") }
-        .flat_map { reader.read(it) }.select { it.type == "Player" && (it.references["sport"] || it.scope["sport"]) == SPORT }
-      @players = players.group_by(&:code).transform_values { |rows| rows.reduce({}) { |merged, row| merged.merge(row.attributes) } }
-      @bound = {} # NHL ID => code
-      players.each { |row| row.aliases.grep(/\AHCK-NHL-PLAYER_(\d+)\z/) { @bound[$1] = row.code } }
+      name_key_fn = ->(attributes) { SeedCatalog.name_key(attributes["last_name"], attributes["first_name"], separator: "_", transliterate: false) }
+      @catalog = PlayerIdentity::Catalog.load(sport: SPORT, alias_prefix: /\AHCK-NHL-PLAYER_(\d+)\z/, name_key: name_key_fn)
       report = JSON.parse(File.read(File.join(ROOT, "sources/coverage_2026/report.json"), encoding: "UTF-8"))
-      report.fetch("identity_bindings").select { it.fetch("provider") == "nhl" }.each { @bound[it.fetch("source_id")] ||= it.fetch("code") }
+      report.fetch("identity_bindings").select { it.fetch("provider") == "nhl" }.each { @catalog.register_provider_binding(it.fetch("source_id"), it.fetch("code")) }
       # The 2025 capture kept NHL IDs as source keys on players it coded by name (as scripts/build_2026.rb reads them).
       legacy = JSON.parse(File.read(File.join(ROOT, "sources/coverage_2025.json"), encoding: "UTF-8"))
       legacy.fetch("teams").select { it.fetch("league") == "NHL" }.flat_map { it.fetch("players") }.each do |player|
         base = NhlRosterBuilder.name_code(player)
-        code = [ "#{base}_SOURCE_#{player.fetch('source_key')}", base ].find { @players.key?(it) }
-        @bound[player.fetch("source_key")] ||= code if code
+        code = [ "#{base}_SOURCE_#{player.fetch('source_key')}", base ].find { @catalog.players_by_code.key?(it) }
+        @catalog.register_provider_binding(player.fetch("source_key"), code) if code
       end
       overrides_path = File.join(SOURCES, "identity_overrides.json")
-      @overrides = File.file?(overrides_path) ? JSON.parse(File.read(overrides_path, encoding: "UTF-8")).fetch("overrides") : {}
-      @claimed = @bound.invert
-      @by_name = @players.keys.group_by { |code| name_key(@players.fetch(code)) }
+      overrides = File.file?(overrides_path) ? JSON.parse(File.read(overrides_path, encoding: "UTF-8")).fetch("overrides") : {}
+      @binder = PlayerIdentity::Binder.new(
+        catalog: @catalog,
+        prefix: "HCK-NHL-PLAYER-",
+        source_suffix: ->(id) { "_SOURCE_#{id}" },
+        existing_basis: "existing_nhl_id",
+        overrides: overrides,
+        overrides_path: overrides_path,
+        override_keys: %w[code],
+        allow_new_override: true,
+        validate_override_in_catalog: true,
+        check_unbound_namesakes: :birthdate,
+        disambiguate_all_colliding_new: true,
+        name_key: name_key_fn,
+        token: ->(value) { NhlRosterBuilder.token(value) },
+        unresolved_error: ->(review) { "Bind these by hand in sources/nhl_rosters/identity_overrides.json (NHL ID => code or \"new\"):\n#{JSON.pretty_generate(review)}" }
+      )
     end
-
-    def name_key(attributes) = "#{NhlRosterBuilder.token(attributes['last_name'])}_#{NhlRosterBuilder.token(attributes['first_name'])}"
 
     def bind(season)
-      path = File.join(SOURCES, season, "identity_bindings.json")
-      raise "#{path} exists; bindings are reviewed once. Delete it to rebind." if File.file?(path)
       capture = JSON.parse(File.read(File.join(SOURCES, season, "season.json"), encoding: "UTF-8"))
       players = capture.fetch("teams").flat_map { it.fetch("players") }.uniq { it.fetch("source_id") }
-      bindings = {}
-      review = []
-      players.each do |player|
-        id = player.fetch("source_id")
-        bindings[id] = binding(player) || (review << player.slice("source_id", "first_name", "last_name", "birthdate") && nil)
-      end
-      raise "Bind these by hand in sources/nhl_rosters/identity_overrides.json (NHL ID => code or \"new\"):\n#{JSON.pretty_generate(review)}" if review.any?
-
-      # New players who would share a code are told apart by NHL ID.
-      fresh = bindings.select { |_, row| row.fetch("basis") == "new" }
-      fresh.group_by { |_, row| row.fetch("code") }.each do |code, rows|
-        next unless rows.size > 1 || @players.key?(code)
-        rows.each { |id, row| row["code"] = "#{code}_SOURCE_#{id}" }
-      end
-      document = { "season" => season, "rule" => "An NHL ID binds to the catalog player already carrying it (alias or the 2026 coverage bindings), then to a reviewed override, then to the one unbound catalog player with the same name and birthdate. Otherwise it is a new player; a new player whose name is taken is coded with _SOURCE_{NHL ID}. Any other case stops for review.",
-        "bindings" => bindings.sort_by { |id, _| id.to_i }.to_h }
-      File.write(path, JSON.pretty_generate(document) + "\n")
-      puts({ season: season, bindings: bindings.size }.merge(bindings.values.map { it.fetch("basis") }.tally.sort.to_h).to_json)
-    end
-
-    def binding(player)
-      id = player.fetch("source_id")
-      return { "code" => @bound.fetch(id), "basis" => "existing_nhl_id" } if @bound.key?(id)
-      if @overrides.key?(id)
-        code = @overrides.fetch(id).fetch("code")
-        return { "code" => NhlRosterBuilder.name_code(player), "basis" => "new" } if code == "new"
-        raise "Override for #{id} names #{code}, which isn't a catalog hockey player" unless @players.key?(code)
-        return { "code" => code, "basis" => "reviewed_override" }
-      end
-      candidates = @by_name.fetch(name_key(player), []).reject { @claimed.key?(it) }
-      return { "code" => NhlRosterBuilder.name_code(player), "basis" => "new" } if candidates.empty?
-      return nil if candidates.size > 1
-      known = @players.fetch(candidates.first)["birthdate"]
-      return nil unless known && player["birthdate"]
-      return { "code" => candidates.first, "basis" => "existing_name_and_birthdate" } if known == player["birthdate"]
-      { "code" => NhlRosterBuilder.name_code(player), "basis" => "new" } # A namesake; the code gets _SOURCE_ above.
+      summary = @binder.write_bindings(path: File.join(SOURCES, season, "identity_bindings.json"), season: season, rule: RULE, players: players)
+      puts summary.to_json
     end
   end
 

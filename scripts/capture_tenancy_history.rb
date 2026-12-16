@@ -1,11 +1,9 @@
 require "date"
-require "digest"
 require "fileutils"
 require "json"
-require "net/http"
 require "time"
-require "uri"
 require "yaml"
+require_relative "lib/http_capture"
 
 # Captures every NBA, NFL, NHL and MLB team's regular-season home games from
 # 2015 (2015-16) through 2025 (2025-26), summarised by venue, so that
@@ -33,6 +31,18 @@ class TenancyHistoryCapture
     # The NHL's own 2020-21 listing has abbreviations only; ESPN's IDs for
     # them come from the neighbouring ESPN listings.
     @nhl_ids = @alignments.fetch("NHL").values.flatten.select { it["provider_team_id"] }.to_h { it.values_at("source_id", "provider_team_id") }
+    @http = HttpCapture::Client.new(
+      cache_dir: CACHE,
+      cache_ext: ".json",
+      refresh: refresh,
+      open_timeout: 15,
+      read_timeout: 60,
+      retries: 2,
+      retry_on_rate_limit: false,
+      retry_on_5xx: false,
+      retry_on_error: true,
+      backoff: ->(attempt) { 2 * attempt }
+    )
   end
 
   def run
@@ -128,26 +138,7 @@ class TenancyHistoryCapture
     JSON.parse(File.read(File.join(ROOT, path), encoding: "UTF-8"))
   end
 
-  def fetch(url)
-    path = File.join(CACHE, "#{Digest::SHA256.hexdigest(url)}.json")
-    return File.read(path, encoding: "UTF-8") if File.file?(path) && !@refresh
-    attempts = 0
-    begin
-      uri = URI(url)
-      response = Net::HTTP.start(uri.host, uri.port, use_ssl: true, open_timeout: 15, read_timeout: 60) do |http|
-        http.get(uri.request_uri, "User-Agent" => "Mozilla/5.0", "Accept" => "application/json")
-      end
-      raise "#{url} returned #{response.code}" unless response.is_a?(Net::HTTPSuccess)
-    rescue StandardError
-      attempts += 1
-      raise if attempts >= 3
-      sleep 2 * attempts
-      retry
-    end
-    FileUtils.mkdir_p(CACHE)
-    File.write(path, response.body)
-    response.body.force_encoding("UTF-8")
-  end
+  def fetch(url) = @http.get(url)
 end
 
 if $PROGRAM_NAME == __FILE__

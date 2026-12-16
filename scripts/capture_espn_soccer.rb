@@ -1,9 +1,7 @@
-require "digest"
 require "fileutils"
 require "json"
-require "net/http"
 require "time"
-require "uri"
+require_relative "lib/http_capture"
 
 # Captures a completed domestic soccer league season from ESPN: the clubs and
 # final table from the season standings, every league match from the clubs'
@@ -35,35 +33,14 @@ class EspnSoccerCapture
     @standings = "https://site.api.espn.com/apis/v2/sports/soccer/#{@config.fetch('espn')}/standings"
     @core = "https://sports.core.api.espn.com/v2/sports/soccer/leagues/#{@config.fetch('espn')}"
     @cache = File.join(ROOT, "sources/.http-cache/espn_soccer")
+    @http = HttpCapture::Client.new(cache_dir: @cache, cache_ext: ".body", refresh: refresh, headers: HEADERS, delay: 0.4, retries: 4, min_retry_after: 30)
   end
 
   def label = @config["calendar_year"] ? @season.to_s : "#{@season}_#{@season + 1}"
 
-  def fetch(url)
-    cache = File.join(@cache, "#{Digest::SHA256.hexdigest(url)}.body")
-    return File.read(cache, encoding: "UTF-8") if File.file?(cache) && !@refresh
+  def fetch(url) = @http.get(url)
 
-    attempts = 0
-    begin
-      sleep 0.4
-      uri = URI(url)
-      response = Net::HTTP.start(uri.host, uri.port, use_ssl: true) { it.get(uri.request_uri, HEADERS) }
-      if response.is_a?(Net::HTTPTooManyRequests) || response.is_a?(Net::HTTPServerError)
-        raise "#{url} returned #{response.code} too often" if (attempts += 1) > 4
-        sleep [ response["Retry-After"].to_i, 30 ].max
-        raise IOError
-      end
-      raise "#{url} returned #{response.code}" unless response.is_a?(Net::HTTPSuccess)
-    rescue IOError
-      retry
-    end
-    body = response.body.force_encoding("UTF-8")
-    FileUtils.mkdir_p(@cache)
-    File.write(cache, body)
-    body
-  end
-
-  def json(url) = JSON.parse(fetch(url))
+  def json(url) = @http.json(url)
 
   # ESPN kickoff times are UTC; dates are the league's local calendar days.
   def local_date(time)

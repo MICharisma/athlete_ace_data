@@ -1,9 +1,7 @@
-require "digest"
 require "fileutils"
 require "json"
-require "net/http"
-require "uri"
 require "yaml"
+require_relative "lib/http_capture"
 
 # Captures completed NHL seasons' club appearance unions from the NHL web API.
 # Archived club-stats (game types 2 and 3) list every skater and goalie who
@@ -26,24 +24,10 @@ class NhlRosterCapture
 
   def initialize(as_of:, seasons:, refresh: false)
     @as_of, @seasons, @refresh = as_of, seasons, refresh
+    @http = HttpCapture::Client.new(cache_dir: CACHE, cache_ext: ".json", refresh: refresh, headers: HEADERS, delay: 0.5)
   end
 
-  def fetch(path)
-    url = "#{BASE}/#{path}"
-    cache = File.join(CACHE, "#{Digest::SHA256.hexdigest(url)}.json")
-    body = if File.file?(cache) && !@refresh
-      File.read(cache, encoding: "UTF-8")
-    else
-      sleep 0.5
-      uri = URI(url)
-      response = Net::HTTP.start(uri.host, uri.port, use_ssl: true) { it.get(uri.request_uri, HEADERS) }
-      raise "#{url} returned #{response.code}" unless response.is_a?(Net::HTTPSuccess)
-      FileUtils.mkdir_p(CACHE)
-      File.write(cache, response.body)
-      response.body.force_encoding("UTF-8")
-    end
-    JSON.parse(body)
-  end
+  def fetch(path) = @http.json("#{BASE}/#{path}")
 
   def label(start) = "#{start}_#{start + 1}"
   def season_id(start) = "#{start}#{start + 1}"

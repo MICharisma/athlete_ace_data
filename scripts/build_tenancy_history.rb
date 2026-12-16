@@ -280,9 +280,7 @@ class TenancyHistoryBuilder
     Dir.glob(File.join(SeedCatalog::LIBRARY, "catalog/venues/*.yml")).flat_map { SeedCatalog.read_catalog(it.delete_prefix("#{SeedCatalog::LIBRARY}/")).keys }
   end
 
-  def token(value)
-    value.unicode_normalize(:nfd).gsub(/\p{Mn}/, "").upcase.gsub(/[^A-Z0-9]+/, "_").gsub(/\A_|_\z/, "")
-  end
+  def token(value) = SeedCatalog.token(value)
 
   def read(path)
     JSON.parse(File.read(path, encoding: "UTF-8"))

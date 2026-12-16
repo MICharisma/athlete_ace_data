@@ -1,7 +1,7 @@
 require "fileutils"
 require "json"
 require "yaml"
-require_relative "../../../../lib/micharisma_seeders/lib/micharisma_seeders"
+require_relative "lib/seeders"
 require_relative "lib/seed_catalog"
 
 # Builds baseball and football position vocabularies, then attaches each
@@ -60,12 +60,7 @@ class PositionAssignments2026Builder
   def initialize(check: false)
     @check = check
     @writer = SeedCatalog::Writer.new(check: check)
-    registry = MICharismaSeeders::SequenceRegistry.read(File.join(ROOT, "yaml/entity_sequences.yaml"))
-    reader = MICharismaSeeders::Reader.new(registry: registry)
-    paths = Dir.glob(File.join(ROOT, "yaml/**/*.{yaml,yml,json}"))
-      .reject { |path| path.include?("/positions/") || path.include?("/position_assignments_2026/") || path.end_with?("entity_sequences.yaml") }
-    @known = {}
-    paths.flat_map { |path| reader.read(path) }.each { |row| ([ row.code ] + row.aliases).each { |code| @known[code] = row.type } }
+    @known = SeedCatalog.known_types(SeedCatalog.load_library(exclude: [ "/positions/", "/position_assignments_2026/" ]))
     @report = { "vocabularies" => {}, "assignments" => {}, "splits" => [] }
   end
 

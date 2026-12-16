@@ -1,7 +1,8 @@
 require "json"
 require "set"
-require_relative "../../../../lib/micharisma_seeders/lib/micharisma_seeders"
+require_relative "lib/seeders"
 require_relative "lib/seed_catalog"
+require_relative "lib/player_identity"
 
 # Builds the men's FIFA World Cup from sources/world_cup: FIFA, its member
 # associations' national sides as Teams in a FIFA_MEN League (confederations
@@ -24,8 +25,8 @@ class WorldCupBuilder
   STAGES = [ "Group Stage", "Round of 32", "Round of 16", "Quarterfinals", "Semifinals", "3rd-Place Match", "Final" ].freeze
 
   def self.read(path) = JSON.parse(File.read(path, encoding: "UTF-8"))
-  def self.token(value) = value.to_s.unicode_normalize(:nfd).gsub(/\p{Mn}/, "").tr("øØłŁæÆœŒßđĐı", "oOlLaAoOsdDi").upcase.gsub(/[^A-Z0-9]+/, "_").gsub(/\A_|_\z/, "")
-  def self.name_key(first, last) = token([ first, last ].compact.join(" ")).delete("_")
+  def self.token(value) = SeedCatalog.token(value)
+  def self.name_key(first, last) = SeedCatalog.name_key(first, last)
   def self.player_alias(id) = "SOC-ESPN-PLAYER_#{id}"
   def self.team_alias(id) = "SOC-ESPN-TEAM_#{id}"
 
@@ -42,41 +43,29 @@ class WorldCupBuilder
   end
 
   def bind(season)
-    path = File.join(SOURCES, season, "identity_bindings.json")
-    raise "#{path} exists; bindings are reviewed once. Delete it to rebind." if File.file?(path)
-    registry = MICharismaSeeders::SequenceRegistry.read(File.join(ROOT, "yaml/entity_sequences.yaml"))
-    reader = MICharismaSeeders::Reader.new(registry: registry)
-    rows = Dir.glob(File.join(ROOT, "yaml/**/*.{yaml,yml,json}")).reject { it.end_with?("entity_sequences.yaml") }.flat_map { reader.read(it) }
-    known = {}
-    rows.each { |row| ([ row.code ] + row.aliases).each { known[it] = row.code } }
-    unbound = rows.select { it.type == "Player" && (it.references["sport"] || it.scope["sport"]) == SPORT && it.aliases.none? { it.start_with?("SOC-ESPN-PLAYER_") } }
-      .group_by { self.class.name_key(it.attributes["first_name"], it.attributes["last_name"]) }
     overrides_path = File.join(SOURCES, "identity_overrides.json")
     overrides = File.file?(overrides_path) ? self.class.read(overrides_path).fetch("overrides") : {}
-    prefix = "SOC-#{@fifa.dig('competition', 'segment')}-PLAYER-"
-    names = known.values.uniq.select { it.start_with?("SOC-") && it.include?("-PLAYER-") }.map { it.split("-PLAYER-").last }.to_set
-    claimed = {}
-    unresolved = []
-    bindings = @captures.fetch(season).fetch("players").to_h do |player|
-      id = player.fetch("source_id")
-      existing = known[self.class.player_alias(id)]
-      next [ id, { "code" => existing, "basis" => "existing_espn_id" } ] if existing
-      if (override = overrides[id])
-        next [ id, override.slice("code", "url").merge("basis" => override.fetch("basis"), "reason" => override.fetch("reason")) ]
-      end
-      namesakes = unbound.fetch(self.class.name_key(player["first_name"], player["last_name"]), [])
-      unresolved << { "espn_id" => id, "name" => player.fetch("display_name"), "birthdate" => player["birthdate"], "catalog" => namesakes.map(&:code) } if namesakes.any?
-      code = prefix + [ player["last_name"], player["first_name"] ].map { self.class.token(it) }.reject(&:empty?).join("_")
-      # A namesake anywhere in catalog soccer, under any league prefix, is a homonym: disambiguate by provider ID.
-      code += "_SOURCE_ESPN_#{id}" if names.include?(code.split("-PLAYER-").last) || claimed.key?(code)
-      claimed[code] = id
-      [ id, { "code" => code, "basis" => "new" } ]
-    end
-    raise "Same-named catalog players without ESPN IDs; decide each in #{overrides_path}: #{JSON.pretty_generate(unresolved)}" if unresolved.any?
-    document = { "season" => season, "rule" => "An ESPN athlete ID binds to the catalog player already carrying its SOC-ESPN-PLAYER alias, or to a reviewed override. Otherwise it is a new player; a new player whose code is taken is coded with _SOURCE_ESPN_{ID}. Names are never matched.",
-      "bindings" => bindings.sort_by { |id, _| id.to_i }.to_h }
-    File.write(path, JSON.pretty_generate(document) + "\n")
-    puts({ season: season, bindings: bindings.size }.merge(bindings.values.map { it.fetch("basis") }.tally.sort.to_h).to_json)
+    catalog = PlayerIdentity::Catalog.load(sport: SPORT, alias_prefix: /\ASOC-ESPN-PLAYER_(.+)\z/)
+    binder = PlayerIdentity::Binder.new(
+      catalog: catalog,
+      prefix: "SOC-#{@fifa.dig('competition', 'segment')}-PLAYER-",
+      source_suffix: ->(id) { "_SOURCE_ESPN_#{id}" },
+      existing_basis: "existing_espn_id",
+      overrides: overrides,
+      overrides_path: overrides_path,
+      override_keys: %w[code url basis reason],
+      check_unbound_namesakes: :stop,
+      cross_league_homonyms: true,
+      unresolved_error: ->(unresolved) { "Same-named catalog players without ESPN IDs; decide each in #{overrides_path}: #{JSON.pretty_generate(unresolved)}" }
+    )
+    rule = "An ESPN athlete ID binds to the catalog player already carrying its SOC-ESPN-PLAYER alias, or to a reviewed override. Otherwise it is a new player; a new player whose code is taken is coded with _SOURCE_ESPN_{ID}. Names are never matched."
+    summary = binder.write_bindings(
+      path: File.join(SOURCES, season, "identity_bindings.json"),
+      season: season,
+      rule: rule,
+      players: @captures.fetch(season).fetch("players")
+    )
+    puts summary.to_json
   end
 
   def record(type, code, attributes = {}, references = {}, source: nil, aliases: nil)

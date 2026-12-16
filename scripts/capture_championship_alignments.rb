@@ -1,8 +1,8 @@
 require "date"
 require "fileutils"
 require "json"
-require "net/http"
 require "optparse"
+require_relative "lib/http_capture"
 
 class ChampionshipAlignmentCapture
   ROOT = File.expand_path("..", __dir__)
@@ -17,6 +17,7 @@ class ChampionshipAlignmentCapture
     @cache = {}
     @output = File.join(ROOT, "sources/championship_history")
     @leagues = leagues
+    @http = HttpCapture::Client.new(headers: { "User-Agent" => "Mozilla/5.0", "Accept" => "application/json" })
   end
 
   def call
@@ -69,21 +70,9 @@ class ChampionshipAlignmentCapture
     end
   end
 
-  def get(url)
-    uri = URI(url)
-    response = Net::HTTP.start(uri.host, uri.port, use_ssl: true, open_timeout: 15, read_timeout: 30) do |http|
-      http.get(uri.request_uri, "User-Agent" => "Mozilla/5.0", "Accept" => "application/json")
-    end
-    raise "HTTP #{response.code}: #{url}" unless response.is_a?(Net::HTTPSuccess)
+  def get(url) = @http.json(url)
 
-    JSON.parse(response.body)
-  end
-
-  def reachable?(host)
-    Net::HTTP.start(host, 443, use_ssl: true, open_timeout: 10, read_timeout: 10) { |http| http.head("/").is_a?(Net::HTTPResponse) }
-  rescue StandardError
-    false
-  end
+  def reachable?(host) = @http.reachable?(host)
 
   # ESPN's season-specific team record names the team and its division
   # group, whose parent is the conference.

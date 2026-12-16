@@ -2,7 +2,7 @@ require "date"
 require "fileutils"
 require "json"
 require "yaml"
-require_relative "../../../../lib/micharisma_seeders/lib/micharisma_seeders"
+require_relative "lib/seeders"
 require_relative "lib/seed_catalog"
 require_relative "lib/team_identity"
 
@@ -26,12 +26,8 @@ class Sports2026Builder
     @check = check
     @writer = SeedCatalog::Writer.new(check: check)
     @output = File.join(ROOT, "yaml/coverage_2026")
-    registry = MICharismaSeeders::SequenceRegistry.read(File.join(ROOT, "yaml/entity_sequences.yaml"))
-    reader = MICharismaSeeders::Reader.new(registry: registry)
-    paths = Dir.glob(File.join(ROOT, "yaml/**/*.{yaml,yml,json}")).reject { |path| path.include?("/coverage_2026/") || path.end_with?("entity_sequences.yaml") }
-    @existing = paths.flat_map { |path| reader.read(path) }
-    @known = {}
-    @existing.each { |row| ([ row.code ] + row.aliases).each { |code| @known[code] = row.code } }
+    @existing = SeedCatalog.load_library(exclude: "/coverage_2026/")
+    @known = SeedCatalog.known_codes(@existing)
     @records = {}
     @names = Hash.new { |hash, key| hash[key] = [] }
     @existing.select { |row| row.type == "Player" }.each do |row|
@@ -64,13 +60,9 @@ class Sports2026Builder
     end
   end
 
-  def token(value)
-    value.unicode_normalize(:nfd).gsub(/\p{Mn}/, "").tr("øØłŁæÆœŒ", "oOlLaAoO").upcase.gsub(/[^A-Z0-9]+/, "_").gsub(/\A_|_\z/, "")
-  end
+  def token(value) = SeedCatalog.token(value)
 
-  def name_key(first, last)
-    token("#{first} #{last}").delete("_")
-  end
+  def name_key(first, last) = SeedCatalog.name_key(first, last)
 
   def add(type, code, attributes = {}, references = {}, source: nil)
     return @known.fetch(code) if @known.key?(code)

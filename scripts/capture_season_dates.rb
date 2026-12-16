@@ -1,11 +1,10 @@
 require "date"
-require "digest"
 require "fileutils"
 require "json"
-require "net/http"
 require "optparse"
 require "time"
 require "yaml"
+require_relative "lib/http_capture"
 
 # Captures the first and last regular-season game dates for every NBA, NFL,
 # NHL, MLB, MLS and Premier League season in the library. MLB's come from the official Stats API
@@ -35,7 +34,7 @@ class SeasonDatesCapture
     @as_of = Date.iso8601(as_of)
     @refresh, @output = refresh, output
     @cache = File.join(ROOT, "sources/.http-cache")
-    FileUtils.mkdir_p(@cache)
+    @http = HttpCapture::Client.new(cache_dir: @cache, refresh: refresh, delay: 0.2, open_timeout: 10, read_timeout: 30)
   end
 
   def call
@@ -146,18 +145,7 @@ class SeasonDatesCapture
   end
 
   def json(url)
-    path = File.join(@cache, Digest::SHA256.hexdigest(url))
-    unless File.file?(path) && !@refresh
-      uri = URI(url)
-      response = Net::HTTP.start(uri.host, uri.port, use_ssl: true, open_timeout: 10, read_timeout: 30) do |http|
-        http.get(uri.request_uri, "User-Agent" => "Mozilla/5.0", "Accept" => "application/json")
-      end
-      raise "HTTP #{response.code}: #{url}" unless response.is_a?(Net::HTTPSuccess)
-
-      File.write(path, response.body)
-      sleep 0.2
-    end
-    JSON.parse(File.read(path, encoding: "UTF-8"))
+    @http.json(url)
   end
 end
 

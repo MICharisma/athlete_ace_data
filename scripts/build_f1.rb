@@ -1,6 +1,6 @@
 require "forwardable"
 require "json"
-require_relative "../../../../lib/micharisma_seeders/lib/micharisma_seeders"
+require_relative "lib/seeders"
 require_relative "lib/seed_catalog"
 require_relative "lib/team_identity"
 
@@ -36,11 +36,7 @@ class F1Builder
     @seasons = seasons || captured
     missing = @seasons - captured
     raise "Seasons not captured: #{missing.join(', ')}" if missing.any?
-    registry = MICharismaSeeders::SequenceRegistry.read(File.join(ROOT, "yaml/entity_sequences.yaml"))
-    reader = MICharismaSeeders::Reader.new(registry: registry)
-    @known = {}
-    Dir.glob(File.join(ROOT, "yaml/**/*.{yaml,yml,json}")).reject { it.include?("/yaml/f1/") || it.end_with?("entity_sequences.yaml") }
-      .flat_map { reader.read(it) }.each { |row| ([ row.code ] + row.aliases).each { |code| @known[code] = row.type } }
+    @known = SeedCatalog.known_types(SeedCatalog.load_library(exclude: "/yaml/f1/"))
     @players = player_codes
   end
 
@@ -48,9 +44,7 @@ class F1Builder
     JSON.parse(File.read(File.join(SOURCES, name), encoding: "UTF-8"))
   end
 
-  def token(value)
-    value.unicode_normalize(:nfd).gsub(/\p{Mn}/, "").upcase.gsub(/[^A-Z0-9]+/, "_").gsub(/\A_|_\z/, "")
-  end
+  def token(value) = SeedCatalog.token(value, transliterate: false)
 
   def record(type, code, attributes = {}, references = {}, source: nil, aliases: nil)
     row = { "type" => type, "code" => code, "attributes" => attributes, "references" => references }

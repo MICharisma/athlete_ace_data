@@ -1,7 +1,7 @@
 require "fileutils"
 require "json"
 require "yaml"
-require_relative "../../../../lib/micharisma_seeders/lib/micharisma_seeders"
+require_relative "lib/seeders"
 require_relative "lib/seed_catalog"
 
 # Builds the 2026-27 Ivy League basketball manifests offline from the
@@ -22,19 +22,13 @@ class NcaaIvy2026Builder
   def initialize(check: false)
     @check = check
     @writer = SeedCatalog::Writer.new(check: check)
-    registry = MICharismaSeeders::SequenceRegistry.read(File.join(ROOT, "yaml/entity_sequences.yaml"))
-    reader = MICharismaSeeders::Reader.new(registry: registry)
-    paths = Dir.glob(File.join(ROOT, "yaml/**/*.{yaml,yml,json}")).reject { |path| path.include?("/ncaa_ivy_2026/") || path.end_with?("entity_sequences.yaml") }
-    @known = {}
-    paths.flat_map { |path| reader.read(path) }.each { |row| ([ row.code ] + row.aliases).each { |code| @known[code] = row.code } }
+    @known = SeedCatalog.known_codes(SeedCatalog.load_library(exclude: "/ncaa_ivy_2026/"))
     missing = REQUIRED.reject { |code| @known.key?(code) }
     raise "Missing catalog parents: #{missing.join(', ')}" if missing.any?
     @report = { "coverage" => {}, "withheld" => [], "identity_bindings" => [] }
   end
 
-  def token(value)
-    value.unicode_normalize(:nfd).gsub(/\p{Mn}/, "").tr("øØłŁæÆœŒ", "oOlLaAoO").upcase.gsub(/[^A-Z0-9]+/, "_").gsub(/\A_|_\z/, "")
-  end
+  def token(value) = SeedCatalog.token(value)
 
   def record(type, code, attributes = {}, references = {}, source: nil, aliases: nil)
     row = { "type" => type, "code" => code, "attributes" => attributes, "references" => references }

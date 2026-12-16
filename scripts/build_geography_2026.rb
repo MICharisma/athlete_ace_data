@@ -16,9 +16,7 @@ class Geography2026Builder
     @records[code] ||= record
   end
 
-  def token(value)
-    value.unicode_normalize(:nfd).gsub(/\p{Mn}/, "").upcase.gsub(/[^A-Z0-9]+/, "_").gsub(/\A_|_\z/, "")
-  end
+  def token(value) = SeedCatalog.token(value)
 
   def write(relative, content)
     path = File.join(ROOT, relative)
