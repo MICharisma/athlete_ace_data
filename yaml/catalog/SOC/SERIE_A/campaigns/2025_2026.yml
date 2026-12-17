@@ -1,0 +1,525 @@
+---
+format: micharisma-seeds/v1
+namespace: MIC
+catalog: ALA
+records:
+- type: Campaign
+  code: SOC-SERIE_A-SEASON_2025_2026-TEAM-ATA
+  attributes:
+    display_name: Atalanta
+    abbreviation: ATA
+    details:
+      rank: 7
+      played: 38
+      wins: 15
+      draws: 14
+      losses: 9
+      goals_for: 51
+      goals_against: 36
+      points: 59
+  references:
+    team: SOC-CLUB-ESPN_105
+    season: SOC-SERIE_A-SEASON_2025_2026
+    stadium: STADIUM-IT-25-BERGAMO-NEW_BALANCE_ARENA
+    city: CITY-IT-25-BERGAMO
+  source:
+    url: https://site.api.espn.com/apis/v2/sports/soccer/ita.1/standings?season=2025
+    captured_on: '2026-12-16'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 380 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Campaign
+  code: SOC-SERIE_A-SEASON_2025_2026-TEAM-BOL
+  attributes:
+    display_name: Bologna
+    abbreviation: BOL
+    details:
+      rank: 8
+      played: 38
+      wins: 16
+      draws: 8
+      losses: 14
+      goals_for: 49
+      goals_against: 46
+      points: 56
+  references:
+    team: SOC-CLUB-ESPN_107
+    season: SOC-SERIE_A-SEASON_2025_2026
+    stadium: STADIUM-IT-45-BOLOGNA-STADIO_RENATO_DALLARA
+    city: CITY-IT-45-BOLOGNA
+  source:
+    url: https://site.api.espn.com/apis/v2/sports/soccer/ita.1/standings?season=2025
+    captured_on: '2026-12-16'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 380 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Campaign
+  code: SOC-SERIE_A-SEASON_2025_2026-TEAM-CAG
+  attributes:
+    display_name: Cagliari
+    abbreviation: CAG
+    details:
+      rank: 14
+      played: 38
+      wins: 11
+      draws: 10
+      losses: 17
+      goals_for: 40
+      goals_against: 53
+      points: 43
+  references:
+    team: SOC-CLUB-ESPN_2925
+    season: SOC-SERIE_A-SEASON_2025_2026
+    stadium: STADIUM-IT-88-CAGLIARI-UNIPOL_DOMUS
+    city: CITY-IT-88-CAGLIARI
+  source:
+    url: https://site.api.espn.com/apis/v2/sports/soccer/ita.1/standings?season=2025
+    captured_on: '2026-12-16'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 380 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Campaign
+  code: SOC-SERIE_A-SEASON_2025_2026-TEAM-COMO
+  attributes:
+    display_name: Como
+    abbreviation: COMO
+    details:
+      rank: 4
+      played: 38
+      wins: 20
+      draws: 11
+      losses: 7
+      goals_for: 65
+      goals_against: 29
+      points: 71
+  references:
+    team: SOC-CLUB-ESPN_2572
+    season: SOC-SERIE_A-SEASON_2025_2026
+    stadium: STADIUM-IT-25-COMO-GIUSEPPE_SINIGAGLIA
+    city: CITY-IT-25-COMO
+  source:
+    url: https://site.api.espn.com/apis/v2/sports/soccer/ita.1/standings?season=2025
+    captured_on: '2026-12-16'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 380 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Campaign
+  code: SOC-SERIE_A-SEASON_2025_2026-TEAM-CRE
+  attributes:
+    display_name: Cremonese
+    abbreviation: CRE
+    details:
+      rank: 18
+      played: 38
+      wins: 8
+      draws: 10
+      losses: 20
+      goals_for: 32
+      goals_against: 57
+      points: 34
+  references:
+    team: SOC-CLUB-ESPN_4050
+    season: SOC-SERIE_A-SEASON_2025_2026
+    stadium: STADIUM-IT-25-CREMONA-STADIO_GIOVANNI_ZINI
+    city: CITY-IT-25-CREMONA
+  source:
+    url: https://site.api.espn.com/apis/v2/sports/soccer/ita.1/standings?season=2025
+    captured_on: '2026-12-16'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 380 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Campaign
+  code: SOC-SERIE_A-SEASON_2025_2026-TEAM-FIO
+  attributes:
+    display_name: Fiorentina
+    abbreviation: FIO
+    details:
+      rank: 15
+      played: 38
+      wins: 9
+      draws: 15
+      losses: 14
+      goals_for: 41
+      goals_against: 50
+      points: 42
+  references:
+    team: SOC-CLUB-ESPN_109
+    season: SOC-SERIE_A-SEASON_2025_2026
+    stadium: STADIUM-IT-52-FIRENZE-STADIO_ARTEMIO_FRANCHI
+    city: CITY-IT-52-FIRENZE
+  source:
+    url: https://site.api.espn.com/apis/v2/sports/soccer/ita.1/standings?season=2025
+    captured_on: '2026-12-16'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 380 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Campaign
+  code: SOC-SERIE_A-SEASON_2025_2026-TEAM-GEN
+  attributes:
+    display_name: Genoa
+    abbreviation: GEN
+    details:
+      rank: 16
+      played: 38
+      wins: 10
+      draws: 11
+      losses: 17
+      goals_for: 41
+      goals_against: 51
+      points: 41
+  references:
+    team: SOC-CLUB-ESPN_3263
+    season: SOC-SERIE_A-SEASON_2025_2026
+    stadium: STADIUM-IT-42-GENOVA-STADIO_LUIGI_FERRARIS
+    city: CITY-IT-42-GENOVA
+  source:
+    url: https://site.api.espn.com/apis/v2/sports/soccer/ita.1/standings?season=2025
+    captured_on: '2026-12-16'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 380 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Campaign
+  code: SOC-SERIE_A-SEASON_2025_2026-TEAM-INT
+  attributes:
+    display_name: Internazionale
+    abbreviation: INT
+    details:
+      rank: 1
+      played: 38
+      wins: 27
+      draws: 6
+      losses: 5
+      goals_for: 89
+      goals_against: 35
+      points: 87
+  references:
+    team: SOC-CLUB-ESPN_110
+    season: SOC-SERIE_A-SEASON_2025_2026
+    stadium: STADIUM-IT-25-MILANO-SAN_SIRO
+    city: CITY-IT-25-MILANO
+  source:
+    url: https://site.api.espn.com/apis/v2/sports/soccer/ita.1/standings?season=2025
+    captured_on: '2026-12-16'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 380 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Campaign
+  code: SOC-SERIE_A-SEASON_2025_2026-TEAM-JUV
+  attributes:
+    display_name: Juventus
+    abbreviation: JUV
+    details:
+      rank: 6
+      played: 38
+      wins: 19
+      draws: 12
+      losses: 7
+      goals_for: 61
+      goals_against: 34
+      points: 69
+  references:
+    team: SOC-CLUB-ESPN_111
+    season: SOC-SERIE_A-SEASON_2025_2026
+    stadium: STADIUM-IT-21-TORINO-ALLIANZ_STADIUM
+    city: CITY-IT-21-TORINO
+  source:
+    url: https://site.api.espn.com/apis/v2/sports/soccer/ita.1/standings?season=2025
+    captured_on: '2026-12-16'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 380 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Campaign
+  code: SOC-SERIE_A-SEASON_2025_2026-TEAM-LAZ
+  attributes:
+    display_name: Lazio
+    abbreviation: LAZ
+    details:
+      rank: 9
+      played: 38
+      wins: 14
+      draws: 12
+      losses: 12
+      goals_for: 41
+      goals_against: 40
+      points: 54
+  references:
+    team: SOC-CLUB-ESPN_112
+    season: SOC-SERIE_A-SEASON_2025_2026
+    stadium: STADIUM-IT-62-ROMA-STADIO_OLIMPICO
+    city: CITY-IT-62-ROMA
+  source:
+    url: https://site.api.espn.com/apis/v2/sports/soccer/ita.1/standings?season=2025
+    captured_on: '2026-12-16'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 380 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Campaign
+  code: SOC-SERIE_A-SEASON_2025_2026-TEAM-LEC
+  attributes:
+    display_name: Lecce
+    abbreviation: LEC
+    details:
+      rank: 17
+      played: 38
+      wins: 10
+      draws: 8
+      losses: 20
+      goals_for: 28
+      goals_against: 50
+      points: 38
+  references:
+    team: SOC-CLUB-ESPN_113
+    season: SOC-SERIE_A-SEASON_2025_2026
+    stadium: STADIUM-IT-75-LECCE-STADIO_VIA_DEL_MARE
+    city: CITY-IT-75-LECCE
+  source:
+    url: https://site.api.espn.com/apis/v2/sports/soccer/ita.1/standings?season=2025
+    captured_on: '2026-12-16'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 380 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Campaign
+  code: SOC-SERIE_A-SEASON_2025_2026-TEAM-MIL
+  attributes:
+    display_name: AC Milan
+    abbreviation: MIL
+    details:
+      rank: 5
+      played: 38
+      wins: 20
+      draws: 10
+      losses: 8
+      goals_for: 53
+      goals_against: 35
+      points: 70
+  references:
+    team: SOC-CLUB-ESPN_103
+    season: SOC-SERIE_A-SEASON_2025_2026
+    stadium: STADIUM-IT-25-MILANO-SAN_SIRO
+    city: CITY-IT-25-MILANO
+  source:
+    url: https://site.api.espn.com/apis/v2/sports/soccer/ita.1/standings?season=2025
+    captured_on: '2026-12-16'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 380 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Campaign
+  code: SOC-SERIE_A-SEASON_2025_2026-TEAM-NAP
+  attributes:
+    display_name: Napoli
+    abbreviation: NAP
+    details:
+      rank: 2
+      played: 38
+      wins: 23
+      draws: 7
+      losses: 8
+      goals_for: 58
+      goals_against: 36
+      points: 76
+  references:
+    team: SOC-CLUB-ESPN_114
+    season: SOC-SERIE_A-SEASON_2025_2026
+    stadium: STADIUM-IT-72-NAPOLI-STADIO_DIEGO_ARMANDO_MARADONA
+    city: CITY-IT-72-NAPOLI
+  source:
+    url: https://site.api.espn.com/apis/v2/sports/soccer/ita.1/standings?season=2025
+    captured_on: '2026-12-16'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 380 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Campaign
+  code: SOC-SERIE_A-SEASON_2025_2026-TEAM-PAR
+  attributes:
+    display_name: Parma
+    abbreviation: PAR
+    details:
+      rank: 13
+      played: 38
+      wins: 11
+      draws: 12
+      losses: 15
+      goals_for: 28
+      goals_against: 46
+      points: 45
+  references:
+    team: SOC-CLUB-ESPN_115
+    season: SOC-SERIE_A-SEASON_2025_2026
+    stadium: STADIUM-IT-45-PARMA-ENNIO_TARDINI
+    city: CITY-IT-45-PARMA
+  source:
+    url: https://site.api.espn.com/apis/v2/sports/soccer/ita.1/standings?season=2025
+    captured_on: '2026-12-16'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 380 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Campaign
+  code: SOC-SERIE_A-SEASON_2025_2026-TEAM-PIS
+  attributes:
+    display_name: Pisa
+    abbreviation: PIS
+    details:
+      rank: 20
+      played: 38
+      wins: 2
+      draws: 12
+      losses: 24
+      goals_for: 26
+      goals_against: 71
+      points: 18
+  references:
+    team: SOC-CLUB-ESPN_3956
+    season: SOC-SERIE_A-SEASON_2025_2026
+    stadium: STADIUM-IT-52-PISA-ARENA_GARIBALDI
+    city: CITY-IT-52-PISA
+  source:
+    url: https://site.api.espn.com/apis/v2/sports/soccer/ita.1/standings?season=2025
+    captured_on: '2026-12-16'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 380 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Campaign
+  code: SOC-SERIE_A-SEASON_2025_2026-TEAM-ROMA
+  attributes:
+    display_name: AS Roma
+    abbreviation: ROMA
+    details:
+      rank: 3
+      played: 38
+      wins: 23
+      draws: 4
+      losses: 11
+      goals_for: 59
+      goals_against: 31
+      points: 73
+  references:
+    team: SOC-CLUB-ESPN_104
+    season: SOC-SERIE_A-SEASON_2025_2026
+    stadium: STADIUM-IT-62-ROMA-STADIO_OLIMPICO
+    city: CITY-IT-62-ROMA
+  source:
+    url: https://site.api.espn.com/apis/v2/sports/soccer/ita.1/standings?season=2025
+    captured_on: '2026-12-16'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 380 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Campaign
+  code: SOC-SERIE_A-SEASON_2025_2026-TEAM-SAS
+  attributes:
+    display_name: Sassuolo
+    abbreviation: SAS
+    details:
+      rank: 11
+      played: 38
+      wins: 14
+      draws: 7
+      losses: 17
+      goals_for: 46
+      goals_against: 50
+      points: 49
+  references:
+    team: SOC-CLUB-ESPN_3997
+    season: SOC-SERIE_A-SEASON_2025_2026
+    stadium: STADIUM-IT-45-REGGIO_EMILIA-MAPEI_STADIUM
+    city: CITY-IT-45-REGGIO_EMILIA
+  source:
+    url: https://site.api.espn.com/apis/v2/sports/soccer/ita.1/standings?season=2025
+    captured_on: '2026-12-16'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 380 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Campaign
+  code: SOC-SERIE_A-SEASON_2025_2026-TEAM-TOR
+  attributes:
+    display_name: Torino
+    abbreviation: TOR
+    details:
+      rank: 12
+      played: 38
+      wins: 12
+      draws: 9
+      losses: 17
+      goals_for: 44
+      goals_against: 63
+      points: 45
+  references:
+    team: SOC-CLUB-ESPN_239
+    season: SOC-SERIE_A-SEASON_2025_2026
+    stadium: STADIUM-IT-21-TORINO-STADIO_OLIMPICO_GRANDE_TORINO
+    city: CITY-IT-21-TORINO
+  source:
+    url: https://site.api.espn.com/apis/v2/sports/soccer/ita.1/standings?season=2025
+    captured_on: '2026-12-16'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 380 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Campaign
+  code: SOC-SERIE_A-SEASON_2025_2026-TEAM-UDI
+  attributes:
+    display_name: Udinese
+    abbreviation: UDI
+    details:
+      rank: 10
+      played: 38
+      wins: 14
+      draws: 8
+      losses: 16
+      goals_for: 45
+      goals_against: 48
+      points: 50
+  references:
+    team: SOC-CLUB-ESPN_118
+    season: SOC-SERIE_A-SEASON_2025_2026
+    stadium: STADIUM-IT-36-UDINE-STADIO_FRIULI
+    city: CITY-IT-36-UDINE
+  source:
+    url: https://site.api.espn.com/apis/v2/sports/soccer/ita.1/standings?season=2025
+    captured_on: '2026-12-16'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 380 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Campaign
+  code: SOC-SERIE_A-SEASON_2025_2026-TEAM-VER
+  attributes:
+    display_name: Hellas Verona
+    abbreviation: VER
+    details:
+      rank: 19
+      played: 38
+      wins: 3
+      draws: 12
+      losses: 23
+      goals_for: 25
+      goals_against: 61
+      points: 21
+  references:
+    team: SOC-CLUB-ESPN_119
+    season: SOC-SERIE_A-SEASON_2025_2026
+    stadium: STADIUM-IT-34-VERONA-STADIO_MARCANTONIO_BENTEGODI
+    city: CITY-IT-34-VERONA
+  source:
+    url: https://site.api.espn.com/apis/v2/sports/soccer/ita.1/standings?season=2025
+    captured_on: '2026-12-16'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 380 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.

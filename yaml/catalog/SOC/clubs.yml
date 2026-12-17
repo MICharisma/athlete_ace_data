@@ -32,17 +32,48 @@ records:
     note: Complete source-listed season roster captured on 2026-10-26; not a complete
       historical season union or a competition registration certification.
 - type: Team
+  code: SOC-CLUB-ESPN_103
+  attributes:
+    mascot: AC Milan
+    abbreviation: MIL
+  references:
+    league: SOC-LEAGUE-SERIE_A
+    stadium: STADIUM-IT-25-MILANO-SAN_SIRO
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/teams/103
+    captured_on: '2026-12-16'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 380 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Team
   code: SOC-CLUB-ESPN_104
   attributes:
     mascot: AS Roma
     abbreviation: ROMA
   references:
-    league: SOC-LEAGUE-UCL
+    league: SOC-LEAGUE-SERIE_A
+    stadium: STADIUM-IT-62-ROMA-STADIO_OLIMPICO
   source:
     url: https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/teams/104/roster?season=2026
     captured_on: '2026-10-26'
     note: Complete source-listed season roster captured on 2026-10-26; not a complete
       historical season union or a competition registration certification.
+- type: Team
+  code: SOC-CLUB-ESPN_105
+  attributes:
+    mascot: Atalanta
+    abbreviation: ATA
+  references:
+    league: SOC-LEAGUE-SERIE_A
+    stadium: STADIUM-IT-25-BERGAMO-NEW_BALANCE_ARENA
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/teams/105
+    captured_on: '2026-12-16'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 380 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
 - type: Team
   code: SOC-CLUB-ESPN_1068
   attributes:
@@ -57,24 +88,101 @@ records:
     note: Complete source-listed season roster captured on 2026-10-26; not a complete
       historical season union or a competition registration certification.
 - type: Team
+  code: SOC-CLUB-ESPN_107
+  attributes:
+    mascot: Bologna
+    abbreviation: BOL
+  references:
+    league: SOC-LEAGUE-SERIE_A
+    stadium: STADIUM-IT-45-BOLOGNA-STADIO_RENATO_DALLARA
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/teams/107
+    captured_on: '2026-12-16'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 380 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Team
+  code: SOC-CLUB-ESPN_109
+  attributes:
+    mascot: Fiorentina
+    abbreviation: FIO
+  references:
+    league: SOC-LEAGUE-SERIE_A
+    stadium: STADIUM-IT-52-FIRENZE-STADIO_ARTEMIO_FRANCHI
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/teams/109
+    captured_on: '2026-12-16'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 380 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Team
   code: SOC-CLUB-ESPN_110
   attributes:
     mascot: Internazionale
     abbreviation: INT
   references:
-    league: SOC-LEAGUE-UCL
+    league: SOC-LEAGUE-SERIE_A
+    stadium: STADIUM-IT-25-MILANO-SAN_SIRO
   source:
     url: https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/teams/110/roster?season=2026
     captured_on: '2026-10-26'
     note: Complete source-listed season roster captured on 2026-10-26; not a complete
       historical season union or a competition registration certification.
 - type: Team
+  code: SOC-CLUB-ESPN_111
+  attributes:
+    mascot: Juventus
+    abbreviation: JUV
+  references:
+    league: SOC-LEAGUE-SERIE_A
+    stadium: STADIUM-IT-21-TORINO-ALLIANZ_STADIUM
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/teams/111
+    captured_on: '2026-12-16'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 380 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Team
+  code: SOC-CLUB-ESPN_112
+  attributes:
+    mascot: Lazio
+    abbreviation: LAZ
+  references:
+    league: SOC-LEAGUE-SERIE_A
+    stadium: STADIUM-IT-62-ROMA-STADIO_OLIMPICO
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/teams/112
+    captured_on: '2026-12-16'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 380 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Team
+  code: SOC-CLUB-ESPN_113
+  attributes:
+    mascot: Lecce
+    abbreviation: LEC
+  references:
+    league: SOC-LEAGUE-SERIE_A
+    stadium: STADIUM-IT-75-LECCE-STADIO_VIA_DEL_MARE
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/teams/113
+    captured_on: '2026-12-16'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 380 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Team
   code: SOC-CLUB-ESPN_114
   attributes:
     mascot: Napoli
     abbreviation: NAP
   references:
-    league: SOC-LEAGUE-UCL
+    league: SOC-LEAGUE-SERIE_A
+    stadium: STADIUM-IT-72-NAPOLI-STADIO_DIEGO_ARMANDO_MARADONA
   source:
     url: https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/teams/114/roster?season=2026
     captured_on: '2026-10-26'
@@ -92,6 +200,51 @@ records:
     captured_on: '2026-10-26'
     note: Complete source-listed season roster captured on 2026-10-26; not a complete
       historical season union or a competition registration certification.
+- type: Team
+  code: SOC-CLUB-ESPN_115
+  attributes:
+    mascot: Parma
+    abbreviation: PAR
+  references:
+    league: SOC-LEAGUE-SERIE_A
+    stadium: STADIUM-IT-45-PARMA-ENNIO_TARDINI
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/teams/115
+    captured_on: '2026-12-16'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 380 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Team
+  code: SOC-CLUB-ESPN_118
+  attributes:
+    mascot: Udinese
+    abbreviation: UDI
+  references:
+    league: SOC-LEAGUE-SERIE_A
+    stadium: STADIUM-IT-36-UDINE-STADIO_FRIULI
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/teams/118
+    captured_on: '2026-12-16'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 380 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Team
+  code: SOC-CLUB-ESPN_119
+  attributes:
+    mascot: Hellas Verona
+    abbreviation: VER
+  references:
+    league: SOC-LEAGUE-SERIE_A
+    stadium: STADIUM-IT-34-VERONA-STADIO_MARCANTONIO_BENTEGODI
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/teams/119
+    captured_on: '2026-12-16'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 380 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
 - type: Team
   code: SOC-CLUB-ESPN_124
   attributes:
@@ -484,6 +637,21 @@ records:
     note: Complete source-listed season roster captured on 2026-10-26; not a complete
       historical season union or a competition registration certification.
 - type: Team
+  code: SOC-CLUB-ESPN_239
+  attributes:
+    mascot: Torino
+    abbreviation: TOR
+  references:
+    league: SOC-LEAGUE-SERIE_A
+    stadium: STADIUM-IT-21-TORINO-STADIO_OLIMPICO_GRANDE_TORINO
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/teams/239
+    captured_on: '2026-12-16'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 380 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Team
   code: SOC-CLUB-ESPN_243
   attributes:
     mascot: Sevilla
@@ -517,7 +685,8 @@ records:
     mascot: Como
     abbreviation: COMO
   references:
-    league: SOC-LEAGUE-UCL
+    league: SOC-LEAGUE-SERIE_A
+    stadium: STADIUM-IT-25-COMO-GIUSEPPE_SINIGAGLIA
   source:
     url: https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/teams/2572/roster?season=2026
     captured_on: '2026-10-26'
@@ -539,6 +708,21 @@ records:
       who moved clubs during the season are listed by each club they played for. Unused
       substitutes and players who never got into a match are absent.
 - type: Team
+  code: SOC-CLUB-ESPN_2925
+  attributes:
+    mascot: Cagliari
+    abbreviation: CAG
+  references:
+    league: SOC-LEAGUE-SERIE_A
+    stadium: STADIUM-IT-88-CAGLIARI-UNIPOL_DOMUS
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/teams/2925
+    captured_on: '2026-12-16'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 380 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Team
   code: SOC-CLUB-ESPN_2980
   attributes:
     mascot: Bodo/Glimt
@@ -551,6 +735,21 @@ records:
     note: Complete source-listed season roster captured on 2026-10-26; not a complete
       historical season union or a competition registration certification.
 - type: Team
+  code: SOC-CLUB-ESPN_3263
+  attributes:
+    mascot: Genoa
+    abbreviation: GEN
+  references:
+    league: SOC-LEAGUE-SERIE_A
+    stadium: STADIUM-IT-42-GENOVA-STADIO_LUIGI_FERRARIS
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/teams/3263
+    captured_on: '2026-12-16'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 380 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Team
   code: SOC-CLUB-ESPN_3751
   attributes:
     mascot: Elche
@@ -561,6 +760,51 @@ records:
   source:
     url: https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/teams/3751
     captured_on: '2026-12-13'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 380 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Team
+  code: SOC-CLUB-ESPN_3956
+  attributes:
+    mascot: Pisa
+    abbreviation: PIS
+  references:
+    league: SOC-LEAGUE-SERIE_A
+    stadium: STADIUM-IT-52-PISA-ARENA_GARIBALDI
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/teams/3956
+    captured_on: '2026-12-16'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 380 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Team
+  code: SOC-CLUB-ESPN_3997
+  attributes:
+    mascot: Sassuolo
+    abbreviation: SAS
+  references:
+    league: SOC-LEAGUE-SERIE_A
+    stadium: STADIUM-IT-45-REGGIO_EMILIA-MAPEI_STADIUM
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/teams/3997
+    captured_on: '2026-12-16'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 380 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Team
+  code: SOC-CLUB-ESPN_4050
+  attributes:
+    mascot: Cremonese
+    abbreviation: CRE
+  references:
+    league: SOC-LEAGUE-SERIE_A
+    stadium: STADIUM-IT-25-CREMONA-STADIO_GIOVANNI_ZINI
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/teams/4050
+    captured_on: '2026-12-16'
     note: Every player who started or came on as a substitute in at least one 2025–26
       league match for the club, from ESPN's lineups for all 380 matches. Players
       who moved clubs during the season are listed by each club they played for. Unused
