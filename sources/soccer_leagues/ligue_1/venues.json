@@ -1,0 +1,353 @@
+{
+  "reviewed_on": "2026-12-17",
+  "rule": "Grounds are mapped by ESPN venue ID; ESPN keeps two IDs for most grounds. A renamed ground keeps its code; a club's move to another ground gets a new code. Cities are where the ground is, not ESPN's city field. AS Monaco's Stade Louis II is in Monaco (COUNTRY-MC), not France.",
+  "places": {
+    "states": [
+      {
+        "code": "STATE-FR-IDF",
+        "name": "Île-de-France",
+        "abbreviation": "IDF",
+        "country": "COUNTRY-FR",
+        "source": "https://www.iso.org/obp/ui/#iso:code:3166:FR"
+      },
+      {
+        "code": "STATE-FR-HDF",
+        "name": "Hauts-de-France",
+        "abbreviation": "HDF",
+        "country": "COUNTRY-FR",
+        "source": "https://www.iso.org/obp/ui/#iso:code:3166:FR"
+      },
+      {
+        "code": "STATE-FR-BRE",
+        "name": "Brittany",
+        "abbreviation": "BRE",
+        "country": "COUNTRY-FR",
+        "source": "https://www.iso.org/obp/ui/#iso:code:3166:FR"
+      },
+      {
+        "code": "STATE-FR-OCC",
+        "name": "Occitanie",
+        "abbreviation": "OCC",
+        "country": "COUNTRY-FR",
+        "source": "https://www.iso.org/obp/ui/#iso:code:3166:FR"
+      }
+    ],
+    "cities": [
+      {
+        "code": "CITY-FR-IDF-PARIS",
+        "name": "Paris",
+        "state": "STATE-FR-IDF"
+      },
+      {
+        "code": "CITY-FR-HDF-LENS",
+        "name": "Lens",
+        "state": "STATE-FR-HDF"
+      },
+      {
+        "code": "CITY-FR-HDF-VILLENEUVE_DASCQ",
+        "name": "Villeneuve-d'Ascq",
+        "state": "STATE-FR-HDF"
+      },
+      {
+        "code": "CITY-FR-BRE-RENNES",
+        "name": "Rennes",
+        "state": "STATE-FR-BRE"
+      },
+      {
+        "code": "CITY-FR-BRE-BREST",
+        "name": "Brest",
+        "state": "STATE-FR-BRE"
+      },
+      {
+        "code": "CITY-FR-BRE-LORIENT",
+        "name": "Lorient",
+        "state": "STATE-FR-BRE"
+      },
+      {
+        "code": "CITY-FR-OCC-TOULOUSE",
+        "name": "Toulouse",
+        "state": "STATE-FR-OCC"
+      },
+      {
+        "code": "CITY-FR-ARA-DECINES_CHARPIEU",
+        "name": "Décines-Charpieu",
+        "state": "STATE-FR-ARA"
+      },
+      {
+        "code": "CITY-FR-PAC-MARSEILLE",
+        "name": "Marseille",
+        "state": "STATE-FR-PAC"
+      },
+      {
+        "code": "CITY-FR-PAC-NICE",
+        "name": "Nice",
+        "state": "STATE-FR-PAC"
+      },
+      {
+        "code": "CITY-FR-GES-STRASBOURG",
+        "name": "Strasbourg",
+        "state": "STATE-FR-GES"
+      },
+      {
+        "code": "CITY-FR-GES-LONGEVILLE_LES_METZ",
+        "name": "Longeville-lès-Metz",
+        "state": "STATE-FR-GES"
+      },
+      {
+        "code": "CITY-FR-NOR-LE_HAVRE",
+        "name": "Le Havre",
+        "state": "STATE-FR-NOR"
+      },
+      {
+        "code": "CITY-FR-PDL-NANTES",
+        "name": "Nantes",
+        "state": "STATE-FR-PDL"
+      },
+      {
+        "code": "CITY-FR-PDL-ANGERS",
+        "name": "Angers",
+        "state": "STATE-FR-PDL"
+      },
+      {
+        "code": "CITY-FR-BFC-AUXERRE",
+        "name": "Auxerre",
+        "state": "STATE-FR-BFC"
+      },
+      {
+        "code": "CITY-MC-MC-FONTVIEILLE",
+        "name": "Fontvieille",
+        "state": "STATE-MC-MC"
+      }
+    ]
+  },
+  "venues": [
+    {
+      "stadium": "STADIUM-FR-IDF-PARIS-PARC_DES_PRINCES",
+      "name": "Parc des Princes",
+      "city": "CITY-FR-IDF-PARIS",
+      "new": true,
+      "espn_ids": [
+        "2271"
+      ],
+      "espn_names": [
+        "Parc des Princes (Paris)"
+      ]
+    },
+    {
+      "stadium": "STADIUM-FR-IDF-PARIS-STADE_JEAN_BOUIN",
+      "name": "Stade Jean Bouin",
+      "city": "CITY-FR-IDF-PARIS",
+      "new": true,
+      "espn_ids": [
+        "6856"
+      ],
+      "espn_names": [
+        "Stade Jean Bouin (Paris)"
+      ]
+    },
+    {
+      "stadium": "STADIUM-FR-HDF-LENS-STADE_BOLLAERT_DELELIS",
+      "name": "Stade Bollaert-Delelis",
+      "city": "CITY-FR-HDF-LENS",
+      "new": true,
+      "espn_ids": [
+        "10342",
+        "2325"
+      ],
+      "espn_names": [
+        "Stade Bollaert-Delelis (Lens)",
+        "Stade Félix Bollaert-Delélis (Lens)"
+      ]
+    },
+    {
+      "stadium": "STADIUM-FR-HDF-VILLENEUVE_DASCQ-DECATHLON_ARENA_STADE_PIERRE_MAUROY",
+      "name": "Decathlon Arena - Stade Pierre-Mauroy",
+      "city": "CITY-FR-HDF-VILLENEUVE_DASCQ",
+      "new": true,
+      "espn_ids": [
+        "4947"
+      ],
+      "espn_names": [
+        "Decathlon Arena - Stade Pierre-Mauroy (Lille)"
+      ],
+      "note": "ESPN gives Lille; the ground is in Villeneuve-d'Ascq."
+    },
+    {
+      "stadium": "STADIUM-FR-ARA-DECINES_CHARPIEU-GROUPAMA_STADIUM",
+      "name": "Groupama Stadium",
+      "city": "CITY-FR-ARA-DECINES_CHARPIEU",
+      "new": true,
+      "espn_ids": [
+        "6499"
+      ],
+      "espn_names": [
+        "Groupama Stadium (Lyon)"
+      ],
+      "note": "ESPN gives Lyon; the ground (Parc Olympique Lyonnais) is in Décines-Charpieu."
+    },
+    {
+      "stadium": "STADIUM-FR-PAC-MARSEILLE-ORANGE_VELODROME",
+      "name": "Orange Vélodrome",
+      "city": "CITY-FR-PAC-MARSEILLE",
+      "new": true,
+      "espn_ids": [
+        "3113",
+        "2333"
+      ],
+      "espn_names": [
+        "Stade Vélodrome (Marseille)",
+        "Orange Vélodrome (Marseille)"
+      ]
+    },
+    {
+      "stadium": "STADIUM-FR-PAC-NICE-ALLIANZ_RIVIERA",
+      "name": "Allianz Riviera",
+      "city": "CITY-FR-PAC-NICE",
+      "new": true,
+      "espn_ids": [
+        "5324"
+      ],
+      "espn_names": [
+        "Allianz Riviera (Nice)"
+      ]
+    },
+    {
+      "stadium": "STADIUM-MC-MC-FONTVIEILLE-STADE_LOUIS_II",
+      "name": "Stade Louis II",
+      "city": "CITY-MC-MC-FONTVIEILLE",
+      "new": true,
+      "espn_ids": [
+        "339"
+      ],
+      "espn_names": [
+        "Stade Louis II (Monaco)"
+      ],
+      "note": "AS Monaco's ground is in Fontvieille, Monaco (COUNTRY-MC), not France."
+    },
+    {
+      "stadium": "STADIUM-FR-BRE-RENNES-ROAZHON_PARK",
+      "name": "Roazhon Park",
+      "city": "CITY-FR-BRE-RENNES",
+      "new": true,
+      "espn_ids": [
+        "2323"
+      ],
+      "espn_names": [
+        "Roazhon Park (Rennes)"
+      ]
+    },
+    {
+      "stadium": "STADIUM-FR-BRE-BREST-STADE_FRANCIS_LE_BLE",
+      "name": "Stade Francis-Le Blé",
+      "city": "CITY-FR-BRE-BREST",
+      "new": true,
+      "espn_ids": [
+        "4618"
+      ],
+      "espn_names": [
+        "Stade Francis-Le Blé (Brest)"
+      ]
+    },
+    {
+      "stadium": "STADIUM-FR-BRE-LORIENT-STADE_DU_MOUSTOIR",
+      "name": "Stade du Moustoir - Yves Allainmat",
+      "city": "CITY-FR-BRE-LORIENT",
+      "new": true,
+      "espn_ids": [
+        "2332"
+      ],
+      "espn_names": [
+        "Stade du Moustoir - Yves Allainmat (Lorient)"
+      ]
+    },
+    {
+      "stadium": "STADIUM-FR-OCC-TOULOUSE-STADIUM_DE_TOULOUSE",
+      "name": "Stadium de Toulouse",
+      "city": "CITY-FR-OCC-TOULOUSE",
+      "new": true,
+      "espn_ids": [
+        "10379",
+        "42"
+      ],
+      "espn_names": [
+        "Stadium Municipal de Toulouse (Toulouse)",
+        "Stadium de Toulouse (Toulouse)"
+      ]
+    },
+    {
+      "stadium": "STADIUM-FR-GES-STRASBOURG-STADE_DE_LA_MEINAU",
+      "name": "Stade de la Meinau",
+      "city": "CITY-FR-GES-STRASBOURG",
+      "new": true,
+      "espn_ids": [
+        "2980"
+      ],
+      "espn_names": [
+        "Stade de la Meinau (Strasbourg)"
+      ]
+    },
+    {
+      "stadium": "STADIUM-FR-GES-LONGEVILLE_LES_METZ-STADE_SAINT_SYMPHORIEN",
+      "name": "Stade Saint-Symphorien",
+      "city": "CITY-FR-GES-LONGEVILLE_LES_METZ",
+      "new": true,
+      "espn_ids": [
+        "2981"
+      ],
+      "espn_names": [
+        "Stade Saint-Symphorien (Metz)"
+      ],
+      "note": "ESPN gives Metz; the ground is in Longeville-lès-Metz."
+    },
+    {
+      "stadium": "STADIUM-FR-PDL-NANTES-STADE_DE_LA_BEAUJOIRE",
+      "name": "Stade de la Beaujoire",
+      "city": "CITY-FR-PDL-NANTES",
+      "new": true,
+      "espn_ids": [
+        "10556",
+        "2329"
+      ],
+      "espn_names": [
+        "Stade de la Beaujoire (Nantes)",
+        "La Beaujoire-Louis-Fonteneau (Nantes)"
+      ]
+    },
+    {
+      "stadium": "STADIUM-FR-PDL-ANGERS-STADE_RAYMOND_KOPA",
+      "name": "Stade Raymond Kopa",
+      "city": "CITY-FR-PDL-ANGERS",
+      "new": true,
+      "espn_ids": [
+        "3369"
+      ],
+      "espn_names": [
+        "Stade Raymond Kopa (Angers)"
+      ]
+    },
+    {
+      "stadium": "STADIUM-FR-NOR-LE_HAVRE-STADE_OCEANE",
+      "name": "Stade Océane",
+      "city": "CITY-FR-NOR-LE_HAVRE",
+      "new": true,
+      "espn_ids": [
+        "4844"
+      ],
+      "espn_names": [
+        "Stade Océane (Le Havre)"
+      ]
+    },
+    {
+      "stadium": "STADIUM-FR-BFC-AUXERRE-STADE_DE_LABBE_DESCHAMPS",
+      "name": "Stade de l'Abbé-Deschamps",
+      "city": "CITY-FR-BFC-AUXERRE",
+      "new": true,
+      "espn_ids": [
+        "4617"
+      ],
+      "espn_names": [
+        "Stade de l'Abbé-Deschamps (Auxerre)"
+      ]
+    }
+  ]
+}

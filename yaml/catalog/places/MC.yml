@@ -4,6 +4,17 @@ namespace: MIC
 catalog: ALA
 records:
 - type: City
+  code: CITY-MC-MC-FONTVIEILLE
+  attributes:
+    name: Fontvieille
+  references:
+    state: STATE-MC-MC
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1
+    captured_on: '2026-12-17'
+    note: Ground locality reviewed in sources/soccer_leagues/ligue_1/venues.json;
+      ESPN's city fields are kept in the capture.
+- type: City
   code: CITY-MC-MC-MONTE_CARLO
   attributes:
     name: Monte Carlo

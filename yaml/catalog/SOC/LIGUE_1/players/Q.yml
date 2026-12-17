@@ -1,0 +1,22 @@
+---
+format: micharisma-seeds/v1
+namespace: MIC
+catalog: ALA
+records:
+- type: Player
+  code: SOC-LIGUE_1-PLAYER-QUETANT_KENNY
+  aliases:
+  - SOC-ESPN-PLAYER_415744
+  attributes:
+    first_name: Kenny
+    last_name: Quetant
+    birthdate: '2006-07-17'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://sports.core.api.espn.com/v2/sports/soccer/leagues/fra.1/athletes/415744
+    captured_on: '2026-12-17'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 306 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.

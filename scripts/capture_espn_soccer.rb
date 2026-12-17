@@ -20,6 +20,7 @@ class EspnSoccerCapture
   LEAGUES = {
     "laliga" => { "espn" => "esp.1", "clubs" => 20, "time_zone" => "Europe/Madrid" },
     "bundesliga" => { "espn" => "ger.1", "clubs" => 18, "time_zone" => "Europe/Berlin" },
+    "ligue_1" => { "espn" => "fra.1", "clubs" => 18, "time_zone" => "Europe/Paris" },
     "serie_a" => { "espn" => "ita.1", "clubs" => 20, "time_zone" => "Europe/Rome" },
     # Matches are spread over US time zones; Pacific time gives every US kickoff its local date.
     "nwsl" => { "espn" => "usa.nwsl", "clubs" => 16, "time_zone" => "America/Los_Angeles", "calendar_year" => true,
@@ -102,11 +103,13 @@ class EspnSoccerCapture
   end
 
   # A club's season schedule; its regular-season matches unless postseason is asked for.
+  # ESPN's site schedule omits abandoned matches; the core events list still has them, so
+  # those are merged in (Ligue 1 2025–26: Nantes–Toulouse, awarded 0–0 by the LFP).
   def schedule(club, postseason: false)
     url = "#{@site}/teams/#{club.fetch('espn_id')}/schedule?season=#{@season}"
     data = json(url)
     raise "#{url} is season #{data.dig('requestedSeason', 'year')}" unless data.dig("requestedSeason", "year") == @season
-    data.fetch("events").select { (it.dig("seasonType", "id") || "1") == "1" ? !postseason : postseason }.map do |event|
+    matches = data.fetch("events").select { (it.dig("seasonType", "id") || "1") == "1" ? !postseason : postseason }.map do |event|
       raise "#{event['id']} is season #{event.dig('season', 'year')}" unless event.dig("season", "year") == @season
       competition = event.fetch("competitions").first
       sides = competition.fetch("competitors").to_h { [ it.fetch("homeAway"), it.fetch("id") ] }
@@ -115,6 +118,27 @@ class EspnSoccerCapture
         "neutral_site" => competition["neutralSite"] || false, "home" => sides.fetch("home"), "away" => sides.fetch("away"),
         "schedule_url" => url }
     end
+    return matches if postseason
+
+    seen = matches.to_h { [ it.fetch("id"), true ] }
+    core_url = "#{@core}/seasons/#{@season}/teams/#{club.fetch('espn_id')}/events?limit=50"
+    json(core_url).fetch("items").each do |item|
+      id = item.fetch("$ref")[/\/events\/(\d+)/, 1] or next
+      next if seen[id]
+      event = json("#{@site}/summary?event=#{id}").fetch("header")
+      next unless event.dig("season", "year") == @season
+      competition = event.fetch("competitions").first
+      status = competition.dig("status", "type", "name")
+      next unless status == "STATUS_ABANDONED"
+      sides = competition.fetch("competitors").to_h { [ it.fetch("homeAway"), it.fetch("id") ] }
+      next unless sides.values.include?(club.fetch("espn_id"))
+      matches << { "id" => id, "date" => local_date(competition.fetch("date")),
+        "status" => status, "stage" => event.dig("season", "name"),
+        "neutral_site" => competition["neutralSite"] || false, "home" => sides.fetch("home"), "away" => sides.fetch("away"),
+        "schedule_url" => core_url }
+      seen[id] = true
+    end
+    matches
   end
 
   def lineups(match)
@@ -190,7 +214,9 @@ class EspnSoccerCapture
     end
     expected = table.size * (table.size - 1)
     raise "#{matches.size} matches, not #{expected}" unless matches.size == expected
-    unfinished = matches.reject { it.fetch("status") == "STATUS_FULL_TIME" }
+    # STATUS_ABANDONED counts when the league awarded a result and ESPN still has lineups
+    # (Ligue 1 2025–26 Nantes–Toulouse). Other non-full-time statuses remain unfinished.
+    unfinished = matches.reject { %w[STATUS_FULL_TIME STATUS_ABANDONED].include?(it.fetch("status")) }
     raise "Unfinished matches: #{unfinished.map { it.slice('id', 'status') }.inspect}" if unfinished.any?
     matches = matches.sort_by { [ it.fetch("date"), it.fetch("id").to_i ] }.map { lineups(it) }
     ids = matches.flat_map { it.fetch("appearances").values.flatten.map { it.fetch("id") } }.uniq.sort_by(&:to_i)

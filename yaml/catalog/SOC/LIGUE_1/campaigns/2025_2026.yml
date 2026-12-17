@@ -1,0 +1,473 @@
+---
+format: micharisma-seeds/v1
+namespace: MIC
+catalog: ALA
+records:
+- type: Campaign
+  code: SOC-LIGUE_1-SEASON_2025_2026-TEAM-ANG
+  attributes:
+    display_name: Angers
+    abbreviation: ANG
+    details:
+      rank: 13
+      played: 34
+      wins: 9
+      draws: 9
+      losses: 16
+      goals_for: 29
+      goals_against: 48
+      points: 36
+  references:
+    team: SOC-CLUB-ESPN_7868
+    season: SOC-LIGUE_1-SEASON_2025_2026
+    stadium: STADIUM-FR-PDL-ANGERS-STADE_RAYMOND_KOPA
+    city: CITY-FR-PDL-ANGERS
+  source:
+    url: https://site.api.espn.com/apis/v2/sports/soccer/fra.1/standings?season=2025
+    captured_on: '2026-12-17'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 306 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Campaign
+  code: SOC-LIGUE_1-SEASON_2025_2026-TEAM-AUX
+  attributes:
+    display_name: AJ Auxerre
+    abbreviation: AUX
+    details:
+      rank: 15
+      played: 34
+      wins: 8
+      draws: 10
+      losses: 16
+      goals_for: 34
+      goals_against: 44
+      points: 34
+  references:
+    team: SOC-CLUB-ESPN_172
+    season: SOC-LIGUE_1-SEASON_2025_2026
+    stadium: STADIUM-FR-BFC-AUXERRE-STADE_DE_LABBE_DESCHAMPS
+    city: CITY-FR-BFC-AUXERRE
+  source:
+    url: https://site.api.espn.com/apis/v2/sports/soccer/fra.1/standings?season=2025
+    captured_on: '2026-12-17'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 306 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Campaign
+  code: SOC-LIGUE_1-SEASON_2025_2026-TEAM-BRE
+  attributes:
+    display_name: Brest
+    abbreviation: BRE
+    details:
+      rank: 12
+      played: 34
+      wins: 10
+      draws: 9
+      losses: 15
+      goals_for: 43
+      goals_against: 55
+      points: 39
+  references:
+    team: SOC-CLUB-ESPN_6997
+    season: SOC-LIGUE_1-SEASON_2025_2026
+    stadium: STADIUM-FR-BRE-BREST-STADE_FRANCIS_LE_BLE
+    city: CITY-FR-BRE-BREST
+  source:
+    url: https://site.api.espn.com/apis/v2/sports/soccer/fra.1/standings?season=2025
+    captured_on: '2026-12-17'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 306 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Campaign
+  code: SOC-LIGUE_1-SEASON_2025_2026-TEAM-HAC
+  attributes:
+    display_name: Le Havre AC
+    abbreviation: HAC
+    details:
+      rank: 14
+      played: 34
+      wins: 7
+      draws: 14
+      losses: 13
+      goals_for: 32
+      goals_against: 44
+      points: 35
+  references:
+    team: SOC-CLUB-ESPN_3236
+    season: SOC-LIGUE_1-SEASON_2025_2026
+    stadium: STADIUM-FR-NOR-LE_HAVRE-STADE_OCEANE
+    city: CITY-FR-NOR-LE_HAVRE
+  source:
+    url: https://site.api.espn.com/apis/v2/sports/soccer/fra.1/standings?season=2025
+    captured_on: '2026-12-17'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 306 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Campaign
+  code: SOC-LIGUE_1-SEASON_2025_2026-TEAM-LILL
+  attributes:
+    display_name: Lille
+    abbreviation: LILL
+    details:
+      rank: 3
+      played: 34
+      wins: 18
+      draws: 7
+      losses: 9
+      goals_for: 52
+      goals_against: 37
+      points: 61
+  references:
+    team: SOC-CLUB-ESPN_166
+    season: SOC-LIGUE_1-SEASON_2025_2026
+    stadium: STADIUM-FR-HDF-VILLENEUVE_DASCQ-DECATHLON_ARENA_STADE_PIERRE_MAUROY
+    city: CITY-FR-HDF-VILLENEUVE_DASCQ
+  source:
+    url: https://site.api.espn.com/apis/v2/sports/soccer/fra.1/standings?season=2025
+    captured_on: '2026-12-17'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 306 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Campaign
+  code: SOC-LIGUE_1-SEASON_2025_2026-TEAM-LOR
+  attributes:
+    display_name: Lorient
+    abbreviation: LOR
+    details:
+      rank: 9
+      played: 34
+      wins: 11
+      draws: 12
+      losses: 11
+      goals_for: 48
+      goals_against: 51
+      points: 45
+  references:
+    team: SOC-CLUB-ESPN_273
+    season: SOC-LIGUE_1-SEASON_2025_2026
+    stadium: STADIUM-FR-BRE-LORIENT-STADE_DU_MOUSTOIR
+    city: CITY-FR-BRE-LORIENT
+  source:
+    url: https://site.api.espn.com/apis/v2/sports/soccer/fra.1/standings?season=2025
+    captured_on: '2026-12-17'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 306 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Campaign
+  code: SOC-LIGUE_1-SEASON_2025_2026-TEAM-LYON
+  attributes:
+    display_name: Lyon
+    abbreviation: LYON
+    details:
+      rank: 4
+      played: 34
+      wins: 18
+      draws: 6
+      losses: 10
+      goals_for: 53
+      goals_against: 40
+      points: 60
+  references:
+    team: SOC-CLUB-ESPN_167
+    season: SOC-LIGUE_1-SEASON_2025_2026
+    stadium: STADIUM-FR-ARA-DECINES_CHARPIEU-GROUPAMA_STADIUM
+    city: CITY-FR-ARA-DECINES_CHARPIEU
+  source:
+    url: https://site.api.espn.com/apis/v2/sports/soccer/fra.1/standings?season=2025
+    captured_on: '2026-12-17'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 306 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Campaign
+  code: SOC-LIGUE_1-SEASON_2025_2026-TEAM-METZ
+  attributes:
+    display_name: Metz
+    abbreviation: METZ
+    details:
+      rank: 18
+      played: 34
+      wins: 3
+      draws: 8
+      losses: 23
+      goals_for: 32
+      goals_against: 76
+      points: 17
+  references:
+    team: SOC-CLUB-ESPN_177
+    season: SOC-LIGUE_1-SEASON_2025_2026
+    stadium: STADIUM-FR-GES-LONGEVILLE_LES_METZ-STADE_SAINT_SYMPHORIEN
+    city: CITY-FR-GES-LONGEVILLE_LES_METZ
+  source:
+    url: https://site.api.espn.com/apis/v2/sports/soccer/fra.1/standings?season=2025
+    captured_on: '2026-12-17'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 306 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Campaign
+  code: SOC-LIGUE_1-SEASON_2025_2026-TEAM-MON
+  attributes:
+    display_name: AS Monaco
+    abbreviation: MON
+    details:
+      rank: 7
+      played: 34
+      wins: 16
+      draws: 6
+      losses: 12
+      goals_for: 60
+      goals_against: 54
+      points: 54
+  references:
+    team: SOC-CLUB-ESPN_174
+    season: SOC-LIGUE_1-SEASON_2025_2026
+    stadium: STADIUM-MC-MC-FONTVIEILLE-STADE_LOUIS_II
+    city: CITY-MC-MC-FONTVIEILLE
+  source:
+    url: https://site.api.espn.com/apis/v2/sports/soccer/fra.1/standings?season=2025
+    captured_on: '2026-12-17'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 306 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Campaign
+  code: SOC-LIGUE_1-SEASON_2025_2026-TEAM-NAN
+  attributes:
+    display_name: Nantes
+    abbreviation: NAN
+    details:
+      rank: 17
+      played: 33
+      wins: 5
+      draws: 8
+      losses: 20
+      goals_for: 29
+      goals_against: 52
+      points: 23
+  references:
+    team: SOC-CLUB-ESPN_165
+    season: SOC-LIGUE_1-SEASON_2025_2026
+    stadium: STADIUM-FR-PDL-NANTES-STADE_DE_LA_BEAUJOIRE
+    city: CITY-FR-PDL-NANTES
+  source:
+    url: https://site.api.espn.com/apis/v2/sports/soccer/fra.1/standings?season=2025
+    captured_on: '2026-12-17'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 306 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Campaign
+  code: SOC-LIGUE_1-SEASON_2025_2026-TEAM-NICE
+  attributes:
+    display_name: Nice
+    abbreviation: NICE
+    details:
+      rank: 16
+      played: 34
+      wins: 7
+      draws: 11
+      losses: 16
+      goals_for: 37
+      goals_against: 60
+      points: 32
+  references:
+    team: SOC-CLUB-ESPN_2502
+    season: SOC-LIGUE_1-SEASON_2025_2026
+    stadium: STADIUM-FR-PAC-NICE-ALLIANZ_RIVIERA
+    city: CITY-FR-PAC-NICE
+  source:
+    url: https://site.api.espn.com/apis/v2/sports/soccer/fra.1/standings?season=2025
+    captured_on: '2026-12-17'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 306 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Campaign
+  code: SOC-LIGUE_1-SEASON_2025_2026-TEAM-OLM
+  attributes:
+    display_name: Marseille
+    abbreviation: OLM
+    details:
+      rank: 5
+      played: 34
+      wins: 18
+      draws: 5
+      losses: 11
+      goals_for: 63
+      goals_against: 45
+      points: 59
+  references:
+    team: SOC-CLUB-ESPN_176
+    season: SOC-LIGUE_1-SEASON_2025_2026
+    stadium: STADIUM-FR-PAC-MARSEILLE-ORANGE_VELODROME
+    city: CITY-FR-PAC-MARSEILLE
+  source:
+    url: https://site.api.espn.com/apis/v2/sports/soccer/fra.1/standings?season=2025
+    captured_on: '2026-12-17'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 306 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Campaign
+  code: SOC-LIGUE_1-SEASON_2025_2026-TEAM-PAR
+  attributes:
+    display_name: Paris FC
+    abbreviation: PAR
+    details:
+      rank: 11
+      played: 34
+      wins: 11
+      draws: 11
+      losses: 12
+      goals_for: 47
+      goals_against: 50
+      points: 44
+  references:
+    team: SOC-CLUB-ESPN_6851
+    season: SOC-LIGUE_1-SEASON_2025_2026
+    stadium: STADIUM-FR-IDF-PARIS-STADE_JEAN_BOUIN
+    city: CITY-FR-IDF-PARIS
+  source:
+    url: https://site.api.espn.com/apis/v2/sports/soccer/fra.1/standings?season=2025
+    captured_on: '2026-12-17'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 306 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Campaign
+  code: SOC-LIGUE_1-SEASON_2025_2026-TEAM-PSG
+  attributes:
+    display_name: Paris Saint-Germain
+    abbreviation: PSG
+    details:
+      rank: 1
+      played: 34
+      wins: 24
+      draws: 4
+      losses: 6
+      goals_for: 74
+      goals_against: 29
+      points: 76
+  references:
+    team: SOC-CLUB-ESPN_160
+    season: SOC-LIGUE_1-SEASON_2025_2026
+    stadium: STADIUM-FR-IDF-PARIS-PARC_DES_PRINCES
+    city: CITY-FR-IDF-PARIS
+  source:
+    url: https://site.api.espn.com/apis/v2/sports/soccer/fra.1/standings?season=2025
+    captured_on: '2026-12-17'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 306 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Campaign
+  code: SOC-LIGUE_1-SEASON_2025_2026-TEAM-RCL
+  attributes:
+    display_name: Lens
+    abbreviation: RCL
+    details:
+      rank: 2
+      played: 34
+      wins: 22
+      draws: 4
+      losses: 8
+      goals_for: 66
+      goals_against: 35
+      points: 70
+  references:
+    team: SOC-CLUB-ESPN_175
+    season: SOC-LIGUE_1-SEASON_2025_2026
+    stadium: STADIUM-FR-HDF-LENS-STADE_BOLLAERT_DELELIS
+    city: CITY-FR-HDF-LENS
+  source:
+    url: https://site.api.espn.com/apis/v2/sports/soccer/fra.1/standings?season=2025
+    captured_on: '2026-12-17'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 306 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Campaign
+  code: SOC-LIGUE_1-SEASON_2025_2026-TEAM-REN
+  attributes:
+    display_name: Stade Rennais
+    abbreviation: REN
+    details:
+      rank: 6
+      played: 34
+      wins: 17
+      draws: 8
+      losses: 9
+      goals_for: 59
+      goals_against: 50
+      points: 59
+  references:
+    team: SOC-CLUB-ESPN_169
+    season: SOC-LIGUE_1-SEASON_2025_2026
+    stadium: STADIUM-FR-BRE-RENNES-ROAZHON_PARK
+    city: CITY-FR-BRE-RENNES
+  source:
+    url: https://site.api.espn.com/apis/v2/sports/soccer/fra.1/standings?season=2025
+    captured_on: '2026-12-17'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 306 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Campaign
+  code: SOC-LIGUE_1-SEASON_2025_2026-TEAM-STR
+  attributes:
+    display_name: Strasbourg
+    abbreviation: STR
+    details:
+      rank: 8
+      played: 34
+      wins: 15
+      draws: 8
+      losses: 11
+      goals_for: 58
+      goals_against: 47
+      points: 53
+  references:
+    team: SOC-CLUB-ESPN_180
+    season: SOC-LIGUE_1-SEASON_2025_2026
+    stadium: STADIUM-FR-GES-STRASBOURG-STADE_DE_LA_MEINAU
+    city: CITY-FR-GES-STRASBOURG
+  source:
+    url: https://site.api.espn.com/apis/v2/sports/soccer/fra.1/standings?season=2025
+    captured_on: '2026-12-17'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 306 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Campaign
+  code: SOC-LIGUE_1-SEASON_2025_2026-TEAM-TOU
+  attributes:
+    display_name: Toulouse
+    abbreviation: TOU
+    details:
+      rank: 10
+      played: 33
+      wins: 12
+      draws: 8
+      losses: 13
+      goals_for: 47
+      goals_against: 46
+      points: 44
+  references:
+    team: SOC-CLUB-ESPN_179
+    season: SOC-LIGUE_1-SEASON_2025_2026
+    stadium: STADIUM-FR-OCC-TOULOUSE-STADIUM_DE_TOULOUSE
+    city: CITY-FR-OCC-TOULOUSE
+  source:
+    url: https://site.api.espn.com/apis/v2/sports/soccer/fra.1/standings?season=2025
+    captured_on: '2026-12-17'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 306 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
