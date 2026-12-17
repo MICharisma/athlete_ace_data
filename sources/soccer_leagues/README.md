@@ -6,7 +6,7 @@ Completed league seasons from ESPN: the league, its clubs with their league memb
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | LaLiga | 2025–26 | 20 | 380 | 600 | 611 | 459 | 2026-12-13 |
 | Bundesliga | 2025–26 | 18 | 306 | 499 | 507 | 317 | 2026-12-16 |
-| Serie A | 2025–26 | 20 | 380 | 586 | 609 | 429 | 2026-12-16 |
+| Serie A | 2025–26 | 20 | 380 | 586 | 609 | 427 | 2026-12-16 |
 | NWSL | 2026 | 16 | 240 | 404 | 420 | 404 | 2026-12-14 |
 
 ## Layout
@@ -64,7 +64,7 @@ Serie A shared grounds: Internazionale and AC Milan both home at San Siro (one S
 
 ## Identity
 
-`--bind` writes `{season}/identity_bindings.json` once. An ESPN athlete ID binds to the catalog player already carrying its `SOC-ESPN-PLAYER_{id}` alias. Otherwise the player is new, coded `SOC-{SEGMENT}-PLAYER-{LAST}_{FIRST}`, with `_SOURCE_ESPN_{id}` when the code is taken. Names are never matched. Binding stops when a new player's name matches a catalog soccer player with no ESPN ID, until a decision with a reason is added to `{league}/identity_overrides.json`. LaLiga 2025–26 bound 141 players by ESPN ID (from the Champions League and Premier League batches) and added 459; one namesake was coded `SOC-LALIGA-PLAYER-LOPEZ_DAVID_SOURCE_ESPN_371688`. Bundesliga 2025–26 bound 182 players by ESPN ID and added 317; no namesake overrides were needed. Serie A 2025–26 bound 157 by ESPN ID and added 429, with no namesake overrides.
+`--bind` writes `{season}/identity_bindings.json` once. An ESPN athlete ID binds to the catalog player already carrying its `SOC-ESPN-PLAYER_{id}` alias. Otherwise the player is new, coded `SOC-{SEGMENT}-PLAYER-{LAST}_{FIRST}`, with `_SOURCE_ESPN_{id}` when the code is taken. Names are never matched. Binding stops when a new player's name matches a catalog soccer player with no ESPN ID, until a decision with a reason is added to `{league}/identity_overrides.json`. LaLiga 2025–26 bound 141 players by ESPN ID (from the Champions League and Premier League batches) and added 459; one namesake was coded `SOC-LALIGA-PLAYER-LOPEZ_DAVID_SOURCE_ESPN_371688`. Bundesliga 2025–26 bound 182 players by ESPN ID and added 317; no namesake overrides were needed. Serie A 2025–26 bound 159 by ESPN ID and added 427, with no namesake overrides; two Serie A players (Albert Grønbaek and Loïs Openda) had first been defined by the Bundesliga batch.
 
 ESPN gives some players one name, sometimes a two-word name in the first-name field ("Moi Gómez", "Vinícius Júnior"). They are recorded as given, with an empty last name, as in the Champions League batch.
 
