@@ -4,23 +4,6 @@ namespace: MIC
 catalog: ALA
 records:
 - type: Player
-  code: SOC-LIGUE_1-PLAYER-KABA_MOHAMED
-  aliases:
-  - SOC-ESPN-PLAYER_223292
-  attributes:
-    first_name: Mohamed
-    last_name: Kaba
-    birthdate: '2001-10-27'
-  references:
-    sport: SPORT-SOC
-  source:
-    url: https://sports.core.api.espn.com/v2/sports/soccer/leagues/fra.1/athletes/223292
-    captured_on: '2026-12-17'
-    note: Every player who started or came on as a substitute in at least one 2025–26
-      league match for the club, from ESPN's lineups for all 306 matches. Players
-      who moved clubs during the season are listed by each club they played for. Unused
-      substitutes and players who never got into a match are absent.
-- type: Player
   code: SOC-LIGUE_1-PLAYER-KAMANZI_WAREN
   aliases:
   - SOC-ESPN-PLAYER_304889
