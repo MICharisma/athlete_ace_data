@@ -1,0 +1,317 @@
+---
+format: micharisma-seeds/v1
+namespace: MIC
+catalog: ALA
+records:
+- type: Campaign
+  code: SOC-WSL-SEASON_2025_2026-TEAM-ARS
+  attributes:
+    display_name: Arsenal
+    abbreviation: ARS
+    details:
+      rank: 2
+      played: 22
+      wins: 15
+      draws: 6
+      losses: 1
+      goals_for: 53
+      goals_against: 14
+      points: 51
+  references:
+    team: SOC-CLUB-ESPN_19973
+    season: SOC-WSL-SEASON_2025_2026
+    stadium: STADIUM-GB-ENG-LONDON-EMIRATES_STADIUM
+    city: CITY-GB-ENG-LONDON
+  source:
+    url: https://site.api.espn.com/apis/v2/sports/soccer/eng.w.1/standings?season=2025
+    captured_on: '2026-12-17'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 132 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Campaign
+  code: SOC-WSL-SEASON_2025_2026-TEAM-AVL
+  attributes:
+    display_name: Aston Villa
+    abbreviation: AVL
+    details:
+      rank: 9
+      played: 22
+      wins: 5
+      draws: 5
+      losses: 12
+      goals_for: 28
+      goals_against: 48
+      points: 20
+  references:
+    team: SOC-CLUB-ESPN_20707
+    season: SOC-WSL-SEASON_2025_2026
+    stadium: STADIUM-GB-ENG-BIRMINGHAM-VILLA_PARK
+    city: CITY-GB-ENG-BIRMINGHAM
+  source:
+    url: https://site.api.espn.com/apis/v2/sports/soccer/eng.w.1/standings?season=2025
+    captured_on: '2026-12-17'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 132 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Campaign
+  code: SOC-WSL-SEASON_2025_2026-TEAM-BHA
+  attributes:
+    display_name: Brighton & Hove Albion
+    abbreviation: BHA
+    details:
+      rank: 7
+      played: 22
+      wins: 7
+      draws: 5
+      losses: 10
+      goals_for: 27
+      goals_against: 28
+      points: 26
+  references:
+    team: SOC-CLUB-ESPN_19976
+    season: SOC-WSL-SEASON_2025_2026
+    stadium: STADIUM-GB-ENG-CRAWLEY-BROADFIELD_STADIUM
+    city: CITY-GB-ENG-CRAWLEY
+  source:
+    url: https://site.api.espn.com/apis/v2/sports/soccer/eng.w.1/standings?season=2025
+    captured_on: '2026-12-17'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 132 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Campaign
+  code: SOC-WSL-SEASON_2025_2026-TEAM-CHE
+  attributes:
+    display_name: Chelsea
+    abbreviation: CHE
+    details:
+      rank: 3
+      played: 22
+      wins: 15
+      draws: 4
+      losses: 3
+      goals_for: 44
+      goals_against: 20
+      points: 49
+  references:
+    team: SOC-CLUB-ESPN_19970
+    season: SOC-WSL-SEASON_2025_2026
+    stadium: STADIUM-GB-ENG-KINGSTON_UPON_THAMES-KINGSMEADOW
+    city: CITY-GB-ENG-KINGSTON_UPON_THAMES
+  source:
+    url: https://site.api.espn.com/apis/v2/sports/soccer/eng.w.1/standings?season=2025
+    captured_on: '2026-12-17'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 132 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Campaign
+  code: SOC-WSL-SEASON_2025_2026-TEAM-EVE
+  attributes:
+    display_name: Everton
+    abbreviation: EVE
+    details:
+      rank: 8
+      played: 22
+      wins: 7
+      draws: 2
+      losses: 13
+      goals_for: 25
+      goals_against: 37
+      points: 23
+  references:
+    team: SOC-CLUB-ESPN_19972
+    season: SOC-WSL-SEASON_2025_2026
+    stadium: STADIUM-GB-ENG-LIVERPOOL-GOODISON_PARK
+    city: CITY-GB-ENG-LIVERPOOL
+  source:
+    url: https://site.api.espn.com/apis/v2/sports/soccer/eng.w.1/standings?season=2025
+    captured_on: '2026-12-17'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 132 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Campaign
+  code: SOC-WSL-SEASON_2025_2026-TEAM-LCL
+  attributes:
+    display_name: London City Lionesses
+    abbreviation: LCL
+    details:
+      rank: 6
+      played: 22
+      wins: 8
+      draws: 3
+      losses: 11
+      goals_for: 28
+      goals_against: 35
+      points: 27
+  references:
+    team: SOC-CLUB-ESPN_21053
+    season: SOC-WSL-SEASON_2025_2026
+    stadium: STADIUM-GB-ENG-BROMLEY-RELOC8_EM_COMMUNITY_STADIUM
+    city: CITY-GB-ENG-BROMLEY
+  source:
+    url: https://site.api.espn.com/apis/v2/sports/soccer/eng.w.1/standings?season=2025
+    captured_on: '2026-12-17'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 132 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Campaign
+  code: SOC-WSL-SEASON_2025_2026-TEAM-LEI
+  attributes:
+    display_name: Leicester City
+    abbreviation: LEI
+    details:
+      rank: 12
+      played: 22
+      wins: 2
+      draws: 3
+      losses: 17
+      goals_for: 11
+      goals_against: 52
+      points: 9
+  references:
+    team: SOC-CLUB-ESPN_21036
+    season: SOC-WSL-SEASON_2025_2026
+    stadium: STADIUM-GB-ENG-LEICESTER-KING_POWER_STADIUM
+    city: CITY-GB-ENG-LEICESTER
+  source:
+    url: https://site.api.espn.com/apis/v2/sports/soccer/eng.w.1/standings?season=2025
+    captured_on: '2026-12-17'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 132 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Campaign
+  code: SOC-WSL-SEASON_2025_2026-TEAM-LIV
+  attributes:
+    display_name: Liverpool
+    abbreviation: LIV
+    details:
+      rank: 11
+      played: 22
+      wins: 4
+      draws: 5
+      losses: 13
+      goals_for: 21
+      goals_against: 34
+      points: 17
+  references:
+    team: SOC-CLUB-ESPN_19971
+    season: SOC-WSL-SEASON_2025_2026
+    stadium: STADIUM-GB-ENG-ST_HELENS-ST_HELENS_STADIUM
+    city: CITY-GB-ENG-ST_HELENS
+  source:
+    url: https://site.api.espn.com/apis/v2/sports/soccer/eng.w.1/standings?season=2025
+    captured_on: '2026-12-17'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 132 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Campaign
+  code: SOC-WSL-SEASON_2025_2026-TEAM-MAN
+  attributes:
+    display_name: Manchester United
+    abbreviation: MAN
+    details:
+      rank: 4
+      played: 22
+      wins: 11
+      draws: 7
+      losses: 4
+      goals_for: 38
+      goals_against: 22
+      points: 40
+  references:
+    team: SOC-CLUB-ESPN_20061
+    season: SOC-WSL-SEASON_2025_2026
+    stadium: STADIUM-GB-ENG-LEIGH-LEIGH_SPORTS_VILLAGE
+    city: CITY-GB-ENG-LEIGH
+  source:
+    url: https://site.api.espn.com/apis/v2/sports/soccer/eng.w.1/standings?season=2025
+    captured_on: '2026-12-17'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 132 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Campaign
+  code: SOC-WSL-SEASON_2025_2026-TEAM-MNC
+  attributes:
+    display_name: Manchester City
+    abbreviation: MNC
+    details:
+      rank: 1
+      played: 22
+      wins: 18
+      draws: 1
+      losses: 3
+      goals_for: 62
+      goals_against: 19
+      points: 55
+  references:
+    team: SOC-CLUB-ESPN_19257
+    season: SOC-WSL-SEASON_2025_2026
+    stadium: STADIUM-GB-ENG-MANCHESTER-JOIE_STADIUM
+    city: CITY-GB-ENG-MANCHESTER
+  source:
+    url: https://site.api.espn.com/apis/v2/sports/soccer/eng.w.1/standings?season=2025
+    captured_on: '2026-12-17'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 132 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Campaign
+  code: SOC-WSL-SEASON_2025_2026-TEAM-TOT
+  attributes:
+    display_name: Tottenham Hotspur
+    abbreviation: TOT
+    details:
+      rank: 5
+      played: 22
+      wins: 11
+      draws: 3
+      losses: 8
+      goals_for: 35
+      goals_against: 38
+      points: 36
+  references:
+    team: SOC-CLUB-ESPN_20062
+    season: SOC-WSL-SEASON_2025_2026
+    stadium: STADIUM-GB-ENG-LONDON-GAUGHAN_GROUP_STADIUM
+    city: CITY-GB-ENG-LONDON
+  source:
+    url: https://site.api.espn.com/apis/v2/sports/soccer/eng.w.1/standings?season=2025
+    captured_on: '2026-12-17'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 132 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Campaign
+  code: SOC-WSL-SEASON_2025_2026-TEAM-WHU
+  attributes:
+    display_name: West Ham United
+    abbreviation: WHU
+    details:
+      rank: 10
+      played: 22
+      wins: 5
+      draws: 4
+      losses: 13
+      goals_for: 20
+      goals_against: 45
+      points: 19
+  references:
+    team: SOC-CLUB-ESPN_19975
+    season: SOC-WSL-SEASON_2025_2026
+    stadium: STADIUM-GB-ENG-DAGENHAM-VICTORIA_ROAD
+    city: CITY-GB-ENG-DAGENHAM
+  source:
+    url: https://site.api.espn.com/apis/v2/sports/soccer/eng.w.1/standings?season=2025
+    captured_on: '2026-12-17'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 132 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.

@@ -31,6 +31,17 @@ records:
     url: https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/teams/359/schedule?season=2026
     captured_on: '2026-10-27'
 - type: City
+  code: CITY-GB-ENG-BROMLEY
+  attributes:
+    name: Bromley
+  references:
+    state: STATE-GB-ENG
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/eng.w.1
+    captured_on: '2026-12-17'
+    note: Ground locality reviewed in sources/soccer_leagues/wsl/venues.json; ESPN's
+      city fields are kept in the capture.
+- type: City
   code: CITY-GB-ENG-CASTLE_DONINGTON
   attributes:
     name: Castle Donington
@@ -53,6 +64,28 @@ records:
   source:
     url: https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/teams/393/schedule?season=2026
     captured_on: '2026-10-27'
+- type: City
+  code: CITY-GB-ENG-CRAWLEY
+  attributes:
+    name: Crawley
+  references:
+    state: STATE-GB-ENG
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/eng.w.1
+    captured_on: '2026-12-17'
+    note: Ground locality reviewed in sources/soccer_leagues/wsl/venues.json; ESPN's
+      city fields are kept in the capture.
+- type: City
+  code: CITY-GB-ENG-DAGENHAM
+  attributes:
+    name: Dagenham
+  references:
+    state: STATE-GB-ENG
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/eng.w.1
+    captured_on: '2026-12-17'
+    note: Ground locality reviewed in sources/soccer_leagues/wsl/venues.json; ESPN's
+      city fields are kept in the capture.
 - type: City
   code: CITY-GB-ENG-FALMER
   attributes:
@@ -81,6 +114,17 @@ records:
     url: https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/teams/393/schedule?season=2026
     captured_on: '2026-10-27'
 - type: City
+  code: CITY-GB-ENG-KINGSTON_UPON_THAMES
+  attributes:
+    name: Kingston upon Thames
+  references:
+    state: STATE-GB-ENG
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/eng.w.1
+    captured_on: '2026-12-17'
+    note: Ground locality reviewed in sources/soccer_leagues/wsl/venues.json; ESPN's
+      city fields are kept in the capture.
+- type: City
   code: CITY-GB-ENG-LEEDS
   attributes:
     name: Leeds
@@ -89,6 +133,28 @@ records:
   source:
     url: https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/teams/363/schedule?season=2026
     captured_on: '2026-10-27'
+- type: City
+  code: CITY-GB-ENG-LEICESTER
+  attributes:
+    name: Leicester
+  references:
+    state: STATE-GB-ENG
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/eng.w.1
+    captured_on: '2026-12-17'
+    note: Ground locality reviewed in sources/soccer_leagues/wsl/venues.json; ESPN's
+      city fields are kept in the capture.
+- type: City
+  code: CITY-GB-ENG-LEIGH
+  attributes:
+    name: Leigh
+  references:
+    state: STATE-GB-ENG
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/eng.w.1
+    captured_on: '2026-12-17'
+    note: Ground locality reviewed in sources/soccer_leagues/wsl/venues.json; ESPN's
+      city fields are kept in the capture.
 - type: City
   code: CITY-GB-ENG-LIVERPOOL
   attributes:
@@ -138,6 +204,17 @@ records:
       with every published race and sprint result as of the capture date. The driver
       table includes practice and reserve drivers; only drivers with race or sprint
       results are race entrants. Races after the capture date have no results.
+- type: City
+  code: CITY-GB-ENG-ST_HELENS
+  attributes:
+    name: St Helens
+  references:
+    state: STATE-GB-ENG
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/eng.w.1
+    captured_on: '2026-12-17'
+    note: Ground locality reviewed in sources/soccer_leagues/wsl/venues.json; ESPN's
+      city fields are kept in the capture.
 - type: City
   code: CITY-GB-ENG-SUNDERLAND
   attributes:

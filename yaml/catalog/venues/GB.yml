@@ -31,6 +31,17 @@ records:
     url: https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/teams/359/schedule?season=2026
     captured_on: '2026-10-27'
 - type: Stadium
+  code: STADIUM-GB-ENG-BROMLEY-RELOC8_EM_COMMUNITY_STADIUM
+  attributes:
+    name: RELOC8 EM Community Stadium
+  references:
+    city: CITY-GB-ENG-BROMLEY
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/eng.w.1
+    captured_on: '2026-12-17'
+    note: Ground locality reviewed in sources/soccer_leagues/wsl/venues.json; ESPN's
+      city fields are kept in the capture.
+- type: Stadium
   code: STADIUM-GB-ENG-CASTLE_DONINGTON-DONINGTON_PARK
   attributes:
     name: Donington Park
@@ -54,6 +65,28 @@ records:
   source:
     url: https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/teams/393/schedule?season=2026
     captured_on: '2026-10-27'
+- type: Stadium
+  code: STADIUM-GB-ENG-CRAWLEY-BROADFIELD_STADIUM
+  attributes:
+    name: Broadfield Stadium
+  references:
+    city: CITY-GB-ENG-CRAWLEY
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/eng.w.1
+    captured_on: '2026-12-17'
+    note: Ground locality reviewed in sources/soccer_leagues/wsl/venues.json; ESPN's
+      city fields are kept in the capture.
+- type: Stadium
+  code: STADIUM-GB-ENG-DAGENHAM-VICTORIA_ROAD
+  attributes:
+    name: Victoria Road
+  references:
+    city: CITY-GB-ENG-DAGENHAM
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/eng.w.1
+    captured_on: '2026-12-17'
+    note: Ground locality reviewed in sources/soccer_leagues/wsl/venues.json; ESPN's
+      city fields are kept in the capture.
 - type: Stadium
   code: STADIUM-GB-ENG-FALMER-AMERICAN_EXPRESS_STADIUM
   attributes:
@@ -82,6 +115,17 @@ records:
     url: https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/teams/393/schedule?season=2026
     captured_on: '2026-10-27'
 - type: Stadium
+  code: STADIUM-GB-ENG-KINGSTON_UPON_THAMES-KINGSMEADOW
+  attributes:
+    name: Kingsmeadow
+  references:
+    city: CITY-GB-ENG-KINGSTON_UPON_THAMES
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/eng.w.1
+    captured_on: '2026-12-17'
+    note: Ground locality reviewed in sources/soccer_leagues/wsl/venues.json; ESPN's
+      city fields are kept in the capture.
+- type: Stadium
   code: STADIUM-GB-ENG-LEEDS-ELLAND_ROAD
   attributes:
     name: Elland Road
@@ -90,6 +134,28 @@ records:
   source:
     url: https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/teams/363/schedule?season=2026
     captured_on: '2026-10-27'
+- type: Stadium
+  code: STADIUM-GB-ENG-LEICESTER-KING_POWER_STADIUM
+  attributes:
+    name: King Power Stadium
+  references:
+    city: CITY-GB-ENG-LEICESTER
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/eng.w.1
+    captured_on: '2026-12-17'
+    note: Ground locality reviewed in sources/soccer_leagues/wsl/venues.json; ESPN's
+      city fields are kept in the capture.
+- type: Stadium
+  code: STADIUM-GB-ENG-LEIGH-LEIGH_SPORTS_VILLAGE
+  attributes:
+    name: Leigh Sports Village
+  references:
+    city: CITY-GB-ENG-LEIGH
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/eng.w.1
+    captured_on: '2026-12-17'
+    note: Ground locality reviewed in sources/soccer_leagues/wsl/venues.json; ESPN's
+      city fields are kept in the capture.
 - type: Stadium
   code: STADIUM-GB-ENG-LIVERPOOL-AINTREE
   attributes:
@@ -114,6 +180,17 @@ records:
   source:
     url: https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/teams/382/schedule?season=2026
     captured_on: '2026-10-27'
+- type: Stadium
+  code: STADIUM-GB-ENG-LIVERPOOL-GOODISON_PARK
+  attributes:
+    name: Goodison Park
+  references:
+    city: CITY-GB-ENG-LIVERPOOL
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/eng.w.1
+    captured_on: '2026-12-17'
+    note: Ground locality reviewed in sources/soccer_leagues/wsl/venues.json; ESPN's
+      city fields are kept in the capture.
 - type: Stadium
   code: STADIUM-GB-ENG-LIVERPOOL-HILL_DICKINSON_STADIUM
   attributes:
@@ -142,6 +219,17 @@ records:
     url: https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/teams/364/schedule?season=2026
     captured_on: '2026-10-27'
 - type: Stadium
+  code: STADIUM-GB-ENG-LONDON-GAUGHAN_GROUP_STADIUM
+  attributes:
+    name: Gaughan Group Stadium
+  references:
+    city: CITY-GB-ENG-LONDON
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/eng.w.1
+    captured_on: '2026-12-17'
+    note: Ground locality reviewed in sources/soccer_leagues/wsl/venues.json; ESPN's
+      city fields are kept in the capture.
+- type: Stadium
   code: STADIUM-GB-ENG-LONDON-SELHURST_PARK
   attributes:
     name: Selhurst Park
@@ -160,6 +248,17 @@ records:
     url: https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/teams/370/schedule?season=2026
     captured_on: '2026-10-27'
 - type: Stadium
+  code: STADIUM-GB-ENG-LONDON-THE_DEN
+  attributes:
+    name: The Den
+  references:
+    city: CITY-GB-ENG-LONDON
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/eng.w.1
+    captured_on: '2026-12-17'
+    note: Ground locality reviewed in sources/soccer_leagues/wsl/venues.json; ESPN's
+      city fields are kept in the capture.
+- type: Stadium
   code: STADIUM-GB-ENG-LONDON-TOTTENHAM_HOTSPUR_STADIUM
   attributes:
     name: Tottenham Hotspur Stadium
@@ -177,6 +276,17 @@ records:
   source:
     url: https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/teams/393/schedule?season=2026
     captured_on: '2026-10-27'
+- type: Stadium
+  code: STADIUM-GB-ENG-MANCHESTER-JOIE_STADIUM
+  attributes:
+    name: Joie Stadium
+  references:
+    city: CITY-GB-ENG-MANCHESTER
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/eng.w.1
+    captured_on: '2026-12-17'
+    note: Ground locality reviewed in sources/soccer_leagues/wsl/venues.json; ESPN's
+      city fields are kept in the capture.
 - type: Stadium
   code: STADIUM-GB-ENG-MANCHESTER-OLD_TRAFFORD
   attributes:
@@ -209,6 +319,17 @@ records:
       with every published race and sprint result as of the capture date. The driver
       table includes practice and reserve drivers; only drivers with race or sprint
       results are race entrants. Races after the capture date have no results.
+- type: Stadium
+  code: STADIUM-GB-ENG-ST_HELENS-ST_HELENS_STADIUM
+  attributes:
+    name: St Helens Stadium
+  references:
+    city: CITY-GB-ENG-ST_HELENS
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/eng.w.1
+    captured_on: '2026-12-17'
+    note: Ground locality reviewed in sources/soccer_leagues/wsl/venues.json; ESPN's
+      city fields are kept in the capture.
 - type: Stadium
   code: STADIUM-GB-ENG-SUNDERLAND-STADIUM_OF_LIGHT
   attributes:

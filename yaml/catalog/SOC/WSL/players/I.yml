@@ -1,0 +1,39 @@
+---
+format: micharisma-seeds/v1
+namespace: MIC
+catalog: ALA
+records:
+- type: Player
+  code: SOC-WSL-PLAYER-IMURAN_ROFIAT
+  aliases:
+  - SOC-ESPN-PLAYER_349549
+  attributes:
+    first_name: Rofiat
+    last_name: Imuran
+    birthdate: '2004-06-17'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://sports.core.api.espn.com/v2/sports/soccer/leagues/eng.w.1/athletes/349549
+    captured_on: '2026-12-17'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 132 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Player
+  code: SOC-WSL-PLAYER-ISHIKAWA_RION
+  aliases:
+  - SOC-ESPN-PLAYER_359224
+  attributes:
+    first_name: Rion
+    last_name: Ishikawa
+    birthdate: '2003-07-04'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://sports.core.api.espn.com/v2/sports/soccer/leagues/eng.w.1/athletes/359224
+    captured_on: '2026-12-17'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 132 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.

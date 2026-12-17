@@ -1,0 +1,281 @@
+{
+  "reviewed_on": "2026-12-17",
+  "rule": "Grounds are mapped by ESPN venue ID. Shared men's Premier League grounds reuse existing STADIUM-GB-ENG-* codes without new: true. Cities are where the ground is, not ESPN's city field when that field is wrong.",
+  "places": {
+    "states": [],
+    "cities": [
+      {
+        "code": "CITY-GB-ENG-BROMLEY",
+        "name": "Bromley",
+        "state": "STATE-GB-ENG"
+      },
+      {
+        "code": "CITY-GB-ENG-CRAWLEY",
+        "name": "Crawley",
+        "state": "STATE-GB-ENG"
+      },
+      {
+        "code": "CITY-GB-ENG-DAGENHAM",
+        "name": "Dagenham",
+        "state": "STATE-GB-ENG"
+      },
+      {
+        "code": "CITY-GB-ENG-KINGSTON_UPON_THAMES",
+        "name": "Kingston upon Thames",
+        "state": "STATE-GB-ENG"
+      },
+      {
+        "code": "CITY-GB-ENG-LEICESTER",
+        "name": "Leicester",
+        "state": "STATE-GB-ENG"
+      },
+      {
+        "code": "CITY-GB-ENG-LEIGH",
+        "name": "Leigh",
+        "state": "STATE-GB-ENG"
+      },
+      {
+        "code": "CITY-GB-ENG-ST_HELENS",
+        "name": "St Helens",
+        "state": "STATE-GB-ENG"
+      }
+    ]
+  },
+  "venues": [
+    {
+      "stadium": "STADIUM-GB-ENG-LONDON-EMIRATES_STADIUM",
+      "name": "Emirates Stadium",
+      "city": "CITY-GB-ENG-LONDON",
+      "espn_ids": [
+        "2267"
+      ],
+      "espn_names": [
+        "Emirates Stadium (London)"
+      ]
+    },
+    {
+      "stadium": "STADIUM-GB-ENG-LONDON-STAMFORD_BRIDGE",
+      "name": "Stamford Bridge",
+      "city": "CITY-GB-ENG-LONDON",
+      "espn_ids": [
+        "249"
+      ],
+      "espn_names": [
+        "Stamford Bridge (London)"
+      ]
+    },
+    {
+      "stadium": "STADIUM-GB-ENG-MANCHESTER-OLD_TRAFFORD",
+      "name": "Old Trafford",
+      "city": "CITY-GB-ENG-MANCHESTER",
+      "espn_ids": [
+        "250"
+      ],
+      "espn_names": [
+        "Old Trafford (Manchester)"
+      ]
+    },
+    {
+      "stadium": "STADIUM-GB-ENG-LIVERPOOL-GOODISON_PARK",
+      "name": "Goodison Park",
+      "city": "CITY-GB-ENG-LIVERPOOL",
+      "espn_ids": [
+        "253"
+      ],
+      "espn_names": [
+        "Goodison Park (Liverpool)"
+      ],
+      "new": true
+    },
+    {
+      "stadium": "STADIUM-GB-ENG-BIRMINGHAM-VILLA_PARK",
+      "name": "Villa Park",
+      "city": "CITY-GB-ENG-BIRMINGHAM",
+      "espn_ids": [
+        "307"
+      ],
+      "espn_names": [
+        "Villa Park (Birmingham)"
+      ]
+    },
+    {
+      "stadium": "STADIUM-GB-ENG-LIVERPOOL-ANFIELD",
+      "name": "Anfield",
+      "city": "CITY-GB-ENG-LIVERPOOL",
+      "espn_ids": [
+        "192"
+      ],
+      "espn_names": [
+        "Anfield (Liverpool)"
+      ]
+    },
+    {
+      "stadium": "STADIUM-GB-ENG-MANCHESTER-ETIHAD_STADIUM",
+      "name": "Etihad Stadium",
+      "city": "CITY-GB-ENG-MANCHESTER",
+      "espn_ids": [
+        "4036"
+      ],
+      "espn_names": [
+        "Etihad Stadium (Manchester)"
+      ]
+    },
+    {
+      "stadium": "STADIUM-GB-ENG-LEICESTER-KING_POWER_STADIUM",
+      "name": "King Power Stadium",
+      "city": "CITY-GB-ENG-LEICESTER",
+      "espn_ids": [
+        "5774"
+      ],
+      "espn_names": [
+        "King Power Stadium (Leicester)"
+      ],
+      "new": true
+    },
+    {
+      "stadium": "STADIUM-GB-ENG-MANCHESTER-JOIE_STADIUM",
+      "name": "Joie Stadium",
+      "city": "CITY-GB-ENG-MANCHESTER",
+      "espn_ids": [
+        "6246"
+      ],
+      "espn_names": [
+        "Joie Stadium (Manchester)"
+      ],
+      "new": true,
+      "note": "Manchester City Women's Academy Stadium, styled Joie Stadium under its naming rights."
+    },
+    {
+      "stadium": "STADIUM-GB-ENG-KINGSTON_UPON_THAMES-KINGSMEADOW",
+      "name": "Kingsmeadow",
+      "city": "CITY-GB-ENG-KINGSTON_UPON_THAMES",
+      "espn_ids": [
+        "6297"
+      ],
+      "espn_names": [
+        "Kingsmeadow (Kingston upon Thames)"
+      ],
+      "new": true
+    },
+    {
+      "stadium": "STADIUM-GB-ENG-LONDON-TOTTENHAM_HOTSPUR_STADIUM",
+      "name": "Tottenham Hotspur Stadium",
+      "city": "CITY-GB-ENG-LONDON",
+      "espn_ids": [
+        "7827"
+      ],
+      "espn_names": [
+        "Tottenham Hotspur Stadium (London)"
+      ]
+    },
+    {
+      "stadium": "STADIUM-GB-ENG-LEIGH-LEIGH_SPORTS_VILLAGE",
+      "name": "Leigh Sports Village",
+      "city": "CITY-GB-ENG-LEIGH",
+      "espn_ids": [
+        "9838"
+      ],
+      "espn_names": [
+        "Leigh Sports Village (Manchester)"
+      ],
+      "new": true,
+      "note": "ESPN gives Manchester; the ground is in Leigh, Greater Manchester."
+    },
+    {
+      "stadium": "STADIUM-GB-ENG-ST_HELENS-ST_HELENS_STADIUM",
+      "name": "St Helens Stadium",
+      "city": "CITY-GB-ENG-ST_HELENS",
+      "espn_ids": [
+        "10036"
+      ],
+      "espn_names": [
+        "St Helens Stadium (St Helens)"
+      ],
+      "new": true
+    },
+    {
+      "stadium": "STADIUM-GB-ENG-LIVERPOOL-HILL_DICKINSON_STADIUM",
+      "name": "Hill Dickinson Stadium",
+      "city": "CITY-GB-ENG-LIVERPOOL",
+      "espn_ids": [
+        "10318"
+      ],
+      "espn_names": [
+        "Hill Dickinson Stadium (Liverpool)"
+      ]
+    },
+    {
+      "stadium": "STADIUM-GB-ENG-LONDON-THE_DEN",
+      "name": "The Den",
+      "city": "CITY-GB-ENG-LONDON",
+      "espn_ids": [
+        "10333"
+      ],
+      "espn_names": [
+        "The Den (London)"
+      ],
+      "new": true
+    },
+    {
+      "stadium": "STADIUM-GB-ENG-FALMER-AMERICAN_EXPRESS_STADIUM",
+      "name": "American Express Stadium",
+      "city": "CITY-GB-ENG-FALMER",
+      "espn_ids": [
+        "10378"
+      ],
+      "espn_names": [
+        "American Express Stadium (Falmer)"
+      ]
+    },
+    {
+      "stadium": "STADIUM-GB-ENG-DAGENHAM-VICTORIA_ROAD",
+      "name": "Victoria Road",
+      "city": "CITY-GB-ENG-DAGENHAM",
+      "espn_ids": [
+        "10513"
+      ],
+      "espn_names": [
+        "Victoria Road (Dagenham)"
+      ],
+      "new": true
+    },
+    {
+      "stadium": "STADIUM-GB-ENG-LONDON-GAUGHAN_GROUP_STADIUM",
+      "name": "Gaughan Group Stadium",
+      "city": "CITY-GB-ENG-LONDON",
+      "espn_ids": [
+        "10611"
+      ],
+      "espn_names": [
+        "Gaughan Group Stadium (London)"
+      ],
+      "new": true,
+      "note": "Brisbane Road in Leyton, London, under Gaughan Group naming rights; Tottenham Hotspur Women's primary 2025–26 ground."
+    },
+    {
+      "stadium": "STADIUM-GB-ENG-BROMLEY-RELOC8_EM_COMMUNITY_STADIUM",
+      "name": "RELOC8 EM Community Stadium",
+      "city": "CITY-GB-ENG-BROMLEY",
+      "espn_ids": [
+        "10714"
+      ],
+      "espn_names": [
+        "RELOC8 EM Community Stadium (Bromley)"
+      ],
+      "new": true,
+      "note": "Hayes Lane in Bromley, London City Lionesses' primary 2025–26 ground."
+    },
+    {
+      "stadium": "STADIUM-GB-ENG-CRAWLEY-BROADFIELD_STADIUM",
+      "name": "Broadfield Stadium",
+      "city": "CITY-GB-ENG-CRAWLEY",
+      "espn_ids": [
+        "1502"
+      ],
+      "espn_names": [
+        "Broadfield Stadium (Crawley)"
+      ],
+      "new": true
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+---
+format: micharisma-seeds/v1
+namespace: MIC
+catalog: ALA
+records:
+- type: Player
+  code: SOC-WSL-PLAYER-OLISLAGERS_MARISA
+  aliases:
+  - SOC-ESPN-PLAYER_309906
+  attributes:
+    first_name: Marisa
+    last_name: Olislagers
+    birthdate: '2000-09-09'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://sports.core.api.espn.com/v2/sports/soccer/leagues/eng.w.1/athletes/309906
+    captured_on: '2026-12-17'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 132 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Player
+  code: SOC-WSL-PLAYER-OLSSON_BEATA
+  aliases:
+  - SOC-ESPN-PLAYER_314292
+  attributes:
+    first_name: Beata
+    last_name: Olsson
+    birthdate: '2001-01-31'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://sports.core.api.espn.com/v2/sports/soccer/leagues/eng.w.1/athletes/314292
+    captured_on: '2026-12-17'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 132 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Player
+  code: SOC-WSL-PLAYER-OROZ_MAITE
+  aliases:
+  - SOC-ESPN-PLAYER_320356
+  attributes:
+    first_name: Maite
+    last_name: Oroz
+    birthdate: '1998-03-25'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://sports.core.api.espn.com/v2/sports/soccer/leagues/eng.w.1/athletes/320356
+    captured_on: '2026-12-17'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 132 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Player
+  code: SOC-WSL-PLAYER-O_BRIEN_SHANNON
+  aliases:
+  - SOC-ESPN-PLAYER_323505
+  attributes:
+    first_name: Shannon
+    last_name: O'Brien
+    birthdate: '2001-10-05'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://sports.core.api.espn.com/v2/sports/soccer/leagues/eng.w.1/athletes/323505
+    captured_on: '2026-12-17'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 132 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
