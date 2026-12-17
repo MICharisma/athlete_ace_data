@@ -1,7 +1,9 @@
 require "json"
 require "set"
-require_relative "../../../../lib/micharisma_seeders/lib/micharisma_seeders"
+require_relative "lib/seeders"
 require_relative "lib/seed_catalog"
+require_relative "lib/player_identity"
+require_relative "lib/team_identity"
 
 # Builds domestic soccer league seasons from sources/soccer_leagues/{league}:
 # the league, its clubs with their league membership and home tenancy, the
@@ -21,75 +23,87 @@ class EspnSoccerBuilder
   ROOT = File.expand_path("..", __dir__)
   SPORT = "SPORT-SOC".freeze
 
-  def self.token(value)
-    value.to_s.unicode_normalize(:nfd).gsub(/\p{Mn}/, "").tr("øØłŁæÆœŒßđĐı", "oOlLaAoOsdDi").upcase.gsub(/[^A-Z0-9]+/, "_").gsub(/\A_|_\z/, "")
-  end
+  def self.token(value) = SeedCatalog.token(value)
 
   def self.alias_code(id) = "SOC-ESPN-PLAYER_#{id}"
   def self.read(path) = JSON.parse(File.read(path, encoding: "UTF-8"))
-  def self.name_key(first, last) = token([ first, last ].compact.join(" ")).delete("_")
+  def self.name_key(first, last) = SeedCatalog.name_key(first, last)
 
-  def initialize(league:, seasons: nil, check: false)
-    @league, @check = league, check
-    @sources = File.join(ROOT, "sources/soccer_leagues", league)
+  def initialize(league:, seasons: nil, check: false, sources: nil, output: nil, library: SeedCatalog::LIBRARY, overrides: nil)
+    @league, @check, @library = league, check, library
+    @sources = sources || File.join(ROOT, "sources/soccer_leagues", league)
+    @output = output || File.join(ROOT, "yaml/soccer_leagues", league)
     raise "No sources for #{league}" unless File.directory?(@sources)
-    captured = Dir.glob(File.join(@sources, "*/season.json")).map { File.basename(File.dirname(it)) }.sort
-    @seasons = seasons || captured
-    missing = @seasons - captured
+    @captured = Dir.glob(File.join(@sources, "*/season.json")).map { File.basename(File.dirname(it)) }.sort
+    @seasons = seasons || @captured
+    missing = @seasons - @captured
     raise "Seasons not captured: #{missing.join(', ')}" if missing.any?
+    @league_code = self.class.read(File.join(@sources, "league.json")).fetch("code")
+    @team_identity = overrides || TeamIdentity::Resolver.load_overrides
   end
 
   def bind
-    registry = MICharismaSeeders::SequenceRegistry.read(File.join(ROOT, "yaml/entity_sequences.yaml"))
-    reader = MICharismaSeeders::Reader.new(registry: registry)
-    rows = Dir.glob(File.join(ROOT, "yaml/**/*.{yaml,yml,json}")).reject { it.end_with?("entity_sequences.yaml") }.flat_map { reader.read(it) }
-    known = {}
-    rows.each { |row| ([ row.code ] + row.aliases).each { known[it] = row.code } }
-    # Catalog soccer players with no ESPN ID, by name: a same-named new player needs a reviewed decision.
-    unbound = rows.select { it.type == "Player" && (it.references["sport"] || it.scope["sport"]) == SPORT && it.aliases.none? { it.start_with?("SOC-ESPN-PLAYER_") } }
-      .group_by { self.class.name_key(it.attributes["first_name"], it.attributes["last_name"]) }
-    # A namesake under any league prefix is a homonym, so a new code takes the provider ID.
-    names = known.values.uniq.select { it.start_with?("SOC-") && it.include?("-PLAYER-") }.map { it.split("-PLAYER-").last }.to_set
+    catalog = PlayerIdentity::Catalog.load(library: @library, sport: SPORT, alias_prefix: /\ASOC-ESPN-PLAYER_(.+)\z/)
     overrides_path = File.join(@sources, "identity_overrides.json")
     overrides = File.file?(overrides_path) ? self.class.read(overrides_path).fetch("overrides") : {}
+    segment = self.class.read(File.join(@sources, "league.json")).fetch("segment")
+    binder = PlayerIdentity::Binder.new(
+      catalog: catalog,
+      prefix: "SOC-#{segment}-PLAYER-",
+      source_suffix: ->(id) { "_SOURCE_ESPN_#{id}" },
+      existing_basis: "existing_espn_id",
+      overrides: overrides,
+      overrides_path: overrides_path,
+      override_keys: %w[code basis reason],
+      check_unbound_namesakes: :stop,
+      cross_league_homonyms: true,
+      unresolved_error: ->(unresolved) { "Same-named catalog players without ESPN IDs; decide each in #{overrides_path}: #{JSON.pretty_generate(unresolved)}" }
+    )
+    rule = "An ESPN athlete ID binds to the catalog player already carrying its SOC-ESPN-PLAYER alias, or to a reviewed override. Otherwise it is a new player; a new player whose code is taken is coded with _SOURCE_ESPN_{ID}. Names are never matched."
     @seasons.each do |season|
-      path = File.join(@sources, season, "identity_bindings.json")
-      raise "#{path} exists; bindings are reviewed once. Delete it to rebind." if File.file?(path)
       players = self.class.read(File.join(@sources, season, "season.json")).fetch("players")
-      claimed = {}
-      unresolved = []
-      prefix = "SOC-#{self.class.read(File.join(@sources, 'league.json')).fetch('segment')}-PLAYER-"
-      bindings = players.to_h do |player|
-        id = player.fetch("source_id")
-        existing = known[self.class.alias_code(id)]
-        next [ id, { "code" => existing, "basis" => "existing_espn_id" } ] if existing
-        if (override = overrides[id])
-          next [ id, override.slice("code").merge("basis" => override.fetch("basis"), "reason" => override.fetch("reason")) ]
-        end
-        namesakes = unbound.fetch(self.class.name_key(player["first_name"], player["last_name"]), [])
-        unresolved << { "espn_id" => id, "name" => player.fetch("display_name"), "birthdate" => player["birthdate"], "catalog" => namesakes.map(&:code) } if namesakes.any?
-        code = prefix + [ player["last_name"], player["first_name"] ].map { self.class.token(it) }.reject(&:empty?).join("_")
-        code += "_SOURCE_ESPN_#{id}" if known.key?(code) || names.include?(code.split("-PLAYER-").last) || claimed.key?(code)
-        claimed[code] = id
-        [ id, { "code" => code, "basis" => "new" } ]
-      end
-      raise "Same-named catalog players without ESPN IDs; decide each in #{overrides_path}: #{JSON.pretty_generate(unresolved)}" if unresolved.any?
-      document = { "season" => season, "rule" => "An ESPN athlete ID binds to the catalog player already carrying its SOC-ESPN-PLAYER alias, or to a reviewed override. Otherwise it is a new player; a new player whose code is taken is coded with _SOURCE_ESPN_{ID}. Names are never matched.",
-        "bindings" => bindings.sort_by { |id, _| id.to_i }.to_h }
-      File.write(path, JSON.pretty_generate(document) + "\n")
-      puts({ league: @league, season: season, bindings: bindings.size }.merge(bindings.values.map { it.fetch("basis") }.tally.sort.to_h).to_json)
+      summary = binder.write_bindings(path: File.join(@sources, season, "identity_bindings.json"), season: season, rule: rule, players: players)
+      puts({ league: @league }.merge(summary).to_json)
     end
   end
 
   # Club-level records (league, stadium, membership, home tenancy) describe the present, so only the latest captured season writes them.
+  # Historical/relegated clubs absent from the latest season emit their Team record in their final captured season.
   def run
-    latest = Dir.glob(File.join(@sources, "*/season.json")).map { File.basename(File.dirname(it)) }.max
-    @seasons.each { SeasonBuild.new(@league, @sources, it, check: @check, latest: it == latest).run }
+    ordered = @captured.sort_by { |season| [ TeamIdentity.season_year(season), season ] }
+    latest = ordered.last
+    latest_team_codes = Set.new
+    final_season_by_team = {}
+    ordered.each do |season|
+      capture = self.class.read(File.join(@sources, season, "season.json"))
+      capture.fetch("clubs").each do |entry|
+        espn_id = entry.fetch("espn_id")
+        code = @team_identity.team_code(espn_id, season: season, provider: "espn", league: @league_code) || "SOC-CLUB-ESPN_#{espn_id}"
+        final_season_by_team[code] = season
+        latest_team_codes << code if season == latest
+      end
+    end
+    @seasons.each do |season|
+      SeasonBuild.new(
+        @league,
+        @sources,
+        season,
+        check: @check,
+        latest: season == latest,
+        output: @output,
+        library: @library,
+        team_identity: @team_identity,
+        latest_team_codes: latest_team_codes,
+        final_season_by_team: final_season_by_team
+      ).run
+    end
   end
 
   class SeasonBuild
-    def initialize(league, sources, season, check:, latest:)
+    def initialize(league, sources, season, check:, latest:, output: nil, library: SeedCatalog::LIBRARY, team_identity: nil, latest_team_codes: Set.new, final_season_by_team: {})
       @key, @label, @latest, @check = league, season, latest, check
+      @latest_team_codes = latest_team_codes
+      @final_season_by_team = final_season_by_team
       @dir = File.join(sources, season)
       @capture = EspnSoccerBuilder.read(File.join(@dir, "season.json"))
       raise "#{season}/season.json is season #{@capture.fetch('season')}" unless @capture.fetch("season") == season
@@ -101,14 +115,15 @@ class EspnSoccerBuilder
       raise "clubs.json is for #{registry.fetch('league')}" unless registry.fetch("league") == @identity.fetch("code")
       @clubs = registry.fetch("clubs")
       @venues = EspnSoccerBuilder.read(File.join(sources, "venues.json"))
-      @writer = SeedCatalog::Writer.new(check: check)
+      @writer = SeedCatalog::Writer.new(check: check, library: library)
+      @team_identity = team_identity || TeamIdentity::Resolver.load_overrides
       @league = @identity.fetch("code")
       @segment = @identity.fetch("segment")
       @season = "SOC-#{@segment}-SEASON_#{season}"
       @as_of = @capture.fetch("as_of")
       @meaning = @capture.fetch("meaning")
       @site = "https://site.api.espn.com/apis/site/v2/sports/soccer/#{@capture.fetch('espn_league')}"
-      @output = File.join(ROOT, "yaml/soccer_leagues", league, "#{season}.yaml")
+      @output = File.join(output || File.join(ROOT, "yaml/soccer_leagues", league), "#{season}.yaml")
       @report = {}
     end
 
@@ -121,7 +136,7 @@ class EspnSoccerBuilder
 
     def source(url, note = nil) = { "url" => url, "captured_on" => @as_of, "note" => note }.compact
     def club(espn_id) = @clubs.fetch(espn_id) { raise "ESPN club #{espn_id} is not in clubs.json" }
-    def team_code(espn_id) = "SOC-CLUB-ESPN_#{espn_id}"
+    def team_code(espn_id) = @team_identity.team_code(espn_id, season: @label, provider: "espn", league: @league) || "SOC-CLUB-ESPN_#{espn_id}"
     def player_code(id) = @bindings.fetch(id) { raise "ESPN athlete #{id} has no binding; run --bind" }.fetch("code")
     def matches = @capture.fetch("matches")
 
@@ -201,21 +216,28 @@ class EspnSoccerBuilder
       @report[abbreviation] = { "home_grounds" => counts.to_h }
       team_source = source(entry.fetch("url"))
       schedule = source("#{@site}/teams/#{id}/schedule?season=#{@label.split('_').first}")
-      following = @capture["next_season"] || @capture["current_clubs"]&.merge("season" => "current") or raise "The latest season needs the following season's standings or ESPN's current clubs for memberships"
-      evidence = following.fetch("season") == "current" ? "ESPN's current list of the league's clubs" : "ESPN's #{following.fetch('season')} table"
-      current = [
-        record("Team", code, { "mascot" => name, "abbreviation" => abbreviation }, { "league" => @league, "stadium" => stadium }, source: team_source),
-        record("Membership", "#{code}-MEMBERSHIP-#{@segment}", { "active" => following.fetch("clubs").include?(id) },
-          { "team" => code, "league" => @league },
-          source: source(following.fetch("url"), "Active when the club is in #{evidence}; no start or end date is asserted.")),
-        record("Tenancy", "#{code}-TENANCY-#{first_home.fetch('date').tr('-', '_')}",
-          { "role" => "home", "start_date" => first_home.fetch("date"),
-            "details" => { "bounds" => "observed", "season" => @season, "first_observed_event" => first_home.fetch("id") } },
-          { "team" => code, "stadium" => stadium },
-          source: schedule.merge("note" => "Ground for most #{@label.tr('_', '–')} league home matches. The start date is the first observation in this capture, not the date the club moved in."))
-      ]
+      team_record = record("Team", code, { "mascot" => name, "abbreviation" => abbreviation }, { "league" => @league, "stadium" => stadium }, source: team_source)
+      current = if @latest
+        following = @capture["next_season"] || @capture["current_clubs"]&.merge("season" => "current") or raise "The latest season needs the following season's standings or ESPN's current clubs for memberships"
+        evidence = following.fetch("season") == "current" ? "ESPN's current list of the league's clubs" : "ESPN's #{following.fetch('season')} table"
+        [
+          team_record,
+          record("Membership", "#{code}-MEMBERSHIP-#{@segment}", { "active" => following.fetch("clubs").include?(id) },
+            { "team" => code, "league" => @league },
+            source: source(following.fetch("url"), "Active when the club is in #{evidence}; no start or end date is asserted.")),
+          record("Tenancy", "#{code}-TENANCY-#{first_home.fetch('date').tr('-', '_')}",
+            { "role" => "home", "start_date" => first_home.fetch("date"),
+              "details" => { "bounds" => "observed", "season" => @season, "first_observed_event" => first_home.fetch("id") } },
+            { "team" => code, "stadium" => stadium },
+            source: schedule.merge("note" => "Ground for most #{@label.tr('_', '–')} league home matches. The start date is the first observation in this capture, not the date the club moved in."))
+        ]
+      elsif !@latest_team_codes.include?(code) && @final_season_by_team.fetch(code, @label) == @label
+        [ team_record ]
+      else
+        []
+      end
       table = entry.slice("rank", "played", "wins", "draws", "losses", "goals_for", "goals_against", "points")
-      records = (@latest ? current : []) + [
+      records = current + [
         record("Campaign", campaign, { "display_name" => name, "abbreviation" => abbreviation, "details" => table },
           { "team" => code, "season" => @season, "stadium" => stadium, "city" => city }, source: source(entry.fetch("standings_url")))
       ]

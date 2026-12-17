@@ -8,7 +8,10 @@ records:
   attributes:
     mascot: Arsenal
     abbreviation: ARS
-  references: {}
+    primary_color: "#E20613"
+    secondary_color: "#003671"
+  references:
+    stadium: STADIUM-GB-ENG-LONDON-EMIRATES_STADIUM
   scope:
     league: SOC-LEAGUE-EPL
   source:
@@ -21,7 +24,10 @@ records:
   attributes:
     mascot: Aston Villa
     abbreviation: AVL
-  references: {}
+    primary_color: "#480024"
+    secondary_color: "#94BEE5"
+  references:
+    stadium: STADIUM-GB-ENG-BIRMINGHAM-VILLA_PARK
   scope:
     league: SOC-LEAGUE-EPL
   source:
@@ -34,7 +40,10 @@ records:
   attributes:
     mascot: Brighton & Hove Albion
     abbreviation: BHA
-  references: {}
+    primary_color: "#0054A6"
+    secondary_color: "#FFFFFF"
+  references:
+    stadium: STADIUM-GB-ENG-FALMER-AMERICAN_EXPRESS_STADIUM
   scope:
     league: SOC-LEAGUE-EPL
   source:
@@ -47,7 +56,10 @@ records:
   attributes:
     mascot: AFC Bournemouth
     abbreviation: BOU
-  references: {}
+    primary_color: "#E20613"
+    secondary_color: "#1D1D1B"
+  references:
+    stadium: STADIUM-GB-ENG-BOURNEMOUTH-VITALITY_STADIUM
   scope:
     league: SOC-LEAGUE-EPL
   source:
@@ -60,7 +72,10 @@ records:
   attributes:
     mascot: Brentford
     abbreviation: BRE
-  references: {}
+    primary_color: "#D20000"
+    secondary_color: "#FFFFFF"
+  references:
+    stadium: STADIUM-GB-ENG-BRENTFORD-GTECH_COMMUNITY_STADIUM
   scope:
     league: SOC-LEAGUE-EPL
   source:
@@ -73,6 +88,8 @@ records:
   attributes:
     mascot: Burnley
     abbreviation: BUR
+    primary_color: "#5F0041"
+    secondary_color: "#FFFFFF"
   references: {}
   scope:
     league: SOC-LEAGUE-EPL
@@ -86,7 +103,10 @@ records:
   attributes:
     mascot: Chelsea
     abbreviation: CHE
-  references: {}
+    primary_color: "#153D8A"
+    secondary_color: "#FFFFFF"
+  references:
+    stadium: STADIUM-GB-ENG-LONDON-STAMFORD_BRIDGE
   scope:
     league: SOC-LEAGUE-EPL
   source:
@@ -101,6 +121,7 @@ records:
     abbreviation: COV
   references:
     league: SOC-LEAGUE-EPL
+    stadium: STADIUM-GB-ENG-COVENTRY-COVENTRY_BUILDING_SOCIETY_ARENA
   source:
     url: https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/teams/388/roster?season=2026
     captured_on: '2026-10-26'
@@ -111,7 +132,10 @@ records:
   attributes:
     mascot: Crystal Palace
     abbreviation: CRY
-  references: {}
+    primary_color: "#0055A5"
+    secondary_color: "#EE2E24"
+  references:
+    stadium: STADIUM-GB-ENG-LONDON-SELHURST_PARK
   scope:
     league: SOC-LEAGUE-EPL
   source:
@@ -124,7 +148,10 @@ records:
   attributes:
     mascot: Everton
     abbreviation: EVE
-  references: {}
+    primary_color: "#014593"
+    secondary_color: "#FFFFFF"
+  references:
+    stadium: STADIUM-GB-ENG-LIVERPOOL-HILL_DICKINSON_STADIUM
   scope:
     league: SOC-LEAGUE-EPL
   source:
@@ -137,7 +164,10 @@ records:
   attributes:
     mascot: Fulham
     abbreviation: FUL
-  references: {}
+    primary_color: "#0D0802"
+    secondary_color: "#FFFFFF"
+  references:
+    stadium: STADIUM-GB-ENG-LONDON-CRAVEN_COTTAGE
   scope:
     league: SOC-LEAGUE-EPL
   source:
@@ -150,8 +180,11 @@ records:
   attributes:
     mascot: Hull City
     abbreviation: HUL
+    primary_color: "#F4A319"
+    secondary_color: "#1D1D1B"
   references:
     league: SOC-LEAGUE-EPL
+    stadium: STADIUM-GB-ENG-HULL-THE_MKM_STADIUM
   source:
     url: https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/teams/306/roster?season=2026
     captured_on: '2026-10-26'
@@ -162,8 +195,11 @@ records:
   attributes:
     mascot: Ipswich Town
     abbreviation: IPS
+    primary_color: "#0B3D91"
+    secondary_color: "#FFFFFF"
   references:
     league: SOC-LEAGUE-EPL
+    stadium: STADIUM-GB-ENG-IPSWICH-PORTMAN_ROAD
   source:
     url: https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/teams/373/roster?season=2026
     captured_on: '2026-10-26'
@@ -174,7 +210,10 @@ records:
   attributes:
     mascot: Leeds United
     abbreviation: LEE
-  references: {}
+    primary_color: "#1A5DAD"
+    secondary_color: "#FDDF12"
+  references:
+    stadium: STADIUM-GB-ENG-LEEDS-ELLAND_ROAD
   scope:
     league: SOC-LEAGUE-EPL
   source:
@@ -187,7 +226,10 @@ records:
   attributes:
     mascot: Liverpool
     abbreviation: LIV
-  references: {}
+    primary_color: "#E31B23"
+    secondary_color: "#FFFFFF"
+  references:
+    stadium: STADIUM-GB-ENG-LIVERPOOL-ANFIELD
   scope:
     league: SOC-LEAGUE-EPL
   source:
@@ -200,7 +242,10 @@ records:
   attributes:
     mascot: Manchester City
     abbreviation: MCI
-  references: {}
+    primary_color: "#7AB2E1"
+    secondary_color: "#002A5A"
+  references:
+    stadium: STADIUM-GB-ENG-MANCHESTER-ETIHAD_STADIUM
   scope:
     league: SOC-LEAGUE-EPL
   source:
@@ -213,7 +258,10 @@ records:
   attributes:
     mascot: Manchester United
     abbreviation: MUN
-  references: {}
+    primary_color: "#DA020E"
+    secondary_color: "#FFE500"
+  references:
+    stadium: STADIUM-GB-ENG-MANCHESTER-OLD_TRAFFORD
   scope:
     league: SOC-LEAGUE-EPL
   source:
@@ -226,7 +274,10 @@ records:
   attributes:
     mascot: Newcastle United
     abbreviation: NEW
-  references: {}
+    primary_color: "#231F20"
+    secondary_color: "#FFFFFF"
+  references:
+    stadium: STADIUM-GB-ENG-NEWCASTLE_UPON_TYNE-ST_JAMES_PARK
   scope:
     league: SOC-LEAGUE-EPL
   source:
@@ -239,7 +290,10 @@ records:
   attributes:
     mascot: Nottingham Forest
     abbreviation: NFO
-  references: {}
+    primary_color: "#DC0D15"
+    secondary_color: "#FFFFFF"
+  references:
+    stadium: STADIUM-GB-ENG-WEST_BRIDGFORD-THE_CITY_GROUND
   scope:
     league: SOC-LEAGUE-EPL
   source:
@@ -252,7 +306,10 @@ records:
   attributes:
     mascot: Sunderland
     abbreviation: SUN
-  references: {}
+    primary_color: "#E40520"
+    secondary_color: "#FFFFFF"
+  references:
+    stadium: STADIUM-GB-ENG-SUNDERLAND-STADIUM_OF_LIGHT
   scope:
     league: SOC-LEAGUE-EPL
   source:
@@ -265,7 +322,10 @@ records:
   attributes:
     mascot: Tottenham Hotspur
     abbreviation: TOT
-  references: {}
+    primary_color: "#0C133B"
+    secondary_color: "#FFFFFF"
+  references:
+    stadium: STADIUM-GB-ENG-LONDON-TOTTENHAM_HOTSPUR_STADIUM
   scope:
     league: SOC-LEAGUE-EPL
   source:
@@ -278,6 +338,8 @@ records:
   attributes:
     mascot: West Ham United
     abbreviation: WHU
+    primary_color: "#7C2C3B"
+    secondary_color: "#2BAEE5"
   references: {}
   scope:
     league: SOC-LEAGUE-EPL
@@ -291,6 +353,8 @@ records:
   attributes:
     mascot: Wolverhampton Wanderers
     abbreviation: WOL
+    primary_color: "#FAB900"
+    secondary_color: "#1D1D1B"
   references: {}
   scope:
     league: SOC-LEAGUE-EPL

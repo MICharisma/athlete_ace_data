@@ -1,8 +1,6 @@
-require "digest"
 require "fileutils"
 require "json"
-require "net/http"
-require "uri"
+require_relative "lib/http_capture"
 
 # Captures the NHL gamecenter landing record for every 2026-27 game whose
 # source venue is not one of the home team's bound venues (or a reviewed
@@ -20,6 +18,7 @@ class NhlVenues2026Capture
     @schedule = read("sources/coverage_2026/nhl.json")
     @registry = read("sources/nhl_venues_2026/venues.json")
     @home_names = self.class.home_venue_names(read("sources/geography_2026/bindings.json"), read("sources/geography_2026/venues.json"), @registry)
+    @http = HttpCapture::Client.new(cache_dir: CACHE, cache_ext: ".json", refresh: refresh, headers: {})
   end
 
   def self.home_venue_names(bindings, venues, registry)
@@ -42,15 +41,7 @@ class NhlVenues2026Capture
     JSON.parse(File.read(File.join(ROOT, path), encoding: "UTF-8"))
   end
 
-  def fetch(url)
-    path = File.join(CACHE, "#{Digest::SHA256.hexdigest(url)}.json")
-    return File.read(path, encoding: "UTF-8") if File.file?(path) && !@refresh
-    response = Net::HTTP.get_response(URI(url))
-    raise "#{url} returned #{response.code}" unless response.is_a?(Net::HTTPSuccess)
-    FileUtils.mkdir_p(CACHE)
-    File.write(path, response.body)
-    response.body.force_encoding("UTF-8")
-  end
+  def fetch(url) = @http.get(url)
 
   def run
     raise "Unexpected NHL season" unless @schedule.fetch("season") == "2026_2027"

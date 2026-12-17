@@ -34,7 +34,7 @@ The three outdoor venues were already bound to their home teams as alternative h
 ## Outputs
 
 - The builder adds the two countries, two subdivisions, two cities and two stadiums to their catalog files (`yaml/catalog/places/FI.yml`, `DE.yml`; `yaml/catalog/venues/FI.yml`, `DE.yml`). The batch has no manifest of its own.
-- `bindings.json` binds every game to a stadium and names its home and away entries. `Seeds::GameVenueImporter` applies it during `db:seed`, after the library import. It fills a missing venue or side, leaves existing equal values alone, and reports different values without overwriting them, like the home-venue enrichment. Bindings are used instead of venue references on the game records because the games were seeded before venues existed. Adding references to them would make every game a replay conflict.
+- `bindings.json` binds every game to a stadium and names its home and away entries. `scripts/build_2026.rb` folds those stadium references and `side` attributes directly into `yaml/coverage_2026/nhl.yaml`, so `LibraryImporter` imports them during `db:seed` without a separate sidecar pass.
 
 The builder fails if:
 - a venue doesn't match the home team's venues and has no capture;
@@ -46,7 +46,7 @@ The builder fails if:
 
 ## Known limits
 
-- **Old key kept in `tiebreakers`:** `Contestant.side` is also still stored as `tiebreakers.side`. The entries come from `yaml/coverage_2026/nhl.yaml`, and `scripts/build_2026.rb` no longer reproduces its committed output: `--check` fails on `identities.yaml`, where it now skips about 60 NBA 2023-24 campaigns. Removing the key from the database would make all 2,688 NHL entries conflict on replay. Once that generator is repaired, it should emit `side` instead, and a cleanup can remove the key.
+- **Old key kept in `tiebreakers`:** `Contestant.side` is now emitted directly in `yaml/coverage_2026/nhl.yaml` alongside the legacy `tiebreakers.side` key for compatibility with existing rows.
 - **No neutral-site designation:** the batch doesn't assert one. The NHL lists a designated home team for every game, and the batch keeps it.
 - **The 2022 Leddy game** in `yaml/participation/` has no recorded sides, so it has no venue yet.
 

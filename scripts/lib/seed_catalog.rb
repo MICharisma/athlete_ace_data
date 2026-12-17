@@ -6,19 +6,19 @@ require "yaml"
 # identity records live once each in yaml/catalog/, in a file computed from
 # their code; batches hold observations. Generators write through a Writer,
 # which sends identities to the catalog (merging with what is there) and
-# writes the rest to the batch file. tools/seed_layout.py lints the result
-# with the same path rules.
+# writes the rest to the batch file. Both this module and tools/seed_layout.py
+# read schemas/catalog_layout.json as the single source of layout rules.
 module SeedCatalog
   ROOT = File.expand_path("../..", __dir__)
   LIBRARY = File.join(ROOT, "yaml")
-  CATALOG = "catalog".freeze
+  LAYOUT = JSON.parse(File.read(File.join(ROOT, "schemas/catalog_layout.json"), encoding: "UTF-8")).freeze
+  CATALOG = LAYOUT.fetch("catalog_dir").freeze
+  CATALOG_EXTENSION = LAYOUT.fetch("extension").freeze
+  IDENTITY_RULES = LAYOUT.fetch("identity_types").freeze
+  IDENTITY_TYPES = IDENTITY_RULES.keys.freeze
   ENVELOPE = { "format" => "micharisma-seeds/v1", "namespace" => "MIC", "catalog" => "ALA" }.freeze
-  IDENTITY_TYPES = %w[Year Country State City Stadium Federation Sport Position Figure League Conference Division
-    Team Organization Season Campaign Player].freeze
+  TRANSLITERATIONS = [ "øØłŁæÆœŒđĐı", "oOlLaAoOdDi" ].freeze
 
-  # Scope keys the importer reads for each identity type (LibraryImporter's
-  # SCOPE_ASSOCIATIONS plus Campaign's inferred season context and League's
-  # country jurisdiction). Other inherited context is dropped on standalone records.
   SCOPE_KEYS = {
     "State" => %w[country], "City" => %w[state], "Stadium" => %w[city], "League" => %w[sport country],
     "Conference" => %w[league], "Division" => %w[league conference], "Team" => %w[league], "Season" => %w[league year],
@@ -31,52 +31,76 @@ module SeedCatalog
 
   module_function
 
+  def token(value, transliterate: true)
+    text = value.to_s.unicode_normalize(:nfd).gsub(/\p{Mn}/, "")
+    text = text.tr(*TRANSLITERATIONS) if transliterate
+    text.upcase.gsub(/[^A-Z0-9]+/, "_").gsub(/\A_|_\z/, "")
+  end
+
+  def name_key(*parts, separator: "", transliterate: true)
+    parts.compact.map { token(it, transliterate: transliterate) }.reject(&:empty?).join(separator)
+  end
+
+  def load_library(library: LIBRARY, exclude: nil)
+    require_relative "seeders"
+    sequences = File.join(library, "entity_sequences.yaml")
+    registry = File.file?(sequences) ? MICharismaSeeders::SequenceRegistry.read(sequences) : nil
+    reader = MICharismaSeeders::Reader.new(registry: registry)
+    exclusions = Array(exclude)
+    paths = Dir.glob(File.join(library, "**/*.{yaml,yml,json}")).sort.reject do |path|
+      path == sequences || exclusions.any? { |rule| rule.respond_to?(:call) ? rule.call(path) : path.include?(rule.to_s) }
+    end
+    paths.flat_map { |path| reader.read(path) }
+  end
+
+  def known_codes(rows)
+    rows.each_with_object({}) { |row, result| ([ row.code ] + row.aliases).each { |code| result[code] = row.code } }
+  end
+
+  def known_types(rows)
+    rows.each_with_object({}) { |row, result| ([ row.code ] + row.aliases).each { |code| result[code] = row.type } }
+  end
+
   def initial(name)
     letter = name[0].to_s
     letter.match?(/[A-Za-z]/) ? letter : "0"
   end
 
   # The catalog file (relative to yaml/) that owns an identity record, or nil
-  # for an observation. Mirrors canonical_path in tools/seed_layout.py.
+  # for an observation. Rules live in schemas/catalog_layout.json alongside tools/seed_layout.py.
   def canonical_path(type, code)
+    rules = IDENTITY_RULES[type]
+    return nil unless rules
+
     parts = code.split("-")
-    unplaced = -> { raise Unplaced, "#{type} #{code} has no catalog rule" }
-    path = case type
-           when "Year" then "years"
-           when "Country", "State", "City" then "places/#{parts[1]}"
-           when "Stadium" then "venues/#{parts[1]}"
-           when "Federation" then "federations"
-           when "Sport" then "#{parts[1]}/sport"
-           when "Position" then "#{parts[0]}/positions"
-           when "Figure" then "figures/#{initial(parts[-1])}"
-           when "League"
-             unplaced.call unless parts.size == 3 && parts[1] == "LEAGUE"
-             "#{parts[0]}/#{parts[2]}/league"
-           when "Conference", "Division"
-             unplaced.call if parts.size < 3
-             "#{parts[0]}/#{parts[1]}/league"
-           when "Team"
-             if parts.size >= 3 && parts[1] == "CLUB" then "#{parts[0]}/clubs"
-             elsif parts.size >= 4 && parts[2] == "TEAM" then "#{parts[0]}/#{parts[1]}/teams"
-             else unplaced.call
-             end
-           when "Organization"
-             parts.size >= 4 && parts[2] == "ORG" ? "#{parts[0]}/#{parts[1]}/organizations" : "organizations"
-           when "Season"
-             unplaced.call unless parts.size == 3 && parts[2].start_with?("SEASON_")
-             "#{parts[0]}/#{parts[1]}/seasons"
-           when "Campaign"
-             unplaced.call unless parts.size >= 5 && parts[2].start_with?("SEASON_") && parts[3] == "TEAM"
-             "#{parts[0]}/#{parts[1]}/campaigns/#{parts[2].delete_prefix('SEASON_')}"
-           when "Player"
-             if parts.size == 2 then "players/#{initial(parts[1])}"
-             else
-               unplaced.call if parts.size < 3
-               "#{parts[0]}/#{parts[1]}/players/#{initial(parts[-1])}"
-             end
-           end
-    path && "#{CATALOG}/#{path}.yml"
+    matched = rules.find { |rule| layout_rule_matches?(rule, parts) }
+    raise Unplaced, "#{type} #{code} has no catalog rule" unless matched
+
+    relative = matched.fetch("path").gsub(/\{(part|initial|strip):(-?\d+)(?::([^}]+))?\}/) do
+      kind, index_str, arg = Regexp.last_match(1), Regexp.last_match(2), Regexp.last_match(3)
+      part = parts[index_str.to_i]
+      case kind
+      when "part" then part
+      when "initial" then initial(part)
+      when "strip" then part.delete_prefix(arg)
+      end
+    end
+    "#{CATALOG}/#{relative}#{CATALOG_EXTENSION}"
   end
+
+  def layout_rule_matches?(rule, parts)
+    return false if rule.key?("exact_parts") && parts.size != rule["exact_parts"]
+    return false if rule.key?("min_parts") && parts.size < rule["min_parts"]
+
+    (rule["equals"] || {}).each do |index_str, expected|
+      return false unless parts[index_str.to_i] == expected
+    end
+    (rule["starts_with"] || {}).each do |index_str, prefix|
+      return false unless parts[index_str.to_i].start_with?(prefix)
+    end
+    true
+  end
+  private_class_method :layout_rule_matches?
 
   def identity?(record)
     IDENTITY_TYPES.include?(record.fetch("type"))
@@ -133,14 +157,14 @@ module SeedCatalog
     YAML.dump(JSON.parse(JSON.generate(document)))
   end
 
-  def read_catalog(relative)
-    path = File.join(LIBRARY, relative)
+  def read_catalog(relative, library: LIBRARY)
+    path = File.join(library, relative)
     return {} unless File.file?(path)
     YAML.safe_load(File.read(path, encoding: "UTF-8")).fetch("records").to_h { |row| [ row.fetch("code"), row ] }
   end
 
-  def write_catalog(relative, records)
-    path = File.join(LIBRARY, relative)
+  def write_catalog(relative, records, library: LIBRARY)
+    path = File.join(library, relative)
     FileUtils.mkdir_p(File.dirname(path))
     File.write(path, dump(ENVELOPE.merge("records" => records.values.sort_by { |row| row.fetch("code") })))
   end
@@ -151,8 +175,9 @@ module SeedCatalog
   class Writer
     attr_reader :identities
 
-    def initialize(check: false)
+    def initialize(check: false, library: LIBRARY)
       @check = check
+      @library = library
       @identities = Hash.new { |hash, key| hash[key] = {} }
       @written = []
     end
@@ -211,12 +236,12 @@ module SeedCatalog
     def finish(codes_path: nil)
       problems = []
       @identities.sort.each do |relative, records|
-        catalog = SeedCatalog.read_catalog(relative)
+        catalog = SeedCatalog.read_catalog(relative, library: @library)
         if @check
           records.each_value { |record| problems << "#{relative} lacks or contradicts #{record['code']}" unless SeedCatalog.covers?(catalog[record['code']], record) }
         else
           records.each_value { |record| catalog[record["code"]] = catalog.key?(record["code"]) ? SeedCatalog.merge(catalog[record["code"]], record) : record }
-          SeedCatalog.write_catalog(relative, catalog)
+          SeedCatalog.write_catalog(relative, catalog, library: @library)
         end
       end
       raise "Catalog out of date:\n  #{problems.first(20).join("\n  ")}#{problems.size > 20 ? "\n  ... #{problems.size - 20} more" : ''}" if problems.any?

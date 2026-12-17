@@ -2,8 +2,9 @@ require "date"
 require "fileutils"
 require "json"
 require "yaml"
-require_relative "../../../../lib/micharisma_seeders/lib/micharisma_seeders"
+require_relative "lib/seeders"
 require_relative "lib/seed_catalog"
+require_relative "lib/team_identity"
 
 class Sports2026Builder
   ROOT = File.expand_path("..", __dir__)
@@ -25,12 +26,8 @@ class Sports2026Builder
     @check = check
     @writer = SeedCatalog::Writer.new(check: check)
     @output = File.join(ROOT, "yaml/coverage_2026")
-    registry = MICharismaSeeders::SequenceRegistry.read(File.join(ROOT, "yaml/entity_sequences.yaml"))
-    reader = MICharismaSeeders::Reader.new(registry: registry)
-    paths = Dir.glob(File.join(ROOT, "yaml/**/*.{yaml,yml,json}")).reject { |path| path.include?("/coverage_2026/") || path.end_with?("entity_sequences.yaml") }
-    @existing = paths.flat_map { |path| reader.read(path) }
-    @known = {}
-    @existing.each { |row| ([ row.code ] + row.aliases).each { |code| @known[code] = row.code } }
+    @existing = SeedCatalog.load_library(exclude: "/coverage_2026/")
+    @known = SeedCatalog.known_codes(@existing)
     @records = {}
     @names = Hash.new { |hash, key| hash[key] = [] }
     @existing.select { |row| row.type == "Player" }.each do |row|
@@ -47,6 +44,7 @@ class Sports2026Builder
     @claims = {}
     @identity_report = {}
     @team_ids = {}
+    @team_identity = TeamIdentity::Resolver.load_overrides
     @number_observations = Hash.new { |hash, key| hash[key] = [] }
     @summaries = {}
     legacy = JSON.parse(File.read(File.join(ROOT, "sources/coverage_2025.json")))
@@ -62,13 +60,9 @@ class Sports2026Builder
     end
   end
 
-  def token(value)
-    value.unicode_normalize(:nfd).gsub(/\p{Mn}/, "").tr("øØłŁæÆœŒ", "oOlLaAoO").upcase.gsub(/[^A-Z0-9]+/, "_").gsub(/\A_|_\z/, "")
-  end
+  def token(value) = SeedCatalog.token(value)
 
-  def name_key(first, last)
-    token("#{first} #{last}").delete("_")
-  end
+  def name_key(first, last) = SeedCatalog.name_key(first, last)
 
   def add(type, code, attributes = {}, references = {}, source: nil)
     return @known.fetch(code) if @known.key?(code)
@@ -144,7 +138,11 @@ class Sports2026Builder
   def team_code(capture, team)
     league = capture.fetch("league")
     sport = SPORTS.fetch(league)
-    key = [ capture.fetch("provider"), sport, team.fetch("source_id") ]
+    season = capture.fetch("season")
+    resolved = @team_identity.team_code(team.fetch("source_id"), season: season, provider: capture.fetch("provider"), league: "#{sport}-LEAGUE-#{league}")
+    return resolved if resolved
+
+    key = [ capture.fetch("provider"), sport, season, team.fetch("source_id") ]
     return @team_ids[key] if @team_ids.key?(key)
     abbreviation = ABBREVIATIONS.fetch(league, {}).fetch(team.fetch("abbreviation"), team.fetch("abbreviation"))
     code = @known["#{sport}-#{league}-TEAM-#{abbreviation}"]
@@ -206,6 +204,8 @@ class Sports2026Builder
       end
     end
     if league == "NHL"
+      nhl_venues = JSON.parse(File.read(File.join(ROOT, "sources/nhl_venues_2026/bindings.json"), encoding: "UTF-8"))
+        .fetch("games").to_h { |row| [ row.fetch("game"), row.fetch("stadium") ] }
       campaign_codes = capture.fetch("teams").to_h do |team|
         [ team.fetch("abbreviation"), "#{season}-TEAM-#{team_code(capture, team).split('-TEAM-').last}" ]
       end
@@ -214,11 +214,11 @@ class Sports2026Builder
         records << { "type" => "Game", "code" => code, "attributes" => {
           "name" => "#{game.fetch('away')} at #{game.fetch('home')}", "begin_date" => game.fetch("date"), "end_date" => game.fetch("date"),
           "details" => game.slice("source_id", "start_time_utc", "venue", "state").merge("provider" => "nhl") },
-          "references" => { "context" => "HCK-LEAGUE-NHL", "season" => season },
+          "references" => { "context" => "HCK-LEAGUE-NHL", "season" => season, "stadium" => nhl_venues.fetch(code) },
           "source" => { "url" => game.fetch("source_url"), "captured_on" => capture.fetch("as_of") } }
         %w[home away].each do |side|
           records << { "type" => "Contestant", "code" => "#{code}-#{side.upcase}",
-            "attributes" => { "tiebreakers" => { "side" => side } },
+            "attributes" => { "side" => side, "tiebreakers" => { "side" => side } },
             "references" => { "contest" => code, "campaign" => campaign_codes.fetch(game.fetch(side)) } }
         end
       end

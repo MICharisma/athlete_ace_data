@@ -1,6 +1,6 @@
 require "json"
 require_relative "lib/seed_catalog"
-require_relative "../../../../lib/micharisma_seeders/lib/micharisma_seeders"
+require_relative "lib/seeders"
 
 # One-time restructure into the catalog/batch layout (CONTRIBUTING.md,
 # "Library layout"). Every identity record moves to its canonical catalog

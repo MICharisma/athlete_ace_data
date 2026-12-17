@@ -1,10 +1,9 @@
 require "date"
-require "digest"
 require "fileutils"
 require "json"
-require "net/http"
 require "nokogiri"
 require "optparse"
+require_relative "lib/http_capture"
 
 # Captures the 2026-27 Ivy League men's and women's basketball rosters from
 # ESPN and checks each listing against the school's official roster page.
@@ -32,29 +31,15 @@ class NcaaIvy2026Capture
     @as_of = Date.iso8601(as_of).iso8601
     @refresh = refresh
     @cache = File.join(ROOT, "sources/.http-cache")
-    FileUtils.mkdir_p(@cache)
+    @http = HttpCapture::Client.new(cache_dir: @cache, refresh: refresh, headers: HEADERS, open_timeout: 10, read_timeout: 30, max_redirects: 5)
   end
 
   def fetch(url, limit: 5)
-    path = File.join(@cache, Digest::SHA256.hexdigest(url))
-    return File.read(path, encoding: "UTF-8") if File.file?(path) && !@refresh
-
-    uri = URI(url)
-    response = Net::HTTP.start(uri.host, uri.port, use_ssl: true, open_timeout: 10, read_timeout: 30) do |http|
-      http.get(uri.request_uri, HEADERS)
-    end
-    if response.is_a?(Net::HTTPRedirection) && limit.positive?
-      return fetch(URI.join(url, response["location"]).to_s, limit: limit - 1)
-    end
-    raise "HTTP #{response.code}: #{url}" unless response.is_a?(Net::HTTPSuccess)
-
-    body = response.body.force_encoding(Encoding::UTF_8)
-    File.write(path, body)
-    body
+    @http.get(url)
   end
 
   def json(url)
-    JSON.parse(fetch(url))
+    @http.json(url)
   end
 
   def name_key(name)

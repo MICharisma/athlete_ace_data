@@ -60,7 +60,7 @@ Every game should record where it was played (`Contest.stadium`), and each entry
 
 - Match each schedule venue name to one of the home team's bound venues. Review aliases (Montréal's "Centre Bell") in the batch's `venues.json`. Don't loosen the match.
 - For games that don't match, capture the provider's own game record (NHL landing `venueLocation`) for the locality before issuing a stadium. A venue abroad brings its country and ISO 3166-2 subdivision with it.
-- When games were seeded before their venues, deliver venues and sides as a generated bindings file applied by `Seeds::GameVenueImporter` (fill missing, report differences). Adding references to already-seeded records would only produce replay conflicts.
+- Fold game venues and home/away sides directly into the game and contestant manifests (as `scripts/build_2026.rb` does from `sources/nhl_venues_2026/bindings.json`), so `LibraryImporter` imports them without a separate sidecar pass.
 - Keep a provider's designated home team at neutral or abroad sites. Don't assert a neutral-site designation the source doesn't make.
 
 ## Mistakes we've made

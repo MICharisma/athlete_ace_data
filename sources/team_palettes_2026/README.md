@@ -1,6 +1,6 @@
 # Team palettes, 2026
 
-Primary and secondary colors for the 23 Premier League clubs in the catalog and for the Utah Mammoth, captured on 2026-11-22. Palette enrichment (`Seeds::TeamPaletteImporter` in the application) reads the results from:
+Primary and secondary colors for the 23 Premier League clubs in the catalog and for the Utah Mammoth, captured on 2026-11-22. `scripts/build_team_palettes.rb` writes these colors (along with the NBA, NFL, and NHL palettes) into `yaml/catalog/` (`teams.yml`) so `LibraryImporter` imports them directly from:
 
 - `sports/soccer/united_kingdom/Premier_League/team_palettes.json` (22 clubs)
 - `sports/hockey/USA/NHL/teams.json` (the `UTA` entry)

@@ -50,6 +50,10 @@ Generators keep a bindings record mapping `(provider, source_id) → code` with 
 
 Name matching happens only in generators, and only when unambiguous. The database importer never matches by name or abbreviation. Ambiguous matches fail generation and need a human decision recorded in the registry.
 
+### Reused provider team IDs
+
+When a provider reuses a team ID across separate Teams in different eras, resolve `(provider, league, source_id, season)` before emitting records through the shared `TeamIdentity::Resolver` (`scripts/lib/team_identity.rb`, backed by `sources/team_identity_overrides.json` or a league's reviewed era map such as `sources/wnba/teams.json` or `sources/f1/constructor_teams.json`). Never emit a bounded or reused provider ID as a global `Team` alias, since `EntityCode` maps each alias to a single record without date bounds.
+
 ### Past-season roster batches
 
 When a generator binds and builds several completed seasons (e.g. NHL appearance rosters), do one season at a time in chronological order. Build writes each season's new players into the catalog with their provider-ID alias; the next season then binds those players by ID instead of creating them again. `--bind` refuses to overwrite a reviewed bindings file — delete it only to rebind on purpose. New NHL players land in `yaml/catalog/HCK/NHL/players/{letter}.yml` (the letter of the last name token).

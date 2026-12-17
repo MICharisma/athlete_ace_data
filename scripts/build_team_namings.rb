@@ -2,7 +2,7 @@ require "date"
 require "fileutils"
 require "json"
 require "yaml"
-require_relative "../../../../lib/micharisma_seeders/lib/micharisma_seeders"
+require_relative "lib/seeders"
 require_relative "lib/seed_catalog"
 
 # Derives each team's dated namings from the per-season names its Campaigns
@@ -31,10 +31,8 @@ class TeamNamingsBuilder
     @preferred = (File.file?(variants) ? YAML.safe_load(File.read(variants, encoding: "UTF-8")).fetch("variants") : [])
       .flat_map { |entry| entry.fetch("spellings").map { [ it, entry.fetch("preferred") ] } }.to_h
     @writer = SeedCatalog::Writer.new(check: check)
-    sequences = File.join(library, "entity_sequences.yaml")
-    reader = MICharismaSeeders::Reader.new(registry: File.file?(sequences) ? MICharismaSeeders::SequenceRegistry.read(sequences) : nil)
-    paths = Dir.glob(File.join(library, "**/*.{yaml,yml,json}")).reject { |path| path == sequences || path.start_with?(File.dirname(output)) }
-    @rows = paths.flat_map { |path| reader.read(path) }.group_by(&:type).transform_values do |rows|
+    @rows = SeedCatalog.load_library(library: library, exclude: ->(path) { path.start_with?(File.dirname(output)) })
+      .group_by(&:type).transform_values do |rows|
       rows.group_by(&:code).transform_values do |same|
         { "attributes" => same.reduce({}) { |attrs, row| attrs.merge(row.attributes) },
           "references" => same.reduce({}) { |refs, row| refs.merge(row.scope.to_h, row.references) } }

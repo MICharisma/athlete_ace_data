@@ -13,14 +13,18 @@ validate_seeds.py runs it strictly on the whole library.
 
 import argparse
 from collections import Counter, defaultdict
+import json
 from pathlib import Path
 import re
 import sys
 
 from validate_seeds import ROOT, load_document
 
+LAYOUT = json.loads((ROOT / "schemas" / "catalog_layout.json").read_text(encoding="utf-8"))
 LIBRARY = ROOT / "yaml"
-CATALOG = "catalog"
+CATALOG = LAYOUT["catalog_dir"]
+CATALOG_EXTENSION = LAYOUT["extension"]
+IDENTITY_RULES = LAYOUT["identity_types"]
 REGISTRY = "entity_sequences.yaml"
 
 
@@ -33,67 +37,46 @@ def initial(name):
     return letter if letter.isalpha() else "0"
 
 
-def league_parts(code):
-    parts = code.split("-")
-    if len(parts) < 3:
-        raise UnplacedCode(code)
-    return parts
+def _rule_matches(rule, parts):
+    if "exact_parts" in rule and len(parts) != rule["exact_parts"]:
+        return False
+    if "min_parts" in rule and len(parts) < rule["min_parts"]:
+        return False
+    for index_str, expected in rule.get("equals", {}).items():
+        if parts[int(index_str)] != expected:
+            return False
+    for index_str, prefix in rule.get("starts_with", {}).items():
+        if not parts[int(index_str)].startswith(prefix):
+            return False
+    return True
+
+
+def _format_rule_path(template, parts):
+    def replace(match):
+        kind, index_str, arg = match.group(1), match.group(2), match.group(3)
+        part = parts[int(index_str)]
+        if kind == "part":
+            return part
+        if kind == "initial":
+            return initial(part)
+        if kind == "strip":
+            return part.removeprefix(arg)
+        raise ValueError(f"Unknown layout placeholder: {match.group(0)}")
+
+    return re.sub(r"\{(part|initial|strip):(-?\d+)(?::([^}]+))?\}", replace, template)
 
 
 def canonical_path(record_type, code):
     """The catalog file that owns an identity record, or None for an observation."""
+    rules = IDENTITY_RULES.get(record_type)
+    if rules is None:
+        return None
     parts = code.split("-")
-    if record_type == "Year":
-        return f"{CATALOG}/years.yml"
-    if record_type in ("Country", "State", "City"):
-        return f"{CATALOG}/places/{parts[1]}.yml"
-    if record_type == "Stadium":
-        return f"{CATALOG}/venues/{parts[1]}.yml"
-    if record_type == "Federation":
-        return f"{CATALOG}/federations.yml"
-    if record_type == "Sport":
-        return f"{CATALOG}/{parts[1]}/sport.yml"
-    if record_type == "Position":
-        return f"{CATALOG}/{parts[0]}/positions.yml"
-    if record_type == "Figure":
-        return f"{CATALOG}/figures/{initial(parts[-1])}.yml"
-    if record_type == "Business":
-        return f"{CATALOG}/businesses.yml"
-    if record_type in ("Practice", "Protocol"):
-        return f"{CATALOG}/practices.yml"
-    if record_type == "Topic":
-        return f"{CATALOG}/topics.yml"
-    if record_type == "League":
-        if len(parts) != 3 or parts[1] != "LEAGUE":
-            raise UnplacedCode(code)
-        return f"{CATALOG}/{parts[0]}/{parts[2]}/league.yml"
-    if record_type in ("Conference", "Division"):
-        sport, league = league_parts(code)[:2]
-        return f"{CATALOG}/{sport}/{league}/league.yml"
-    if record_type == "Team":
-        if len(parts) >= 3 and parts[1] == "CLUB":  # Clubs shared across competitions.
-            return f"{CATALOG}/{parts[0]}/clubs.yml"
-        if len(parts) >= 4 and parts[2] == "TEAM":
-            return f"{CATALOG}/{parts[0]}/{parts[1]}/teams.yml"
-        raise UnplacedCode(code)
-    if record_type == "Organization":
-        if len(parts) >= 4 and parts[2] == "ORG":
-            return f"{CATALOG}/{parts[0]}/{parts[1]}/organizations.yml"
-        return f"{CATALOG}/organizations.yml"
-    if record_type == "Season":
-        if len(parts) != 3 or not parts[2].startswith("SEASON_"):
-            raise UnplacedCode(code)
-        return f"{CATALOG}/{parts[0]}/{parts[1]}/seasons.yml"
-    if record_type == "Campaign":
-        if len(parts) < 5 or not parts[2].startswith("SEASON_") or parts[3] != "TEAM":
-            raise UnplacedCode(code)
-        return f"{CATALOG}/{parts[0]}/{parts[1]}/campaigns/{parts[2].removeprefix('SEASON_')}.yml"
-    if record_type == "Player":
-        if len(parts) == 2:  # A sport-less person code such as PLAYER-KERR_STEVE.
-            return f"{CATALOG}/players/{initial(parts[1])}.yml"
-        sport, league = league_parts(code)[:2]
-        return f"{CATALOG}/{sport}/{league}/players/{initial(parts[-1])}.yml"
-    return None
+    for rule in rules:
+        if _rule_matches(rule, parts):
+            relative = _format_rule_path(rule["path"], parts)
+            return f"{CATALOG}/{relative}{CATALOG_EXTENSION}"
+    raise UnplacedCode(code)
 
 
 def walk(node):

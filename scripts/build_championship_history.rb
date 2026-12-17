@@ -2,6 +2,7 @@ require "fileutils"
 require "json"
 require "yaml"
 require_relative "build_2026"
+require_relative "lib/team_identity"
 
 class ChampionshipHistoryBuilder
   ROOT = File.expand_path("..", __dir__)
@@ -36,15 +37,14 @@ class ChampionshipHistoryBuilder
   def initialize(check: false, source: File.join(ROOT, "sources/championship_history"), output: File.join(ROOT, "yaml/championship_history"))
     @check, @source, @output = check, source, output
     @writer = SeedCatalog::Writer.new(check: check)
-    registry = MICharismaSeeders::SequenceRegistry.read(File.join(ROOT, "yaml/entity_sequences.yaml"))
-    reader = MICharismaSeeders::Reader.new(registry: registry)
-    paths = Dir.glob(File.join(ROOT, "yaml/**/*.{yaml,yml,json}")).reject { |path| path.include?("/championship_history/") || path.end_with?("entity_sequences.yaml") }
-    @existing = paths.flat_map { |path| reader.read(path) }
-    @known = @existing.each_with_object({}) { |row, result| ([ row.code ] + row.aliases).each { |code| result[code] = row.code } }
+    @existing = SeedCatalog.load_library(exclude: "/championship_history/")
+    @known = SeedCatalog.known_codes(@existing)
     @attributes = @existing.group_by(&:code).transform_values { |rows| rows.reduce({}) { |attrs, row| attrs.merge(row.attributes) } }
     @captures = SPORTS.keys.to_h { |league| [ league, JSON.parse(File.read(File.join(source, "#{league.downcase}_alignments.json"))) ] }
     @name_corrections = JSON.parse(File.read(File.join(source, "display_name_corrections.json"))).fetch("corrections")
     @overrides = JSON.parse(File.read(File.join(source, "identity_overrides.json"))).fetch("overrides")
+    @team_identity = TeamIdentity::Resolver.from_overrides(@overrides, league_map: ->(lg) { "#{SPORTS.fetch(lg)}-LEAGUE-#{lg}" })
+      .merge(TeamIdentity::Resolver.load_overrides)
   end
 
   def prepare_ranges
@@ -185,7 +185,7 @@ class ChampionshipHistoryBuilder
   end
 
   def override_for(league, source_id, year)
-    @overrides.find { |entry| entry.values_at("league", "source_id") == [ league, source_id ] && (entry.fetch("from")..entry.fetch("through")).cover?(year) }
+    @team_identity.resolve(source_id, season: year, league: "#{SPORTS.fetch(league)}-LEAGUE-#{league}")&.details
   end
 
   def team_for(league, source_id, year)
@@ -235,9 +235,7 @@ class ChampionshipHistoryBuilder
     end
   end
 
-  def token(value)
-    value.upcase.gsub(/[^A-Z0-9]+/, "_").sub(/_\z/, "")
-  end
+  def token(value) = SeedCatalog.token(value)
 
   def record(type, code, attributes, references = {})
     { "type" => type, "code" => code, "attributes" => attributes, "references" => references }

@@ -2,9 +2,9 @@
 require "date"
 require "fileutils"
 require "json"
-require "net/http"
 require "nokogiri"
 require "yaml"
+require_relative "lib/http_capture"
 require_relative "lib/seed_catalog"
 
 class Coverage2025
@@ -34,21 +34,17 @@ class Coverage2025
   }.freeze
 
   def fetch(url)
-    3.times do |attempt|
-      begin
-        response = Net::HTTP.start(URI(url).host, URI(url).port, use_ssl: true,
-          open_timeout: 15, read_timeout: 30) do |http|
-          http.request(Net::HTTP::Get.new(URI(url), "User-Agent" => "Mozilla/5.0 AthleteAce seed capture"))
-        end
-        if response.is_a?(Net::HTTPRedirection)
-          return fetch(URI.join(url, response.fetch("location")).to_s)
-        end
-        raise "HTTP #{response.code}: #{url}" unless response.is_a?(Net::HTTPSuccess)
-        return response.body.force_encoding("UTF-8")
-      rescue StandardError
-        raise if attempt == 2
-      end
-    end
+    @http ||= HttpCapture::Client.new(
+      headers: { "User-Agent" => "Mozilla/5.0 AthleteAce seed capture" },
+      open_timeout: 15,
+      read_timeout: 30,
+      retries: 2,
+      retry_on_rate_limit: false,
+      retry_on_5xx: false,
+      retry_on_error: true,
+      max_redirects: 5
+    )
+    @http.get(url)
   end
 
   def html(url)
@@ -179,9 +175,7 @@ class Coverage2025
     team["players"] = team.fetch("players").uniq { |player| player.fetch("source_key") }
   end
 
-  def token(value)
-    value.unicode_normalize(:nfd).gsub(/\p{Mn}/, "").tr("øØłŁæÆœŒ", "oOlLaAoO").upcase.gsub(/[^A-Z0-9]+/, "_").gsub(/\A_|_\z/, "")
-  end
+  def token(value) = SeedCatalog.token(value)
 
   def run
     capture if ARGV.include?("--refresh")
