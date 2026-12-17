@@ -1,0 +1,22 @@
+---
+format: micharisma-seeds/v1
+namespace: MIC
+catalog: ALA
+records:
+- type: Player
+  code: SOC-BUNDESLIGA-PLAYER-QUERFELD_LEOPOLD
+  aliases:
+  - SOC-ESPN-PLAYER_330455
+  attributes:
+    first_name: Leopold
+    last_name: Querfeld
+    birthdate: '2003-12-20'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://sports.core.api.espn.com/v2/sports/soccer/leagues/ger.1/athletes/330455
+    captured_on: '2026-12-16'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 306 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.

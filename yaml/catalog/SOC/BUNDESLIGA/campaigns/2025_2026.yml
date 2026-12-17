@@ -1,0 +1,473 @@
+---
+format: micharisma-seeds/v1
+namespace: MIC
+catalog: ALA
+records:
+- type: Campaign
+  code: SOC-BUNDESLIGA-SEASON_2025_2026-TEAM-B04
+  attributes:
+    display_name: Bayer Leverkusen
+    abbreviation: B04
+    details:
+      rank: 6
+      played: 34
+      wins: 17
+      draws: 8
+      losses: 9
+      goals_for: 68
+      goals_against: 47
+      points: 59
+  references:
+    team: SOC-CLUB-ESPN_131
+    season: SOC-BUNDESLIGA-SEASON_2025_2026
+    stadium: STADIUM-DE-NW-LEVERKUSEN-BAYARENA
+    city: CITY-DE-NW-LEVERKUSEN
+  source:
+    url: https://site.api.espn.com/apis/v2/sports/soccer/ger.1/standings?season=2025
+    captured_on: '2026-12-16'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 306 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Campaign
+  code: SOC-BUNDESLIGA-SEASON_2025_2026-TEAM-BMG
+  attributes:
+    display_name: Borussia Mönchengladbach
+    abbreviation: BMG
+    details:
+      rank: 12
+      played: 34
+      wins: 9
+      draws: 11
+      losses: 14
+      goals_for: 42
+      goals_against: 53
+      points: 38
+  references:
+    team: SOC-CLUB-ESPN_268
+    season: SOC-BUNDESLIGA-SEASON_2025_2026
+    stadium: STADIUM-DE-NW-MONCHENGLADBACH-BORUSSIA_PARK
+    city: CITY-DE-NW-MONCHENGLADBACH
+  source:
+    url: https://site.api.espn.com/apis/v2/sports/soccer/ger.1/standings?season=2025
+    captured_on: '2026-12-16'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 306 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Campaign
+  code: SOC-BUNDESLIGA-SEASON_2025_2026-TEAM-DOR
+  attributes:
+    display_name: Borussia Dortmund
+    abbreviation: DOR
+    details:
+      rank: 2
+      played: 34
+      wins: 22
+      draws: 7
+      losses: 5
+      goals_for: 70
+      goals_against: 34
+      points: 73
+  references:
+    team: SOC-CLUB-ESPN_124
+    season: SOC-BUNDESLIGA-SEASON_2025_2026
+    stadium: STADIUM-DE-NW-DORTMUND-SIGNAL_IDUNA_PARK
+    city: CITY-DE-NW-DORTMUND
+  source:
+    url: https://site.api.espn.com/apis/v2/sports/soccer/ger.1/standings?season=2025
+    captured_on: '2026-12-16'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 306 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Campaign
+  code: SOC-BUNDESLIGA-SEASON_2025_2026-TEAM-FCA
+  attributes:
+    display_name: FC Augsburg
+    abbreviation: FCA
+    details:
+      rank: 9
+      played: 34
+      wins: 12
+      draws: 7
+      losses: 15
+      goals_for: 45
+      goals_against: 61
+      points: 43
+  references:
+    team: SOC-CLUB-ESPN_3841
+    season: SOC-BUNDESLIGA-SEASON_2025_2026
+    stadium: STADIUM-DE-BY-AUGSBURG-WWK_ARENA
+    city: CITY-DE-BY-AUGSBURG
+  source:
+    url: https://site.api.espn.com/apis/v2/sports/soccer/ger.1/standings?season=2025
+    captured_on: '2026-12-16'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 306 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Campaign
+  code: SOC-BUNDESLIGA-SEASON_2025_2026-TEAM-FCU
+  attributes:
+    display_name: 1. FC Union Berlin
+    abbreviation: FCU
+    details:
+      rank: 11
+      played: 34
+      wins: 10
+      draws: 9
+      losses: 15
+      goals_for: 44
+      goals_against: 58
+      points: 39
+  references:
+    team: SOC-CLUB-ESPN_598
+    season: SOC-BUNDESLIGA-SEASON_2025_2026
+    stadium: STADIUM-DE-BE-BERLIN-STADION_AN_DER_ALTEN_FORSTEREI
+    city: CITY-DE-BE-BERLIN
+  source:
+    url: https://site.api.espn.com/apis/v2/sports/soccer/ger.1/standings?season=2025
+    captured_on: '2026-12-16'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 306 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Campaign
+  code: SOC-BUNDESLIGA-SEASON_2025_2026-TEAM-HDH
+  attributes:
+    display_name: 1. FC Heidenheim 1846
+    abbreviation: HDH
+    details:
+      rank: 17
+      played: 34
+      wins: 6
+      draws: 8
+      losses: 20
+      goals_for: 41
+      goals_against: 72
+      points: 26
+  references:
+    team: SOC-CLUB-ESPN_6418
+    season: SOC-BUNDESLIGA-SEASON_2025_2026
+    stadium: STADIUM-DE-BW-HEIDENHEIM-VOITH_ARENA
+    city: CITY-DE-BW-HEIDENHEIM
+  source:
+    url: https://site.api.espn.com/apis/v2/sports/soccer/ger.1/standings?season=2025
+    captured_on: '2026-12-16'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 306 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Campaign
+  code: SOC-BUNDESLIGA-SEASON_2025_2026-TEAM-HSV
+  attributes:
+    display_name: Hamburg SV
+    abbreviation: HSV
+    details:
+      rank: 13
+      played: 34
+      wins: 9
+      draws: 11
+      losses: 14
+      goals_for: 40
+      goals_against: 54
+      points: 38
+  references:
+    team: SOC-CLUB-ESPN_127
+    season: SOC-BUNDESLIGA-SEASON_2025_2026
+    stadium: STADIUM-DE-HH-HAMBURG-VOLKSPARKSTADION
+    city: CITY-DE-HH-HAMBURG
+  source:
+    url: https://site.api.espn.com/apis/v2/sports/soccer/ger.1/standings?season=2025
+    captured_on: '2026-12-16'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 306 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Campaign
+  code: SOC-BUNDESLIGA-SEASON_2025_2026-TEAM-KOE
+  attributes:
+    display_name: FC Cologne
+    abbreviation: KOE
+    details:
+      rank: 14
+      played: 34
+      wins: 7
+      draws: 11
+      losses: 16
+      goals_for: 49
+      goals_against: 63
+      points: 32
+  references:
+    team: SOC-CLUB-ESPN_122
+    season: SOC-BUNDESLIGA-SEASON_2025_2026
+    stadium: STADIUM-DE-NW-KOLN-RHEINENERGIESTADION
+    city: CITY-DE-NW-KOLN
+  source:
+    url: https://site.api.espn.com/apis/v2/sports/soccer/ger.1/standings?season=2025
+    captured_on: '2026-12-16'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 306 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Campaign
+  code: SOC-BUNDESLIGA-SEASON_2025_2026-TEAM-M05
+  attributes:
+    display_name: Mainz
+    abbreviation: M05
+    details:
+      rank: 10
+      played: 34
+      wins: 10
+      draws: 10
+      losses: 14
+      goals_for: 44
+      goals_against: 53
+      points: 40
+  references:
+    team: SOC-CLUB-ESPN_2950
+    season: SOC-BUNDESLIGA-SEASON_2025_2026
+    stadium: STADIUM-DE-RP-MAINZ-MEWA_ARENA
+    city: CITY-DE-RP-MAINZ
+  source:
+    url: https://site.api.espn.com/apis/v2/sports/soccer/ger.1/standings?season=2025
+    captured_on: '2026-12-16'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 306 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Campaign
+  code: SOC-BUNDESLIGA-SEASON_2025_2026-TEAM-MUN
+  attributes:
+    display_name: Bayern Munich
+    abbreviation: MUN
+    details:
+      rank: 1
+      played: 34
+      wins: 28
+      draws: 5
+      losses: 1
+      goals_for: 122
+      goals_against: 36
+      points: 89
+  references:
+    team: SOC-CLUB-ESPN_132
+    season: SOC-BUNDESLIGA-SEASON_2025_2026
+    stadium: STADIUM-DE-BY-MUNCHEN-ALLIANZ_ARENA
+    city: CITY-DE-BY-MUNCHEN
+  source:
+    url: https://site.api.espn.com/apis/v2/sports/soccer/ger.1/standings?season=2025
+    captured_on: '2026-12-16'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 306 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Campaign
+  code: SOC-BUNDESLIGA-SEASON_2025_2026-TEAM-RBL
+  attributes:
+    display_name: RB Leipzig
+    abbreviation: RBL
+    details:
+      rank: 3
+      played: 34
+      wins: 20
+      draws: 5
+      losses: 9
+      goals_for: 66
+      goals_against: 47
+      points: 65
+  references:
+    team: SOC-CLUB-ESPN_11420
+    season: SOC-BUNDESLIGA-SEASON_2025_2026
+    stadium: STADIUM-DE-SN-LEIPZIG-RED_BULL_ARENA
+    city: CITY-DE-SN-LEIPZIG
+  source:
+    url: https://site.api.espn.com/apis/v2/sports/soccer/ger.1/standings?season=2025
+    captured_on: '2026-12-16'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 306 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Campaign
+  code: SOC-BUNDESLIGA-SEASON_2025_2026-TEAM-SCF
+  attributes:
+    display_name: SC Freiburg
+    abbreviation: SCF
+    details:
+      rank: 7
+      played: 34
+      wins: 13
+      draws: 8
+      losses: 13
+      goals_for: 51
+      goals_against: 57
+      points: 47
+  references:
+    team: SOC-CLUB-ESPN_126
+    season: SOC-BUNDESLIGA-SEASON_2025_2026
+    stadium: STADIUM-DE-BW-FREIBURG_IM_BREISGAU-EUROPA_PARK_STADION
+    city: CITY-DE-BW-FREIBURG_IM_BREISGAU
+  source:
+    url: https://site.api.espn.com/apis/v2/sports/soccer/ger.1/standings?season=2025
+    captured_on: '2026-12-16'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 306 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Campaign
+  code: SOC-BUNDESLIGA-SEASON_2025_2026-TEAM-SGE
+  attributes:
+    display_name: Eintracht Frankfurt
+    abbreviation: SGE
+    details:
+      rank: 8
+      played: 34
+      wins: 11
+      draws: 11
+      losses: 12
+      goals_for: 61
+      goals_against: 65
+      points: 44
+  references:
+    team: SOC-CLUB-ESPN_125
+    season: SOC-BUNDESLIGA-SEASON_2025_2026
+    stadium: STADIUM-DE-HE-FRANKFURT_AM_MAIN-DEUTSCHE_BANK_PARK
+    city: CITY-DE-HE-FRANKFURT_AM_MAIN
+  source:
+    url: https://site.api.espn.com/apis/v2/sports/soccer/ger.1/standings?season=2025
+    captured_on: '2026-12-16'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 306 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Campaign
+  code: SOC-BUNDESLIGA-SEASON_2025_2026-TEAM-STP
+  attributes:
+    display_name: St. Pauli
+    abbreviation: STP
+    details:
+      rank: 18
+      played: 34
+      wins: 6
+      draws: 8
+      losses: 20
+      goals_for: 29
+      goals_against: 60
+      points: 26
+  references:
+    team: SOC-CLUB-ESPN_270
+    season: SOC-BUNDESLIGA-SEASON_2025_2026
+    stadium: STADIUM-DE-HH-HAMBURG-MILLERNTOR_STADION
+    city: CITY-DE-HH-HAMBURG
+  source:
+    url: https://site.api.espn.com/apis/v2/sports/soccer/ger.1/standings?season=2025
+    captured_on: '2026-12-16'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 306 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Campaign
+  code: SOC-BUNDESLIGA-SEASON_2025_2026-TEAM-SVW
+  attributes:
+    display_name: Werder Bremen
+    abbreviation: SVW
+    details:
+      rank: 15
+      played: 34
+      wins: 8
+      draws: 8
+      losses: 18
+      goals_for: 37
+      goals_against: 60
+      points: 32
+  references:
+    team: SOC-CLUB-ESPN_137
+    season: SOC-BUNDESLIGA-SEASON_2025_2026
+    stadium: STADIUM-DE-HB-BREMEN-WESERSTADION
+    city: CITY-DE-HB-BREMEN
+  source:
+    url: https://site.api.espn.com/apis/v2/sports/soccer/ger.1/standings?season=2025
+    captured_on: '2026-12-16'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 306 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Campaign
+  code: SOC-BUNDESLIGA-SEASON_2025_2026-TEAM-TSG
+  attributes:
+    display_name: TSG Hoffenheim
+    abbreviation: TSG
+    details:
+      rank: 5
+      played: 34
+      wins: 18
+      draws: 7
+      losses: 9
+      goals_for: 65
+      goals_against: 52
+      points: 61
+  references:
+    team: SOC-CLUB-ESPN_7911
+    season: SOC-BUNDESLIGA-SEASON_2025_2026
+    stadium: STADIUM-DE-BW-SINSHEIM-PREZERO_ARENA
+    city: CITY-DE-BW-SINSHEIM
+  source:
+    url: https://site.api.espn.com/apis/v2/sports/soccer/ger.1/standings?season=2025
+    captured_on: '2026-12-16'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 306 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Campaign
+  code: SOC-BUNDESLIGA-SEASON_2025_2026-TEAM-VFB
+  attributes:
+    display_name: VfB Stuttgart
+    abbreviation: VFB
+    details:
+      rank: 4
+      played: 34
+      wins: 18
+      draws: 8
+      losses: 8
+      goals_for: 71
+      goals_against: 49
+      points: 62
+  references:
+    team: SOC-CLUB-ESPN_134
+    season: SOC-BUNDESLIGA-SEASON_2025_2026
+    stadium: STADIUM-DE-BW-STUTTGART-MHPARENA
+    city: CITY-DE-BW-STUTTGART
+  source:
+    url: https://site.api.espn.com/apis/v2/sports/soccer/ger.1/standings?season=2025
+    captured_on: '2026-12-16'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 306 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Campaign
+  code: SOC-BUNDESLIGA-SEASON_2025_2026-TEAM-WOB
+  attributes:
+    display_name: VfL Wolfsburg
+    abbreviation: WOB
+    details:
+      rank: 16
+      played: 34
+      wins: 7
+      draws: 8
+      losses: 19
+      goals_for: 45
+      goals_against: 69
+      points: 29
+  references:
+    team: SOC-CLUB-ESPN_138
+    season: SOC-BUNDESLIGA-SEASON_2025_2026
+    stadium: STADIUM-DE-NI-WOLFSBURG-VOLKSWAGEN_ARENA
+    city: CITY-DE-NI-WOLFSBURG
+  source:
+    url: https://site.api.espn.com/apis/v2/sports/soccer/ger.1/standings?season=2025
+    captured_on: '2026-12-16'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 306 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.

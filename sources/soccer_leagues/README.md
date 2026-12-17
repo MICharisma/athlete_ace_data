@@ -5,6 +5,7 @@ Completed league seasons from ESPN: the league, its clubs with their league memb
 | League | Season | Clubs | Matches | Players | Roster entries | New players | Captured |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | LaLiga | 2025–26 | 20 | 380 | 600 | 611 | 459 | 2026-12-13 |
+| Bundesliga | 2025–26 | 18 | 306 | 499 | 507 | 317 | 2026-12-16 |
 | NWSL | 2026 | 16 | 240 | 404 | 420 | 404 | 2026-12-14 |
 
 ## Layout
@@ -33,14 +34,14 @@ yaml/catalog/SOC/clubs.yml                   clubs, shared with the Champions Le
 - **Playoffs and champion** (leagues with `wikipedia_final` in the capture's `LEAGUES`): the clubs' schedules' postseason matches give the playoff dates, and ESPN's final names the champion. Wikipedia's list of finals (MediaWiki API, revision recorded) must name the same club, or the build stops. Playoff matches are not counted in the appearance rosters.
 - **Check:** each club's ESPN season roster, `…/teams/{id}/roster?season={start year}`, carries ESPN's season appearance and substitute-appearance totals. For LaLiga these are league-wide, so a player who moved between clubs carries his combined total. The build requires them to equal the lineup counts summed across clubs, apart from reviewed exceptions. This is the same provider's separately aggregated figure, not an independent source. A league whose totals follow other rules records them, with the evidence, in `totals_exceptions.json`: `omit_dates` (matchdays the totals leave out) and `listing_club_only` (totals count only the listing club's matches). The NWSL uses both.
 
-Dates are the league's local calendar days (Europe/Madrid for LaLiga; America/Los_Angeles for the NWSL, which gives every US kickoff its local date). The NWSL's seasons are calendar years, labelled `2026`.
+Dates are the league's local calendar days (Europe/Madrid for LaLiga; Europe/Berlin for the Bundesliga; America/Los_Angeles for the NWSL, which gives every US kickoff its local date). The NWSL's seasons are calendar years, labelled `2026`.
 
 ### Rejected
 
 - **FBref, worldfootball.net, Transfermarkt:** each answered an automated request with a bot challenge (Cloudflare "Just a moment", or an empty 202). Not used, and not worked around. They would be the independent check on appearances if a sanctioned route appears.
 - **laliga.com:** the league's site doesn't serve the season's tables at a stable public URL; its data API needs a subscription key.
 - **ESPN's season roster as the roster:** it is a snapshot listing (33 players for Barcelona), not the players who appeared. It is used only for the totals check.
-- **ESPN's venue city fields:** wrong for several grounds (Mestalla and Ciutat de València given as Manises, RCDE Stadium as Barcelona, Son Moix as "Palma de Mallorca", Butarque as "Leganés, Madrid"). Cities are reviewed in `venues.json`.
+- **ESPN's venue city fields:** wrong for several grounds (Mestalla and Ciutat de València given as Manises, RCDE Stadium as Barcelona, Son Moix as "Palma de Mallorca", Butarque as "Leganés, Madrid"; Signal Iduna Park as Aue, Volksparkstadion and Millerntor as "Hamburg Norderstedt", RheinEnergieStadion as Cologne). Cities are reviewed in `venues.json`.
 
 ## What a roster means
 
@@ -48,9 +49,9 @@ Dates are the league's local calendar days (Europe/Madrid for LaLiga; America/Lo
 
 ## Clubs
 
-Clubs are `SOC-CLUB-ESPN_{ESPN club ID}`, shared with the Champions League batch, whose club IDs are the same. A club's `league` is its domestic league where the catalog covers one: `scripts/build_2026.rb` reads every `clubs.json` here, so Barcelona, Real Madrid, Atlético Madrid, Villarreal and Real Betis changed from UEFA Champions League to LaLiga. Their Champions League campaigns are unchanged. A database seeded before this change keeps its existing value and reports a conflict on replay; rebuild instead.
+Clubs are `SOC-CLUB-ESPN_{ESPN club ID}`, shared with the Champions League batch, whose club IDs are the same. A club's `league` is its domestic league where the catalog covers one: `scripts/build_2026.rb` reads every `clubs.json` here, so Barcelona, Real Madrid, Atlético Madrid, Villarreal and Real Betis changed from UEFA Champions League to LaLiga, and Bayern Munich, Borussia Dortmund, RB Leipzig and VfB Stuttgart to the Bundesliga. Their Champions League campaigns are unchanged. A database seeded before this change keeps its existing value and reports a conflict on replay; rebuild instead.
 
-Only the latest captured season writes club-level records: the club's league and ground, its membership, and its home tenancy. Relegated clubs keep LaLiga as their league because the catalog has no second division; their membership is inactive. For 2025–26, Mallorca, Girona and Real Oviedo were relegated. The three clubs promoted for 2026–27 (ESPN IDs 87, 90 and 99) aren't seeded.
+Only the latest captured season writes club-level records: the club's league and ground, its membership, and its home tenancy. Relegated clubs keep their top-division league because the catalog has no second division; their membership is inactive. For LaLiga 2025–26, Mallorca, Girona and Real Oviedo were relegated; the three clubs promoted for 2026–27 (ESPN IDs 87, 90 and 99) aren't seeded. For the Bundesliga 2025–26, VfL Wolfsburg, 1. FC Heidenheim 1846 and St. Pauli were relegated; Schalke 04, SV Elversberg and SC Paderborn 07 (ESPN IDs 133, 10388 and 3307) aren't seeded.
 
 ## Grounds and tenancies
 
@@ -60,13 +61,14 @@ Grounds are mapped by ESPN venue ID, since ESPN keeps two IDs for most grounds, 
 
 ## Identity
 
-`--bind` writes `{season}/identity_bindings.json` once. An ESPN athlete ID binds to the catalog player already carrying its `SOC-ESPN-PLAYER_{id}` alias. Otherwise the player is new, coded `SOC-{SEGMENT}-PLAYER-{LAST}_{FIRST}`, with `_SOURCE_ESPN_{id}` when the code is taken. Names are never matched. Binding stops when a new player's name matches a catalog soccer player with no ESPN ID, until a decision with a reason is added to `{league}/identity_overrides.json`. 2025–26 bound 141 players by ESPN ID (from the Champions League and Premier League batches) and added 459; one namesake was coded `SOC-LALIGA-PLAYER-LOPEZ_DAVID_SOURCE_ESPN_371688`.
+`--bind` writes `{season}/identity_bindings.json` once. An ESPN athlete ID binds to the catalog player already carrying its `SOC-ESPN-PLAYER_{id}` alias. Otherwise the player is new, coded `SOC-{SEGMENT}-PLAYER-{LAST}_{FIRST}`, with `_SOURCE_ESPN_{id}` when the code is taken. Names are never matched. Binding stops when a new player's name matches a catalog soccer player with no ESPN ID, until a decision with a reason is added to `{league}/identity_overrides.json`. LaLiga 2025–26 bound 141 players by ESPN ID (from the Champions League and Premier League batches) and added 459; one namesake was coded `SOC-LALIGA-PLAYER-LOPEZ_DAVID_SOURCE_ESPN_371688`. Bundesliga 2025–26 bound 182 players by ESPN ID and added 317; no namesake overrides were needed.
 
-ESPN gives 28 players one name, sometimes a two-word name in the first-name field ("Moi Gómez", "Vinícius Júnior"). They are recorded as given, with an empty last name, as in the Champions League batch.
+ESPN gives some players one name, sometimes a two-word name in the first-name field ("Moi Gómez", "Vinícius Júnior"). They are recorded as given, with an empty last name, as in the Champions League batch.
 
 ## Known gaps and exceptions
 
-- Four players' ESPN season totals are one start higher than its lineups show (Marc Pubill, Pau López, Jon Aramburu, David Carmo). Every lineup of their club's matches was checked and none shows the missing appearance. The lineups are the record; see `laliga/2025_2026/totals_exceptions.json`.
+- Four LaLiga players' ESPN season totals are one start higher than its lineups show (Marc Pubill, Pau López, Jon Aramburu, David Carmo). Every lineup of their club's matches was checked and none shows the missing appearance. The lineups are the record; see `laliga/2025_2026/totals_exceptions.json`.
+- Two Bundesliga players' ESPN season totals are one start higher than its lineups show (Ezequiel Fernández at Bayer Leverkusen, Tom Krauss at FC Cologne). Every lineup of their club's 34 matches was checked; see `bundesliga/2025_2026/totals_exceptions.json`.
 - NWSL 2026: ESPN's season totals leave out the last regular-season matchday (1 November, eight matches) and count only the listing club's matches. With those two rules, 400 of the 403 listed players match exactly. The three exceptions: Elizabeth Ball has one more start in the totals than in any lineup; Maddie Dimaria is credited with one substitute appearance but appears in no lineup, so she isn't on Angel City's roster; Racheal Kundananji is listed by Chicago with her Bay FC totals and no Chicago appearance. See `nwsl/2026/totals_exceptions.json`.
 - NWSL home grounds split in 2026: Boston Legacy FC played eight home matches at Gillette Stadium and seven at Centreville Bank Stadium, so Gillette is its recorded ground. Denver Summit FC played ten at Centennial Stadium, four at Dick's Sporting Goods Park and one at Empower Field. Gotham played single matches at Citi Field and Icahn Stadium, Seattle three at ONE Spokane Stadium, and Angel City one at Dignity Health Sports Park.
 - Not recorded: matches, scores and venues as Contests; appearances per match; shirt-number periods; club colors and crests; coaches; LaLiga honors (the champion is first in the table but no title is recorded); NWSL playoff results beyond the champion, and the regular-season Shield; earlier seasons; LaLiga's promoted clubs.
@@ -85,11 +87,11 @@ mise exec -- bin/rails seeds:validate
 mise exec -- bundle exec rspec spec/services/seeds/laliga_spec.rb --tag seed_library
 ```
 
-For the NWSL, use `--league nwsl --season 2026`, `--seasons 2026` and `spec/services/seeds/nwsl_spec.rb`.
+For the Bundesliga, use `--league bundesliga --season 2025`, `--seasons 2025_2026` and `spec/services/seeds/bundesliga_spec.rb`. For the NWSL, use `--league nwsl --season 2026`, `--seasons 2026` and `spec/services/seeds/nwsl_spec.rb`.
 
 ### Adding a league
 
-Add it to `LEAGUES` in the capture (ESPN slug, club count, time zone), capture, then write `league.json`, `clubs.json` and `venues.json` from the capture before binding. ESPN slugs: `ger.1` (Bundesliga, 18 clubs), `ita.1` (Serie A, 20), `fra.1` (Ligue 1, 18 from 2023–24). Their Champions League clubs move to the new league as LaLiga's did; edit those records' `league` in `yaml/catalog/SOC/clubs.yml` once, since the catalog keeps the first value and reports a conflict otherwise.
+Add it to `LEAGUES` in the capture (ESPN slug, club count, time zone), capture, then write `league.json`, `clubs.json` and `venues.json` from the capture before binding. ESPN slugs: `ger.1` (Bundesliga, 18 clubs; already added), `ita.1` (Serie A, 20), `fra.1` (Ligue 1, 18 from 2023–24). Their Champions League clubs move to the new league as LaLiga's and the Bundesliga's did; edit those records' `league` in `yaml/catalog/SOC/clubs.yml` once, since the catalog keeps the first value and reports a conflict otherwise.
 
 ### Earlier seasons
 
