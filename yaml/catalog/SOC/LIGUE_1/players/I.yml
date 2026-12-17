@@ -1,0 +1,75 @@
+---
+format: micharisma-seeds/v1
+namespace: MIC
+catalog: ALA
+records:
+- type: Player
+  code: SOC-LIGUE_1-PLAYER-IGOR_PAIXAO
+  aliases:
+  - SOC-ESPN-PLAYER_289114
+  attributes:
+    first_name: Igor Paixão
+    last_name: ''
+    birthdate: '2000-06-28'
+    photo_urls:
+    - https://a.espncdn.com/i/headshots/soccer/players/full/289114.png
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://sports.core.api.espn.com/v2/sports/soccer/leagues/fra.1/athletes/289114
+    captured_on: '2026-12-17'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 306 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Player
+  code: SOC-LIGUE_1-PLAYER-IKONE_JONATHAN
+  aliases:
+  - SOC-ESPN-PLAYER_225559
+  attributes:
+    first_name: Jonathan
+    last_name: Ikoné
+    birthdate: '1998-05-02'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://sports.core.api.espn.com/v2/sports/soccer/leagues/fra.1/athletes/225559
+    captured_on: '2026-12-17'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 306 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Player
+  code: SOC-LIGUE_1-PLAYER-ILENIKHENA_GEORGE
+  aliases:
+  - SOC-ESPN-PLAYER_357108
+  attributes:
+    first_name: George
+    last_name: Ilenikhena
+    birthdate: '2006-08-16'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://sports.core.api.espn.com/v2/sports/soccer/leagues/fra.1/athletes/357108
+    captured_on: '2026-12-17'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 306 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Player
+  code: SOC-LIGUE_1-PLAYER-IMMOBILE_CIRO
+  aliases:
+  - SOC-ESPN-PLAYER_130123
+  attributes:
+    first_name: Ciro
+    last_name: Immobile
+    birthdate: '1990-02-20'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://sports.core.api.espn.com/v2/sports/soccer/leagues/fra.1/athletes/130123
+    captured_on: '2026-12-17'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 306 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.

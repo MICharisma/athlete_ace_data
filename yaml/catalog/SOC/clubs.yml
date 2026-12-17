@@ -410,24 +410,86 @@ records:
     mascot: Paris Saint-Germain
     abbreviation: PSG
   references:
-    league: SOC-LEAGUE-UCL
+    league: SOC-LEAGUE-LIGUE_1
+    stadium: STADIUM-FR-IDF-PARIS-PARC_DES_PRINCES
   source:
     url: https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/teams/160/roster?season=2026
     captured_on: '2026-10-26'
     note: Complete source-listed season roster captured on 2026-10-26; not a complete
       historical season union or a competition registration certification.
 - type: Team
+  code: SOC-CLUB-ESPN_165
+  attributes:
+    mascot: Nantes
+    abbreviation: NAN
+  references:
+    league: SOC-LEAGUE-LIGUE_1
+    stadium: STADIUM-FR-PDL-NANTES-STADE_DE_LA_BEAUJOIRE
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/teams/165
+    captured_on: '2026-12-17'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 306 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Team
   code: SOC-CLUB-ESPN_166
   attributes:
     mascot: Lille
     abbreviation: LILL
   references:
-    league: SOC-LEAGUE-UCL
+    league: SOC-LEAGUE-LIGUE_1
+    stadium: STADIUM-FR-HDF-VILLENEUVE_DASCQ-DECATHLON_ARENA_STADE_PIERRE_MAUROY
   source:
     url: https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/teams/166/roster?season=2026
     captured_on: '2026-10-26'
     note: Complete source-listed season roster captured on 2026-10-26; not a complete
       historical season union or a competition registration certification.
+- type: Team
+  code: SOC-CLUB-ESPN_167
+  attributes:
+    mascot: Lyon
+    abbreviation: LYON
+  references:
+    league: SOC-LEAGUE-LIGUE_1
+    stadium: STADIUM-FR-ARA-DECINES_CHARPIEU-GROUPAMA_STADIUM
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/teams/167
+    captured_on: '2026-12-17'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 306 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Team
+  code: SOC-CLUB-ESPN_169
+  attributes:
+    mascot: Stade Rennais
+    abbreviation: REN
+  references:
+    league: SOC-LEAGUE-LIGUE_1
+    stadium: STADIUM-FR-BRE-RENNES-ROAZHON_PARK
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/teams/169
+    captured_on: '2026-12-17'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 306 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Team
+  code: SOC-CLUB-ESPN_172
+  attributes:
+    mascot: AJ Auxerre
+    abbreviation: AUX
+  references:
+    league: SOC-LEAGUE-LIGUE_1
+    stadium: STADIUM-FR-BFC-AUXERRE-STADE_DE_LABBE_DESCHAMPS
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/teams/172
+    captured_on: '2026-12-17'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 306 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
 - type: Team
   code: SOC-CLUB-ESPN_17346
   attributes:
@@ -445,17 +507,93 @@ records:
       for. Unused substitutes and players who never got into a match are absent; playoff
       matches are not counted.
 - type: Team
+  code: SOC-CLUB-ESPN_174
+  attributes:
+    mascot: AS Monaco
+    abbreviation: MON
+  references:
+    league: SOC-LEAGUE-LIGUE_1
+    stadium: STADIUM-MC-MC-FONTVIEILLE-STADE_LOUIS_II
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/teams/174
+    captured_on: '2026-12-17'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 306 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Team
   code: SOC-CLUB-ESPN_175
   attributes:
     mascot: Lens
     abbreviation: RCL
   references:
-    league: SOC-LEAGUE-UCL
+    league: SOC-LEAGUE-LIGUE_1
+    stadium: STADIUM-FR-HDF-LENS-STADE_BOLLAERT_DELELIS
   source:
     url: https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/teams/175/roster?season=2026
     captured_on: '2026-10-26'
     note: Complete source-listed season roster captured on 2026-10-26; not a complete
       historical season union or a competition registration certification.
+- type: Team
+  code: SOC-CLUB-ESPN_176
+  attributes:
+    mascot: Marseille
+    abbreviation: OLM
+  references:
+    league: SOC-LEAGUE-LIGUE_1
+    stadium: STADIUM-FR-PAC-MARSEILLE-ORANGE_VELODROME
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/teams/176
+    captured_on: '2026-12-17'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 306 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Team
+  code: SOC-CLUB-ESPN_177
+  attributes:
+    mascot: Metz
+    abbreviation: METZ
+  references:
+    league: SOC-LEAGUE-LIGUE_1
+    stadium: STADIUM-FR-GES-LONGEVILLE_LES_METZ-STADE_SAINT_SYMPHORIEN
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/teams/177
+    captured_on: '2026-12-17'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 306 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Team
+  code: SOC-CLUB-ESPN_179
+  attributes:
+    mascot: Toulouse
+    abbreviation: TOU
+  references:
+    league: SOC-LEAGUE-LIGUE_1
+    stadium: STADIUM-FR-OCC-TOULOUSE-STADIUM_DE_TOULOUSE
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/teams/179
+    captured_on: '2026-12-17'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 306 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Team
+  code: SOC-CLUB-ESPN_180
+  attributes:
+    mascot: Strasbourg
+    abbreviation: STR
+  references:
+    league: SOC-LEAGUE-LIGUE_1
+    stadium: STADIUM-FR-GES-STRASBOURG-STADE_DE_LA_MEINAU
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/teams/180
+    captured_on: '2026-12-17'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 306 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
 - type: Team
   code: SOC-CLUB-ESPN_18206
   attributes:
@@ -621,6 +759,21 @@ records:
     note: Complete source-listed season roster captured on 2026-10-26; not a complete
       historical season union or a competition registration certification.
 - type: Team
+  code: SOC-CLUB-ESPN_2502
+  attributes:
+    mascot: Nice
+    abbreviation: NICE
+  references:
+    league: SOC-LEAGUE-LIGUE_1
+    stadium: STADIUM-FR-PAC-NICE-ALLIANZ_RIVIERA
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/teams/2502
+    captured_on: '2026-12-17'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 306 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Team
   code: SOC-CLUB-ESPN_2572
   attributes:
     mascot: Como
@@ -658,6 +811,21 @@ records:
   source:
     url: https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/teams/270
     captured_on: '2026-12-16'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 306 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Team
+  code: SOC-CLUB-ESPN_273
+  attributes:
+    mascot: Lorient
+    abbreviation: LOR
+  references:
+    league: SOC-LEAGUE-LIGUE_1
+    stadium: STADIUM-FR-BRE-LORIENT-STADE_DU_MOUSTOIR
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/teams/273
+    captured_on: '2026-12-17'
     note: Every player who started or came on as a substitute in at least one 2025–26
       league match for the club, from ESPN's lineups for all 306 matches. Players
       who moved clubs during the season are listed by each club they played for. Unused
@@ -704,6 +872,21 @@ records:
     captured_on: '2026-10-26'
     note: Complete source-listed season roster captured on 2026-10-26; not a complete
       historical season union or a competition registration certification.
+- type: Team
+  code: SOC-CLUB-ESPN_3236
+  attributes:
+    mascot: Le Havre AC
+    abbreviation: HAC
+  references:
+    league: SOC-LEAGUE-LIGUE_1
+    stadium: STADIUM-FR-NOR-LE_HAVRE-STADE_OCEANE
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/teams/3236
+    captured_on: '2026-12-17'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 306 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
 - type: Team
   code: SOC-CLUB-ESPN_3751
   attributes:
@@ -868,6 +1051,51 @@ records:
   source:
     url: https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/teams/6418
     captured_on: '2026-12-16'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 306 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Team
+  code: SOC-CLUB-ESPN_6851
+  attributes:
+    mascot: Paris FC
+    abbreviation: PAR
+  references:
+    league: SOC-LEAGUE-LIGUE_1
+    stadium: STADIUM-FR-IDF-PARIS-STADE_JEAN_BOUIN
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/teams/6851
+    captured_on: '2026-12-17'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 306 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Team
+  code: SOC-CLUB-ESPN_6997
+  attributes:
+    mascot: Brest
+    abbreviation: BRE
+  references:
+    league: SOC-LEAGUE-LIGUE_1
+    stadium: STADIUM-FR-BRE-BREST-STADE_FRANCIS_LE_BLE
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/teams/6997
+    captured_on: '2026-12-17'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 306 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Team
+  code: SOC-CLUB-ESPN_7868
+  attributes:
+    mascot: Angers
+    abbreviation: ANG
+  references:
+    league: SOC-LEAGUE-LIGUE_1
+    stadium: STADIUM-FR-PDL-ANGERS-STADE_RAYMOND_KOPA
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/teams/7868
+    captured_on: '2026-12-17'
     note: Every player who started or came on as a substitute in at least one 2025–26
       league match for the club, from ESPN's lineups for all 306 matches. Players
       who moved clubs during the season are listed by each club they played for. Unused

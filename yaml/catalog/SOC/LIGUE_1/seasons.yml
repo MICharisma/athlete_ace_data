@@ -1,0 +1,18 @@
+---
+format: micharisma-seeds/v1
+namespace: MIC
+catalog: ALA
+records:
+- type: Season
+  code: SOC-LIGUE_1-SEASON_2025_2026
+  attributes:
+    label: '2025_2026'
+    start_date: '2025-08-15'
+    end_date: '2026-05-17'
+  references:
+    league: SOC-LEAGUE-LIGUE_1
+    year: YEAR-2025
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1
+    captured_on: '2026-12-17'
+    note: First and last league matches (local dates) in the clubs' ESPN season schedules.

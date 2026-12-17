@@ -1,0 +1,22 @@
+---
+format: micharisma-seeds/v1
+namespace: MIC
+catalog: ALA
+records:
+- type: Player
+  code: SOC-LIGUE_1-PLAYER-WOOH_CHRISTOPHER
+  aliases:
+  - SOC-ESPN-PLAYER_283606
+  attributes:
+    first_name: Christopher
+    last_name: Wooh
+    birthdate: '2001-09-18'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://sports.core.api.espn.com/v2/sports/soccer/leagues/fra.1/athletes/283606
+    captured_on: '2026-12-17'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 306 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.

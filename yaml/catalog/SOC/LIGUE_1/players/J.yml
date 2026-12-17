@@ -1,0 +1,56 @@
+---
+format: micharisma-seeds/v1
+namespace: MIC
+catalog: ALA
+records:
+- type: Player
+  code: SOC-LIGUE_1-PLAYER-JANGEAL_MATHIS
+  aliases:
+  - SOC-ESPN-PLAYER_411463
+  attributes:
+    first_name: Mathis
+    last_name: Jangeal
+    birthdate: '2008-06-24'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://sports.core.api.espn.com/v2/sports/soccer/leagues/fra.1/athletes/411463
+    captured_on: '2026-12-17'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 306 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Player
+  code: SOC-LIGUE_1-PLAYER-JANSSON_ISAK
+  aliases:
+  - SOC-ESPN-PLAYER_282597
+  attributes:
+    first_name: Isak
+    last_name: Jansson
+    birthdate: '2002-01-31'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://sports.core.api.espn.com/v2/sports/soccer/leagues/fra.1/athletes/282597
+    captured_on: '2026-12-17'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 306 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Player
+  code: SOC-LIGUE_1-PLAYER-JOHNSSON_KARL_JOHAN
+  aliases:
+  - SOC-ESPN-PLAYER_183562
+  attributes:
+    first_name: Karl-Johan
+    last_name: Johnsson
+    birthdate: '1990-01-28'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://sports.core.api.espn.com/v2/sports/soccer/leagues/fra.1/athletes/183562
+    captured_on: '2026-12-17'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 306 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.

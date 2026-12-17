@@ -1,0 +1,92 @@
+---
+format: micharisma-seeds/v1
+namespace: MIC
+catalog: ALA
+records:
+- type: Player
+  code: SOC-LIGUE_1-PLAYER-VANDERSON
+  aliases:
+  - SOC-ESPN-PLAYER_310640
+  attributes:
+    first_name: Vanderson
+    last_name: ''
+    birthdate: '2001-06-21'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://sports.core.api.espn.com/v2/sports/soccer/leagues/fra.1/athletes/310640
+    captured_on: '2026-12-17'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 306 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Player
+  code: SOC-LIGUE_1-PLAYER-VAN_DEN_BOOMEN_BRANCO
+  aliases:
+  - SOC-ESPN-PLAYER_196234
+  attributes:
+    first_name: Branco
+    last_name: van den Boomen
+    birthdate: '1995-07-21'
+    photo_urls:
+    - https://a.espncdn.com/i/headshots/soccer/players/full/196234.png
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://sports.core.api.espn.com/v2/sports/soccer/leagues/fra.1/athletes/196234
+    captured_on: '2026-12-17'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 306 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Player
+  code: SOC-LIGUE_1-PLAYER-VERMEEREN_ARTHUR
+  aliases:
+  - SOC-ESPN-PLAYER_345805
+  attributes:
+    first_name: Arthur
+    last_name: Vermeeren
+    birthdate: '2005-02-07'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://sports.core.api.espn.com/v2/sports/soccer/leagues/fra.1/athletes/345805
+    captured_on: '2026-12-17'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 306 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Player
+  code: SOC-LIGUE_1-PLAYER-VIGNOLO_JULIAN
+  aliases:
+  - SOC-ESPN-PLAYER_380400
+  attributes:
+    first_name: Julián
+    last_name: Vignolo
+    birthdate: '2006-12-07'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://sports.core.api.espn.com/v2/sports/soccer/leagues/fra.1/athletes/380400
+    captured_on: '2026-12-17'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 306 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Player
+  code: SOC-LIGUE_1-PLAYER-VOSSAH_ALEXIS
+  aliases:
+  - SOC-ESPN-PLAYER_408251
+  attributes:
+    first_name: Alexis
+    last_name: Vossah
+    birthdate: '2008-03-11'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://sports.core.api.espn.com/v2/sports/soccer/leagues/fra.1/athletes/408251
+    captured_on: '2026-12-17'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 306 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.

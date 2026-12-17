@@ -18,6 +18,28 @@ records:
       only drivers with results are race entrants. Races after the capture date have
       no results.
 - type: City
+  code: CITY-FR-ARA-DECINES_CHARPIEU
+  attributes:
+    name: Décines-Charpieu
+  references:
+    state: STATE-FR-ARA
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1
+    captured_on: '2026-12-17'
+    note: Ground locality reviewed in sources/soccer_leagues/ligue_1/venues.json;
+      ESPN's city fields are kept in the capture.
+- type: City
+  code: CITY-FR-BFC-AUXERRE
+  attributes:
+    name: Auxerre
+  references:
+    state: STATE-FR-BFC
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1
+    captured_on: '2026-12-17'
+    note: Ground locality reviewed in sources/soccer_leagues/ligue_1/venues.json;
+      ESPN's city fields are kept in the capture.
+- type: City
   code: CITY-FR-BFC-DIJON
   attributes:
     name: Dijon
@@ -46,6 +68,50 @@ records:
       only drivers with results are race entrants. Races after the capture date have
       no results.
 - type: City
+  code: CITY-FR-BRE-BREST
+  attributes:
+    name: Brest
+  references:
+    state: STATE-FR-BRE
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1
+    captured_on: '2026-12-17'
+    note: Ground locality reviewed in sources/soccer_leagues/ligue_1/venues.json;
+      ESPN's city fields are kept in the capture.
+- type: City
+  code: CITY-FR-BRE-LORIENT
+  attributes:
+    name: Lorient
+  references:
+    state: STATE-FR-BRE
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1
+    captured_on: '2026-12-17'
+    note: Ground locality reviewed in sources/soccer_leagues/ligue_1/venues.json;
+      ESPN's city fields are kept in the capture.
+- type: City
+  code: CITY-FR-BRE-RENNES
+  attributes:
+    name: Rennes
+  references:
+    state: STATE-FR-BRE
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1
+    captured_on: '2026-12-17'
+    note: Ground locality reviewed in sources/soccer_leagues/ligue_1/venues.json;
+      ESPN's city fields are kept in the capture.
+- type: City
+  code: CITY-FR-GES-LONGEVILLE_LES_METZ
+  attributes:
+    name: Longeville-lès-Metz
+  references:
+    state: STATE-FR-GES
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1
+    captured_on: '2026-12-17'
+    note: Ground locality reviewed in sources/soccer_leagues/ligue_1/venues.json;
+      ESPN's city fields are kept in the capture.
+- type: City
   code: CITY-FR-GES-REIMS
   attributes:
     name: Reims
@@ -59,6 +125,61 @@ records:
       capture date. The driver table includes drivers who entered but never started;
       only drivers with results are race entrants. Races after the capture date have
       no results.
+- type: City
+  code: CITY-FR-GES-STRASBOURG
+  attributes:
+    name: Strasbourg
+  references:
+    state: STATE-FR-GES
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1
+    captured_on: '2026-12-17'
+    note: Ground locality reviewed in sources/soccer_leagues/ligue_1/venues.json;
+      ESPN's city fields are kept in the capture.
+- type: City
+  code: CITY-FR-HDF-LENS
+  attributes:
+    name: Lens
+  references:
+    state: STATE-FR-HDF
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1
+    captured_on: '2026-12-17'
+    note: Ground locality reviewed in sources/soccer_leagues/ligue_1/venues.json;
+      ESPN's city fields are kept in the capture.
+- type: City
+  code: CITY-FR-HDF-VILLENEUVE_DASCQ
+  attributes:
+    name: Villeneuve-d'Ascq
+  references:
+    state: STATE-FR-HDF
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1
+    captured_on: '2026-12-17'
+    note: Ground locality reviewed in sources/soccer_leagues/ligue_1/venues.json;
+      ESPN's city fields are kept in the capture.
+- type: City
+  code: CITY-FR-IDF-PARIS
+  attributes:
+    name: Paris
+  references:
+    state: STATE-FR-IDF
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1
+    captured_on: '2026-12-17'
+    note: Ground locality reviewed in sources/soccer_leagues/ligue_1/venues.json;
+      ESPN's city fields are kept in the capture.
+- type: City
+  code: CITY-FR-NOR-LE_HAVRE
+  attributes:
+    name: Le Havre
+  references:
+    state: STATE-FR-NOR
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1
+    captured_on: '2026-12-17'
+    note: Ground locality reviewed in sources/soccer_leagues/ligue_1/venues.json;
+      ESPN's city fields are kept in the capture.
 - type: City
   code: CITY-FR-NOR-ROUEN
   attributes:
@@ -74,6 +195,17 @@ records:
       only drivers with results are race entrants. Races after the capture date have
       no results.
 - type: City
+  code: CITY-FR-OCC-TOULOUSE
+  attributes:
+    name: Toulouse
+  references:
+    state: STATE-FR-OCC
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1
+    captured_on: '2026-12-17'
+    note: Ground locality reviewed in sources/soccer_leagues/ligue_1/venues.json;
+      ESPN's city fields are kept in the capture.
+- type: City
   code: CITY-FR-PAC-LE_CASTELLET
   attributes:
     name: Le Castellet
@@ -88,6 +220,39 @@ records:
       only drivers with results are race entrants. Races after the capture date have
       no results.
 - type: City
+  code: CITY-FR-PAC-MARSEILLE
+  attributes:
+    name: Marseille
+  references:
+    state: STATE-FR-PAC
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1
+    captured_on: '2026-12-17'
+    note: Ground locality reviewed in sources/soccer_leagues/ligue_1/venues.json;
+      ESPN's city fields are kept in the capture.
+- type: City
+  code: CITY-FR-PAC-NICE
+  attributes:
+    name: Nice
+  references:
+    state: STATE-FR-PAC
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1
+    captured_on: '2026-12-17'
+    note: Ground locality reviewed in sources/soccer_leagues/ligue_1/venues.json;
+      ESPN's city fields are kept in the capture.
+- type: City
+  code: CITY-FR-PDL-ANGERS
+  attributes:
+    name: Angers
+  references:
+    state: STATE-FR-PDL
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1
+    captured_on: '2026-12-17'
+    note: Ground locality reviewed in sources/soccer_leagues/ligue_1/venues.json;
+      ESPN's city fields are kept in the capture.
+- type: City
   code: CITY-FR-PDL-LE_MANS
   attributes:
     name: Le Mans
@@ -101,6 +266,17 @@ records:
       capture date. The driver table includes drivers who entered but never started;
       only drivers with results are race entrants. Races after the capture date have
       no results.
+- type: City
+  code: CITY-FR-PDL-NANTES
+  attributes:
+    name: Nantes
+  references:
+    state: STATE-FR-PDL
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1
+    captured_on: '2026-12-17'
+    note: Ground locality reviewed in sources/soccer_leagues/ligue_1/venues.json;
+      ESPN's city fields are kept in the capture.
 - type: Country
   code: COUNTRY-FR
   attributes:
@@ -146,6 +322,20 @@ records:
       only drivers with results are race entrants. Races after the capture date have
       no results.
 - type: State
+  code: STATE-FR-BRE
+  attributes:
+    name: Brittany
+    abbreviation: BRE
+  references:
+    country: COUNTRY-FR
+  source:
+    url: https://www.iso.org/obp/ui/#iso:code:3166:FR
+    captured_on: '2026-12-17'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 306 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: State
   code: STATE-FR-GES
   attributes:
     name: Grand Est
@@ -161,6 +351,34 @@ records:
       only drivers with results are race entrants. Races after the capture date have
       no results.
 - type: State
+  code: STATE-FR-HDF
+  attributes:
+    name: Hauts-de-France
+    abbreviation: HDF
+  references:
+    country: COUNTRY-FR
+  source:
+    url: https://www.iso.org/obp/ui/#iso:code:3166:FR
+    captured_on: '2026-12-17'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 306 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: State
+  code: STATE-FR-IDF
+  attributes:
+    name: Île-de-France
+    abbreviation: IDF
+  references:
+    country: COUNTRY-FR
+  source:
+    url: https://www.iso.org/obp/ui/#iso:code:3166:FR
+    captured_on: '2026-12-17'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 306 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: State
   code: STATE-FR-NOR
   attributes:
     name: Normandy
@@ -175,6 +393,20 @@ records:
       capture date. The driver table includes drivers who entered but never started;
       only drivers with results are race entrants. Races after the capture date have
       no results.
+- type: State
+  code: STATE-FR-OCC
+  attributes:
+    name: Occitanie
+    abbreviation: OCC
+  references:
+    country: COUNTRY-FR
+  source:
+    url: https://www.iso.org/obp/ui/#iso:code:3166:FR
+    captured_on: '2026-12-17'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 306 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
 - type: State
   code: STATE-FR-PAC
   attributes:

@@ -285,16 +285,17 @@ class EspnSoccerBuilder
     # ESPN's season totals on each club's season roster listing are league-wide, so a player who moved between
     # clubs carries his combined total. They must equal the lineup counts summed across clubs, apart from reviewed
     # exceptions in totals_exceptions.json. Players no longer listed by any club are counted, not checked.
-    # That file can also record, with its evidence, matchdays a league's totals leave out (omit_dates) and that
-    # its totals count only the listing club's matches (listing_club_only).
+    # That file can also record, with its evidence, matchdays a league's totals leave out (omit_dates), individual
+    # matches (omit_match_ids), and that its totals count only the listing club's matches (listing_club_only).
     def check_totals
       path = File.join(@dir, "totals_exceptions.json")
       reviewed = File.file?(path) ? EspnSoccerBuilder.read(path) : {}
       exceptions = reviewed.fetch("exceptions", {})
       omitted = reviewed.fetch("omit_dates", [])
+      omitted_ids = reviewed.fetch("omit_match_ids", []).map(&:to_s)
       by_club = reviewed.fetch("listing_club_only", false)
       lineups = Hash.new { |hash, key| hash[key] = [ 0, 0 ] }
-      matches.reject { omitted.include?(it.fetch("date")) }.each do |match|
+      matches.reject { omitted.include?(it.fetch("date")) || omitted_ids.include?(it.fetch("id").to_s) }.each do |match|
         match.fetch("appearances").each do |club, lines|
           lines.each do |line|
             key = by_club ? [ line.fetch("id"), club ] : line.fetch("id")
@@ -324,7 +325,8 @@ class EspnSoccerBuilder
       stale = exceptions.keys.reject { |player| totals.any? { |key, theirs| Array(key).first == player && lineups.fetch(key, [ 0, 0 ]) != theirs } }
       raise "Exceptions no longer needed: #{stale.inspect}" if stale.any?
       @report["season_totals_check"] = { "checked" => (totals.keys & lineups.keys).size, "not_listed" => (lineups.keys - totals.keys).size,
-        "reviewed_exceptions" => exceptions.size, "omitted_dates" => (omitted if omitted.any?), "listing_club_only" => (true if by_club),
+        "reviewed_exceptions" => exceptions.size, "omitted_dates" => (omitted if omitted.any?),
+        "omitted_match_ids" => (omitted_ids if omitted_ids.any?), "listing_club_only" => (true if by_club),
         "result" => "Every listed player's league appearances and substitute appearances match ESPN's season totals, apart from the reviewed exceptions" }.compact
     end
   end

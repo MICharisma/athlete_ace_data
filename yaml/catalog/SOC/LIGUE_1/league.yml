@@ -1,0 +1,21 @@
+---
+format: micharisma-seeds/v1
+namespace: MIC
+catalog: ALA
+records:
+- type: League
+  code: SOC-LEAGUE-LIGUE_1
+  attributes:
+    name: Ligue 1
+    abbreviation: LIGUE 1
+    url: https://www.ligue1.com
+  references:
+    sport: SPORT-SOC
+    jurisdiction: COUNTRY-FR
+  source:
+    url: https://www.ligue1.com
+    captured_on: '2026-12-17'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 306 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.

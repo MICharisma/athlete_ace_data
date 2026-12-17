@@ -4,6 +4,17 @@ namespace: MIC
 catalog: ALA
 records:
 - type: Stadium
+  code: STADIUM-MC-MC-FONTVIEILLE-STADE_LOUIS_II
+  attributes:
+    name: Stade Louis II
+  references:
+    city: CITY-MC-MC-FONTVIEILLE
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1
+    captured_on: '2026-12-17'
+    note: Ground locality reviewed in sources/soccer_leagues/ligue_1/venues.json;
+      ESPN's city fields are kept in the capture.
+- type: Stadium
   code: STADIUM-MC-MC-MONTE_CARLO-CIRCUIT_DE_MONACO
   attributes:
     name: Circuit de Monaco

@@ -19,6 +19,28 @@ records:
       only drivers with results are race entrants. Races after the capture date have
       no results.
 - type: Stadium
+  code: STADIUM-FR-ARA-DECINES_CHARPIEU-GROUPAMA_STADIUM
+  attributes:
+    name: Groupama Stadium
+  references:
+    city: CITY-FR-ARA-DECINES_CHARPIEU
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1
+    captured_on: '2026-12-17'
+    note: Ground locality reviewed in sources/soccer_leagues/ligue_1/venues.json;
+      ESPN's city fields are kept in the capture.
+- type: Stadium
+  code: STADIUM-FR-BFC-AUXERRE-STADE_DE_LABBE_DESCHAMPS
+  attributes:
+    name: Stade de l'Abbé-Deschamps
+  references:
+    city: CITY-FR-BFC-AUXERRE
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1
+    captured_on: '2026-12-17'
+    note: Ground locality reviewed in sources/soccer_leagues/ligue_1/venues.json;
+      ESPN's city fields are kept in the capture.
+- type: Stadium
   code: STADIUM-FR-BFC-DIJON-DIJON_PRENOIS
   attributes:
     name: Dijon-Prenois
@@ -49,6 +71,50 @@ records:
       only drivers with results are race entrants. Races after the capture date have
       no results.
 - type: Stadium
+  code: STADIUM-FR-BRE-BREST-STADE_FRANCIS_LE_BLE
+  attributes:
+    name: Stade Francis-Le Blé
+  references:
+    city: CITY-FR-BRE-BREST
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1
+    captured_on: '2026-12-17'
+    note: Ground locality reviewed in sources/soccer_leagues/ligue_1/venues.json;
+      ESPN's city fields are kept in the capture.
+- type: Stadium
+  code: STADIUM-FR-BRE-LORIENT-STADE_DU_MOUSTOIR
+  attributes:
+    name: Stade du Moustoir - Yves Allainmat
+  references:
+    city: CITY-FR-BRE-LORIENT
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1
+    captured_on: '2026-12-17'
+    note: Ground locality reviewed in sources/soccer_leagues/ligue_1/venues.json;
+      ESPN's city fields are kept in the capture.
+- type: Stadium
+  code: STADIUM-FR-BRE-RENNES-ROAZHON_PARK
+  attributes:
+    name: Roazhon Park
+  references:
+    city: CITY-FR-BRE-RENNES
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1
+    captured_on: '2026-12-17'
+    note: Ground locality reviewed in sources/soccer_leagues/ligue_1/venues.json;
+      ESPN's city fields are kept in the capture.
+- type: Stadium
+  code: STADIUM-FR-GES-LONGEVILLE_LES_METZ-STADE_SAINT_SYMPHORIEN
+  attributes:
+    name: Stade Saint-Symphorien
+  references:
+    city: CITY-FR-GES-LONGEVILLE_LES_METZ
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1
+    captured_on: '2026-12-17'
+    note: Ground locality reviewed in sources/soccer_leagues/ligue_1/venues.json;
+      ESPN's city fields are kept in the capture.
+- type: Stadium
   code: STADIUM-FR-GES-REIMS-REIMS_GUEUX
   attributes:
     name: Reims-Gueux
@@ -63,6 +129,72 @@ records:
       capture date. The driver table includes drivers who entered but never started;
       only drivers with results are race entrants. Races after the capture date have
       no results.
+- type: Stadium
+  code: STADIUM-FR-GES-STRASBOURG-STADE_DE_LA_MEINAU
+  attributes:
+    name: Stade de la Meinau
+  references:
+    city: CITY-FR-GES-STRASBOURG
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1
+    captured_on: '2026-12-17'
+    note: Ground locality reviewed in sources/soccer_leagues/ligue_1/venues.json;
+      ESPN's city fields are kept in the capture.
+- type: Stadium
+  code: STADIUM-FR-HDF-LENS-STADE_BOLLAERT_DELELIS
+  attributes:
+    name: Stade Bollaert-Delelis
+  references:
+    city: CITY-FR-HDF-LENS
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1
+    captured_on: '2026-12-17'
+    note: Ground locality reviewed in sources/soccer_leagues/ligue_1/venues.json;
+      ESPN's city fields are kept in the capture.
+- type: Stadium
+  code: STADIUM-FR-HDF-VILLENEUVE_DASCQ-DECATHLON_ARENA_STADE_PIERRE_MAUROY
+  attributes:
+    name: Decathlon Arena - Stade Pierre-Mauroy
+  references:
+    city: CITY-FR-HDF-VILLENEUVE_DASCQ
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1
+    captured_on: '2026-12-17'
+    note: Ground locality reviewed in sources/soccer_leagues/ligue_1/venues.json;
+      ESPN's city fields are kept in the capture.
+- type: Stadium
+  code: STADIUM-FR-IDF-PARIS-PARC_DES_PRINCES
+  attributes:
+    name: Parc des Princes
+  references:
+    city: CITY-FR-IDF-PARIS
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1
+    captured_on: '2026-12-17'
+    note: Ground locality reviewed in sources/soccer_leagues/ligue_1/venues.json;
+      ESPN's city fields are kept in the capture.
+- type: Stadium
+  code: STADIUM-FR-IDF-PARIS-STADE_JEAN_BOUIN
+  attributes:
+    name: Stade Jean Bouin
+  references:
+    city: CITY-FR-IDF-PARIS
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1
+    captured_on: '2026-12-17'
+    note: Ground locality reviewed in sources/soccer_leagues/ligue_1/venues.json;
+      ESPN's city fields are kept in the capture.
+- type: Stadium
+  code: STADIUM-FR-NOR-LE_HAVRE-STADE_OCEANE
+  attributes:
+    name: Stade Océane
+  references:
+    city: CITY-FR-NOR-LE_HAVRE
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1
+    captured_on: '2026-12-17'
+    note: Ground locality reviewed in sources/soccer_leagues/ligue_1/venues.json;
+      ESPN's city fields are kept in the capture.
 - type: Stadium
   code: STADIUM-FR-NOR-ROUEN-ROUEN_LES_ESSARTS
   attributes:
@@ -79,6 +211,17 @@ records:
       only drivers with results are race entrants. Races after the capture date have
       no results.
 - type: Stadium
+  code: STADIUM-FR-OCC-TOULOUSE-STADIUM_DE_TOULOUSE
+  attributes:
+    name: Stadium de Toulouse
+  references:
+    city: CITY-FR-OCC-TOULOUSE
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1
+    captured_on: '2026-12-17'
+    note: Ground locality reviewed in sources/soccer_leagues/ligue_1/venues.json;
+      ESPN's city fields are kept in the capture.
+- type: Stadium
   code: STADIUM-FR-PAC-LE_CASTELLET-CIRCUIT_PAUL_RICARD
   attributes:
     name: Circuit Paul Ricard
@@ -94,6 +237,39 @@ records:
       only drivers with results are race entrants. Races after the capture date have
       no results.
 - type: Stadium
+  code: STADIUM-FR-PAC-MARSEILLE-ORANGE_VELODROME
+  attributes:
+    name: Orange Vélodrome
+  references:
+    city: CITY-FR-PAC-MARSEILLE
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1
+    captured_on: '2026-12-17'
+    note: Ground locality reviewed in sources/soccer_leagues/ligue_1/venues.json;
+      ESPN's city fields are kept in the capture.
+- type: Stadium
+  code: STADIUM-FR-PAC-NICE-ALLIANZ_RIVIERA
+  attributes:
+    name: Allianz Riviera
+  references:
+    city: CITY-FR-PAC-NICE
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1
+    captured_on: '2026-12-17'
+    note: Ground locality reviewed in sources/soccer_leagues/ligue_1/venues.json;
+      ESPN's city fields are kept in the capture.
+- type: Stadium
+  code: STADIUM-FR-PDL-ANGERS-STADE_RAYMOND_KOPA
+  attributes:
+    name: Stade Raymond Kopa
+  references:
+    city: CITY-FR-PDL-ANGERS
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1
+    captured_on: '2026-12-17'
+    note: Ground locality reviewed in sources/soccer_leagues/ligue_1/venues.json;
+      ESPN's city fields are kept in the capture.
+- type: Stadium
   code: STADIUM-FR-PDL-LE_MANS-LE_MANS
   attributes:
     name: Le Mans
@@ -108,3 +284,14 @@ records:
       capture date. The driver table includes drivers who entered but never started;
       only drivers with results are race entrants. Races after the capture date have
       no results.
+- type: Stadium
+  code: STADIUM-FR-PDL-NANTES-STADE_DE_LA_BEAUJOIRE
+  attributes:
+    name: Stade de la Beaujoire
+  references:
+    city: CITY-FR-PDL-NANTES
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1
+    captured_on: '2026-12-17'
+    note: Ground locality reviewed in sources/soccer_leagues/ligue_1/venues.json;
+      ESPN's city fields are kept in the capture.
