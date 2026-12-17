@@ -1,0 +1,363 @@
+{
+  "reviewed_on": "2026-12-16",
+  "rule": "Grounds are mapped by ESPN venue ID; ESPN keeps two IDs for most grounds. A renamed ground keeps its code; a club's move to another ground gets a new code. Cities are where the ground is, not ESPN's city field.",
+  "places": {
+    "states": [
+      {
+        "code": "STATE-DE-BY",
+        "name": "Bavaria",
+        "abbreviation": "BY",
+        "country": "COUNTRY-DE",
+        "source": "https://www.iso.org/obp/ui/#iso:code:3166:DE"
+      },
+      {
+        "code": "STATE-DE-SN",
+        "name": "Saxony",
+        "abbreviation": "SN",
+        "country": "COUNTRY-DE",
+        "source": "https://www.iso.org/obp/ui/#iso:code:3166:DE"
+      },
+      {
+        "code": "STATE-DE-HE",
+        "name": "Hesse",
+        "abbreviation": "HE",
+        "country": "COUNTRY-DE",
+        "source": "https://www.iso.org/obp/ui/#iso:code:3166:DE"
+      },
+      {
+        "code": "STATE-DE-HH",
+        "name": "Hamburg",
+        "abbreviation": "HH",
+        "country": "COUNTRY-DE",
+        "source": "https://www.iso.org/obp/ui/#iso:code:3166:DE"
+      },
+      {
+        "code": "STATE-DE-HB",
+        "name": "Bremen",
+        "abbreviation": "HB",
+        "country": "COUNTRY-DE",
+        "source": "https://www.iso.org/obp/ui/#iso:code:3166:DE"
+      },
+      {
+        "code": "STATE-DE-NI",
+        "name": "Lower Saxony",
+        "abbreviation": "NI",
+        "country": "COUNTRY-DE",
+        "source": "https://www.iso.org/obp/ui/#iso:code:3166:DE"
+      }
+    ],
+    "cities": [
+      {
+        "code": "CITY-DE-BY-MUNCHEN",
+        "name": "München",
+        "state": "STATE-DE-BY"
+      },
+      {
+        "code": "CITY-DE-BY-AUGSBURG",
+        "name": "Augsburg",
+        "state": "STATE-DE-BY"
+      },
+      {
+        "code": "CITY-DE-NW-DORTMUND",
+        "name": "Dortmund",
+        "state": "STATE-DE-NW"
+      },
+      {
+        "code": "CITY-DE-NW-LEVERKUSEN",
+        "name": "Leverkusen",
+        "state": "STATE-DE-NW"
+      },
+      {
+        "code": "CITY-DE-NW-MONCHENGLADBACH",
+        "name": "Mönchengladbach",
+        "state": "STATE-DE-NW"
+      },
+      {
+        "code": "CITY-DE-NW-KOLN",
+        "name": "Köln",
+        "state": "STATE-DE-NW"
+      },
+      {
+        "code": "CITY-DE-SN-LEIPZIG",
+        "name": "Leipzig",
+        "state": "STATE-DE-SN"
+      },
+      {
+        "code": "CITY-DE-BW-STUTTGART",
+        "name": "Stuttgart",
+        "state": "STATE-DE-BW"
+      },
+      {
+        "code": "CITY-DE-BW-SINSHEIM",
+        "name": "Sinsheim",
+        "state": "STATE-DE-BW"
+      },
+      {
+        "code": "CITY-DE-BW-FREIBURG_IM_BREISGAU",
+        "name": "Freiburg im Breisgau",
+        "state": "STATE-DE-BW"
+      },
+      {
+        "code": "CITY-DE-BW-HEIDENHEIM",
+        "name": "Heidenheim",
+        "state": "STATE-DE-BW"
+      },
+      {
+        "code": "CITY-DE-HE-FRANKFURT_AM_MAIN",
+        "name": "Frankfurt am Main",
+        "state": "STATE-DE-HE"
+      },
+      {
+        "code": "CITY-DE-RP-MAINZ",
+        "name": "Mainz",
+        "state": "STATE-DE-RP"
+      },
+      {
+        "code": "CITY-DE-HH-HAMBURG",
+        "name": "Hamburg",
+        "state": "STATE-DE-HH"
+      },
+      {
+        "code": "CITY-DE-HB-BREMEN",
+        "name": "Bremen",
+        "state": "STATE-DE-HB"
+      },
+      {
+        "code": "CITY-DE-NI-WOLFSBURG",
+        "name": "Wolfsburg",
+        "state": "STATE-DE-NI"
+      }
+    ]
+  },
+  "venues": [
+    {
+      "stadium": "STADIUM-DE-BY-MUNCHEN-ALLIANZ_ARENA",
+      "name": "Allianz Arena",
+      "city": "CITY-DE-BY-MUNCHEN",
+      "new": true,
+      "espn_ids": [
+        "1935"
+      ],
+      "espn_names": [
+        "Allianz Arena (München)"
+      ]
+    },
+    {
+      "stadium": "STADIUM-DE-NW-DORTMUND-SIGNAL_IDUNA_PARK",
+      "name": "Signal Iduna Park",
+      "city": "CITY-DE-NW-DORTMUND",
+      "new": true,
+      "espn_ids": [
+        "10344",
+        "2315"
+      ],
+      "espn_names": [
+        "Signal Iduna Park (Aue)",
+        "SIGNAL IDUNA PARK (Aue)"
+      ],
+      "note": "ESPN gives Aue; the ground is in Dortmund (Strobelallee)."
+    },
+    {
+      "stadium": "STADIUM-DE-SN-LEIPZIG-RED_BULL_ARENA",
+      "name": "Red Bull Arena",
+      "city": "CITY-DE-SN-LEIPZIG",
+      "new": true,
+      "espn_ids": [
+        "4237"
+      ],
+      "espn_names": [
+        "Red Bull Arena (Leipzig)"
+      ]
+    },
+    {
+      "stadium": "STADIUM-DE-BW-STUTTGART-MHPARENA",
+      "name": "MHPArena",
+      "city": "CITY-DE-BW-STUTTGART",
+      "new": true,
+      "espn_ids": [
+        "9656",
+        "2319"
+      ],
+      "espn_names": [
+        "MHPArena (Stuttgart)"
+      ]
+    },
+    {
+      "stadium": "STADIUM-DE-BW-SINSHEIM-PREZERO_ARENA",
+      "name": "PreZero Arena",
+      "city": "CITY-DE-BW-SINSHEIM",
+      "new": true,
+      "espn_ids": [
+        "3697"
+      ],
+      "espn_names": [
+        "PreZero Arena (Sinsheim)"
+      ],
+      "note": "TSG Hoffenheim's ground; Hoffenheim is a district of Sinsheim."
+    },
+    {
+      "stadium": "STADIUM-DE-NW-LEVERKUSEN-BAYARENA",
+      "name": "BayArena",
+      "city": "CITY-DE-NW-LEVERKUSEN",
+      "new": true,
+      "espn_ids": [
+        "112"
+      ],
+      "espn_names": [
+        "BayArena (Leverkusen)"
+      ]
+    },
+    {
+      "stadium": "STADIUM-DE-BW-FREIBURG_IM_BREISGAU-EUROPA_PARK_STADION",
+      "name": "Europa-Park Stadion",
+      "city": "CITY-DE-BW-FREIBURG_IM_BREISGAU",
+      "new": true,
+      "espn_ids": [
+        "8842"
+      ],
+      "espn_names": [
+        "Europa-Park Stadion (Freiburg im Breisgau)"
+      ]
+    },
+    {
+      "stadium": "STADIUM-DE-HE-FRANKFURT_AM_MAIN-DEUTSCHE_BANK_PARK",
+      "name": "Deutsche Bank Park",
+      "city": "CITY-DE-HE-FRANKFURT_AM_MAIN",
+      "new": true,
+      "espn_ids": [
+        "2318"
+      ],
+      "espn_names": [
+        "Deutsche Bank Park (Frankfurt)"
+      ],
+      "note": "ESPN gives Frankfurt; the ground is in Frankfurt am Main."
+    },
+    {
+      "stadium": "STADIUM-DE-BY-AUGSBURG-WWK_ARENA",
+      "name": "WWK Arena",
+      "city": "CITY-DE-BY-AUGSBURG",
+      "new": true,
+      "espn_ids": [
+        "9608",
+        "4446"
+      ],
+      "espn_names": [
+        "WWK Arena (Augsburg)"
+      ]
+    },
+    {
+      "stadium": "STADIUM-DE-RP-MAINZ-MEWA_ARENA",
+      "name": "MEWA ARENA",
+      "city": "CITY-DE-RP-MAINZ",
+      "new": true,
+      "espn_ids": [
+        "4450"
+      ],
+      "espn_names": [
+        "MEWA ARENA (Mainz)"
+      ]
+    },
+    {
+      "stadium": "STADIUM-DE-BE-BERLIN-STADION_AN_DER_ALTEN_FORSTEREI",
+      "name": "Stadion An der Alten Försterei",
+      "city": "CITY-DE-BE-BERLIN",
+      "new": true,
+      "espn_ids": [
+        "4305",
+        "3860"
+      ],
+      "espn_names": [
+        "Stadion An der Alten Försterei (Berlin)"
+      ]
+    },
+    {
+      "stadium": "STADIUM-DE-NW-MONCHENGLADBACH-BORUSSIA_PARK",
+      "name": "BORUSSIA-PARK",
+      "city": "CITY-DE-NW-MONCHENGLADBACH",
+      "new": true,
+      "espn_ids": [
+        "1541"
+      ],
+      "espn_names": [
+        "BORUSSIA-PARK (Mönchengladbach)"
+      ]
+    },
+    {
+      "stadium": "STADIUM-DE-HH-HAMBURG-VOLKSPARKSTADION",
+      "name": "Volksparkstadion",
+      "city": "CITY-DE-HH-HAMBURG",
+      "new": true,
+      "espn_ids": [
+        "10662",
+        "2995"
+      ],
+      "espn_names": [
+        "Volksparkstadion (Hamburg Norderstedt)"
+      ],
+      "note": "ESPN gives Hamburg Norderstedt; the ground is in Hamburg."
+    },
+    {
+      "stadium": "STADIUM-DE-NW-KOLN-RHEINENERGIESTADION",
+      "name": "RheinEnergieStadion",
+      "city": "CITY-DE-NW-KOLN",
+      "new": true,
+      "espn_ids": [
+        "3857"
+      ],
+      "espn_names": [
+        "RheinEnergieStadion (Cologne)"
+      ],
+      "note": "ESPN gives Cologne; the city is Köln."
+    },
+    {
+      "stadium": "STADIUM-DE-HB-BREMEN-WESERSTADION",
+      "name": "Weserstadion",
+      "city": "CITY-DE-HB-BREMEN",
+      "new": true,
+      "espn_ids": [
+        "10021",
+        "11"
+      ],
+      "espn_names": [
+        "Weserstadion (Bremen)"
+      ]
+    },
+    {
+      "stadium": "STADIUM-DE-NI-WOLFSBURG-VOLKSWAGEN_ARENA",
+      "name": "Volkswagen Arena",
+      "city": "CITY-DE-NI-WOLFSBURG",
+      "new": true,
+      "espn_ids": [
+        "2320"
+      ],
+      "espn_names": [
+        "Volkswagen Arena (Wolfsburg)"
+      ]
+    },
+    {
+      "stadium": "STADIUM-DE-BW-HEIDENHEIM-VOITH_ARENA",
+      "name": "Voith-Arena",
+      "city": "CITY-DE-BW-HEIDENHEIM",
+      "new": true,
+      "espn_ids": [
+        "4520"
+      ],
+      "espn_names": [
+        "Voith-Arena (Heidenheim)"
+      ]
+    },
+    {
+      "stadium": "STADIUM-DE-HH-HAMBURG-MILLERNTOR_STADION",
+      "name": "Millerntor-Stadion",
+      "city": "CITY-DE-HH-HAMBURG",
+      "new": true,
+      "espn_ids": [
+        "3861"
+      ],
+      "espn_names": [
+        "Millerntor-Stadion (Hamburg Norderstedt)"
+      ],
+      "note": "ESPN gives Hamburg Norderstedt; the ground is in Hamburg (St. Pauli)."
+    }
+  ]
+}

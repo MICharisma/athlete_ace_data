@@ -1,0 +1,56 @@
+---
+format: micharisma-seeds/v1
+namespace: MIC
+catalog: ALA
+records:
+- type: Player
+  code: SOC-BUNDESLIGA-PLAYER-ULLRICH_LUKAS
+  aliases:
+  - SOC-ESPN-PLAYER_346617
+  attributes:
+    first_name: Lukas
+    last_name: Ullrich
+    birthdate: '2004-03-16'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://sports.core.api.espn.com/v2/sports/soccer/leagues/ger.1/athletes/346617
+    captured_on: '2026-12-16'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 306 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Player
+  code: SOC-BUNDESLIGA-PLAYER-URBICH_JAN
+  aliases:
+  - SOC-ESPN-PLAYER_386420
+  attributes:
+    first_name: Jan
+    last_name: Urbich
+    birthdate: '2004-06-23'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://sports.core.api.espn.com/v2/sports/soccer/leagues/ger.1/athletes/386420
+    captured_on: '2026-12-16'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 306 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Player
+  code: SOC-BUNDESLIGA-PLAYER-URI_BALDE_FABIO
+  aliases:
+  - SOC-ESPN-PLAYER_388392
+  attributes:
+    first_name: Fabio
+    last_name: Uri Baldé
+    birthdate: '2005-07-20'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://sports.core.api.espn.com/v2/sports/soccer/leagues/ger.1/athletes/388392
+    captured_on: '2026-12-16'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 306 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.

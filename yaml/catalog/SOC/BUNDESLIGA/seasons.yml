@@ -1,0 +1,18 @@
+---
+format: micharisma-seeds/v1
+namespace: MIC
+catalog: ALA
+records:
+- type: Season
+  code: SOC-BUNDESLIGA-SEASON_2025_2026
+  attributes:
+    label: '2025_2026'
+    start_date: '2025-08-22'
+    end_date: '2026-05-16'
+  references:
+    league: SOC-LEAGUE-BUNDESLIGA
+    year: YEAR-2025
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1
+    captured_on: '2026-12-16'
+    note: First and last league matches (local dates) in the clubs' ESPN season schedules.

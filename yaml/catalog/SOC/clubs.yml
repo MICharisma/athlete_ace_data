@@ -194,7 +194,8 @@ records:
     mascot: RB Leipzig
     abbreviation: RBL
   references:
-    league: SOC-LEAGUE-UCL
+    league: SOC-LEAGUE-BUNDESLIGA
+    stadium: STADIUM-DE-SN-LEIPZIG-RED_BULL_ARENA
   source:
     url: https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/teams/11420/roster?season=2026
     captured_on: '2026-10-26'
@@ -246,17 +247,93 @@ records:
       who moved clubs during the season are listed by each club they played for. Unused
       substitutes and players who never got into a match are absent.
 - type: Team
+  code: SOC-CLUB-ESPN_122
+  attributes:
+    mascot: FC Cologne
+    abbreviation: KOE
+  references:
+    league: SOC-LEAGUE-BUNDESLIGA
+    stadium: STADIUM-DE-NW-KOLN-RHEINENERGIESTADION
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/teams/122
+    captured_on: '2026-12-16'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 306 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Team
   code: SOC-CLUB-ESPN_124
   attributes:
     mascot: Borussia Dortmund
     abbreviation: DOR
   references:
-    league: SOC-LEAGUE-UCL
+    league: SOC-LEAGUE-BUNDESLIGA
+    stadium: STADIUM-DE-NW-DORTMUND-SIGNAL_IDUNA_PARK
   source:
     url: https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/teams/124/roster?season=2026
     captured_on: '2026-10-26'
     note: Complete source-listed season roster captured on 2026-10-26; not a complete
       historical season union or a competition registration certification.
+- type: Team
+  code: SOC-CLUB-ESPN_125
+  attributes:
+    mascot: Eintracht Frankfurt
+    abbreviation: SGE
+  references:
+    league: SOC-LEAGUE-BUNDESLIGA
+    stadium: STADIUM-DE-HE-FRANKFURT_AM_MAIN-DEUTSCHE_BANK_PARK
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/teams/125
+    captured_on: '2026-12-16'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 306 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Team
+  code: SOC-CLUB-ESPN_126
+  attributes:
+    mascot: SC Freiburg
+    abbreviation: SCF
+  references:
+    league: SOC-LEAGUE-BUNDESLIGA
+    stadium: STADIUM-DE-BW-FREIBURG_IM_BREISGAU-EUROPA_PARK_STADION
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/teams/126
+    captured_on: '2026-12-16'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 306 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Team
+  code: SOC-CLUB-ESPN_127
+  attributes:
+    mascot: Hamburg SV
+    abbreviation: HSV
+  references:
+    league: SOC-LEAGUE-BUNDESLIGA
+    stadium: STADIUM-DE-HH-HAMBURG-VOLKSPARKSTADION
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/teams/127
+    captured_on: '2026-12-16'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 306 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Team
+  code: SOC-CLUB-ESPN_131
+  attributes:
+    mascot: Bayer Leverkusen
+    abbreviation: B04
+  references:
+    league: SOC-LEAGUE-BUNDESLIGA
+    stadium: STADIUM-DE-NW-LEVERKUSEN-BAYARENA
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/teams/131
+    captured_on: '2026-12-16'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 306 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
 - type: Team
   code: SOC-CLUB-ESPN_131562
   attributes:
@@ -295,7 +372,8 @@ records:
     mascot: Bayern Munich
     abbreviation: MUN
   references:
-    league: SOC-LEAGUE-UCL
+    league: SOC-LEAGUE-BUNDESLIGA
+    stadium: STADIUM-DE-BY-MUNCHEN-ALLIANZ_ARENA
   source:
     url: https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/teams/132/roster?season=2026
     captured_on: '2026-10-26'
@@ -307,12 +385,43 @@ records:
     mascot: VfB Stuttgart
     abbreviation: VFB
   references:
-    league: SOC-LEAGUE-UCL
+    league: SOC-LEAGUE-BUNDESLIGA
+    stadium: STADIUM-DE-BW-STUTTGART-MHPARENA
   source:
     url: https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/teams/134/roster?season=2026
     captured_on: '2026-10-26'
     note: Complete source-listed season roster captured on 2026-10-26; not a complete
       historical season union or a competition registration certification.
+- type: Team
+  code: SOC-CLUB-ESPN_137
+  attributes:
+    mascot: Werder Bremen
+    abbreviation: SVW
+  references:
+    league: SOC-LEAGUE-BUNDESLIGA
+    stadium: STADIUM-DE-HB-BREMEN-WESERSTADION
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/teams/137
+    captured_on: '2026-12-16'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 306 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Team
+  code: SOC-CLUB-ESPN_138
+  attributes:
+    mascot: VfL Wolfsburg
+    abbreviation: WOB
+  references:
+    league: SOC-LEAGUE-BUNDESLIGA
+    stadium: STADIUM-DE-NI-WOLFSBURG-VOLKSWAGEN_ARENA
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/teams/138
+    captured_on: '2026-12-16'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 306 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
 - type: Team
   code: SOC-CLUB-ESPN_142
   attributes:
@@ -693,6 +802,36 @@ records:
     note: Complete source-listed season roster captured on 2026-10-26; not a complete
       historical season union or a competition registration certification.
 - type: Team
+  code: SOC-CLUB-ESPN_268
+  attributes:
+    mascot: Borussia Mönchengladbach
+    abbreviation: BMG
+  references:
+    league: SOC-LEAGUE-BUNDESLIGA
+    stadium: STADIUM-DE-NW-MONCHENGLADBACH-BORUSSIA_PARK
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/teams/268
+    captured_on: '2026-12-16'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 306 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Team
+  code: SOC-CLUB-ESPN_270
+  attributes:
+    mascot: St. Pauli
+    abbreviation: STP
+  references:
+    league: SOC-LEAGUE-BUNDESLIGA
+    stadium: STADIUM-DE-HH-HAMBURG-MILLERNTOR_STADION
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/teams/270
+    captured_on: '2026-12-16'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 306 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Team
   code: SOC-CLUB-ESPN_2922
   attributes:
     mascot: Getafe
@@ -720,6 +859,21 @@ records:
     captured_on: '2026-12-16'
     note: Every player who started or came on as a substitute in at least one 2025–26
       league match for the club, from ESPN's lineups for all 380 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Team
+  code: SOC-CLUB-ESPN_2950
+  attributes:
+    mascot: Mainz
+    abbreviation: M05
+  references:
+    league: SOC-LEAGUE-BUNDESLIGA
+    stadium: STADIUM-DE-RP-MAINZ-MEWA_ARENA
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/teams/2950
+    captured_on: '2026-12-16'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 306 matches. Players
       who moved clubs during the season are listed by each club they played for. Unused
       substitutes and players who never got into a match are absent.
 - type: Team
@@ -762,6 +916,21 @@ records:
     captured_on: '2026-12-13'
     note: Every player who started or came on as a substitute in at least one 2025–26
       league match for the club, from ESPN's lineups for all 380 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Team
+  code: SOC-CLUB-ESPN_3841
+  attributes:
+    mascot: FC Augsburg
+    abbreviation: FCA
+  references:
+    league: SOC-LEAGUE-BUNDESLIGA
+    stadium: STADIUM-DE-BY-AUGSBURG-WWK_ARENA
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/teams/3841
+    captured_on: '2026-12-16'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 306 matches. Players
       who moved clubs during the season are listed by each club they played for. Unused
       substitutes and players who never got into a match are absent.
 - type: Team
@@ -917,6 +1086,51 @@ records:
     captured_on: '2026-10-26'
     note: Complete source-listed season roster captured on 2026-10-26; not a complete
       historical season union or a competition registration certification.
+- type: Team
+  code: SOC-CLUB-ESPN_598
+  attributes:
+    mascot: 1. FC Union Berlin
+    abbreviation: FCU
+  references:
+    league: SOC-LEAGUE-BUNDESLIGA
+    stadium: STADIUM-DE-BE-BERLIN-STADION_AN_DER_ALTEN_FORSTEREI
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/teams/598
+    captured_on: '2026-12-16'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 306 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Team
+  code: SOC-CLUB-ESPN_6418
+  attributes:
+    mascot: 1. FC Heidenheim 1846
+    abbreviation: HDH
+  references:
+    league: SOC-LEAGUE-BUNDESLIGA
+    stadium: STADIUM-DE-BW-HEIDENHEIM-VOITH_ARENA
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/teams/6418
+    captured_on: '2026-12-16'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 306 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Team
+  code: SOC-CLUB-ESPN_7911
+  attributes:
+    mascot: TSG Hoffenheim
+    abbreviation: TSG
+  references:
+    league: SOC-LEAGUE-BUNDESLIGA
+    stadium: STADIUM-DE-BW-SINSHEIM-PREZERO_ARENA
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/teams/7911
+    captured_on: '2026-12-16'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 306 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
 - type: Team
   code: SOC-CLUB-ESPN_83
   attributes:

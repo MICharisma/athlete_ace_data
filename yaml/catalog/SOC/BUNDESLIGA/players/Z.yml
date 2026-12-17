@@ -1,0 +1,73 @@
+---
+format: micharisma-seeds/v1
+namespace: MIC
+catalog: ALA
+records:
+- type: Player
+  code: SOC-BUNDESLIGA-PLAYER-ZEHNTER_AARON
+  aliases:
+  - SOC-ESPN-PLAYER_323708
+  attributes:
+    first_name: Aaron
+    last_name: Zehnter
+    birthdate: '2004-10-31'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://sports.core.api.espn.com/v2/sports/soccer/leagues/ger.1/athletes/323708
+    captured_on: '2026-12-16'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 306 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Player
+  code: SOC-BUNDESLIGA-PLAYER-ZENTNER_ROBIN
+  aliases:
+  - SOC-ESPN-PLAYER_206114
+  attributes:
+    first_name: Robin
+    last_name: Zentner
+    birthdate: '1994-10-28'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://sports.core.api.espn.com/v2/sports/soccer/leagues/ger.1/athletes/206114
+    captured_on: '2026-12-16'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 306 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Player
+  code: SOC-BUNDESLIGA-PLAYER-ZESIGER_CEDRIC
+  aliases:
+  - SOC-ESPN-PLAYER_245808
+  attributes:
+    first_name: Cédric
+    last_name: Zesiger
+    birthdate: '1998-06-24'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://sports.core.api.espn.com/v2/sports/soccer/leagues/ger.1/athletes/245808
+    captured_on: '2026-12-16'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 306 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Player
+  code: SOC-BUNDESLIGA-PLAYER-ZIVZIVADZE_BUDU
+  aliases:
+  - SOC-ESPN-PLAYER_237727
+  attributes:
+    first_name: Budu
+    last_name: Zivzivadze
+    birthdate: '1994-03-10'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://sports.core.api.espn.com/v2/sports/soccer/leagues/ger.1/athletes/237727
+    captured_on: '2026-12-16'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 306 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.

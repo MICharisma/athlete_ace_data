@@ -18,6 +18,28 @@ records:
       only drivers with results are race entrants. Races after the capture date have
       no results.
 - type: City
+  code: CITY-DE-BW-FREIBURG_IM_BREISGAU
+  attributes:
+    name: Freiburg im Breisgau
+  references:
+    state: STATE-DE-BW
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1
+    captured_on: '2026-12-16'
+    note: Ground locality reviewed in sources/soccer_leagues/bundesliga/venues.json;
+      ESPN's city fields are kept in the capture.
+- type: City
+  code: CITY-DE-BW-HEIDENHEIM
+  attributes:
+    name: Heidenheim
+  references:
+    state: STATE-DE-BW
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1
+    captured_on: '2026-12-16'
+    note: Ground locality reviewed in sources/soccer_leagues/bundesliga/venues.json;
+      ESPN's city fields are kept in the capture.
+- type: City
   code: CITY-DE-BW-HOCKENHEIM
   attributes:
     name: Hockenheim
@@ -32,6 +54,105 @@ records:
       only drivers with results are race entrants. Races after the capture date have
       no results.
 - type: City
+  code: CITY-DE-BW-SINSHEIM
+  attributes:
+    name: Sinsheim
+  references:
+    state: STATE-DE-BW
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1
+    captured_on: '2026-12-16'
+    note: Ground locality reviewed in sources/soccer_leagues/bundesliga/venues.json;
+      ESPN's city fields are kept in the capture.
+- type: City
+  code: CITY-DE-BW-STUTTGART
+  attributes:
+    name: Stuttgart
+  references:
+    state: STATE-DE-BW
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1
+    captured_on: '2026-12-16'
+    note: Ground locality reviewed in sources/soccer_leagues/bundesliga/venues.json;
+      ESPN's city fields are kept in the capture.
+- type: City
+  code: CITY-DE-BY-AUGSBURG
+  attributes:
+    name: Augsburg
+  references:
+    state: STATE-DE-BY
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1
+    captured_on: '2026-12-16'
+    note: Ground locality reviewed in sources/soccer_leagues/bundesliga/venues.json;
+      ESPN's city fields are kept in the capture.
+- type: City
+  code: CITY-DE-BY-MUNCHEN
+  attributes:
+    name: München
+  references:
+    state: STATE-DE-BY
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1
+    captured_on: '2026-12-16'
+    note: Ground locality reviewed in sources/soccer_leagues/bundesliga/venues.json;
+      ESPN's city fields are kept in the capture.
+- type: City
+  code: CITY-DE-HB-BREMEN
+  attributes:
+    name: Bremen
+  references:
+    state: STATE-DE-HB
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1
+    captured_on: '2026-12-16'
+    note: Ground locality reviewed in sources/soccer_leagues/bundesliga/venues.json;
+      ESPN's city fields are kept in the capture.
+- type: City
+  code: CITY-DE-HE-FRANKFURT_AM_MAIN
+  attributes:
+    name: Frankfurt am Main
+  references:
+    state: STATE-DE-HE
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1
+    captured_on: '2026-12-16'
+    note: Ground locality reviewed in sources/soccer_leagues/bundesliga/venues.json;
+      ESPN's city fields are kept in the capture.
+- type: City
+  code: CITY-DE-HH-HAMBURG
+  attributes:
+    name: Hamburg
+  references:
+    state: STATE-DE-HH
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1
+    captured_on: '2026-12-16'
+    note: Ground locality reviewed in sources/soccer_leagues/bundesliga/venues.json;
+      ESPN's city fields are kept in the capture.
+- type: City
+  code: CITY-DE-NI-WOLFSBURG
+  attributes:
+    name: Wolfsburg
+  references:
+    state: STATE-DE-NI
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1
+    captured_on: '2026-12-16'
+    note: Ground locality reviewed in sources/soccer_leagues/bundesliga/venues.json;
+      ESPN's city fields are kept in the capture.
+- type: City
+  code: CITY-DE-NW-DORTMUND
+  attributes:
+    name: Dortmund
+  references:
+    state: STATE-DE-NW
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1
+    captured_on: '2026-12-16'
+    note: Ground locality reviewed in sources/soccer_leagues/bundesliga/venues.json;
+      ESPN's city fields are kept in the capture.
+- type: City
   code: CITY-DE-NW-DUSSELDORF
   attributes:
     name: Düsseldorf
@@ -42,6 +163,50 @@ records:
       Rhine-Westphalia (ISO 3166-2 DE-NW).
     url: https://api-web.nhle.com/v1/gamecenter/2026020560/landing
     captured_on: '2026-11-13'
+- type: City
+  code: CITY-DE-NW-KOLN
+  attributes:
+    name: Köln
+  references:
+    state: STATE-DE-NW
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1
+    captured_on: '2026-12-16'
+    note: Ground locality reviewed in sources/soccer_leagues/bundesliga/venues.json;
+      ESPN's city fields are kept in the capture.
+- type: City
+  code: CITY-DE-NW-LEVERKUSEN
+  attributes:
+    name: Leverkusen
+  references:
+    state: STATE-DE-NW
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1
+    captured_on: '2026-12-16'
+    note: Ground locality reviewed in sources/soccer_leagues/bundesliga/venues.json;
+      ESPN's city fields are kept in the capture.
+- type: City
+  code: CITY-DE-NW-MONCHENGLADBACH
+  attributes:
+    name: Mönchengladbach
+  references:
+    state: STATE-DE-NW
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1
+    captured_on: '2026-12-16'
+    note: Ground locality reviewed in sources/soccer_leagues/bundesliga/venues.json;
+      ESPN's city fields are kept in the capture.
+- type: City
+  code: CITY-DE-RP-MAINZ
+  attributes:
+    name: Mainz
+  references:
+    state: STATE-DE-RP
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1
+    captured_on: '2026-12-16'
+    note: Ground locality reviewed in sources/soccer_leagues/bundesliga/venues.json;
+      ESPN's city fields are kept in the capture.
 - type: City
   code: CITY-DE-RP-NURBURG
   attributes:
@@ -56,6 +221,17 @@ records:
       capture date. The driver table includes drivers who entered but never started;
       only drivers with results are race entrants. Races after the capture date have
       no results.
+- type: City
+  code: CITY-DE-SN-LEIPZIG
+  attributes:
+    name: Leipzig
+  references:
+    state: STATE-DE-SN
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1
+    captured_on: '2026-12-16'
+    note: Ground locality reviewed in sources/soccer_leagues/bundesliga/venues.json;
+      ESPN's city fields are kept in the capture.
 - type: Country
   code: COUNTRY-DE
   attributes:
@@ -97,6 +273,76 @@ records:
       only drivers with results are race entrants. Races after the capture date have
       no results.
 - type: State
+  code: STATE-DE-BY
+  attributes:
+    name: Bavaria
+    abbreviation: BY
+  references:
+    country: COUNTRY-DE
+  source:
+    url: https://www.iso.org/obp/ui/#iso:code:3166:DE
+    captured_on: '2026-12-16'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 306 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: State
+  code: STATE-DE-HB
+  attributes:
+    name: Bremen
+    abbreviation: HB
+  references:
+    country: COUNTRY-DE
+  source:
+    url: https://www.iso.org/obp/ui/#iso:code:3166:DE
+    captured_on: '2026-12-16'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 306 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: State
+  code: STATE-DE-HE
+  attributes:
+    name: Hesse
+    abbreviation: HE
+  references:
+    country: COUNTRY-DE
+  source:
+    url: https://www.iso.org/obp/ui/#iso:code:3166:DE
+    captured_on: '2026-12-16'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 306 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: State
+  code: STATE-DE-HH
+  attributes:
+    name: Hamburg
+    abbreviation: HH
+  references:
+    country: COUNTRY-DE
+  source:
+    url: https://www.iso.org/obp/ui/#iso:code:3166:DE
+    captured_on: '2026-12-16'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 306 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: State
+  code: STATE-DE-NI
+  attributes:
+    name: Lower Saxony
+    abbreviation: NI
+  references:
+    country: COUNTRY-DE
+  source:
+    url: https://www.iso.org/obp/ui/#iso:code:3166:DE
+    captured_on: '2026-12-16'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 306 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: State
   code: STATE-DE-NW
   attributes:
     name: North Rhine-Westphalia
@@ -122,3 +368,17 @@ records:
       capture date. The driver table includes drivers who entered but never started;
       only drivers with results are race entrants. Races after the capture date have
       no results.
+- type: State
+  code: STATE-DE-SN
+  attributes:
+    name: Saxony
+    abbreviation: SN
+  references:
+    country: COUNTRY-DE
+  source:
+    url: https://www.iso.org/obp/ui/#iso:code:3166:DE
+    captured_on: '2026-12-16'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 306 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
