@@ -4,6 +4,61 @@ namespace: MIC
 catalog: ALA
 records:
 - type: City
+  code: CITY-IT-21-TORINO
+  attributes:
+    name: Torino
+  references:
+    state: STATE-IT-21
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1
+    captured_on: '2026-12-16'
+    note: Ground locality reviewed in sources/soccer_leagues/serie_a/venues.json;
+      ESPN's city fields are kept in the capture.
+- type: City
+  code: CITY-IT-25-BERGAMO
+  attributes:
+    name: Bergamo
+  references:
+    state: STATE-IT-25
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1
+    captured_on: '2026-12-16'
+    note: Ground locality reviewed in sources/soccer_leagues/serie_a/venues.json;
+      ESPN's city fields are kept in the capture.
+- type: City
+  code: CITY-IT-25-COMO
+  attributes:
+    name: Como
+  references:
+    state: STATE-IT-25
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1
+    captured_on: '2026-12-16'
+    note: Ground locality reviewed in sources/soccer_leagues/serie_a/venues.json;
+      ESPN's city fields are kept in the capture.
+- type: City
+  code: CITY-IT-25-CREMONA
+  attributes:
+    name: Cremona
+  references:
+    state: STATE-IT-25
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1
+    captured_on: '2026-12-16'
+    note: Ground locality reviewed in sources/soccer_leagues/serie_a/venues.json;
+      ESPN's city fields are kept in the capture.
+- type: City
+  code: CITY-IT-25-MILANO
+  attributes:
+    name: Milano
+  references:
+    state: STATE-IT-25
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1
+    captured_on: '2026-12-16'
+    note: Ground locality reviewed in sources/soccer_leagues/serie_a/venues.json;
+      ESPN's city fields are kept in the capture.
+- type: City
   code: CITY-IT-25-MONZA
   attributes:
     name: Monza
@@ -16,6 +71,50 @@ records:
       with every published race and sprint result as of the capture date. The driver
       table includes practice and reserve drivers; only drivers with race or sprint
       results are race entrants. Races after the capture date have no results.
+- type: City
+  code: CITY-IT-34-VERONA
+  attributes:
+    name: Verona
+  references:
+    state: STATE-IT-34
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1
+    captured_on: '2026-12-16'
+    note: Ground locality reviewed in sources/soccer_leagues/serie_a/venues.json;
+      ESPN's city fields are kept in the capture.
+- type: City
+  code: CITY-IT-36-UDINE
+  attributes:
+    name: Udine
+  references:
+    state: STATE-IT-36
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1
+    captured_on: '2026-12-16'
+    note: Ground locality reviewed in sources/soccer_leagues/serie_a/venues.json;
+      ESPN's city fields are kept in the capture.
+- type: City
+  code: CITY-IT-42-GENOVA
+  attributes:
+    name: Genova
+  references:
+    state: STATE-IT-42
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1
+    captured_on: '2026-12-16'
+    note: Ground locality reviewed in sources/soccer_leagues/serie_a/venues.json;
+      ESPN's city fields are kept in the capture.
+- type: City
+  code: CITY-IT-45-BOLOGNA
+  attributes:
+    name: Bologna
+  references:
+    state: STATE-IT-45
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1
+    captured_on: '2026-12-16'
+    note: Ground locality reviewed in sources/soccer_leagues/serie_a/venues.json;
+      ESPN's city fields are kept in the capture.
 - type: City
   code: CITY-IT-45-IMOLA
   attributes:
@@ -31,6 +130,50 @@ records:
       only drivers with results are race entrants. Races after the capture date have
       no results.
 - type: City
+  code: CITY-IT-45-PARMA
+  attributes:
+    name: Parma
+  references:
+    state: STATE-IT-45
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1
+    captured_on: '2026-12-16'
+    note: Ground locality reviewed in sources/soccer_leagues/serie_a/venues.json;
+      ESPN's city fields are kept in the capture.
+- type: City
+  code: CITY-IT-45-REGGIO_EMILIA
+  attributes:
+    name: Reggio Emilia
+  references:
+    state: STATE-IT-45
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1
+    captured_on: '2026-12-16'
+    note: Ground locality reviewed in sources/soccer_leagues/serie_a/venues.json;
+      ESPN's city fields are kept in the capture.
+- type: City
+  code: CITY-IT-52-FIRENZE
+  attributes:
+    name: Firenze
+  references:
+    state: STATE-IT-52
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1
+    captured_on: '2026-12-16'
+    note: Ground locality reviewed in sources/soccer_leagues/serie_a/venues.json;
+      ESPN's city fields are kept in the capture.
+- type: City
+  code: CITY-IT-52-PISA
+  attributes:
+    name: Pisa
+  references:
+    state: STATE-IT-52
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1
+    captured_on: '2026-12-16'
+    note: Ground locality reviewed in sources/soccer_leagues/serie_a/venues.json;
+      ESPN's city fields are kept in the capture.
+- type: City
   code: CITY-IT-52-SCARPERIA_E_SAN_PIERO
   attributes:
     name: Scarperia e San Piero
@@ -40,6 +183,17 @@ records:
     url: https://en.wikipedia.org/wiki/Mugello_Circuit
     captured_on: '2026-12-14'
     note: Jolpica gives the locality as Mugello; revision 1385058296.
+- type: City
+  code: CITY-IT-62-ROMA
+  attributes:
+    name: Roma
+  references:
+    state: STATE-IT-62
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1
+    captured_on: '2026-12-16'
+    note: Ground locality reviewed in sources/soccer_leagues/serie_a/venues.json;
+      ESPN's city fields are kept in the capture.
 - type: City
   code: CITY-IT-65-PESCARA
   attributes:
@@ -54,6 +208,39 @@ records:
       capture date. The driver table includes drivers who entered but never started;
       only drivers with results are race entrants. Races after the capture date have
       no results.
+- type: City
+  code: CITY-IT-72-NAPOLI
+  attributes:
+    name: Napoli
+  references:
+    state: STATE-IT-72
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1
+    captured_on: '2026-12-16'
+    note: Ground locality reviewed in sources/soccer_leagues/serie_a/venues.json;
+      ESPN's city fields are kept in the capture.
+- type: City
+  code: CITY-IT-75-LECCE
+  attributes:
+    name: Lecce
+  references:
+    state: STATE-IT-75
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1
+    captured_on: '2026-12-16'
+    note: Ground locality reviewed in sources/soccer_leagues/serie_a/venues.json;
+      ESPN's city fields are kept in the capture.
+- type: City
+  code: CITY-IT-88-CAGLIARI
+  attributes:
+    name: Cagliari
+  references:
+    state: STATE-IT-88
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1
+    captured_on: '2026-12-16'
+    note: Ground locality reviewed in sources/soccer_leagues/serie_a/venues.json;
+      ESPN's city fields are kept in the capture.
 - type: Country
   code: COUNTRY-IT
   attributes:
@@ -68,6 +255,20 @@ records:
       table includes practice and reserve drivers; only drivers with race or sprint
       results are race entrants. Races after the capture date have no results.
 - type: State
+  code: STATE-IT-21
+  attributes:
+    name: Piedmont
+    abbreviation: '21'
+  references:
+    country: COUNTRY-IT
+  source:
+    url: https://www.iso.org/obp/ui/#iso:code:3166:IT
+    captured_on: '2026-12-16'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 380 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: State
   code: STATE-IT-25
   attributes:
     name: Lombardy
@@ -81,6 +282,48 @@ records:
       with every published race and sprint result as of the capture date. The driver
       table includes practice and reserve drivers; only drivers with race or sprint
       results are race entrants. Races after the capture date have no results.
+- type: State
+  code: STATE-IT-34
+  attributes:
+    name: Veneto
+    abbreviation: '34'
+  references:
+    country: COUNTRY-IT
+  source:
+    url: https://www.iso.org/obp/ui/#iso:code:3166:IT
+    captured_on: '2026-12-16'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 380 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: State
+  code: STATE-IT-36
+  attributes:
+    name: Friuli-Venezia Giulia
+    abbreviation: '36'
+  references:
+    country: COUNTRY-IT
+  source:
+    url: https://www.iso.org/obp/ui/#iso:code:3166:IT
+    captured_on: '2026-12-16'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 380 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: State
+  code: STATE-IT-42
+  attributes:
+    name: Liguria
+    abbreviation: '42'
+  references:
+    country: COUNTRY-IT
+  source:
+    url: https://www.iso.org/obp/ui/#iso:code:3166:IT
+    captured_on: '2026-12-16'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 380 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
 - type: State
   code: STATE-IT-45
   attributes:
@@ -112,6 +355,20 @@ records:
       only drivers with results are race entrants. Races after the capture date have
       no results.
 - type: State
+  code: STATE-IT-62
+  attributes:
+    name: Lazio
+    abbreviation: '62'
+  references:
+    country: COUNTRY-IT
+  source:
+    url: https://www.iso.org/obp/ui/#iso:code:3166:IT
+    captured_on: '2026-12-16'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 380 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: State
   code: STATE-IT-65
   attributes:
     name: Abruzzo
@@ -126,3 +383,45 @@ records:
       capture date. The driver table includes drivers who entered but never started;
       only drivers with results are race entrants. Races after the capture date have
       no results.
+- type: State
+  code: STATE-IT-72
+  attributes:
+    name: Campania
+    abbreviation: '72'
+  references:
+    country: COUNTRY-IT
+  source:
+    url: https://www.iso.org/obp/ui/#iso:code:3166:IT
+    captured_on: '2026-12-16'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 380 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: State
+  code: STATE-IT-75
+  attributes:
+    name: Apulia
+    abbreviation: '75'
+  references:
+    country: COUNTRY-IT
+  source:
+    url: https://www.iso.org/obp/ui/#iso:code:3166:IT
+    captured_on: '2026-12-16'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 380 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: State
+  code: STATE-IT-88
+  attributes:
+    name: Sardinia
+    abbreviation: '88'
+  references:
+    country: COUNTRY-IT
+  source:
+    url: https://www.iso.org/obp/ui/#iso:code:3166:IT
+    captured_on: '2026-12-16'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 380 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.

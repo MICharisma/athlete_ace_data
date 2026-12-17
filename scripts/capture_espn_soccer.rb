@@ -21,6 +21,7 @@ class EspnSoccerCapture
     "laliga" => { "espn" => "esp.1", "clubs" => 20, "time_zone" => "Europe/Madrid" },
     "bundesliga" => { "espn" => "ger.1", "clubs" => 18, "time_zone" => "Europe/Berlin" },
     "ligue_1" => { "espn" => "fra.1", "clubs" => 18, "time_zone" => "Europe/Paris" },
+    "serie_a" => { "espn" => "ita.1", "clubs" => 20, "time_zone" => "Europe/Rome" },
     # Matches are spread over US time zones; Pacific time gives every US kickoff its local date.
     "nwsl" => { "espn" => "usa.nwsl", "clubs" => 16, "time_zone" => "America/Los_Angeles", "calendar_year" => true,
       "wikipedia_final" => "NWSL_Championship" }
@@ -35,7 +36,8 @@ class EspnSoccerCapture
     @standings = "https://site.api.espn.com/apis/v2/sports/soccer/#{@config.fetch('espn')}/standings"
     @core = "https://sports.core.api.espn.com/v2/sports/soccer/leagues/#{@config.fetch('espn')}"
     @cache = File.join(ROOT, "sources/.http-cache/espn_soccer")
-    @http = HttpCapture::Client.new(cache_dir: @cache, cache_ext: ".body", refresh: refresh, headers: HEADERS, delay: 0.4, retries: 4, min_retry_after: 30)
+    @http = HttpCapture::Client.new(cache_dir: @cache, cache_ext: ".body", refresh: refresh, headers: HEADERS, delay: 0.4, retries: 4, min_retry_after: 30,
+      retry_on_error: true, backoff: ->(attempt) { [ 2**attempt, 30 ].min })
   end
 
   def label = @config["calendar_year"] ? @season.to_s : "#{@season}_#{@season + 1}"

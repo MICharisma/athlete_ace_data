@@ -1,0 +1,375 @@
+{
+  "reviewed_on": "2026-12-16",
+  "rule": "Grounds are mapped by ESPN venue ID; ESPN keeps two IDs for most grounds. A renamed ground keeps its code; a club's move to another ground gets a new code. Cities are where the ground is, not ESPN's city field. Italy uses ISO 3166-2:IT region codes (first-level subdivisions), not province codes.",
+  "places": {
+    "states": [
+      {
+        "code": "STATE-IT-21",
+        "name": "Piedmont",
+        "abbreviation": "21",
+        "country": "COUNTRY-IT",
+        "source": "https://www.iso.org/obp/ui/#iso:code:3166:IT"
+      },
+      {
+        "code": "STATE-IT-34",
+        "name": "Veneto",
+        "abbreviation": "34",
+        "country": "COUNTRY-IT",
+        "source": "https://www.iso.org/obp/ui/#iso:code:3166:IT"
+      },
+      {
+        "code": "STATE-IT-36",
+        "name": "Friuli-Venezia Giulia",
+        "abbreviation": "36",
+        "country": "COUNTRY-IT",
+        "source": "https://www.iso.org/obp/ui/#iso:code:3166:IT"
+      },
+      {
+        "code": "STATE-IT-42",
+        "name": "Liguria",
+        "abbreviation": "42",
+        "country": "COUNTRY-IT",
+        "source": "https://www.iso.org/obp/ui/#iso:code:3166:IT"
+      },
+      {
+        "code": "STATE-IT-62",
+        "name": "Lazio",
+        "abbreviation": "62",
+        "country": "COUNTRY-IT",
+        "source": "https://www.iso.org/obp/ui/#iso:code:3166:IT"
+      },
+      {
+        "code": "STATE-IT-72",
+        "name": "Campania",
+        "abbreviation": "72",
+        "country": "COUNTRY-IT",
+        "source": "https://www.iso.org/obp/ui/#iso:code:3166:IT"
+      },
+      {
+        "code": "STATE-IT-75",
+        "name": "Apulia",
+        "abbreviation": "75",
+        "country": "COUNTRY-IT",
+        "source": "https://www.iso.org/obp/ui/#iso:code:3166:IT"
+      },
+      {
+        "code": "STATE-IT-88",
+        "name": "Sardinia",
+        "abbreviation": "88",
+        "country": "COUNTRY-IT",
+        "source": "https://www.iso.org/obp/ui/#iso:code:3166:IT"
+      }
+    ],
+    "cities": [
+      {
+        "code": "CITY-IT-21-TORINO",
+        "name": "Torino",
+        "state": "STATE-IT-21"
+      },
+      {
+        "code": "CITY-IT-25-BERGAMO",
+        "name": "Bergamo",
+        "state": "STATE-IT-25"
+      },
+      {
+        "code": "CITY-IT-25-COMO",
+        "name": "Como",
+        "state": "STATE-IT-25"
+      },
+      {
+        "code": "CITY-IT-25-CREMONA",
+        "name": "Cremona",
+        "state": "STATE-IT-25"
+      },
+      {
+        "code": "CITY-IT-25-MILANO",
+        "name": "Milano",
+        "state": "STATE-IT-25"
+      },
+      {
+        "code": "CITY-IT-34-VERONA",
+        "name": "Verona",
+        "state": "STATE-IT-34"
+      },
+      {
+        "code": "CITY-IT-36-UDINE",
+        "name": "Udine",
+        "state": "STATE-IT-36"
+      },
+      {
+        "code": "CITY-IT-42-GENOVA",
+        "name": "Genova",
+        "state": "STATE-IT-42"
+      },
+      {
+        "code": "CITY-IT-45-BOLOGNA",
+        "name": "Bologna",
+        "state": "STATE-IT-45"
+      },
+      {
+        "code": "CITY-IT-45-PARMA",
+        "name": "Parma",
+        "state": "STATE-IT-45"
+      },
+      {
+        "code": "CITY-IT-45-REGGIO_EMILIA",
+        "name": "Reggio Emilia",
+        "state": "STATE-IT-45"
+      },
+      {
+        "code": "CITY-IT-52-FIRENZE",
+        "name": "Firenze",
+        "state": "STATE-IT-52"
+      },
+      {
+        "code": "CITY-IT-52-PISA",
+        "name": "Pisa",
+        "state": "STATE-IT-52"
+      },
+      {
+        "code": "CITY-IT-62-ROMA",
+        "name": "Roma",
+        "state": "STATE-IT-62"
+      },
+      {
+        "code": "CITY-IT-72-NAPOLI",
+        "name": "Napoli",
+        "state": "STATE-IT-72"
+      },
+      {
+        "code": "CITY-IT-75-LECCE",
+        "name": "Lecce",
+        "state": "STATE-IT-75"
+      },
+      {
+        "code": "CITY-IT-88-CAGLIARI",
+        "name": "Cagliari",
+        "state": "STATE-IT-88"
+      }
+    ]
+  },
+  "venues": [
+    {
+      "stadium": "STADIUM-IT-25-MILANO-SAN_SIRO",
+      "name": "San Siro",
+      "city": "CITY-IT-25-MILANO",
+      "new": true,
+      "espn_ids": [
+        "26"
+      ],
+      "espn_names": [
+        "San Siro (Milano)"
+      ],
+      "note": "Shared home of Internazionale and AC Milan; one Stadium with two home tenancies."
+    },
+    {
+      "stadium": "STADIUM-IT-62-ROMA-STADIO_OLIMPICO",
+      "name": "Stadio Olimpico",
+      "city": "CITY-IT-62-ROMA",
+      "new": true,
+      "espn_ids": [
+        "10409"
+      ],
+      "espn_names": [
+        "Olimpico (Roma)"
+      ],
+      "note": "Shared home of AS Roma and Lazio; ESPN's name is Olimpico. One Stadium with two home tenancies."
+    },
+    {
+      "stadium": "STADIUM-IT-72-NAPOLI-STADIO_DIEGO_ARMANDO_MARADONA",
+      "name": "Stadio Diego Armando Maradona",
+      "city": "CITY-IT-72-NAPOLI",
+      "new": true,
+      "espn_ids": [
+        "10717"
+      ],
+      "espn_names": [
+        "Stadio Diego Armando Maradona (Napoli)"
+      ]
+    },
+    {
+      "stadium": "STADIUM-IT-25-COMO-GIUSEPPE_SINIGAGLIA",
+      "name": "Giuseppe Sinigaglia",
+      "city": "CITY-IT-25-COMO",
+      "new": true,
+      "espn_ids": [
+        "5934"
+      ],
+      "espn_names": [
+        "Giuseppe Sinigaglia (Como)"
+      ]
+    },
+    {
+      "stadium": "STADIUM-IT-21-TORINO-ALLIANZ_STADIUM",
+      "name": "Allianz Stadium",
+      "city": "CITY-IT-21-TORINO",
+      "new": true,
+      "espn_ids": [
+        "4600"
+      ],
+      "espn_names": [
+        "Allianz Stadium (Torino)"
+      ]
+    },
+    {
+      "stadium": "STADIUM-IT-25-BERGAMO-NEW_BALANCE_ARENA",
+      "name": "New Balance Arena",
+      "city": "CITY-IT-25-BERGAMO",
+      "new": true,
+      "espn_ids": [
+        "4253"
+      ],
+      "espn_names": [
+        "New Balance Arena (Bergamo)"
+      ],
+      "note": "Atalanta's ground in Bergamo; formerly Gewiss Stadium / Stadio Atleti Azzurri d'Italia."
+    },
+    {
+      "stadium": "STADIUM-IT-45-BOLOGNA-STADIO_RENATO_DALLARA",
+      "name": "Stadio Renato Dall'Ara",
+      "city": "CITY-IT-45-BOLOGNA",
+      "new": true,
+      "espn_ids": [
+        "10719"
+      ],
+      "espn_names": [
+        "Renato Dall'Ara (Bologna)"
+      ],
+      "note": "ESPN's name is Renato Dall'Ara."
+    },
+    {
+      "stadium": "STADIUM-IT-36-UDINE-STADIO_FRIULI",
+      "name": "Stadio Friuli",
+      "city": "CITY-IT-36-UDINE",
+      "new": true,
+      "espn_ids": [
+        "7411"
+      ],
+      "espn_names": [
+        "Stadio Friuli (Udine)"
+      ]
+    },
+    {
+      "stadium": "STADIUM-IT-45-REGGIO_EMILIA-MAPEI_STADIUM",
+      "name": "Mapei Stadium",
+      "city": "CITY-IT-45-REGGIO_EMILIA",
+      "new": true,
+      "espn_ids": [
+        "5275"
+      ],
+      "espn_names": [
+        "Mapei Stadium (Reggio Emilia)"
+      ],
+      "note": "Sassuolo's ground is in Reggio Emilia, not Sassuolo."
+    },
+    {
+      "stadium": "STADIUM-IT-21-TORINO-STADIO_OLIMPICO_GRANDE_TORINO",
+      "name": "Stadio Olimpico Grande Torino",
+      "city": "CITY-IT-21-TORINO",
+      "new": true,
+      "espn_ids": [
+        "10716"
+      ],
+      "espn_names": [
+        "Stadio Olimpico Grande Torino (Torino)"
+      ]
+    },
+    {
+      "stadium": "STADIUM-IT-45-PARMA-ENNIO_TARDINI",
+      "name": "Ennio Tardini",
+      "city": "CITY-IT-45-PARMA",
+      "new": true,
+      "espn_ids": [
+        "10548"
+      ],
+      "espn_names": [
+        "Ennio Tardini (Parma)"
+      ]
+    },
+    {
+      "stadium": "STADIUM-IT-88-CAGLIARI-UNIPOL_DOMUS",
+      "name": "Unipol Domus",
+      "city": "CITY-IT-88-CAGLIARI",
+      "new": true,
+      "espn_ids": [
+        "7400"
+      ],
+      "espn_names": [
+        "Unipol Domus (Cagliari)"
+      ]
+    },
+    {
+      "stadium": "STADIUM-IT-52-FIRENZE-STADIO_ARTEMIO_FRANCHI",
+      "name": "Stadio Artemio Franchi",
+      "city": "CITY-IT-52-FIRENZE",
+      "new": true,
+      "espn_ids": [
+        "10720"
+      ],
+      "espn_names": [
+        "Stadio Artemio Franchi (Firenze)"
+      ]
+    },
+    {
+      "stadium": "STADIUM-IT-42-GENOVA-STADIO_LUIGI_FERRARIS",
+      "name": "Stadio Luigi Ferraris",
+      "city": "CITY-IT-42-GENOVA",
+      "new": true,
+      "espn_ids": [
+        "10689"
+      ],
+      "espn_names": [
+        "Stadio Luigi Ferraris (Genova)"
+      ]
+    },
+    {
+      "stadium": "STADIUM-IT-75-LECCE-STADIO_VIA_DEL_MARE",
+      "name": "Stadio Via del Mare",
+      "city": "CITY-IT-75-LECCE",
+      "new": true,
+      "espn_ids": [
+        "10721"
+      ],
+      "espn_names": [
+        "Via Del Mare (Lecce)"
+      ],
+      "note": "ESPN's name is Via Del Mare."
+    },
+    {
+      "stadium": "STADIUM-IT-25-CREMONA-STADIO_GIOVANNI_ZINI",
+      "name": "Stadio Giovanni Zini",
+      "city": "CITY-IT-25-CREMONA",
+      "new": true,
+      "espn_ids": [
+        "10718"
+      ],
+      "espn_names": [
+        "Stadio Giovanni Zini (Cremona)"
+      ]
+    },
+    {
+      "stadium": "STADIUM-IT-34-VERONA-STADIO_MARCANTONIO_BENTEGODI",
+      "name": "Stadio Marcantonio Bentegodi",
+      "city": "CITY-IT-34-VERONA",
+      "new": true,
+      "espn_ids": [
+        "2592"
+      ],
+      "espn_names": [
+        "Stadio Marcantonio Bentegodi (Verona)"
+      ]
+    },
+    {
+      "stadium": "STADIUM-IT-52-PISA-ARENA_GARIBALDI",
+      "name": "Arena Garibaldi - Stadio Romeo Anconetani",
+      "city": "CITY-IT-52-PISA",
+      "new": true,
+      "espn_ids": [
+        "10715"
+      ],
+      "espn_names": [
+        "Arena Garibaldi - Stadio Romeo Anconetani (Pisa)"
+      ]
+    }
+  ]
+}

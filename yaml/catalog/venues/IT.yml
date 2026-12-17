@@ -4,6 +4,72 @@ namespace: MIC
 catalog: ALA
 records:
 - type: Stadium
+  code: STADIUM-IT-21-TORINO-ALLIANZ_STADIUM
+  attributes:
+    name: Allianz Stadium
+  references:
+    city: CITY-IT-21-TORINO
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1
+    captured_on: '2026-12-16'
+    note: Ground locality reviewed in sources/soccer_leagues/serie_a/venues.json;
+      ESPN's city fields are kept in the capture.
+- type: Stadium
+  code: STADIUM-IT-21-TORINO-STADIO_OLIMPICO_GRANDE_TORINO
+  attributes:
+    name: Stadio Olimpico Grande Torino
+  references:
+    city: CITY-IT-21-TORINO
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1
+    captured_on: '2026-12-16'
+    note: Ground locality reviewed in sources/soccer_leagues/serie_a/venues.json;
+      ESPN's city fields are kept in the capture.
+- type: Stadium
+  code: STADIUM-IT-25-BERGAMO-NEW_BALANCE_ARENA
+  attributes:
+    name: New Balance Arena
+  references:
+    city: CITY-IT-25-BERGAMO
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1
+    captured_on: '2026-12-16'
+    note: Ground locality reviewed in sources/soccer_leagues/serie_a/venues.json;
+      ESPN's city fields are kept in the capture.
+- type: Stadium
+  code: STADIUM-IT-25-COMO-GIUSEPPE_SINIGAGLIA
+  attributes:
+    name: Giuseppe Sinigaglia
+  references:
+    city: CITY-IT-25-COMO
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1
+    captured_on: '2026-12-16'
+    note: Ground locality reviewed in sources/soccer_leagues/serie_a/venues.json;
+      ESPN's city fields are kept in the capture.
+- type: Stadium
+  code: STADIUM-IT-25-CREMONA-STADIO_GIOVANNI_ZINI
+  attributes:
+    name: Stadio Giovanni Zini
+  references:
+    city: CITY-IT-25-CREMONA
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1
+    captured_on: '2026-12-16'
+    note: Ground locality reviewed in sources/soccer_leagues/serie_a/venues.json;
+      ESPN's city fields are kept in the capture.
+- type: Stadium
+  code: STADIUM-IT-25-MILANO-SAN_SIRO
+  attributes:
+    name: San Siro
+  references:
+    city: CITY-IT-25-MILANO
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1
+    captured_on: '2026-12-16'
+    note: Ground locality reviewed in sources/soccer_leagues/serie_a/venues.json;
+      ESPN's city fields are kept in the capture.
+- type: Stadium
   code: STADIUM-IT-25-MONZA-AUTODROMO_NAZIONALE_DI_MONZA
   attributes:
     name: Autodromo Nazionale di Monza
@@ -17,6 +83,50 @@ records:
       with every published race and sprint result as of the capture date. The driver
       table includes practice and reserve drivers; only drivers with race or sprint
       results are race entrants. Races after the capture date have no results.
+- type: Stadium
+  code: STADIUM-IT-34-VERONA-STADIO_MARCANTONIO_BENTEGODI
+  attributes:
+    name: Stadio Marcantonio Bentegodi
+  references:
+    city: CITY-IT-34-VERONA
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1
+    captured_on: '2026-12-16'
+    note: Ground locality reviewed in sources/soccer_leagues/serie_a/venues.json;
+      ESPN's city fields are kept in the capture.
+- type: Stadium
+  code: STADIUM-IT-36-UDINE-STADIO_FRIULI
+  attributes:
+    name: Stadio Friuli
+  references:
+    city: CITY-IT-36-UDINE
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1
+    captured_on: '2026-12-16'
+    note: Ground locality reviewed in sources/soccer_leagues/serie_a/venues.json;
+      ESPN's city fields are kept in the capture.
+- type: Stadium
+  code: STADIUM-IT-42-GENOVA-STADIO_LUIGI_FERRARIS
+  attributes:
+    name: Stadio Luigi Ferraris
+  references:
+    city: CITY-IT-42-GENOVA
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1
+    captured_on: '2026-12-16'
+    note: Ground locality reviewed in sources/soccer_leagues/serie_a/venues.json;
+      ESPN's city fields are kept in the capture.
+- type: Stadium
+  code: STADIUM-IT-45-BOLOGNA-STADIO_RENATO_DALLARA
+  attributes:
+    name: Stadio Renato Dall'Ara
+  references:
+    city: CITY-IT-45-BOLOGNA
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1
+    captured_on: '2026-12-16'
+    note: Ground locality reviewed in sources/soccer_leagues/serie_a/venues.json;
+      ESPN's city fields are kept in the capture.
 - type: Stadium
   code: STADIUM-IT-45-IMOLA-AUTODROMO_ENZO_E_DINO_FERRARI
   attributes:
@@ -33,6 +143,50 @@ records:
       only drivers with results are race entrants. Races after the capture date have
       no results.
 - type: Stadium
+  code: STADIUM-IT-45-PARMA-ENNIO_TARDINI
+  attributes:
+    name: Ennio Tardini
+  references:
+    city: CITY-IT-45-PARMA
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1
+    captured_on: '2026-12-16'
+    note: Ground locality reviewed in sources/soccer_leagues/serie_a/venues.json;
+      ESPN's city fields are kept in the capture.
+- type: Stadium
+  code: STADIUM-IT-45-REGGIO_EMILIA-MAPEI_STADIUM
+  attributes:
+    name: Mapei Stadium
+  references:
+    city: CITY-IT-45-REGGIO_EMILIA
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1
+    captured_on: '2026-12-16'
+    note: Ground locality reviewed in sources/soccer_leagues/serie_a/venues.json;
+      ESPN's city fields are kept in the capture.
+- type: Stadium
+  code: STADIUM-IT-52-FIRENZE-STADIO_ARTEMIO_FRANCHI
+  attributes:
+    name: Stadio Artemio Franchi
+  references:
+    city: CITY-IT-52-FIRENZE
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1
+    captured_on: '2026-12-16'
+    note: Ground locality reviewed in sources/soccer_leagues/serie_a/venues.json;
+      ESPN's city fields are kept in the capture.
+- type: Stadium
+  code: STADIUM-IT-52-PISA-ARENA_GARIBALDI
+  attributes:
+    name: Arena Garibaldi - Stadio Romeo Anconetani
+  references:
+    city: CITY-IT-52-PISA
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1
+    captured_on: '2026-12-16'
+    note: Ground locality reviewed in sources/soccer_leagues/serie_a/venues.json;
+      ESPN's city fields are kept in the capture.
+- type: Stadium
   code: STADIUM-IT-52-SCARPERIA_E_SAN_PIERO-AUTODROMO_INTERNAZIONALE_DEL_MUGELLO
   attributes:
     name: Autodromo Internazionale del Mugello
@@ -48,6 +202,17 @@ records:
       only drivers with results are race entrants. Races after the capture date have
       no results.
 - type: Stadium
+  code: STADIUM-IT-62-ROMA-STADIO_OLIMPICO
+  attributes:
+    name: Stadio Olimpico
+  references:
+    city: CITY-IT-62-ROMA
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1
+    captured_on: '2026-12-16'
+    note: Ground locality reviewed in sources/soccer_leagues/serie_a/venues.json;
+      ESPN's city fields are kept in the capture.
+- type: Stadium
   code: STADIUM-IT-65-PESCARA-PESCARA_CIRCUIT
   attributes:
     name: Pescara Circuit
@@ -62,3 +227,36 @@ records:
       capture date. The driver table includes drivers who entered but never started;
       only drivers with results are race entrants. Races after the capture date have
       no results.
+- type: Stadium
+  code: STADIUM-IT-72-NAPOLI-STADIO_DIEGO_ARMANDO_MARADONA
+  attributes:
+    name: Stadio Diego Armando Maradona
+  references:
+    city: CITY-IT-72-NAPOLI
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1
+    captured_on: '2026-12-16'
+    note: Ground locality reviewed in sources/soccer_leagues/serie_a/venues.json;
+      ESPN's city fields are kept in the capture.
+- type: Stadium
+  code: STADIUM-IT-75-LECCE-STADIO_VIA_DEL_MARE
+  attributes:
+    name: Stadio Via del Mare
+  references:
+    city: CITY-IT-75-LECCE
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1
+    captured_on: '2026-12-16'
+    note: Ground locality reviewed in sources/soccer_leagues/serie_a/venues.json;
+      ESPN's city fields are kept in the capture.
+- type: Stadium
+  code: STADIUM-IT-88-CAGLIARI-UNIPOL_DOMUS
+  attributes:
+    name: Unipol Domus
+  references:
+    city: CITY-IT-88-CAGLIARI
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1
+    captured_on: '2026-12-16'
+    note: Ground locality reviewed in sources/soccer_leagues/serie_a/venues.json;
+      ESPN's city fields are kept in the capture.
