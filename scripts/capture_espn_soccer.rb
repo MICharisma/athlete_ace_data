@@ -22,6 +22,8 @@ class EspnSoccerCapture
     "bundesliga" => { "espn" => "ger.1", "clubs" => 18, "time_zone" => "Europe/Berlin" },
     "ligue_1" => { "espn" => "fra.1", "clubs" => 18, "time_zone" => "Europe/Paris" },
     "serie_a" => { "espn" => "ita.1", "clubs" => 20, "time_zone" => "Europe/Rome" },
+    # Women's clubs are separate ESPN teams from the men's EPL clubs that share their names.
+    "wsl" => { "espn" => "eng.w.1", "clubs" => 12, "time_zone" => "Europe/London" },
     # Matches are spread over US time zones; Pacific time gives every US kickoff its local date.
     "nwsl" => { "espn" => "usa.nwsl", "clubs" => 16, "time_zone" => "America/Los_Angeles", "calendar_year" => true,
       "wikipedia_final" => "NWSL_Championship" }

@@ -1,0 +1,90 @@
+---
+format: micharisma-seeds/v1
+namespace: MIC
+catalog: ALA
+records:
+- type: Player
+  code: SOC-WSL-PLAYER-EIRIKSDOTTIR_HLIN
+  aliases:
+  - SOC-ESPN-PLAYER_270127
+  attributes:
+    first_name: Hlín
+    last_name: Eiríksdóttir
+    birthdate: '2000-06-12'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://sports.core.api.espn.com/v2/sports/soccer/leagues/eng.w.1/athletes/270127
+    captured_on: '2026-12-17'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 132 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Player
+  code: SOC-WSL-PLAYER-ENDERBY_MIA
+  aliases:
+  - SOC-ESPN-PLAYER_325841
+  attributes:
+    first_name: Mia
+    last_name: Enderby
+    birthdate: '2005-05-31'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://sports.core.api.espn.com/v2/sports/soccer/leagues/eng.w.1/athletes/325841
+    captured_on: '2026-12-17'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 132 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Player
+  code: SOC-WSL-PLAYER-ENDO_YU
+  aliases:
+  - SOC-ESPN-PLAYER_394416
+  attributes:
+    first_name: Yu
+    last_name: Endo
+    birthdate: '1997-10-29'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://sports.core.api.espn.com/v2/sports/soccer/leagues/eng.w.1/athletes/394416
+    captured_on: '2026-12-17'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 132 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Player
+  code: SOC-WSL-PLAYER-ENGLAND_BETHANY
+  aliases:
+  - SOC-ESPN-PLAYER_293410
+  attributes:
+    first_name: Bethany
+    last_name: England
+    birthdate: '1994-06-03'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://sports.core.api.espn.com/v2/sports/soccer/leagues/eng.w.1/athletes/293410
+    captured_on: '2026-12-17'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 132 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
+- type: Player
+  code: SOC-WSL-PLAYER-EVANS_GEMMA
+  aliases:
+  - SOC-ESPN-PLAYER_259312
+  attributes:
+    first_name: Gemma
+    last_name: Evans
+    birthdate: '1996-08-01'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://sports.core.api.espn.com/v2/sports/soccer/leagues/eng.w.1/athletes/259312
+    captured_on: '2026-12-17'
+    note: Every player who started or came on as a substitute in at least one 2025–26
+      league match for the club, from ESPN's lineups for all 132 matches. Players
+      who moved clubs during the season are listed by each club they played for. Unused
+      substitutes and players who never got into a match are absent.
