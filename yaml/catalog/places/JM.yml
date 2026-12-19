@@ -1,0 +1,15 @@
+---
+format: micharisma-seeds/v1
+namespace: MIC
+catalog: ALA
+records:
+- type: Country
+  code: COUNTRY-JM
+  attributes:
+    name: Jamaica
+    abbreviation: JM
+  references: {}
+  source:
+    url: https://www.iso.org/obp/ui/#iso:code:3166:JM
+    note: ESPN's FIFA Women's World Cup data with reviewed identities in sources/world_cup_women.
+    captured_on: '2026-12-19'

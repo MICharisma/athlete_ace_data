@@ -1,0 +1,88 @@
+---
+format: micharisma-seeds/v1
+namespace: MIC
+catalog: ALA
+records:
+- type: Conference
+  code: SOC-FIFA_WOMEN-CONFERENCE-AFC
+  attributes:
+    name: Asian Football Confederation
+    abbreviation: AFC
+  references:
+    league: SOC-LEAGUE-FIFA_WOMEN
+  source:
+    url: https://www.the-afc.com/
+    note: ESPN's FIFA Women's World Cup data with reviewed identities in sources/world_cup_women.
+    captured_on: '2026-12-19'
+- type: Conference
+  code: SOC-FIFA_WOMEN-CONFERENCE-CAF
+  attributes:
+    name: Confederation of African Football
+    abbreviation: CAF
+  references:
+    league: SOC-LEAGUE-FIFA_WOMEN
+  source:
+    url: https://www.cafonline.com/
+    note: ESPN's FIFA Women's World Cup data with reviewed identities in sources/world_cup_women.
+    captured_on: '2026-12-19'
+- type: Conference
+  code: SOC-FIFA_WOMEN-CONFERENCE-CONCACAF
+  attributes:
+    name: Confederation of North, Central America and Caribbean Association Football
+    abbreviation: CONCACAF
+  references:
+    league: SOC-LEAGUE-FIFA_WOMEN
+  source:
+    url: https://www.concacaf.com/
+    note: ESPN's FIFA Women's World Cup data with reviewed identities in sources/world_cup_women.
+    captured_on: '2026-12-19'
+- type: Conference
+  code: SOC-FIFA_WOMEN-CONFERENCE-CONMEBOL
+  attributes:
+    name: South American Football Confederation
+    abbreviation: CONMEBOL
+  references:
+    league: SOC-LEAGUE-FIFA_WOMEN
+  source:
+    url: https://www.conmebol.com/
+    note: ESPN's FIFA Women's World Cup data with reviewed identities in sources/world_cup_women.
+    captured_on: '2026-12-19'
+- type: Conference
+  code: SOC-FIFA_WOMEN-CONFERENCE-OFC
+  attributes:
+    name: Oceania Football Confederation
+    abbreviation: OFC
+  references:
+    league: SOC-LEAGUE-FIFA_WOMEN
+  source:
+    url: https://www.oceaniafootball.com/
+    note: ESPN's FIFA Women's World Cup data with reviewed identities in sources/world_cup_women.
+    captured_on: '2026-12-19'
+- type: Conference
+  code: SOC-FIFA_WOMEN-CONFERENCE-UEFA
+  attributes:
+    name: Union of European Football Associations
+    abbreviation: UEFA
+  references:
+    league: SOC-LEAGUE-FIFA_WOMEN
+  source:
+    url: https://www.uefa.com/
+    note: ESPN's FIFA Women's World Cup data with reviewed identities in sources/world_cup_women.
+    captured_on: '2026-12-19'
+- type: League
+  code: SOC-LEAGUE-FIFA_WOMEN
+  attributes:
+    name: FIFA women's national teams
+    abbreviation: FIFA
+    url: https://inside.fifa.com/associations
+  references:
+    sport: SPORT-SOC
+    jurisdiction: FEDERATION-FIFA
+  source:
+    url: https://inside.fifa.com/
+    note: The women's national sides of FIFA's member associations, as a League so
+      each national Team has a home league; the six confederations are its Conferences.
+      Competitions such as the Women's World Cup are separate Leagues whose seasons
+      the teams play. Women's sides are separate Teams from the men's, under the identity
+      skill's levels-and-genders rule.
+    captured_on: '2026-12-19'

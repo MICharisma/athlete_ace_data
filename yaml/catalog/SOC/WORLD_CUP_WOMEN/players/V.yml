@@ -1,0 +1,145 @@
+---
+format: micharisma-seeds/v1
+namespace: MIC
+catalog: ALA
+records:
+- type: Player
+  code: SOC-WORLD_CUP_WOMEN-PLAYER-VALENCIANO_EMILIE
+  aliases:
+  - SOC-ESPN-PLAYER_219872
+  attributes:
+    first_name: Emilie
+    last_name: Valenciano
+    birthdate: '1997-02-15'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/2894/roster?season=2023
+    note: ESPN's FIFA Women's World Cup data with reviewed identities in sources/world_cup_women.
+    captured_on: '2026-12-19'
+- type: Player
+  code: SOC-WORLD_CUP_WOMEN-PLAYER-VANGSGAARD_AMALIE
+  aliases:
+  - SOC-ESPN-PLAYER_295658
+  attributes:
+    first_name: Amalie
+    last_name: Vangsgaard
+    birthdate: '1996-11-29'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/2896/roster?season=2023
+    note: ESPN's FIFA Women's World Cup data with reviewed identities in sources/world_cup_women.
+    captured_on: '2026-12-19'
+- type: Player
+  code: SOC-WORLD_CUP_WOMEN-PLAYER-VAN_DER_GRAGT_STEFANIE
+  aliases:
+  - SOC-ESPN-PLAYER_219957
+  attributes:
+    first_name: Stefanie
+    last_name: van der Gragt
+    birthdate: '1992-08-16'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/7151/roster?season=2023
+    note: ESPN's FIFA Women's World Cup data with reviewed identities in sources/world_cup_women.
+    captured_on: '2026-12-19'
+- type: Player
+  code: SOC-WORLD_CUP_WOMEN-PLAYER-VAN_DONGEN_MEREL
+  aliases:
+  - SOC-ESPN-PLAYER_209165
+  attributes:
+    first_name: Merel
+    last_name: van Dongen
+    birthdate: '1993-02-11'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/7151/roster?season=2023
+    note: ESPN's FIFA Women's World Cup data with reviewed identities in sources/world_cup_women.
+    captured_on: '2026-12-19'
+- type: Player
+  code: SOC-WORLD_CUP_WOMEN-PLAYER-VARELA_SOFIA
+  aliases:
+  - SOC-ESPN-PLAYER_272318
+  attributes:
+    first_name: Sofía
+    last_name: Varela
+    birthdate: '1998-03-28'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/2894/roster?season=2023
+    note: ESPN's FIFA Women's World Cup data with reviewed identities in sources/world_cup_women.
+    captured_on: '2026-12-19'
+- type: Player
+  code: SOC-WORLD_CUP_WOMEN-PLAYER-VARGAS_ROSARIO
+  aliases:
+  - SOC-ESPN-PLAYER_317768
+  attributes:
+    first_name: Rosario
+    last_name: Vargas
+    birthdate: '2002-08-09'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/2895/roster?season=2023
+    note: ESPN's FIFA Women's World Cup data with reviewed identities in sources/world_cup_women.
+    captured_on: '2026-12-19'
+- type: Player
+  code: SOC-WORLD_CUP_WOMEN-PLAYER-VEJE_KATRINE
+  aliases:
+  - SOC-ESPN-PLAYER_140056
+  attributes:
+    first_name: Katrine
+    last_name: Veje
+    birthdate: '1991-06-19'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/2896/roster?season=2023
+    note: ESPN's FIFA Women's World Cup data with reviewed identities in sources/world_cup_women.
+    captured_on: '2026-12-19'
+- type: Player
+  code: SOC-WORLD_CUP_WOMEN-PLAYER-VIENS_EVELYNE
+  aliases:
+  - SOC-ESPN-PLAYER_242809
+  attributes:
+    first_name: Evelyne
+    last_name: Viens
+    birthdate: '1997-02-06'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/2753/roster?season=2023
+    note: ESPN's FIFA Women's World Cup data with reviewed identities in sources/world_cup_women.
+    captured_on: '2026-12-19'
+- type: Player
+  code: SOC-WORLD_CUP_WOMEN-PLAYER-VILLALOBOS_FABIOLA
+  aliases:
+  - SOC-ESPN-PLAYER_224355
+  attributes:
+    first_name: Fabiola
+    last_name: Villalobos
+    birthdate: '1998-03-13'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/2894/roster?season=2023
+    note: ESPN's FIFA Women's World Cup data with reviewed identities in sources/world_cup_women.
+    captured_on: '2026-12-19'
+- type: Player
+  code: SOC-WORLD_CUP_WOMEN-PLAYER-VILLALOBOS_GLORIANA
+  aliases:
+  - SOC-ESPN-PLAYER_219879
+  attributes:
+    first_name: Gloriana
+    last_name: Villalobos
+    birthdate: '1999-08-20'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/2894/roster?season=2023
+    note: ESPN's FIFA Women's World Cup data with reviewed identities in sources/world_cup_women.
+    captured_on: '2026-12-19'

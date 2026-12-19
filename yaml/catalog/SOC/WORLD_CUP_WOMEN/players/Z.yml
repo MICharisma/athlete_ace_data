@@ -1,0 +1,61 @@
+---
+format: micharisma-seeds/v1
+namespace: MIC
+catalog: ALA
+records:
+- type: Player
+  code: SOC-WORLD_CUP_WOMEN-PLAYER-ZANERATTO_BIA
+  aliases:
+  - SOC-ESPN-PLAYER_158699
+  attributes:
+    first_name: Bia
+    last_name: Zaneratto
+    birthdate: '1993-12-17'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/2752/roster?season=2023
+    note: ESPN's FIFA Women's World Cup data with reviewed identities in sources/world_cup_women.
+    captured_on: '2026-12-19'
+- type: Player
+  code: SOC-WORLD_CUP_WOMEN-PLAYER-ZHURAVLEV_YURI
+  aliases:
+  - SOC-ESPN-PLAYER_231244
+  attributes:
+    first_name: Yuri
+    last_name: Zhuravlev
+    birthdate: '1996-06-29'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/2754/roster?season=2023
+    note: ESPN's FIFA Women's World Cup data with reviewed identities in sources/world_cup_women.
+    captured_on: '2026-12-19'
+- type: Player
+  code: SOC-WORLD_CUP_WOMEN-PLAYER-ZORNOZA_CLAUDIA
+  aliases:
+  - SOC-ESPN-PLAYER_328114
+  attributes:
+    first_name: Claudia
+    last_name: Zornoza
+    birthdate: '1990-10-20'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/17640/roster?season=2023
+    note: ESPN's FIFA Women's World Cup data with reviewed identities in sources/world_cup_women.
+    captured_on: '2026-12-19'
+- type: Player
+  code: SOC-WORLD_CUP_WOMEN-PLAYER-ZOUHAIR_ASSIA
+  aliases:
+  - SOC-ESPN-PLAYER_350977
+  attributes:
+    first_name: Assia
+    last_name: Zouhair
+    birthdate: '1991-04-30'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/18221/roster?season=2023
+    note: ESPN's FIFA Women's World Cup data with reviewed identities in sources/world_cup_women.
+    captured_on: '2026-12-19'

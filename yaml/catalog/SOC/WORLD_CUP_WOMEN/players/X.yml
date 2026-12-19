@@ -1,0 +1,19 @@
+---
+format: micharisma-seeds/v1
+namespace: MIC
+catalog: ALA
+records:
+- type: Player
+  code: SOC-WORLD_CUP_WOMEN-PLAYER-XIN_ZHANG
+  aliases:
+  - SOC-ESPN-PLAYER_298750
+  attributes:
+    first_name: Zhang
+    last_name: Xin
+    birthdate: '1992-05-23'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/2754/roster?season=2023
+    note: ESPN's FIFA Women's World Cup data with reviewed identities in sources/world_cup_women.
+    captured_on: '2026-12-19'

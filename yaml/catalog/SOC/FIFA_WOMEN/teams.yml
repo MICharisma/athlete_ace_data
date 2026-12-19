@@ -1,0 +1,485 @@
+---
+format: micharisma-seeds/v1
+namespace: MIC
+catalog: ALA
+records:
+- type: Team
+  code: SOC-FIFA_WOMEN-TEAM-ARG
+  aliases:
+  - SOC-ESPN-TEAM_2750
+  attributes:
+    territory: Argentina
+    abbreviation: ARG
+  references:
+    league: SOC-LEAGUE-FIFA_WOMEN
+    represented_country: COUNTRY-AR
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/2750
+    note: Name and FIFA code as ESPN gives them; the represented country is reviewed
+      in sources/world_cup_women/teams.json.
+    captured_on: '2026-12-19'
+- type: Team
+  code: SOC-FIFA_WOMEN-TEAM-AUS
+  aliases:
+  - SOC-ESPN-TEAM_2751
+  attributes:
+    territory: Australia
+    abbreviation: AUS
+  references:
+    league: SOC-LEAGUE-FIFA_WOMEN
+    represented_country: COUNTRY-AU
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/2751
+    note: Name and FIFA code as ESPN gives them; the represented country is reviewed
+      in sources/world_cup_women/teams.json.
+    captured_on: '2026-12-19'
+- type: Team
+  code: SOC-FIFA_WOMEN-TEAM-BRA
+  aliases:
+  - SOC-ESPN-TEAM_2752
+  attributes:
+    territory: Brazil
+    abbreviation: BRA
+  references:
+    league: SOC-LEAGUE-FIFA_WOMEN
+    represented_country: COUNTRY-BR
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/2752
+    note: Name and FIFA code as ESPN gives them; the represented country is reviewed
+      in sources/world_cup_women/teams.json.
+    captured_on: '2026-12-19'
+- type: Team
+  code: SOC-FIFA_WOMEN-TEAM-CAN
+  aliases:
+  - SOC-ESPN-TEAM_2753
+  attributes:
+    territory: Canada
+    abbreviation: CAN
+  references:
+    league: SOC-LEAGUE-FIFA_WOMEN
+    represented_country: COUNTRY-CA
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/2753
+    note: Name and FIFA code as ESPN gives them; the represented country is reviewed
+      in sources/world_cup_women/teams.json.
+    captured_on: '2026-12-19'
+- type: Team
+  code: SOC-FIFA_WOMEN-TEAM-CHN
+  aliases:
+  - SOC-ESPN-TEAM_2754
+  attributes:
+    territory: China
+    abbreviation: CHN
+  references:
+    league: SOC-LEAGUE-FIFA_WOMEN
+    represented_country: COUNTRY-CN
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/2754
+    note: Name and FIFA code as ESPN gives them; the represented country is reviewed
+      in sources/world_cup_women/teams.json.
+    captured_on: '2026-12-19'
+- type: Team
+  code: SOC-FIFA_WOMEN-TEAM-COL
+  aliases:
+  - SOC-ESPN-TEAM_11337
+  attributes:
+    territory: Colombia
+    abbreviation: COL
+  references:
+    league: SOC-LEAGUE-FIFA_WOMEN
+    represented_country: COUNTRY-CO
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/11337
+    note: Name and FIFA code as ESPN gives them; the represented country is reviewed
+      in sources/world_cup_women/teams.json.
+    captured_on: '2026-12-19'
+- type: Team
+  code: SOC-FIFA_WOMEN-TEAM-CRC
+  aliases:
+  - SOC-ESPN-TEAM_2894
+  attributes:
+    territory: Costa Rica
+    abbreviation: CRC
+  references:
+    league: SOC-LEAGUE-FIFA_WOMEN
+    represented_country: COUNTRY-CR
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/2894
+    note: Name and FIFA code as ESPN gives them; the represented country is reviewed
+      in sources/world_cup_women/teams.json.
+    captured_on: '2026-12-19'
+- type: Team
+  code: SOC-FIFA_WOMEN-TEAM-DEN
+  aliases:
+  - SOC-ESPN-TEAM_2896
+  attributes:
+    territory: Denmark
+    abbreviation: DEN
+  references:
+    league: SOC-LEAGUE-FIFA_WOMEN
+    represented_country: COUNTRY-DK
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/2896
+    note: Name and FIFA code as ESPN gives them; the represented country is reviewed
+      in sources/world_cup_women/teams.json.
+    captured_on: '2026-12-19'
+- type: Team
+  code: SOC-FIFA_WOMEN-TEAM-ENG
+  aliases:
+  - SOC-ESPN-TEAM_5159
+  attributes:
+    territory: England
+    abbreviation: ENG
+  references:
+    league: SOC-LEAGUE-FIFA_WOMEN
+    represented_country: COUNTRY-GB
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/5159
+    note: Name and FIFA code as ESPN gives them; the represented country is reviewed
+      in sources/world_cup_women/teams.json.
+    captured_on: '2026-12-19'
+- type: Team
+  code: SOC-FIFA_WOMEN-TEAM-ESP
+  aliases:
+  - SOC-ESPN-TEAM_17640
+  attributes:
+    territory: Spain
+    abbreviation: ESP
+  references:
+    league: SOC-LEAGUE-FIFA_WOMEN
+    represented_country: COUNTRY-ES
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/17640
+    note: Name and FIFA code as ESPN gives them; the represented country is reviewed
+      in sources/world_cup_women/teams.json.
+    captured_on: '2026-12-19'
+- type: Team
+  code: SOC-FIFA_WOMEN-TEAM-FRA
+  aliases:
+  - SOC-ESPN-TEAM_2755
+  attributes:
+    territory: France
+    abbreviation: FRA
+  references:
+    league: SOC-LEAGUE-FIFA_WOMEN
+    represented_country: COUNTRY-FR
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/2755
+    note: Name and FIFA code as ESPN gives them; the represented country is reviewed
+      in sources/world_cup_women/teams.json.
+    captured_on: '2026-12-19'
+- type: Team
+  code: SOC-FIFA_WOMEN-TEAM-GER
+  aliases:
+  - SOC-ESPN-TEAM_2756
+  attributes:
+    territory: Germany
+    abbreviation: GER
+  references:
+    league: SOC-LEAGUE-FIFA_WOMEN
+    represented_country: COUNTRY-DE
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/2756
+    note: Name and FIFA code as ESPN gives them; the represented country is reviewed
+      in sources/world_cup_women/teams.json.
+    captured_on: '2026-12-19'
+- type: Team
+  code: SOC-FIFA_WOMEN-TEAM-HAI
+  aliases:
+  - SOC-ESPN-TEAM_2891
+  attributes:
+    territory: Haiti
+    abbreviation: HAI
+  references:
+    league: SOC-LEAGUE-FIFA_WOMEN
+    represented_country: COUNTRY-HT
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/2891
+    note: Name and FIFA code as ESPN gives them; the represented country is reviewed
+      in sources/world_cup_women/teams.json.
+    captured_on: '2026-12-19'
+- type: Team
+  code: SOC-FIFA_WOMEN-TEAM-IRL
+  aliases:
+  - SOC-ESPN-TEAM_4178
+  attributes:
+    territory: Republic of Ireland
+    abbreviation: IRL
+  references:
+    league: SOC-LEAGUE-FIFA_WOMEN
+    represented_country: COUNTRY-IE
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/4178
+    note: Name and FIFA code as ESPN gives them; the represented country is reviewed
+      in sources/world_cup_women/teams.json.
+    captured_on: '2026-12-19'
+- type: Team
+  code: SOC-FIFA_WOMEN-TEAM-ITA
+  aliases:
+  - SOC-ESPN-TEAM_2792
+  attributes:
+    territory: Italy
+    abbreviation: ITA
+  references:
+    league: SOC-LEAGUE-FIFA_WOMEN
+    represented_country: COUNTRY-IT
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/2792
+    note: Name and FIFA code as ESPN gives them; the represented country is reviewed
+      in sources/world_cup_women/teams.json.
+    captured_on: '2026-12-19'
+- type: Team
+  code: SOC-FIFA_WOMEN-TEAM-JAM
+  aliases:
+  - SOC-ESPN-TEAM_2893
+  attributes:
+    territory: Jamaica
+    abbreviation: JAM
+  references:
+    league: SOC-LEAGUE-FIFA_WOMEN
+    represented_country: COUNTRY-JM
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/2893
+    note: Name and FIFA code as ESPN gives them; the represented country is reviewed
+      in sources/world_cup_women/teams.json.
+    captured_on: '2026-12-19'
+- type: Team
+  code: SOC-FIFA_WOMEN-TEAM-JPN
+  aliases:
+  - SOC-ESPN-TEAM_2758
+  attributes:
+    territory: Japan
+    abbreviation: JPN
+  references:
+    league: SOC-LEAGUE-FIFA_WOMEN
+    represented_country: COUNTRY-JP
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/2758
+    note: Name and FIFA code as ESPN gives them; the represented country is reviewed
+      in sources/world_cup_women/teams.json.
+    captured_on: '2026-12-19'
+- type: Team
+  code: SOC-FIFA_WOMEN-TEAM-KOR
+  aliases:
+  - SOC-ESPN-TEAM_17639
+  attributes:
+    territory: South Korea
+    abbreviation: KOR
+  references:
+    league: SOC-LEAGUE-FIFA_WOMEN
+    represented_country: COUNTRY-KR
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/17639
+    note: Name and FIFA code as ESPN gives them; the represented country is reviewed
+      in sources/world_cup_women/teams.json.
+    captured_on: '2026-12-19'
+- type: Team
+  code: SOC-FIFA_WOMEN-TEAM-MAR
+  aliases:
+  - SOC-ESPN-TEAM_18221
+  attributes:
+    territory: Morocco
+    abbreviation: MAR
+  references:
+    league: SOC-LEAGUE-FIFA_WOMEN
+    represented_country: COUNTRY-MA
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/18221
+    note: Name and FIFA code as ESPN gives them; the represented country is reviewed
+      in sources/world_cup_women/teams.json.
+    captured_on: '2026-12-19'
+- type: Team
+  code: SOC-FIFA_WOMEN-TEAM-NED
+  aliases:
+  - SOC-ESPN-TEAM_7151
+  attributes:
+    territory: Netherlands
+    abbreviation: NED
+  references:
+    league: SOC-LEAGUE-FIFA_WOMEN
+    represented_country: COUNTRY-NL
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/7151
+    note: Name and FIFA code as ESPN gives them; the represented country is reviewed
+      in sources/world_cup_women/teams.json.
+    captured_on: '2026-12-19'
+- type: Team
+  code: SOC-FIFA_WOMEN-TEAM-NGA
+  aliases:
+  - SOC-ESPN-TEAM_2761
+  attributes:
+    territory: Nigeria
+    abbreviation: NGA
+  references:
+    league: SOC-LEAGUE-FIFA_WOMEN
+    represented_country: COUNTRY-NG
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/2761
+    note: Name and FIFA code as ESPN gives them; the represented country is reviewed
+      in sources/world_cup_women/teams.json.
+    captured_on: '2026-12-19'
+- type: Team
+  code: SOC-FIFA_WOMEN-TEAM-NOR
+  aliases:
+  - SOC-ESPN-TEAM_2762
+  attributes:
+    territory: Norway
+    abbreviation: NOR
+  references:
+    league: SOC-LEAGUE-FIFA_WOMEN
+    represented_country: COUNTRY-NO
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/2762
+    note: Name and FIFA code as ESPN gives them; the represented country is reviewed
+      in sources/world_cup_women/teams.json.
+    captured_on: '2026-12-19'
+- type: Team
+  code: SOC-FIFA_WOMEN-TEAM-NZL
+  aliases:
+  - SOC-ESPN-TEAM_4153
+  attributes:
+    territory: New Zealand
+    abbreviation: NZL
+  references:
+    league: SOC-LEAGUE-FIFA_WOMEN
+    represented_country: COUNTRY-NZ
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/4153
+    note: Name and FIFA code as ESPN gives them; the represented country is reviewed
+      in sources/world_cup_women/teams.json.
+    captured_on: '2026-12-19'
+- type: Team
+  code: SOC-FIFA_WOMEN-TEAM-PAN
+  aliases:
+  - SOC-ESPN-TEAM_2895
+  attributes:
+    territory: Panama
+    abbreviation: PAN
+  references:
+    league: SOC-LEAGUE-FIFA_WOMEN
+    represented_country: COUNTRY-PA
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/2895
+    note: Name and FIFA code as ESPN gives them; the represented country is reviewed
+      in sources/world_cup_women/teams.json.
+    captured_on: '2026-12-19'
+- type: Team
+  code: SOC-FIFA_WOMEN-TEAM-PHI
+  aliases:
+  - SOC-ESPN-TEAM_21546
+  attributes:
+    territory: Philippines
+    abbreviation: PHI
+  references:
+    league: SOC-LEAGUE-FIFA_WOMEN
+    represented_country: COUNTRY-PH
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/21546
+    note: Name and FIFA code as ESPN gives them; the represented country is reviewed
+      in sources/world_cup_women/teams.json.
+    captured_on: '2026-12-19'
+- type: Team
+  code: SOC-FIFA_WOMEN-TEAM-POR
+  aliases:
+  - SOC-ESPN-TEAM_9531
+  attributes:
+    territory: Portugal
+    abbreviation: POR
+  references:
+    league: SOC-LEAGUE-FIFA_WOMEN
+    represented_country: COUNTRY-PT
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/9531
+    note: Name and FIFA code as ESPN gives them; the represented country is reviewed
+      in sources/world_cup_women/teams.json.
+    captured_on: '2026-12-19'
+- type: Team
+  code: SOC-FIFA_WOMEN-TEAM-RSA
+  aliases:
+  - SOC-ESPN-TEAM_13313
+  attributes:
+    territory: South Africa
+    abbreviation: RSA
+  references:
+    league: SOC-LEAGUE-FIFA_WOMEN
+    represented_country: COUNTRY-ZA
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/13313
+    note: Name and FIFA code as ESPN gives them; the represented country is reviewed
+      in sources/world_cup_women/teams.json.
+    captured_on: '2026-12-19'
+- type: Team
+  code: SOC-FIFA_WOMEN-TEAM-SUI
+  aliases:
+  - SOC-ESPN-TEAM_17641
+  attributes:
+    territory: Switzerland
+    abbreviation: SUI
+  references:
+    league: SOC-LEAGUE-FIFA_WOMEN
+    represented_country: COUNTRY-CH
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/17641
+    note: Name and FIFA code as ESPN gives them; the represented country is reviewed
+      in sources/world_cup_women/teams.json.
+    captured_on: '2026-12-19'
+- type: Team
+  code: SOC-FIFA_WOMEN-TEAM-SWE
+  aliases:
+  - SOC-ESPN-TEAM_2764
+  attributes:
+    territory: Sweden
+    abbreviation: SWE
+  references:
+    league: SOC-LEAGUE-FIFA_WOMEN
+    represented_country: COUNTRY-SE
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/2764
+    note: Name and FIFA code as ESPN gives them; the represented country is reviewed
+      in sources/world_cup_women/teams.json.
+    captured_on: '2026-12-19'
+- type: Team
+  code: SOC-FIFA_WOMEN-TEAM-USA
+  aliases:
+  - SOC-ESPN-TEAM_2765
+  attributes:
+    territory: United States
+    abbreviation: USA
+  references:
+    league: SOC-LEAGUE-FIFA_WOMEN
+    represented_country: COUNTRY-US
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/2765
+    note: Name and FIFA code as ESPN gives them; the represented country is reviewed
+      in sources/world_cup_women/teams.json.
+    captured_on: '2026-12-19'
+- type: Team
+  code: SOC-FIFA_WOMEN-TEAM-VIE
+  aliases:
+  - SOC-ESPN-TEAM_17815
+  attributes:
+    territory: Vietnam
+    abbreviation: VIE
+  references:
+    league: SOC-LEAGUE-FIFA_WOMEN
+    represented_country: COUNTRY-VN
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/17815
+    note: Name and FIFA code as ESPN gives them; the represented country is reviewed
+      in sources/world_cup_women/teams.json.
+    captured_on: '2026-12-19'
+- type: Team
+  code: SOC-FIFA_WOMEN-TEAM-ZAM
+  aliases:
+  - SOC-ESPN-TEAM_20795
+  attributes:
+    territory: Zambia
+    abbreviation: ZAM
+  references:
+    league: SOC-LEAGUE-FIFA_WOMEN
+    represented_country: COUNTRY-ZM
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/20795
+    note: Name and FIFA code as ESPN gives them; the represented country is reviewed
+      in sources/world_cup_women/teams.json.
+    captured_on: '2026-12-19'

@@ -1,0 +1,33 @@
+---
+format: micharisma-seeds/v1
+namespace: MIC
+catalog: ALA
+records:
+- type: Player
+  code: SOC-WORLD_CUP_WOMEN-PLAYER-ILESTEDT_AMANDA
+  aliases:
+  - SOC-ESPN-PLAYER_188004
+  attributes:
+    first_name: Amanda
+    last_name: Ilestedt
+    birthdate: '1993-01-17'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/2764/roster?season=2023
+    note: ESPN's FIFA Women's World Cup data with reviewed identities in sources/world_cup_women.
+    captured_on: '2026-12-19'
+- type: Player
+  code: SOC-WORLD_CUP_WOMEN-PLAYER-IPPOLITO_DALILA
+  aliases:
+  - SOC-ESPN-PLAYER_288707
+  attributes:
+    first_name: Dalila
+    last_name: Ippólito
+    birthdate: '2002-03-24'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/2750/roster?season=2023
+    note: ESPN's FIFA Women's World Cup data with reviewed identities in sources/world_cup_women.
+    captured_on: '2026-12-19'
