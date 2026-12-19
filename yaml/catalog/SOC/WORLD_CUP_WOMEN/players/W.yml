@@ -1,0 +1,117 @@
+---
+format: micharisma-seeds/v1
+namespace: MIC
+catalog: ALA
+records:
+- type: Player
+  code: SOC-WORLD_CUP_WOMEN-PLAYER-WALTI_LIA
+  aliases:
+  - SOC-ESPN-PLAYER_220015
+  attributes:
+    first_name: Lia
+    last_name: Wälti
+    birthdate: '1993-04-19'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/17641/roster?season=2023
+    note: ESPN's FIFA Women's World Cup data with reviewed identities in sources/world_cup_women.
+    captured_on: '2026-12-19'
+- type: Player
+  code: SOC-WORLD_CUP_WOMEN-PLAYER-WEIMAR_JACINTHA
+  aliases:
+  - SOC-ESPN-PLAYER_295646
+  attributes:
+    first_name: Jacintha
+    last_name: Weimar
+    birthdate: '1998-06-11'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/7151/roster?season=2023
+    note: ESPN's FIFA Women's World Cup data with reviewed identities in sources/world_cup_women.
+    captured_on: '2026-12-19'
+- type: Player
+  code: SOC-WORLD_CUP_WOMEN-PLAYER-WEI_YAO
+  aliases:
+  - SOC-ESPN-PLAYER_266875
+  attributes:
+    first_name: Yao
+    last_name: Wei
+    birthdate: '1997-09-01'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/2754/roster?season=2023
+    note: ESPN's FIFA Women's World Cup data with reviewed identities in sources/world_cup_women.
+    captured_on: '2026-12-19'
+- type: Player
+  code: SOC-WORLD_CUP_WOMEN-PLAYER-WILKINSON_HANNAH
+  aliases:
+  - SOC-ESPN-PLAYER_158793
+  attributes:
+    first_name: Hannah
+    last_name: Wilkinson
+    birthdate: '1992-05-28'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/4153/roster?season=2023
+    note: ESPN's FIFA Women's World Cup data with reviewed identities in sources/world_cup_women.
+    captured_on: '2026-12-19'
+- type: Player
+  code: SOC-WORLD_CUP_WOMEN-PLAYER-WILLIAMS_LYDIA
+  aliases:
+  - SOC-ESPN-PLAYER_108912
+  attributes:
+    first_name: Lydia
+    last_name: Williams
+    birthdate: '1988-05-13'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/2751/roster?season=2023
+    note: ESPN's FIFA Women's World Cup data with reviewed identities in sources/world_cup_women.
+    captured_on: '2026-12-19'
+- type: Player
+  code: SOC-WORLD_CUP_WOMEN-PLAYER-WILOMBE_MARY
+  aliases:
+  - SOC-ESPN-PLAYER_310903
+  attributes:
+    first_name: Mary
+    last_name: Wilombe
+    birthdate: '1997-09-22'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/20795/roster?season=2023
+    note: ESPN's FIFA Women's World Cup data with reviewed identities in sources/world_cup_women.
+    captured_on: '2026-12-19'
+- type: Player
+  code: SOC-WORLD_CUP_WOMEN-PLAYER-WILTSHIRE_TIERNNY
+  aliases:
+  - SOC-ESPN-PLAYER_248461
+  attributes:
+    first_name: Tiernny
+    last_name: Wiltshire
+    birthdate: '1998-05-08'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/2893/roster?season=2023
+    note: ESPN's FIFA Women's World Cup data with reviewed identities in sources/world_cup_women.
+    captured_on: '2026-12-19'
+- type: Player
+  code: SOC-WORLD_CUP_WOMEN-PLAYER-WUNSCH_SOFIA
+  aliases:
+  - SOC-ESPN-PLAYER_348339
+  attributes:
+    first_name: Sofia
+    last_name: Wunsch
+    birthdate: '1999-02-16'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/21546/roster?season=2023
+    note: ESPN's FIFA Women's World Cup data with reviewed identities in sources/world_cup_women.
+    captured_on: '2026-12-19'

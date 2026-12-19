@@ -1,0 +1,117 @@
+---
+format: micharisma-seeds/v1
+namespace: MIC
+catalog: ALA
+records:
+- type: Player
+  code: SOC-WORLD_CUP_WOMEN-PLAYER-YALLOP_TAMEKA
+  aliases:
+  - SOC-ESPN-PLAYER_158688
+  attributes:
+    first_name: Tameka
+    last_name: Yallop
+    birthdate: '1991-06-16'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/2751/roster?season=2023
+    note: ESPN's FIFA Women's World Cup data with reviewed identities in sources/world_cup_women.
+    captured_on: '2026-12-19'
+- type: Player
+  code: SOC-WORLD_CUP_WOMEN-PLAYER-YASHA_GU
+  aliases:
+  - SOC-ESPN-PLAYER_122501
+  attributes:
+    first_name: Gu
+    last_name: Yasha
+    birthdate: '1990-11-28'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/2754/roster?season=2023
+    note: ESPN's FIFA Women's World Cup data with reviewed identities in sources/world_cup_women.
+    captured_on: '2026-12-19'
+- type: Player
+  code: SOC-WORLD_CUP_WOMEN-PLAYER-YE_BIN_BAE
+  aliases:
+  - SOC-ESPN-PLAYER_354524
+  attributes:
+    first_name: Bae
+    last_name: Ye-Bin
+    birthdate: '2004-12-07'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/17639/roster?season=2023
+    note: ESPN's FIFA Women's World Cup data with reviewed identities in sources/world_cup_women.
+    captured_on: '2026-12-19'
+- type: Player
+  code: SOC-WORLD_CUP_WOMEN-PLAYER-YOUNG_GUEL_YOON
+  aliases:
+  - SOC-ESPN-PLAYER_219703
+  attributes:
+    first_name: Yoon
+    last_name: Young-Guel
+    birthdate: '1987-10-28'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/17639/roster?season=2023
+    note: ESPN's FIFA Women's World Cup data with reviewed identities in sources/world_cup_women.
+    captured_on: '2026-12-19'
+- type: Player
+  code: SOC-WORLD_CUP_WOMEN-PLAYER-YOUNG_JU_LEE
+  aliases:
+  - SOC-ESPN-PLAYER_266890
+  attributes:
+    first_name: Lee
+    last_name: Young-Ju
+    birthdate: '1992-04-22'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/17639/roster?season=2023
+    note: ESPN's FIFA Women's World Cup data with reviewed identities in sources/world_cup_women.
+    captured_on: '2026-12-19'
+- type: Player
+  code: SOC-WORLD_CUP_WOMEN-PLAYER-YUN_JI_KIM
+  aliases:
+  - SOC-ESPN-PLAYER_287918
+  attributes:
+    first_name: Kim
+    last_name: Yun-Ji
+    birthdate: '1989-06-01'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/17639/roster?season=2023
+    note: ESPN's FIFA Women's World Cup data with reviewed identities in sources/world_cup_women.
+    captured_on: '2026-12-19'
+- type: Player
+  code: SOC-WORLD_CUP_WOMEN-PLAYER-YUYI_XIAO
+  aliases:
+  - SOC-ESPN-PLAYER_266868
+  attributes:
+    first_name: Xiao
+    last_name: Yuyi
+    birthdate: '1996-01-10'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/2754/roster?season=2023
+    note: ESPN's FIFA Women's World Cup data with reviewed identities in sources/world_cup_women.
+    captured_on: '2026-12-19'
+- type: Player
+  code: SOC-WORLD_CUP_WOMEN-PLAYER-YU_RI_CHOE
+  aliases:
+  - SOC-ESPN-PLAYER_267194
+  attributes:
+    first_name: Choe
+    last_name: Yu-Ri
+    birthdate: '1994-09-16'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/17639/roster?season=2023
+    note: ESPN's FIFA Women's World Cup data with reviewed identities in sources/world_cup_women.
+    captured_on: '2026-12-19'

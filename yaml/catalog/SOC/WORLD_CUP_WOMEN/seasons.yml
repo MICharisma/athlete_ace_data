@@ -1,0 +1,133 @@
+---
+format: micharisma-seeds/v1
+namespace: MIC
+catalog: ALA
+records:
+- type: Season
+  code: SOC-WORLD_CUP_WOMEN-SEASON_1991
+  attributes:
+    label: '1991'
+    comments:
+    - ESPN has no match sheet for this final; the champion is Wikipedia's winner,
+      verified against ESPN where a final exists for later tournaments.
+  references:
+    league: SOC-LEAGUE-WORLD_CUP_WOMEN
+    year: YEAR-1991
+    champion: SOC-FIFA_WOMEN-TEAM-USA
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/scoreboard?dates=1991
+    note: Champion from Wikipedia's list of finals (revision 1388054710); ESPN lists
+      no final for this tournament.
+    captured_on: '2026-12-19'
+- type: Season
+  code: SOC-WORLD_CUP_WOMEN-SEASON_1995
+  attributes:
+    label: '1995'
+    comments:
+    - ESPN has no match sheet for this final; the champion is Wikipedia's winner,
+      verified against ESPN where a final exists for later tournaments.
+  references:
+    league: SOC-LEAGUE-WORLD_CUP_WOMEN
+    year: YEAR-1995
+    champion: SOC-FIFA_WOMEN-TEAM-NOR
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/scoreboard?dates=1995
+    note: Champion from Wikipedia's list of finals (revision 1388054710); ESPN lists
+      no final for this tournament.
+    captured_on: '2026-12-19'
+- type: Season
+  code: SOC-WORLD_CUP_WOMEN-SEASON_1999
+  attributes:
+    label: '1999'
+    comments:
+    - ESPN has no match sheet for this final; the champion is Wikipedia's winner,
+      verified against ESPN where a final exists for later tournaments.
+  references:
+    league: SOC-LEAGUE-WORLD_CUP_WOMEN
+    year: YEAR-1999
+    champion: SOC-FIFA_WOMEN-TEAM-USA
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/scoreboard?dates=1999
+    note: Champion from Wikipedia's list of finals (revision 1388054710); ESPN lists
+      no final for this tournament.
+    captured_on: '2026-12-19'
+- type: Season
+  code: SOC-WORLD_CUP_WOMEN-SEASON_2003
+  attributes:
+    label: '2003'
+  references:
+    league: SOC-LEAGUE-WORLD_CUP_WOMEN
+    year: YEAR-2003
+    champion: SOC-FIFA_WOMEN-TEAM-GER
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/scoreboard?dates=2003
+    note: 'Champion: winner of ESPN''s final (event 120326, 2003-10-12), matching
+      Wikipedia''s list of finals (revision 1388054710).'
+    captured_on: '2026-12-19'
+- type: Season
+  code: SOC-WORLD_CUP_WOMEN-SEASON_2007
+  attributes:
+    label: '2007'
+  references:
+    league: SOC-LEAGUE-WORLD_CUP_WOMEN
+    year: YEAR-2007
+    champion: SOC-FIFA_WOMEN-TEAM-GER
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/scoreboard?dates=2007
+    note: 'Champion: winner of ESPN''s final (event 229886, 2007-09-30), matching
+      Wikipedia''s list of finals (revision 1388054710).'
+    captured_on: '2026-12-19'
+- type: Season
+  code: SOC-WORLD_CUP_WOMEN-SEASON_2011
+  attributes:
+    label: '2011'
+  references:
+    league: SOC-LEAGUE-WORLD_CUP_WOMEN
+    year: YEAR-2011
+    champion: SOC-FIFA_WOMEN-TEAM-JPN
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/scoreboard?dates=2011
+    note: 'Champion: winner of ESPN''s final (event 325480, 2011-07-17), matching
+      Wikipedia''s list of finals (revision 1388054710).'
+    captured_on: '2026-12-19'
+- type: Season
+  code: SOC-WORLD_CUP_WOMEN-SEASON_2015
+  attributes:
+    label: '2015'
+  references:
+    league: SOC-LEAGUE-WORLD_CUP_WOMEN
+    year: YEAR-2015
+    champion: SOC-FIFA_WOMEN-TEAM-USA
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/scoreboard?dates=2015
+    note: 'Champion: winner of ESPN''s final (event 422262, 2015-07-05), matching
+      Wikipedia''s list of finals (revision 1388054710).'
+    captured_on: '2026-12-19'
+- type: Season
+  code: SOC-WORLD_CUP_WOMEN-SEASON_2019
+  attributes:
+    label: '2019'
+  references:
+    league: SOC-LEAGUE-WORLD_CUP_WOMEN
+    year: YEAR-2019
+    champion: SOC-FIFA_WOMEN-TEAM-USA
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/scoreboard?dates=2019
+    note: 'Champion: winner of ESPN''s final (event 548680, 2019-07-07), matching
+      Wikipedia''s list of finals (revision 1388054710).'
+    captured_on: '2026-12-19'
+- type: Season
+  code: SOC-WORLD_CUP_WOMEN-SEASON_2023
+  attributes:
+    label: '2023'
+    start_date: '2023-07-20'
+    end_date: '2023-08-20'
+  references:
+    league: SOC-LEAGUE-WORLD_CUP_WOMEN
+    year: YEAR-2023
+    champion: SOC-FIFA_WOMEN-TEAM-ESP
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/scoreboard?dates=2023
+    note: 'Champion: winner of ESPN''s final (event 622586, 2023-08-20), matching
+      Wikipedia''s list of finals (revision 1388054710).'
+    captured_on: '2026-12-19'

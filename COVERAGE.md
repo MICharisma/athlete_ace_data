@@ -48,6 +48,7 @@ Proposal: full coverage for every season since 2000 in the oldest leagues, and s
 | Bundesliga | 1963–64 | 63 | 1992–93 on (34), as for the Premier League | Clubs, grounds and memberships; appearance rosters for 2025–26 |
 | NWSL | 2013 | 14 | Since founding (14) | Clubs, grounds and memberships; champion and appearance rosters for 2026 |
 | FIFA World Cup (men's) | 1930 | 23 tournaments | Every tournament (23) | Champions for all 23; squads for 2026, with the 48 national teams and their confederations |
+| FIFA Women's World Cup | 1991 | 9 tournaments | Every tournament (9) | Champions for all 9; squads for 2023, with the 32 national teams and their confederations |
 | Formula One | 1950 | 77 | Since founding (77); Jolpica-F1 has every season | Every race, result and title, 1950–2026 |
 | NCAA Division I men's basketball | 1938–39 (first tournament) | 89 | Current season, adding conferences | Ivy League 2026–27 |
 | NCAA Division I women's basketball | 1981–82 (first NCAA tournament) | 46 | Current season, adding conferences | Ivy League 2026–27 |
@@ -88,7 +89,7 @@ These add leagues or sports the catalog doesn't have yet. Each needs a new captu
 - **NCAA basketball beyond the Ivy League:** the major conferences, men's and women's.
 - **NCAA football:** start with one conference.
 - **More soccer:** NWSL seasons before 2026, with renamed and folded clubs; LaLiga and Bundesliga seasons before 2025–26; Serie A and Ligue 1 with the same capture and builder, sharing club identities with the Champions League by ESPN club ID (`sources/soccer_leagues/README.md`).
-- **More international soccer:** World Cup squads before 2026; the Euros, Copa América and other confederation championships as further Leagues for the same national teams; the Women's World Cup with its own teams (`sources/world_cup/README.md`).
+- **More international soccer:** World Cup squads before 2026; Women's World Cup squads before 2023; the Euros, Copa América and other confederation championships as further Leagues for the same national teams (`sources/world_cup/README.md`, `sources/world_cup_women/README.md`).
 - **More motorsport:** IndyCar and NASCAR Cup as further leagues under the same sport.
 - **Earlier seasons:** back-fill NBA, NFL, NHL and MLB rosters for seasons already covered by championship history.
 

@@ -10,7 +10,7 @@
 - **National teams** are Teams in the League `SOC-LEAGUE-FIFA_MEN` ("FIFA men's national teams"), one per member association's men's side, coded `SOC-FIFA_MEN-TEAM-{FIFA code}`. That League exists so each national team has a home league; the six confederations are its Conferences, and each team's Membership names its confederation.
 - **Each team represents a Country** through the Team's `represented_country`. England and Scotland represent the United Kingdom, where the catalog records them as regions. The app leaves national-team squads out when it assigns players' current teams, so a called-up player keeps their club.
 - **The World Cup** is its own League (`SOC-LEAGUE-WORLD_CUP`) with a Season per tournament (`SOC-WORLD_CUP-SEASON_{year}`), as the Champions League is for clubs. A team's tournament is a Campaign in that Season.
-- Women's national teams and the Women's World Cup will be separate Leagues with separate Teams.
+- Women's national teams and the Women's World Cup are separate Leagues with separate Teams; see `sources/world_cup_women/`.
 
 ## Files
 
@@ -57,11 +57,13 @@ FIFA's own site (fifa.com) wasn't tried; ESPN and Wikipedia covered everything t
 ## Regenerate
 
 ```bash
-ruby scripts/capture_world_cup.rb --champions --as-of YYYY-MM-DD
-ruby scripts/capture_world_cup.rb --season 2026 --as-of YYYY-MM-DD
-ruby scripts/build_world_cup.rb --bind --season 2026   # once, then review the bindings
-ruby scripts/build_world_cup.rb [--check]
+ruby scripts/capture_world_cup.rb [--league fifa.world] --champions --as-of YYYY-MM-DD
+ruby scripts/capture_world_cup.rb [--league fifa.world] --season 2026 --as-of YYYY-MM-DD
+ruby scripts/build_world_cup.rb [--league fifa.world] --bind --season 2026   # once, then review the bindings
+ruby scripts/build_world_cup.rb [--league fifa.world] [--check]
 ```
+
+`--league` defaults to `fifa.world` (men). Use `fifa.wwc` for the women's batch (`sources/world_cup_women/`). The scripts share one implementation parameterized by ESPN league slug and tournament size.
 
 Run Ruby through `mise exec --` from the application checkout. Then validate with `.venv/bin/python tools/validate_seeds.py` and the app's `rails seeds:validate`.
 

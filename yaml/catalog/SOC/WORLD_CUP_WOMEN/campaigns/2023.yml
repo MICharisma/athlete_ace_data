@@ -1,0 +1,651 @@
+---
+format: micharisma-seeds/v1
+namespace: MIC
+catalog: ALA
+records:
+- type: Campaign
+  code: SOC-WORLD_CUP_WOMEN-SEASON_2023-TEAM-ARG
+  attributes:
+    display_name: Argentina
+    abbreviation: ARG
+    details:
+      played: 3
+      wins: 0
+      draws: 1
+      losses: 2
+      goals_for: 2
+      goals_against: 5
+      last_stage: Group Stage
+  references:
+    team: SOC-FIFA_WOMEN-TEAM-ARG
+    season: SOC-WORLD_CUP_WOMEN-SEASON_2023
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/2750
+    note: Results from ESPN's match summaries; a penalty shoot-out counts as a draw.
+    captured_on: '2026-12-19'
+- type: Campaign
+  code: SOC-WORLD_CUP_WOMEN-SEASON_2023-TEAM-AUS
+  attributes:
+    display_name: Australia
+    abbreviation: AUS
+    details:
+      played: 7
+      wins: 3
+      draws: 1
+      losses: 3
+      goals_for: 10
+      goals_against: 8
+      shootout_wins: 1
+      last_stage: 3rd-Place Match
+  references:
+    team: SOC-FIFA_WOMEN-TEAM-AUS
+    season: SOC-WORLD_CUP_WOMEN-SEASON_2023
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/2751
+    note: Results from ESPN's match summaries; a penalty shoot-out counts as a draw.
+    captured_on: '2026-12-19'
+- type: Campaign
+  code: SOC-WORLD_CUP_WOMEN-SEASON_2023-TEAM-BRA
+  attributes:
+    display_name: Brazil
+    abbreviation: BRA
+    details:
+      played: 3
+      wins: 1
+      draws: 1
+      losses: 1
+      goals_for: 5
+      goals_against: 2
+      last_stage: Group Stage
+  references:
+    team: SOC-FIFA_WOMEN-TEAM-BRA
+    season: SOC-WORLD_CUP_WOMEN-SEASON_2023
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/2752
+    note: Results from ESPN's match summaries; a penalty shoot-out counts as a draw.
+    captured_on: '2026-12-19'
+- type: Campaign
+  code: SOC-WORLD_CUP_WOMEN-SEASON_2023-TEAM-CAN
+  attributes:
+    display_name: Canada
+    abbreviation: CAN
+    details:
+      played: 3
+      wins: 1
+      draws: 1
+      losses: 1
+      goals_for: 2
+      goals_against: 5
+      last_stage: Group Stage
+  references:
+    team: SOC-FIFA_WOMEN-TEAM-CAN
+    season: SOC-WORLD_CUP_WOMEN-SEASON_2023
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/2753
+    note: Results from ESPN's match summaries; a penalty shoot-out counts as a draw.
+    captured_on: '2026-12-19'
+- type: Campaign
+  code: SOC-WORLD_CUP_WOMEN-SEASON_2023-TEAM-CHN
+  attributes:
+    display_name: China
+    abbreviation: CHN
+    details:
+      played: 3
+      wins: 1
+      draws: 0
+      losses: 2
+      goals_for: 2
+      goals_against: 7
+      last_stage: Group Stage
+  references:
+    team: SOC-FIFA_WOMEN-TEAM-CHN
+    season: SOC-WORLD_CUP_WOMEN-SEASON_2023
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/2754
+    note: Results from ESPN's match summaries; a penalty shoot-out counts as a draw.
+    captured_on: '2026-12-19'
+- type: Campaign
+  code: SOC-WORLD_CUP_WOMEN-SEASON_2023-TEAM-COL
+  attributes:
+    display_name: Colombia
+    abbreviation: COL
+    details:
+      played: 5
+      wins: 3
+      draws: 0
+      losses: 2
+      goals_for: 6
+      goals_against: 4
+      last_stage: Quarterfinals
+  references:
+    team: SOC-FIFA_WOMEN-TEAM-COL
+    season: SOC-WORLD_CUP_WOMEN-SEASON_2023
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/11337
+    note: Results from ESPN's match summaries; a penalty shoot-out counts as a draw.
+    captured_on: '2026-12-19'
+- type: Campaign
+  code: SOC-WORLD_CUP_WOMEN-SEASON_2023-TEAM-CRC
+  attributes:
+    display_name: Costa Rica
+    abbreviation: CRC
+    details:
+      played: 3
+      wins: 0
+      draws: 0
+      losses: 3
+      goals_for: 1
+      goals_against: 8
+      last_stage: Group Stage
+  references:
+    team: SOC-FIFA_WOMEN-TEAM-CRC
+    season: SOC-WORLD_CUP_WOMEN-SEASON_2023
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/2894
+    note: Results from ESPN's match summaries; a penalty shoot-out counts as a draw.
+    captured_on: '2026-12-19'
+- type: Campaign
+  code: SOC-WORLD_CUP_WOMEN-SEASON_2023-TEAM-DEN
+  attributes:
+    display_name: Denmark
+    abbreviation: DEN
+    details:
+      played: 4
+      wins: 2
+      draws: 0
+      losses: 2
+      goals_for: 3
+      goals_against: 3
+      last_stage: Round of 16
+  references:
+    team: SOC-FIFA_WOMEN-TEAM-DEN
+    season: SOC-WORLD_CUP_WOMEN-SEASON_2023
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/2896
+    note: Results from ESPN's match summaries; a penalty shoot-out counts as a draw.
+    captured_on: '2026-12-19'
+- type: Campaign
+  code: SOC-WORLD_CUP_WOMEN-SEASON_2023-TEAM-ENG
+  attributes:
+    display_name: England
+    abbreviation: ENG
+    details:
+      played: 7
+      wins: 5
+      draws: 1
+      losses: 1
+      goals_for: 13
+      goals_against: 4
+      shootout_wins: 1
+      last_stage: Final
+  references:
+    team: SOC-FIFA_WOMEN-TEAM-ENG
+    season: SOC-WORLD_CUP_WOMEN-SEASON_2023
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/5159
+    note: Results from ESPN's match summaries; a penalty shoot-out counts as a draw.
+    captured_on: '2026-12-19'
+- type: Campaign
+  code: SOC-WORLD_CUP_WOMEN-SEASON_2023-TEAM-ESP
+  attributes:
+    display_name: Spain
+    abbreviation: ESP
+    details:
+      played: 7
+      wins: 6
+      draws: 0
+      losses: 1
+      goals_for: 18
+      goals_against: 7
+      last_stage: Final
+  references:
+    team: SOC-FIFA_WOMEN-TEAM-ESP
+    season: SOC-WORLD_CUP_WOMEN-SEASON_2023
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/17640
+    note: Results from ESPN's match summaries; a penalty shoot-out counts as a draw.
+    captured_on: '2026-12-19'
+- type: Campaign
+  code: SOC-WORLD_CUP_WOMEN-SEASON_2023-TEAM-FRA
+  attributes:
+    display_name: France
+    abbreviation: FRA
+    details:
+      played: 5
+      wins: 3
+      draws: 2
+      losses: 0
+      goals_for: 12
+      goals_against: 4
+      shootout_losses: 1
+      last_stage: Quarterfinals
+  references:
+    team: SOC-FIFA_WOMEN-TEAM-FRA
+    season: SOC-WORLD_CUP_WOMEN-SEASON_2023
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/2755
+    note: Results from ESPN's match summaries; a penalty shoot-out counts as a draw.
+    captured_on: '2026-12-19'
+- type: Campaign
+  code: SOC-WORLD_CUP_WOMEN-SEASON_2023-TEAM-GER
+  attributes:
+    display_name: Germany
+    abbreviation: GER
+    details:
+      played: 3
+      wins: 1
+      draws: 1
+      losses: 1
+      goals_for: 8
+      goals_against: 3
+      last_stage: Group Stage
+  references:
+    team: SOC-FIFA_WOMEN-TEAM-GER
+    season: SOC-WORLD_CUP_WOMEN-SEASON_2023
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/2756
+    note: Results from ESPN's match summaries; a penalty shoot-out counts as a draw.
+    captured_on: '2026-12-19'
+- type: Campaign
+  code: SOC-WORLD_CUP_WOMEN-SEASON_2023-TEAM-HAI
+  attributes:
+    display_name: Haiti
+    abbreviation: HAI
+    details:
+      played: 3
+      wins: 0
+      draws: 0
+      losses: 3
+      goals_for: 0
+      goals_against: 4
+      last_stage: Group Stage
+  references:
+    team: SOC-FIFA_WOMEN-TEAM-HAI
+    season: SOC-WORLD_CUP_WOMEN-SEASON_2023
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/2891
+    note: Results from ESPN's match summaries; a penalty shoot-out counts as a draw.
+    captured_on: '2026-12-19'
+- type: Campaign
+  code: SOC-WORLD_CUP_WOMEN-SEASON_2023-TEAM-IRL
+  attributes:
+    display_name: Republic of Ireland
+    abbreviation: IRL
+    details:
+      played: 3
+      wins: 0
+      draws: 1
+      losses: 2
+      goals_for: 1
+      goals_against: 3
+      last_stage: Group Stage
+  references:
+    team: SOC-FIFA_WOMEN-TEAM-IRL
+    season: SOC-WORLD_CUP_WOMEN-SEASON_2023
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/4178
+    note: Results from ESPN's match summaries; a penalty shoot-out counts as a draw.
+    captured_on: '2026-12-19'
+- type: Campaign
+  code: SOC-WORLD_CUP_WOMEN-SEASON_2023-TEAM-ITA
+  attributes:
+    display_name: Italy
+    abbreviation: ITA
+    details:
+      played: 3
+      wins: 1
+      draws: 0
+      losses: 2
+      goals_for: 3
+      goals_against: 8
+      last_stage: Group Stage
+  references:
+    team: SOC-FIFA_WOMEN-TEAM-ITA
+    season: SOC-WORLD_CUP_WOMEN-SEASON_2023
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/2792
+    note: Results from ESPN's match summaries; a penalty shoot-out counts as a draw.
+    captured_on: '2026-12-19'
+- type: Campaign
+  code: SOC-WORLD_CUP_WOMEN-SEASON_2023-TEAM-JAM
+  attributes:
+    display_name: Jamaica
+    abbreviation: JAM
+    details:
+      played: 4
+      wins: 1
+      draws: 2
+      losses: 1
+      goals_for: 1
+      goals_against: 1
+      last_stage: Round of 16
+  references:
+    team: SOC-FIFA_WOMEN-TEAM-JAM
+    season: SOC-WORLD_CUP_WOMEN-SEASON_2023
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/2893
+    note: Results from ESPN's match summaries; a penalty shoot-out counts as a draw.
+    captured_on: '2026-12-19'
+- type: Campaign
+  code: SOC-WORLD_CUP_WOMEN-SEASON_2023-TEAM-JPN
+  attributes:
+    display_name: Japan
+    abbreviation: JPN
+    details:
+      played: 5
+      wins: 4
+      draws: 0
+      losses: 1
+      goals_for: 15
+      goals_against: 3
+      last_stage: Quarterfinals
+  references:
+    team: SOC-FIFA_WOMEN-TEAM-JPN
+    season: SOC-WORLD_CUP_WOMEN-SEASON_2023
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/2758
+    note: Results from ESPN's match summaries; a penalty shoot-out counts as a draw.
+    captured_on: '2026-12-19'
+- type: Campaign
+  code: SOC-WORLD_CUP_WOMEN-SEASON_2023-TEAM-KOR
+  attributes:
+    display_name: South Korea
+    abbreviation: KOR
+    details:
+      played: 3
+      wins: 0
+      draws: 1
+      losses: 2
+      goals_for: 1
+      goals_against: 4
+      last_stage: Group Stage
+  references:
+    team: SOC-FIFA_WOMEN-TEAM-KOR
+    season: SOC-WORLD_CUP_WOMEN-SEASON_2023
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/17639
+    note: Results from ESPN's match summaries; a penalty shoot-out counts as a draw.
+    captured_on: '2026-12-19'
+- type: Campaign
+  code: SOC-WORLD_CUP_WOMEN-SEASON_2023-TEAM-MAR
+  attributes:
+    display_name: Morocco
+    abbreviation: MAR
+    details:
+      played: 4
+      wins: 2
+      draws: 0
+      losses: 2
+      goals_for: 2
+      goals_against: 10
+      last_stage: Round of 16
+  references:
+    team: SOC-FIFA_WOMEN-TEAM-MAR
+    season: SOC-WORLD_CUP_WOMEN-SEASON_2023
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/18221
+    note: Results from ESPN's match summaries; a penalty shoot-out counts as a draw.
+    captured_on: '2026-12-19'
+- type: Campaign
+  code: SOC-WORLD_CUP_WOMEN-SEASON_2023-TEAM-NED
+  attributes:
+    display_name: Netherlands
+    abbreviation: NED
+    details:
+      played: 5
+      wins: 3
+      draws: 1
+      losses: 1
+      goals_for: 12
+      goals_against: 3
+      last_stage: Quarterfinals
+  references:
+    team: SOC-FIFA_WOMEN-TEAM-NED
+    season: SOC-WORLD_CUP_WOMEN-SEASON_2023
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/7151
+    note: Results from ESPN's match summaries; a penalty shoot-out counts as a draw.
+    captured_on: '2026-12-19'
+- type: Campaign
+  code: SOC-WORLD_CUP_WOMEN-SEASON_2023-TEAM-NGA
+  attributes:
+    display_name: Nigeria
+    abbreviation: NGA
+    details:
+      played: 4
+      wins: 1
+      draws: 3
+      losses: 0
+      goals_for: 3
+      goals_against: 2
+      shootout_losses: 1
+      last_stage: Round of 16
+  references:
+    team: SOC-FIFA_WOMEN-TEAM-NGA
+    season: SOC-WORLD_CUP_WOMEN-SEASON_2023
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/2761
+    note: Results from ESPN's match summaries; a penalty shoot-out counts as a draw.
+    captured_on: '2026-12-19'
+- type: Campaign
+  code: SOC-WORLD_CUP_WOMEN-SEASON_2023-TEAM-NOR
+  attributes:
+    display_name: Norway
+    abbreviation: NOR
+    details:
+      played: 4
+      wins: 1
+      draws: 1
+      losses: 2
+      goals_for: 7
+      goals_against: 4
+      last_stage: Round of 16
+  references:
+    team: SOC-FIFA_WOMEN-TEAM-NOR
+    season: SOC-WORLD_CUP_WOMEN-SEASON_2023
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/2762
+    note: Results from ESPN's match summaries; a penalty shoot-out counts as a draw.
+    captured_on: '2026-12-19'
+- type: Campaign
+  code: SOC-WORLD_CUP_WOMEN-SEASON_2023-TEAM-NZL
+  attributes:
+    display_name: New Zealand
+    abbreviation: NZL
+    details:
+      played: 3
+      wins: 1
+      draws: 1
+      losses: 1
+      goals_for: 1
+      goals_against: 1
+      last_stage: Group Stage
+  references:
+    team: SOC-FIFA_WOMEN-TEAM-NZL
+    season: SOC-WORLD_CUP_WOMEN-SEASON_2023
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/4153
+    note: Results from ESPN's match summaries; a penalty shoot-out counts as a draw.
+    captured_on: '2026-12-19'
+- type: Campaign
+  code: SOC-WORLD_CUP_WOMEN-SEASON_2023-TEAM-PAN
+  attributes:
+    display_name: Panama
+    abbreviation: PAN
+    details:
+      played: 3
+      wins: 0
+      draws: 0
+      losses: 3
+      goals_for: 3
+      goals_against: 11
+      last_stage: Group Stage
+  references:
+    team: SOC-FIFA_WOMEN-TEAM-PAN
+    season: SOC-WORLD_CUP_WOMEN-SEASON_2023
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/2895
+    note: Results from ESPN's match summaries; a penalty shoot-out counts as a draw.
+    captured_on: '2026-12-19'
+- type: Campaign
+  code: SOC-WORLD_CUP_WOMEN-SEASON_2023-TEAM-PHI
+  attributes:
+    display_name: Philippines
+    abbreviation: PHI
+    details:
+      played: 3
+      wins: 1
+      draws: 0
+      losses: 2
+      goals_for: 1
+      goals_against: 8
+      last_stage: Group Stage
+  references:
+    team: SOC-FIFA_WOMEN-TEAM-PHI
+    season: SOC-WORLD_CUP_WOMEN-SEASON_2023
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/21546
+    note: Results from ESPN's match summaries; a penalty shoot-out counts as a draw.
+    captured_on: '2026-12-19'
+- type: Campaign
+  code: SOC-WORLD_CUP_WOMEN-SEASON_2023-TEAM-POR
+  attributes:
+    display_name: Portugal
+    abbreviation: POR
+    details:
+      played: 3
+      wins: 1
+      draws: 1
+      losses: 1
+      goals_for: 2
+      goals_against: 1
+      last_stage: Group Stage
+  references:
+    team: SOC-FIFA_WOMEN-TEAM-POR
+    season: SOC-WORLD_CUP_WOMEN-SEASON_2023
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/9531
+    note: Results from ESPN's match summaries; a penalty shoot-out counts as a draw.
+    captured_on: '2026-12-19'
+- type: Campaign
+  code: SOC-WORLD_CUP_WOMEN-SEASON_2023-TEAM-RSA
+  attributes:
+    display_name: South Africa
+    abbreviation: RSA
+    details:
+      played: 4
+      wins: 1
+      draws: 1
+      losses: 2
+      goals_for: 6
+      goals_against: 8
+      last_stage: Round of 16
+  references:
+    team: SOC-FIFA_WOMEN-TEAM-RSA
+    season: SOC-WORLD_CUP_WOMEN-SEASON_2023
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/13313
+    note: Results from ESPN's match summaries; a penalty shoot-out counts as a draw.
+    captured_on: '2026-12-19'
+- type: Campaign
+  code: SOC-WORLD_CUP_WOMEN-SEASON_2023-TEAM-SUI
+  attributes:
+    display_name: Switzerland
+    abbreviation: SUI
+    details:
+      played: 4
+      wins: 1
+      draws: 2
+      losses: 1
+      goals_for: 3
+      goals_against: 5
+      last_stage: Round of 16
+  references:
+    team: SOC-FIFA_WOMEN-TEAM-SUI
+    season: SOC-WORLD_CUP_WOMEN-SEASON_2023
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/17641
+    note: Results from ESPN's match summaries; a penalty shoot-out counts as a draw.
+    captured_on: '2026-12-19'
+- type: Campaign
+  code: SOC-WORLD_CUP_WOMEN-SEASON_2023-TEAM-SWE
+  attributes:
+    display_name: Sweden
+    abbreviation: SWE
+    details:
+      played: 7
+      wins: 5
+      draws: 1
+      losses: 1
+      goals_for: 14
+      goals_against: 4
+      shootout_wins: 1
+      last_stage: 3rd-Place Match
+  references:
+    team: SOC-FIFA_WOMEN-TEAM-SWE
+    season: SOC-WORLD_CUP_WOMEN-SEASON_2023
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/2764
+    note: Results from ESPN's match summaries; a penalty shoot-out counts as a draw.
+    captured_on: '2026-12-19'
+- type: Campaign
+  code: SOC-WORLD_CUP_WOMEN-SEASON_2023-TEAM-USA
+  attributes:
+    display_name: United States
+    abbreviation: USA
+    details:
+      played: 4
+      wins: 1
+      draws: 3
+      losses: 0
+      goals_for: 4
+      goals_against: 1
+      shootout_losses: 1
+      last_stage: Round of 16
+  references:
+    team: SOC-FIFA_WOMEN-TEAM-USA
+    season: SOC-WORLD_CUP_WOMEN-SEASON_2023
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/2765
+    note: Results from ESPN's match summaries; a penalty shoot-out counts as a draw.
+    captured_on: '2026-12-19'
+- type: Campaign
+  code: SOC-WORLD_CUP_WOMEN-SEASON_2023-TEAM-VIE
+  attributes:
+    display_name: Vietnam
+    abbreviation: VIE
+    details:
+      played: 3
+      wins: 0
+      draws: 0
+      losses: 3
+      goals_for: 0
+      goals_against: 12
+      last_stage: Group Stage
+  references:
+    team: SOC-FIFA_WOMEN-TEAM-VIE
+    season: SOC-WORLD_CUP_WOMEN-SEASON_2023
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/17815
+    note: Results from ESPN's match summaries; a penalty shoot-out counts as a draw.
+    captured_on: '2026-12-19'
+- type: Campaign
+  code: SOC-WORLD_CUP_WOMEN-SEASON_2023-TEAM-ZAM
+  attributes:
+    display_name: Zambia
+    abbreviation: ZAM
+    details:
+      played: 3
+      wins: 1
+      draws: 0
+      losses: 2
+      goals_for: 3
+      goals_against: 11
+      last_stage: Group Stage
+  references:
+    team: SOC-FIFA_WOMEN-TEAM-ZAM
+    season: SOC-WORLD_CUP_WOMEN-SEASON_2023
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/20795
+    note: Results from ESPN's match summaries; a penalty shoot-out counts as a draw.
+    captured_on: '2026-12-19'

@@ -1,0 +1,89 @@
+---
+format: micharisma-seeds/v1
+namespace: MIC
+catalog: ALA
+records:
+- type: Player
+  code: SOC-WORLD_CUP_WOMEN-PLAYER-QIAOZHU_CHEN
+  aliases:
+  - SOC-ESPN-PLAYER_320619
+  attributes:
+    first_name: Chen
+    last_name: Qiaozhu
+    birthdate: '1999-09-08'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/2754/roster?season=2023
+    note: ESPN's FIFA Women's World Cup data with reviewed identities in sources/world_cup_women.
+    captured_on: '2026-12-19'
+- type: Player
+  code: SOC-WORLD_CUP_WOMEN-PLAYER-QUEZADA_QUINLEY
+  aliases:
+  - SOC-ESPN-PLAYER_246068
+  attributes:
+    first_name: Quinley
+    last_name: Quezada
+    birthdate: '1997-04-07'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/21546/roster?season=2023
+    note: ESPN's FIFA Women's World Cup data with reviewed identities in sources/world_cup_women.
+    captured_on: '2026-12-19'
+- type: Player
+  code: SOC-WORLD_CUP_WOMEN-PLAYER-QUINN
+  aliases:
+  - SOC-ESPN-PLAYER_211160
+  attributes:
+    first_name: Quinn
+    last_name: ''
+    birthdate: '1995-08-11'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/2753/roster?season=2023
+    note: ESPN's FIFA Women's World Cup data with reviewed identities in sources/world_cup_women.
+    captured_on: '2026-12-19'
+- type: Player
+  code: SOC-WORLD_CUP_WOMEN-PLAYER-QUINN_LOUISE
+  aliases:
+  - SOC-ESPN-PLAYER_219057
+  attributes:
+    first_name: Louise
+    last_name: Quinn
+    birthdate: '1990-06-17'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/4178/roster?season=2023
+    note: ESPN's FIFA Women's World Cup data with reviewed identities in sources/world_cup_women.
+    captured_on: '2026-12-19'
+- type: Player
+  code: SOC-WORLD_CUP_WOMEN-PLAYER-QUINN_LUCY
+  aliases:
+  - SOC-ESPN-PLAYER_312493
+  attributes:
+    first_name: Lucy
+    last_name: Quinn
+    birthdate: '1993-09-29'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/4178/roster?season=2023
+    note: ESPN's FIFA Women's World Cup data with reviewed identities in sources/world_cup_women.
+    captured_on: '2026-12-19'
+- type: Player
+  code: SOC-WORLD_CUP_WOMEN-PLAYER-QUINTERO_ALDRITH
+  aliases:
+  - SOC-ESPN-PLAYER_281624
+  attributes:
+    first_name: Aldrith
+    last_name: Quintero
+    birthdate: '2002-01-01'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/2895/roster?season=2023
+    note: ESPN's FIFA Women's World Cup data with reviewed identities in sources/world_cup_women.
+    captured_on: '2026-12-19'

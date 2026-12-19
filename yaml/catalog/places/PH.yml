@@ -1,0 +1,15 @@
+---
+format: micharisma-seeds/v1
+namespace: MIC
+catalog: ALA
+records:
+- type: Country
+  code: COUNTRY-PH
+  attributes:
+    name: Philippines
+    abbreviation: PH
+  references: {}
+  source:
+    url: https://www.iso.org/obp/ui/#iso:code:3166:PH
+    note: ESPN's FIFA Women's World Cup data with reviewed identities in sources/world_cup_women.
+    captured_on: '2026-12-19'

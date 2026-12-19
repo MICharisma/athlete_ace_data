@@ -1,0 +1,509 @@
+---
+format: micharisma-seeds/v1
+namespace: MIC
+catalog: ALA
+records:
+- type: Player
+  code: SOC-WORLD_CUP_WOMEN-PLAYER-TAGNAOUT_FATIMA
+  aliases:
+  - SOC-ESPN-PLAYER_329943
+  attributes:
+    first_name: Fatima
+    last_name: Tagnaout
+    birthdate: '1999-01-20'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/18221/roster?season=2023
+    note: ESPN's FIFA Women's World Cup data with reviewed identities in sources/world_cup_women.
+    captured_on: '2026-12-19'
+- type: Player
+  code: SOC-WORLD_CUP_WOMEN-PLAYER-TAKAHASHI_HANA
+  aliases:
+  - SOC-ESPN-PLAYER_296776
+  attributes:
+    first_name: Hana
+    last_name: Takahashi
+    birthdate: '2000-02-19'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/2758/roster?season=2023
+    note: ESPN's FIFA Women's World Cup data with reviewed identities in sources/world_cup_women.
+    captured_on: '2026-12-19'
+- type: Player
+  code: SOC-WORLD_CUP_WOMEN-PLAYER-TAMIRES
+  aliases:
+  - SOC-ESPN-PLAYER_219826
+  attributes:
+    first_name: Tamires
+    last_name: ''
+    birthdate: '1987-10-10'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/2752/roster?season=2023
+    note: ESPN's FIFA Women's World Cup data with reviewed identities in sources/world_cup_women.
+    captured_on: '2026-12-19'
+- type: Player
+  code: SOC-WORLD_CUP_WOMEN-PLAYER-TANAKA_MOMOKO
+  aliases:
+  - SOC-ESPN-PLAYER_331166
+  attributes:
+    first_name: Momoko
+    last_name: Tanaka
+    birthdate: '2000-03-17'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/2758/roster?season=2023
+    note: ESPN's FIFA Women's World Cup data with reviewed identities in sources/world_cup_women.
+    captured_on: '2026-12-19'
+- type: Player
+  code: SOC-WORLD_CUP_WOMEN-PLAYER-TANNER_RILEY
+  aliases:
+  - SOC-ESPN-PLAYER_359687
+  attributes:
+    first_name: Riley
+    last_name: Tanner
+    birthdate: '1999-10-15'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/2895/roster?season=2023
+    note: ESPN's FIFA Women's World Cup data with reviewed identities in sources/world_cup_women.
+    captured_on: '2026-12-19'
+- type: Player
+  code: SOC-WORLD_CUP_WOMEN-PLAYER-TAPIA_PRISCILLA
+  aliases:
+  - SOC-ESPN-PLAYER_296490
+  attributes:
+    first_name: Priscilla
+    last_name: Tapia
+    birthdate: '1991-05-02'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/2894/roster?season=2023
+    note: ESPN's FIFA Women's World Cup data with reviewed identities in sources/world_cup_women.
+    captured_on: '2026-12-19'
+- type: Player
+  code: SOC-WORLD_CUP_WOMEN-PLAYER-TEMBO_MARTHA
+  aliases:
+  - SOC-ESPN-PLAYER_310662
+  attributes:
+    first_name: Martha
+    last_name: Tembo
+    birthdate: '1998-03-08'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/20795/roster?season=2023
+    note: ESPN's FIFA Women's World Cup data with reviewed identities in sources/world_cup_women.
+    captured_on: '2026-12-19'
+- type: Player
+  code: SOC-WORLD_CUP_WOMEN-PLAYER-TERCHOUN_MERIAME
+  aliases:
+  - SOC-ESPN-PLAYER_246852
+  attributes:
+    first_name: Meriame
+    last_name: Terchoun
+    birthdate: '1995-10-27'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/17641/roster?season=2023
+    note: ESPN's FIFA Women's World Cup data with reviewed identities in sources/world_cup_women.
+    captured_on: '2026-12-19'
+- type: Player
+  code: SOC-WORLD_CUP_WOMEN-PLAYER-THALMANN_GAELLE
+  aliases:
+  - SOC-ESPN-PLAYER_220016
+  attributes:
+    first_name: Gaëlle
+    last_name: Thalmann
+    birthdate: '1986-01-18'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/17641/roster?season=2023
+    note: ESPN's FIFA Women's World Cup data with reviewed identities in sources/world_cup_women.
+    captured_on: '2026-12-19'
+- type: Player
+  code: SOC-WORLD_CUP_WOMEN-PLAYER-THEUS_KERLY
+  aliases:
+  - SOC-ESPN-PLAYER_302287
+  attributes:
+    first_name: Kerly
+    last_name: Théus
+    birthdate: '1999-01-07'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/2891/roster?season=2023
+    note: ESPN's FIFA Women's World Cup data with reviewed identities in sources/world_cup_women.
+    captured_on: '2026-12-19'
+- type: Player
+  code: SOC-WORLD_CUP_WOMEN-PLAYER-THI_BICH_THUY_NGUYEN
+  aliases:
+  - SOC-ESPN-PLAYER_343018
+  attributes:
+    first_name: Nguyen
+    last_name: Thi Bích Thùy
+    birthdate: '1994-05-01'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/17815/roster?season=2023
+    note: ESPN's FIFA Women's World Cup data with reviewed identities in sources/world_cup_women.
+    captured_on: '2026-12-19'
+- type: Player
+  code: SOC-WORLD_CUP_WOMEN-PLAYER-THI_DIEM_MY_LE
+  aliases:
+  - SOC-ESPN-PLAYER_343033
+  attributes:
+    first_name: Le
+    last_name: Thi Diem My
+    birthdate: '1996-08-23'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/17815/roster?season=2023
+    note: ESPN's FIFA Women's World Cup data with reviewed identities in sources/world_cup_women.
+    captured_on: '2026-12-19'
+- type: Player
+  code: SOC-WORLD_CUP_WOMEN-PLAYER-THI_HAI_LINH_TRAN
+  aliases:
+  - SOC-ESPN-PLAYER_343027
+  attributes:
+    first_name: Tran
+    last_name: Thi Hai Linh
+    birthdate: '2001-06-08'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/17815/roster?season=2023
+    note: ESPN's FIFA Women's World Cup data with reviewed identities in sources/world_cup_women.
+    captured_on: '2026-12-19'
+- type: Player
+  code: SOC-WORLD_CUP_WOMEN-PLAYER-THI_HANG_KHONG
+  aliases:
+  - SOC-ESPN-PLAYER_343013
+  attributes:
+    first_name: Khong
+    last_name: Thi Hang
+    birthdate: '1993-10-10'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/17815/roster?season=2023
+    note: ESPN's FIFA Women's World Cup data with reviewed identities in sources/world_cup_women.
+    captured_on: '2026-12-19'
+- type: Player
+  code: SOC-WORLD_CUP_WOMEN-PLAYER-THI_HOA_VU
+  aliases:
+  - SOC-ESPN-PLAYER_363614
+  attributes:
+    first_name: Vu
+    last_name: Thi Hoa
+    birthdate: '2003-11-06'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/17815/roster?season=2023
+    note: ESPN's FIFA Women's World Cup data with reviewed identities in sources/world_cup_women.
+    captured_on: '2026-12-19'
+- type: Player
+  code: SOC-WORLD_CUP_WOMEN-PLAYER-THI_KIEU_CHUONG
+  aliases:
+  - SOC-ESPN-PLAYER_343014
+  attributes:
+    first_name: Chuong
+    last_name: Thi Kieu
+    birthdate: '1995-08-19'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/17815/roster?season=2023
+    note: ESPN's FIFA Women's World Cup data with reviewed identities in sources/world_cup_women.
+    captured_on: '2026-12-19'
+- type: Player
+  code: SOC-WORLD_CUP_WOMEN-PLAYER-THI_KIEU_OANH_DAO
+  aliases:
+  - SOC-ESPN-PLAYER_363613
+  attributes:
+    first_name: Dào
+    last_name: Thi Kieu Oanh
+    birthdate: '2003-01-25'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/17815/roster?season=2023
+    note: ESPN's FIFA Women's World Cup data with reviewed identities in sources/world_cup_women.
+    captured_on: '2026-12-19'
+- type: Player
+  code: SOC-WORLD_CUP_WOMEN-PLAYER-THI_KIM_THANH_TRAN
+  aliases:
+  - SOC-ESPN-PLAYER_343012
+  attributes:
+    first_name: Tran
+    last_name: Thi Kim Thanh
+    birthdate: '1993-09-18'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/17815/roster?season=2023
+    note: ESPN's FIFA Women's World Cup data with reviewed identities in sources/world_cup_women.
+    captured_on: '2026-12-19'
+- type: Player
+  code: SOC-WORLD_CUP_WOMEN-PLAYER-THI_LOAN_HOANG
+  aliases:
+  - SOC-ESPN-PLAYER_343015
+  attributes:
+    first_name: Hoàng
+    last_name: Thi Loan
+    birthdate: '1995-02-06'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/17815/roster?season=2023
+    note: ESPN's FIFA Women's World Cup data with reviewed identities in sources/world_cup_women.
+    captured_on: '2026-12-19'
+- type: Player
+  code: SOC-WORLD_CUP_WOMEN-PLAYER-THI_MY_ANH_NGUYEN
+  aliases:
+  - SOC-ESPN-PLAYER_343857
+  attributes:
+    first_name: Nguyen
+    last_name: Thi My Anh
+    birthdate: '1994-11-27'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/17815/roster?season=2023
+    note: ESPN's FIFA Women's World Cup data with reviewed identities in sources/world_cup_women.
+    captured_on: '2026-12-19'
+- type: Player
+  code: SOC-WORLD_CUP_WOMEN-PLAYER-THI_THANH_NHA_NGUYEN
+  aliases:
+  - SOC-ESPN-PLAYER_343028
+  attributes:
+    first_name: Nguyen
+    last_name: Thi Thanh Nhã
+    birthdate: '2001-09-25'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/17815/roster?season=2023
+    note: ESPN's FIFA Women's World Cup data with reviewed identities in sources/world_cup_women.
+    captured_on: '2026-12-19'
+- type: Player
+  code: SOC-WORLD_CUP_WOMEN-PLAYER-THI_THAO_THAI
+  aliases:
+  - SOC-ESPN-PLAYER_343024
+  attributes:
+    first_name: Thái
+    last_name: Thi Thao
+    birthdate: '1995-02-12'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/17815/roster?season=2023
+    note: ESPN's FIFA Women's World Cup data with reviewed identities in sources/world_cup_women.
+    captured_on: '2026-12-19'
+- type: Player
+  code: SOC-WORLD_CUP_WOMEN-PLAYER-THI_THUY_HANG_NGUYEN
+  aliases:
+  - SOC-ESPN-PLAYER_343025
+  attributes:
+    first_name: Nguyen
+    last_name: Thi Thúy Hang
+    birthdate: '1997-11-19'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/17815/roster?season=2023
+    note: ESPN's FIFA Women's World Cup data with reviewed identities in sources/world_cup_women.
+    captured_on: '2026-12-19'
+- type: Player
+  code: SOC-WORLD_CUP_WOMEN-PLAYER-THI_THUY_NGA_TRAN
+  aliases:
+  - SOC-ESPN-PLAYER_363618
+  attributes:
+    first_name: Tran
+    last_name: Thi Thúy Nga
+    birthdate: '1991-12-28'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/17815/roster?season=2023
+    note: ESPN's FIFA Women's World Cup data with reviewed identities in sources/world_cup_women.
+    captured_on: '2026-12-19'
+- type: Player
+  code: SOC-WORLD_CUP_WOMEN-PLAYER-THI_THUY_TRANG_TRAN
+  aliases:
+  - SOC-ESPN-PLAYER_343017
+  attributes:
+    first_name: Tran
+    last_name: Thi Thúy Trang
+    birthdate: '1988-08-08'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/17815/roster?season=2023
+    note: ESPN's FIFA Women's World Cup data with reviewed identities in sources/world_cup_women.
+    captured_on: '2026-12-19'
+- type: Player
+  code: SOC-WORLD_CUP_WOMEN-PLAYER-THI_THU_THAO_TRAN
+  aliases:
+  - SOC-ESPN-PLAYER_343032
+  attributes:
+    first_name: Tran
+    last_name: Thi Thu Thao
+    birthdate: '1993-01-15'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/17815/roster?season=2023
+    note: ESPN's FIFA Women's World Cup data with reviewed identities in sources/world_cup_women.
+    captured_on: '2026-12-19'
+- type: Player
+  code: SOC-WORLD_CUP_WOMEN-PLAYER-THI_THU_THUONG_LUONG
+  aliases:
+  - SOC-ESPN-PLAYER_343026
+  attributes:
+    first_name: Luong
+    last_name: Thi Thu Thuong
+    birthdate: '2000-05-01'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/17815/roster?season=2023
+    note: ESPN's FIFA Women's World Cup data with reviewed identities in sources/world_cup_women.
+    captured_on: '2026-12-19'
+- type: Player
+  code: SOC-WORLD_CUP_WOMEN-PLAYER-THI_THU_TRAN
+  aliases:
+  - SOC-ESPN-PLAYER_343036
+  attributes:
+    first_name: Tran
+    last_name: Thi Thu
+    birthdate: '1991-07-15'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/17815/roster?season=2023
+    note: ESPN's FIFA Women's World Cup data with reviewed identities in sources/world_cup_women.
+    captured_on: '2026-12-19'
+- type: Player
+  code: SOC-WORLD_CUP_WOMEN-PLAYER-THI_TUYET_DUNG_NGUYEN
+  aliases:
+  - SOC-ESPN-PLAYER_343016
+  attributes:
+    first_name: Nguyen
+    last_name: Thi Tuyet Dung
+    birthdate: '1993-12-13'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/17815/roster?season=2023
+    note: ESPN's FIFA Women's World Cup data with reviewed identities in sources/world_cup_women.
+    captured_on: '2026-12-19'
+- type: Player
+  code: SOC-WORLD_CUP_WOMEN-PLAYER-THI_VAN_DUONG
+  aliases:
+  - SOC-ESPN-PLAYER_343030
+  attributes:
+    first_name: Duong
+    last_name: Thi Van
+    birthdate: '1994-09-20'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/17815/roster?season=2023
+    note: ESPN's FIFA Women's World Cup data with reviewed identities in sources/world_cup_women.
+    captured_on: '2026-12-19'
+- type: Player
+  code: SOC-WORLD_CUP_WOMEN-PLAYER-THI_VAN_SU_NGAN
+  aliases:
+  - SOC-ESPN-PLAYER_343029
+  attributes:
+    first_name: Ngan
+    last_name: Thi Van Su
+    birthdate: '2001-04-29'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/17815/roster?season=2023
+    note: ESPN's FIFA Women's World Cup data with reviewed identities in sources/world_cup_women.
+    captured_on: '2026-12-19'
+- type: Player
+  code: SOC-WORLD_CUP_WOMEN-PLAYER-THOGERSEN_FREDERIKKE
+  aliases:
+  - SOC-ESPN-PLAYER_258835
+  attributes:
+    first_name: Frederikke
+    last_name: Thøgersen
+    birthdate: '1995-07-24'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/2896/roster?season=2023
+    note: ESPN's FIFA Women's World Cup data with reviewed identities in sources/world_cup_women.
+    captured_on: '2026-12-19'
+- type: Player
+  code: SOC-WORLD_CUP_WOMEN-PLAYER-THRIGE_SARA
+  aliases:
+  - SOC-ESPN-PLAYER_314959
+  attributes:
+    first_name: Sara
+    last_name: Thrige
+    birthdate: '1996-05-15'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/2896/roster?season=2023
+    note: ESPN's FIFA Women's World Cup data with reviewed identities in sources/world_cup_women.
+    captured_on: '2026-12-19'
+- type: Player
+  code: SOC-WORLD_CUP_WOMEN-PLAYER-TOLETTI_SANDIE
+  aliases:
+  - SOC-ESPN-PLAYER_248832
+  attributes:
+    first_name: Sandie
+    last_name: Toletti
+    birthdate: '1995-07-13'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/2755/roster?season=2023
+    note: ESPN's FIFA Women's World Cup data with reviewed identities in sources/world_cup_women.
+    captured_on: '2026-12-19'
+- type: Player
+  code: SOC-WORLD_CUP_WOMEN-PLAYER-TOUNKARA_AISSATOU
+  aliases:
+  - SOC-ESPN-PLAYER_248835
+  attributes:
+    first_name: Aïssatou
+    last_name: Tounkara
+    birthdate: '1995-03-16'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/2755/roster?season=2023
+    note: ESPN's FIFA Women's World Cup data with reviewed identities in sources/world_cup_women.
+    captured_on: '2026-12-19'
+- type: Player
+  code: SOC-WORLD_CUP_WOMEN-PLAYER-TROELSGAARD_SANNE
+  aliases:
+  - SOC-ESPN-PLAYER_258837
+  attributes:
+    first_name: Sanne
+    last_name: Troelsgaard
+    birthdate: '1988-08-15'
+  references:
+    sport: SPORT-SOC
+  source:
+    url: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/teams/2896/roster?season=2023
+    note: ESPN's FIFA Women's World Cup data with reviewed identities in sources/world_cup_women.
+    captured_on: '2026-12-19'
